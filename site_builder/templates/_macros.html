@@ -1,7 +1,7 @@
 {% macro thumb(p, base) -%}
 <div class="thumb" style="background:{{ p.cat.color }}">
   {% if p.thumb %}<img src="{{ p.thumb }}" alt="" loading="lazy">{% endif %}
-  <span class="chip">{{ p.cat.name }}</span>
+  {% if p.image or not p.thumb %}<span class="chip">{{ p.cat.name }}</span>{% endif %}
 </div>
 {%- endmacro %}
 
@@ -15,16 +15,31 @@
 </a>
 {%- endmacro %}
 
+{% macro sdi_logo(size=56) -%}
+<span class="sdi-logo s{{ size }}" role="img" aria-label="Super Deals India logo"></span>
+{%- endmacro %}
+
+{% macro sdi_buttons(cfg, small=false) -%}
+<a class="btn btn-wa{% if small %} sm{% endif %}" href="{{ cfg.super_deals_india.whatsapp }}" target="_blank" rel="noopener">Join WhatsApp</a>
+<a class="btn btn-tg{% if small %} sm{% endif %}" href="{{ cfg.super_deals_india.telegram }}" target="_blank" rel="noopener">Join Telegram</a>
+{%- endmacro %}
+
 {% macro promo(cfg, title="Har din ki best deals — seedha aapke phone par", text="Amazon, Flipkart, Myntra, AJIO aur Meesho ki top deals aur coupon codes. Free mein join karo.") -%}
-<section class="promo" aria-label="Super Deals India">
-  <div style="display:flex;flex-direction:column;gap:8px;flex:1 1 380px">
-    <span class="chip">Presented by {{ cfg.super_deals_india.name }}</span>
+<section class="promo sdi" aria-label="Super Deals India">
+  <div class="sdi-brand">
+    {{ sdi_logo(64) }}
+    <div>
+      <span class="sdi-name">Super<b>Deals</b>India</span>
+      <span class="sdi-tag">{{ cfg.super_deals_india.tagline }}</span>
+    </div>
+  </div>
+  <div class="promo-copy">
     <h2 class="hl">{{ title }}</h2>
     {% if text %}<p>{{ text }}</p>{% endif %}
   </div>
   <div class="promo-btns">
-    <a class="btn btn-white" href="{{ cfg.super_deals_india.telegram }}" target="_blank" rel="noopener">Join Telegram</a>
-    <a class="btn btn-ghost" href="{{ cfg.super_deals_india.whatsapp }}" target="_blank" rel="noopener">Join WhatsApp</a>
+    {{ sdi_buttons(cfg) }}
+    <a class="sdi-site" href="{{ cfg.super_deals_india.website }}" target="_blank" rel="noopener">superdealsind.com →</a>
   </div>
 </section>
 {%- endmacro %}

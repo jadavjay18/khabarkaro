@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import promo %}
+{% from "_macros.html" import promo, sdi_logo, sdi_buttons %}
 {% block title %}{{ p.title }} | {{ cfg.site_name }}{% endblock %}
 {% block description %}{{ p.summary }}{% endblock %}
 {% block canonical %}{{ p.url }}{% endblock %}
@@ -63,7 +63,7 @@
   <p class="source meta">Source: <a href="{{ p.source.url }}" target="_blank" rel="noopener nofollow">{{ p.source.name }}</a>{% if p.also_reported_by %} · Also reported by: {{ p.also_reported_by | join(', ') }}{% endif %}{% if p.products and not p.sensitive %} · {{ cfg.disclosure }}{% endif %}</p>
   {% endif %}
 
-  {{ promo(cfg, title="Roz ki best deals miss mat karo", text="") }}
+  {{ promo(cfg, title="Roz ki best deals miss mat karo", text="Amazon, Flipkart, Myntra, AJIO aur Meesho ki top deals aur coupon codes — free mein.") }}
 </article>
 
 <aside class="sidebar">
@@ -75,10 +75,13 @@
     {% endfor %}
   </div>
   {% endif %}
-  <div class="deal-box">
-    <span class="chip">Aaj ki Deals</span>
-    <span style="font-weight:600;line-height:1.4">Amazon, Flipkart aur Myntra ki live deals roz {{ cfg.super_deals_india.name }} par.</span>
-    <a href="{{ cfg.super_deals_india.telegram }}" target="_blank" rel="noopener" style="font-weight:600;color:var(--accent)">Deals dekho →</a>
+  <div class="deal-box sdi">
+    <div class="sdi-brand">
+      {{ sdi_logo(48) }}
+      <div><span class="sdi-name">Super<b>Deals</b>India</span><span class="sdi-tag">Aaj ki live deals</span></div>
+    </div>
+    <span class="deal-line">Amazon, Flipkart aur Myntra ki best deals roz — WhatsApp aur Telegram par.</span>
+    <div class="promo-btns">{{ sdi_buttons(cfg, small=true) }}</div>
   </div>
 </aside>
 </div>
