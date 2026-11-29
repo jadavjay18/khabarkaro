@@ -42,5 +42,6 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "gold jewelry and fuel pump station"
+  "image_query": "gold jewelry and fuel pump station",
+  "image_checked": true
 }
