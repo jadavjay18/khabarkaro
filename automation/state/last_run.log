@@ -1,45 +1,47 @@
-12:01:12 feed ok   The Hindu (india): 40 recent items
-12:01:12 feed ok   Times of India (india): 37 recent items
-12:01:12 feed ok   Hindustan Times (india): 28 recent items
-12:01:13 feed ok   NDTV (india): 20 recent items
-12:01:13 feed ok   India Today (india): 30 recent items
-12:01:13 feed ok   BBC News (world): 7 recent items
-12:01:13 feed ok   The Hindu (world): 16 recent items
-12:01:13 feed ok   Al Jazeera (world): 25 recent items
-12:01:13 feed ok   Hindustan Times (world): 30 recent items
-12:01:13 feed ok   BBC News (world): 2 recent items
-12:01:13 feed ok   Gadgets 360 (tech): 2 recent items
-12:01:13 feed ok   The Hindu (tech): 0 recent items
-12:01:14 feed ok   Hindustan Times (tech): 0 recent items
-12:01:14 feed ok   Mint (tech): 1 recent items
-12:01:14 feed ok   BBC News (tech): 0 recent items
-12:01:14 feed ok   Mint (business): 10 recent items
-12:01:14 feed ok   Economic Times (business): 19 recent items
-12:01:14 feed ok   The Hindu BusinessLine (business): 16 recent items
-12:01:14 feed ok   BBC News (business): 1 recent items
-12:01:15 feed ok   ESPNcricinfo (sports): 5 recent items
-12:01:15 feed ok   The Hindu (sports): 8 recent items
-12:01:15 feed ok   Times of India (sports): 15 recent items
-12:01:15 feed ok   Hindustan Times (sports): 3 recent items
-12:01:15 feed ok   The Hindu (entertainment): 3 recent items
-12:01:15 feed ok   Hindustan Times (entertainment): 6 recent items
-12:01:15 feed ok   NDTV (entertainment): 6 recent items
-12:01:15 feed ok   Times of India (entertainment): 19 recent items
-12:01:16 feed ok   News18 (entertainment): 11 recent items
-12:01:17 feed ok   Hindustan Times (auto): 0 recent items
-12:01:17 feed ok   ET Auto (auto): 0 recent items
-12:01:18 feed ok   Rushlane (auto): 0 recent items
-12:01:18 feed ok   News18 (auto): 1 recent items
-12:01:18 feed ok   Hindustan Times (viral): 7 recent items
-12:01:19 feed ok   India Today (viral): 0 recent items
-12:01:19 feed ok   NDTV (viral): 1 recent items
-12:01:20 feed ok   News18 (viral): 5 recent items
-12:01:20 feed ok   Good News Network (viral): 0 recent items
-12:01:20 collected 374 items from 37 feeds
-12:01:20 category queue (longest waiting first): business, sports, entertainment, viral, auto, india, world
-12:01:20 candidate (8 sources: Al Jazeera, BBC News, Economic Times, Hindustan Times, India Today, Mint, NDTV, Times of India): 5.0-magnitude earthquake shakes Los Angeles: Delta flight aborts landing at LAX - watch video
-12:01:21 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, mode
-12:01:21 gemini gemini-3.8-flash: quota/rate limit hit — switching to next model
-12:01:32   image: tragedy-related story — headline card only
-12:01:32   PUBLISHED: Los Angeles Mein Aaya 5.0 Magnitude Ka Bhukamp, LAX Par Delta Flight Ki Landing Roki Gayi  -> 2026-11-29-1201-los-angeles-earthquake-delta-flight-aborts-landing-lax.json (products: 0, sensitive: True)
-12:01:32 done: 1 published, 1 tried
+14:31:16 feed ok   The Hindu (india): 40 recent items
+14:31:16 feed ok   Times of India (india): 35 recent items
+14:31:16 feed ok   Hindustan Times (india): 32 recent items
+14:31:16 feed ok   NDTV (india): 20 recent items
+14:31:17 feed ok   India Today (india): 26 recent items
+14:31:17 feed ok   BBC News (world): 6 recent items
+14:31:17 feed ok   The Hindu (world): 20 recent items
+14:31:17 feed ok   Al Jazeera (world): 25 recent items
+14:31:17 feed ok   Hindustan Times (world): 37 recent items
+14:31:17 feed ok   BBC News (world): 1 recent items
+14:31:18 feed ok   Gadgets 360 (tech): 2 recent items
+14:31:18 feed ok   The Hindu (tech): 0 recent items
+14:31:18 feed ok   Hindustan Times (tech): 1 recent items
+14:31:18 feed ok   Mint (tech): 2 recent items
+14:31:18 feed ok   BBC News (tech): 0 recent items
+14:31:18 feed ok   Mint (business): 14 recent items
+14:31:18 feed ok   Economic Times (business): 28 recent items
+14:31:18 feed ok   The Hindu BusinessLine (business): 29 recent items
+14:31:18 feed ok   BBC News (business): 1 recent items
+14:31:19 feed ok   ESPNcricinfo (sports): 7 recent items
+14:31:19 feed ok   The Hindu (sports): 8 recent items
+14:31:19 feed ok   Times of India (sports): 17 recent items
+14:31:19 feed ok   Hindustan Times (sports): 2 recent items
+14:31:19 feed ok   The Hindu (entertainment): 4 recent items
+14:31:19 feed ok   Hindustan Times (entertainment): 14 recent items
+14:31:20 feed ok   NDTV (entertainment): 11 recent items
+14:31:20 feed ok   Times of India (entertainment): 19 recent items
+14:31:21 feed ok   News18 (entertainment): 17 recent items
+14:31:21 feed ok   Hindustan Times (auto): 0 recent items
+14:31:22 feed ok   ET Auto (auto): 2 recent items
+14:31:22 feed ok   Rushlane (auto): 0 recent items
+14:31:23 feed ok   News18 (auto): 1 recent items
+14:31:23 feed ok   Hindustan Times (viral): 11 recent items
+14:31:23 feed ok   India Today (viral): 0 recent items
+14:31:23 feed ok   NDTV (viral): 4 recent items
+14:31:24 feed ok   News18 (viral): 9 recent items
+14:31:24 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+14:31:24 collected 445 items from 37 feeds
+14:31:24 category queue (longest waiting first): business, sports, entertainment, viral, auto, india, world
+14:31:24 candidate (3 sources: Economic Times, Mint, The Hindu BusinessLine): Today’s Gold Rate, November 29: Check Gold Rates in Delhi, Mumbai, Chennai
+14:31:25 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:48 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:57   amazon: card for 'gold coin for investment': Siluver 999 Gold Tree of Life Embossed Coin – 25mg Collectib
+14:31:58   amazon: card for 'personal finance books': World’S Greatest Books For Personal Growth & Wealth (4 Books
+14:31:59   image: no Unsplash result for 'gold jewelry and fuel pump station'
+14:31:59   PUBLISHED: Gold And Fuel Prices Today: November 29 Ko Metro Cities Mein Rates Steady  -> 2026-11-29-1431-gold-and-fuel-prices-today-november-29-update.json (products: 2, sensitive: False)
+14:31:59 done: 1 published, 1 tried
