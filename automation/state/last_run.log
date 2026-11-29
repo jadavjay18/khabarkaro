@@ -1,49 +1,45 @@
-09:31:25 feed ok   The Hindu (india): 40 recent items
-09:31:25 feed ok   Times of India (india): 34 recent items
-09:31:25 feed ok   Hindustan Times (india): 26 recent items
-09:31:25 feed ok   NDTV (india): 20 recent items
-09:31:25 feed ok   India Today (india): 28 recent items
-09:31:26 feed ok   BBC News (world): 10 recent items
-09:31:26 feed ok   The Hindu (world): 19 recent items
-09:31:26 feed ok   Al Jazeera (world): 25 recent items
-09:31:26 feed ok   Hindustan Times (world): 23 recent items
-09:31:26 feed ok   BBC News (world): 4 recent items
-09:31:26 feed ok   Gadgets 360 (tech): 0 recent items
-09:31:26 feed ok   The Hindu (tech): 1 recent items
-09:31:26 feed ok   Hindustan Times (tech): 0 recent items
-09:31:26 feed ok   Mint (tech): 1 recent items
-09:31:26 feed ok   BBC News (tech): 0 recent items
-09:31:27 feed ok   Mint (business): 11 recent items
-09:31:27 feed ok   Economic Times (business): 13 recent items
-09:31:27 feed ok   The Hindu BusinessLine (business): 23 recent items
-09:31:27 feed ok   BBC News (business): 0 recent items
-09:31:27 feed ok   ESPNcricinfo (sports): 3 recent items
-09:31:27 feed ok   The Hindu (sports): 13 recent items
-09:31:27 feed ok   Times of India (sports): 16 recent items
-09:31:27 feed ok   Hindustan Times (sports): 8 recent items
-09:31:28 feed ok   The Hindu (entertainment): 3 recent items
-09:31:28 feed ok   Hindustan Times (entertainment): 8 recent items
-09:31:28 feed ok   NDTV (entertainment): 0 recent items
-09:31:28 feed ok   Times of India (entertainment): 18 recent items
-09:31:29 feed ok   News18 (entertainment): 9 recent items
-09:31:29 feed ok   Hindustan Times (auto): 0 recent items
-09:31:30 feed ok   ET Auto (auto): 0 recent items
-09:31:31 feed ok   Rushlane (auto): 0 recent items
-09:31:31 feed ok   News18 (auto): 0 recent items
-09:31:31 feed ok   Hindustan Times (viral): 2 recent items
-09:31:33 feed ok   India Today (viral): 0 recent items
-09:31:33 feed ok   NDTV (viral): 1 recent items
-09:31:34 feed ok   News18 (viral): 0 recent items
-09:31:34 feed ok   Good News Network (viral): 0 recent items
-09:31:34 collected 359 items from 37 feeds
-09:31:34 category queue (longest waiting first): business, sports, tech, entertainment, viral, world, india
-09:31:34 candidate (5 sources: Hindustan Times, India Today, NDTV, The Hindu, Times of India): Iran used Starlink for military ops against US forces, left Elon Musk livid: Report
-09:33:35 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-09:33:48 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:34:28 gemini gemini-3.8-flash attempt 3: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, mode
-09:34:28 gemini gemini-3.8-flash: quota/rate limit hit — switching to next model
-09:34:33 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:35:15 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:36:17   image: Unsplash photo for 'satellite dish against sky' by Gilles Rolland-Monnet
-09:36:17   PUBLISHED: Iran ne US forces ke khilaf kiya Starlink ka istemal, enraged hue Elon Musk: Report  -> 2026-11-29-0936-iran-used-starlink-in-attacks-on-us-forces-elon-musk.json (products: 0, sensitive: True)
-09:36:17 done: 1 published, 1 tried
+12:01:12 feed ok   The Hindu (india): 40 recent items
+12:01:12 feed ok   Times of India (india): 37 recent items
+12:01:12 feed ok   Hindustan Times (india): 28 recent items
+12:01:13 feed ok   NDTV (india): 20 recent items
+12:01:13 feed ok   India Today (india): 30 recent items
+12:01:13 feed ok   BBC News (world): 7 recent items
+12:01:13 feed ok   The Hindu (world): 16 recent items
+12:01:13 feed ok   Al Jazeera (world): 25 recent items
+12:01:13 feed ok   Hindustan Times (world): 30 recent items
+12:01:13 feed ok   BBC News (world): 2 recent items
+12:01:13 feed ok   Gadgets 360 (tech): 2 recent items
+12:01:13 feed ok   The Hindu (tech): 0 recent items
+12:01:14 feed ok   Hindustan Times (tech): 0 recent items
+12:01:14 feed ok   Mint (tech): 1 recent items
+12:01:14 feed ok   BBC News (tech): 0 recent items
+12:01:14 feed ok   Mint (business): 10 recent items
+12:01:14 feed ok   Economic Times (business): 19 recent items
+12:01:14 feed ok   The Hindu BusinessLine (business): 16 recent items
+12:01:14 feed ok   BBC News (business): 1 recent items
+12:01:15 feed ok   ESPNcricinfo (sports): 5 recent items
+12:01:15 feed ok   The Hindu (sports): 8 recent items
+12:01:15 feed ok   Times of India (sports): 15 recent items
+12:01:15 feed ok   Hindustan Times (sports): 3 recent items
+12:01:15 feed ok   The Hindu (entertainment): 3 recent items
+12:01:15 feed ok   Hindustan Times (entertainment): 6 recent items
+12:01:15 feed ok   NDTV (entertainment): 6 recent items
+12:01:15 feed ok   Times of India (entertainment): 19 recent items
+12:01:16 feed ok   News18 (entertainment): 11 recent items
+12:01:17 feed ok   Hindustan Times (auto): 0 recent items
+12:01:17 feed ok   ET Auto (auto): 0 recent items
+12:01:18 feed ok   Rushlane (auto): 0 recent items
+12:01:18 feed ok   News18 (auto): 1 recent items
+12:01:18 feed ok   Hindustan Times (viral): 7 recent items
+12:01:19 feed ok   India Today (viral): 0 recent items
+12:01:19 feed ok   NDTV (viral): 1 recent items
+12:01:20 feed ok   News18 (viral): 5 recent items
+12:01:20 feed ok   Good News Network (viral): 0 recent items
+12:01:20 collected 374 items from 37 feeds
+12:01:20 category queue (longest waiting first): business, sports, entertainment, viral, auto, india, world
+12:01:20 candidate (8 sources: Al Jazeera, BBC News, Economic Times, Hindustan Times, India Today, Mint, NDTV, Times of India): 5.0-magnitude earthquake shakes Los Angeles: Delta flight aborts landing at LAX - watch video
+12:01:21 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, mode
+12:01:21 gemini gemini-3.8-flash: quota/rate limit hit — switching to next model
+12:01:32   image: tragedy-related story — headline card only
+12:01:32   PUBLISHED: Los Angeles Mein Aaya 5.0 Magnitude Ka Bhukamp, LAX Par Delta Flight Ki Landing Roki Gayi  -> 2026-11-29-1201-los-angeles-earthquake-delta-flight-aborts-landing-lax.json (products: 0, sensitive: True)
+12:01:32 done: 1 published, 1 tried
