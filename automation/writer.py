@@ -3,6 +3,8 @@ import json
 import os
 import re
 import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 import requests
 
@@ -49,7 +51,31 @@ def build_prompt(cluster, articles):
     return "\n".join(parts)
 
 
-def call_gemini(prompt, models, log):
+QUOTA_FILE = Path(__file__).resolve().parent / "state" / "gemini_quota.json"
+
+
+def _quota_day():
+    """Gemini free-tier daily quotas reset at midnight Pacific time."""
+    return (datetime.now(timezone.utc) - timedelta(hours=8)).strftime("%Y-%m-%d")
+
+
+def _load_exhausted():
+    try:
+        data = json.loads(QUOTA_FILE.read_text(encoding="utf-8"))
+        return set(data.get("models", [])) if data.get("day") == _quota_day() else set()
+    except Exception:
+        return set()
+
+
+def _mark_exhausted(model):
+    used = _load_exhausted() | {model}
+    QUOTA_FILE.write_text(json.dumps({"day": _quota_day(), "models": sorted(used)}) + "\n", encoding="utf-8")
+
+
+def call_gemini(prompt, models, log, attempts=2):
+    """Try each model in order. Every request (even a failed one) counts against
+    the free quota, so: at most `attempts` tries per model, and a model whose
+    daily quota is used up (HTTP 429) is skipped until the quota resets."""
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise RuntimeError("GEMINI_API_KEY secret is not set")
@@ -58,9 +84,14 @@ def call_gemini(prompt, models, log):
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
+    exhausted = _load_exhausted()
+    if exhausted:
+        log(f"gemini: skipping models out of quota today: {', '.join(sorted(exhausted))}")
     last_err = None
     for model in models:
-        for attempt in range(3):
+        if model in exhausted:
+            continue
+        for attempt in range(attempts):
             try:
                 r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, json=body, timeout=120)
             except Exception as e:
@@ -85,10 +116,15 @@ def call_gemini(prompt, models, log):
             if r.status_code == 404:
                 break  # model not available, try next
             if r.status_code == 429:
-                log(f"gemini {model}: quota/rate limit hit — switching to next model")
+                if "quota" in r.text.lower() and "per day" in r.text.lower() or "PerDay" in r.text:
+                    _mark_exhausted(model)
+                    log(f"gemini {model}: daily quota used up — skipping it until the quota resets")
+                else:
+                    log(f"gemini {model}: rate limit hit — switching to next model")
                 break
             if r.status_code in (500, 503, 504):
-                time.sleep([15, 40, 0][attempt])
+                if attempt + 1 < attempts:
+                    time.sleep(20)
                 continue
             break
     raise RuntimeError(f"All Gemini models failed: {last_err}")
