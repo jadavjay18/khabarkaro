@@ -1,44 +1,49 @@
-07:01:04 feed ok   The Hindu (india): 40 recent items
-07:01:04 feed ok   Times of India (india): 37 recent items
-07:01:04 feed ok   Hindustan Times (india): 16 recent items
-07:01:04 feed ok   NDTV (india): 20 recent items
-07:01:05 feed ok   India Today (india): 29 recent items
-07:01:05 feed ok   BBC News (world): 4 recent items
-07:01:05 feed ok   The Hindu (world): 16 recent items
-07:01:05 feed ok   Al Jazeera (world): 25 recent items
-07:01:05 feed ok   Hindustan Times (world): 24 recent items
-07:01:05 feed ok   BBC News (world): 4 recent items
-07:01:06 feed ok   Gadgets 360 (tech): 0 recent items
-07:01:06 feed ok   The Hindu (tech): 1 recent items
-07:01:06 feed ok   Hindustan Times (tech): 0 recent items
-07:01:07 feed ok   Mint (tech): 2 recent items
-07:01:07 feed ok   BBC News (tech): 1 recent items
-07:01:07 feed ok   Mint (business): 14 recent items
-07:01:07 feed ok   Economic Times (business): 8 recent items
-07:01:07 feed ok   The Hindu BusinessLine (business): 33 recent items
-07:01:07 feed ok   BBC News (business): 1 recent items
-07:01:08 feed ok   ESPNcricinfo (sports): 5 recent items
-07:01:08 feed ok   The Hindu (sports): 15 recent items
-07:01:08 feed ok   Times of India (sports): 13 recent items
-07:01:08 feed ok   Hindustan Times (sports): 7 recent items
-07:01:08 feed ok   The Hindu (entertainment): 4 recent items
-07:01:09 feed ok   Hindustan Times (entertainment): 5 recent items
-07:01:09 feed ok   NDTV (entertainment): 0 recent items
-07:01:09 feed ok   Times of India (entertainment): 13 recent items
-07:01:10 feed ok   News18 (entertainment): 8 recent items
-07:01:10 feed ok   Hindustan Times (auto): 0 recent items
-07:01:11 feed ok   ET Auto (auto): 0 recent items
-07:01:12 feed ok   Rushlane (auto): 1 recent items
-07:01:12 feed ok   News18 (auto): 0 recent items
-07:01:13 feed ok   Hindustan Times (viral): 2 recent items
-07:01:13 feed ok   India Today (viral): 0 recent items
-07:01:14 feed ok   NDTV (viral): 0 recent items
-07:01:14 feed ok   News18 (viral): 0 recent items
-07:01:15 feed ok   Good News Network (viral): 0 recent items
-07:01:15 collected 348 items from 37 feeds
-07:01:15 category queue (longest waiting first): business, sports, tech, entertainment, india, viral, auto, world
-07:01:15 candidate (2 sources: Economic Times, Hindustan Times): Shinde led Shiv Sena passes resolution supporting Delimitation Bill; asks MPs to reach Delhi
-07:03:00 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:05:06   image: Unsplash photo for 'Indian Parliament building exterior' by Zoshua Colah
-07:05:06   PUBLISHED: Delimitation Bill Ke Samarthan Mein Shiv Sena Ne Pass Kiya Resolution, MPs Ko Bulaya Delhi  -> 2026-11-29-0705-shiv-sena-supports-delimitation-bill-parliament.json (products: 0, sensitive: True)
-07:05:06 done: 1 published, 1 tried
+09:31:25 feed ok   The Hindu (india): 40 recent items
+09:31:25 feed ok   Times of India (india): 34 recent items
+09:31:25 feed ok   Hindustan Times (india): 26 recent items
+09:31:25 feed ok   NDTV (india): 20 recent items
+09:31:25 feed ok   India Today (india): 28 recent items
+09:31:26 feed ok   BBC News (world): 10 recent items
+09:31:26 feed ok   The Hindu (world): 19 recent items
+09:31:26 feed ok   Al Jazeera (world): 25 recent items
+09:31:26 feed ok   Hindustan Times (world): 23 recent items
+09:31:26 feed ok   BBC News (world): 4 recent items
+09:31:26 feed ok   Gadgets 360 (tech): 0 recent items
+09:31:26 feed ok   The Hindu (tech): 1 recent items
+09:31:26 feed ok   Hindustan Times (tech): 0 recent items
+09:31:26 feed ok   Mint (tech): 1 recent items
+09:31:26 feed ok   BBC News (tech): 0 recent items
+09:31:27 feed ok   Mint (business): 11 recent items
+09:31:27 feed ok   Economic Times (business): 13 recent items
+09:31:27 feed ok   The Hindu BusinessLine (business): 23 recent items
+09:31:27 feed ok   BBC News (business): 0 recent items
+09:31:27 feed ok   ESPNcricinfo (sports): 3 recent items
+09:31:27 feed ok   The Hindu (sports): 13 recent items
+09:31:27 feed ok   Times of India (sports): 16 recent items
+09:31:27 feed ok   Hindustan Times (sports): 8 recent items
+09:31:28 feed ok   The Hindu (entertainment): 3 recent items
+09:31:28 feed ok   Hindustan Times (entertainment): 8 recent items
+09:31:28 feed ok   NDTV (entertainment): 0 recent items
+09:31:28 feed ok   Times of India (entertainment): 18 recent items
+09:31:29 feed ok   News18 (entertainment): 9 recent items
+09:31:29 feed ok   Hindustan Times (auto): 0 recent items
+09:31:30 feed ok   ET Auto (auto): 0 recent items
+09:31:31 feed ok   Rushlane (auto): 0 recent items
+09:31:31 feed ok   News18 (auto): 0 recent items
+09:31:31 feed ok   Hindustan Times (viral): 2 recent items
+09:31:33 feed ok   India Today (viral): 0 recent items
+09:31:33 feed ok   NDTV (viral): 1 recent items
+09:31:34 feed ok   News18 (viral): 0 recent items
+09:31:34 feed ok   Good News Network (viral): 0 recent items
+09:31:34 collected 359 items from 37 feeds
+09:31:34 category queue (longest waiting first): business, sports, tech, entertainment, viral, world, india
+09:31:34 candidate (5 sources: Hindustan Times, India Today, NDTV, The Hindu, Times of India): Iran used Starlink for military ops against US forces, left Elon Musk livid: Report
+09:33:35 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+09:33:48 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:34:28 gemini gemini-3.8-flash attempt 3: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, mode
+09:34:28 gemini gemini-3.8-flash: quota/rate limit hit — switching to next model
+09:34:33 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:35:15 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:36:17   image: Unsplash photo for 'satellite dish against sky' by Gilles Rolland-Monnet
+09:36:17   PUBLISHED: Iran ne US forces ke khilaf kiya Starlink ka istemal, enraged hue Elon Musk: Report  -> 2026-11-29-0936-iran-used-starlink-in-attacks-on-us-forces-elon-musk.json (products: 0, sensitive: True)
+09:36:17 done: 1 published, 1 tried
