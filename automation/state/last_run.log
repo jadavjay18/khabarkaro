@@ -1,48 +1,46 @@
-17:01:07 feed ok   The Hindu (india): 40 recent items
-17:01:07 feed ok   Times of India (india): 39 recent items
-17:01:07 feed ok   Hindustan Times (india): 40 recent items
-17:01:07 feed ok   NDTV (india): 20 recent items
-17:01:08 feed ok   India Today (india): 32 recent items
-17:01:08 feed ok   BBC News (world): 15 recent items
-17:01:08 feed ok   The Hindu (world): 14 recent items
-17:01:08 feed ok   Al Jazeera (world): 25 recent items
-17:01:08 feed ok   Hindustan Times (world): 40 recent items
-17:01:08 feed ok   BBC News (world): 7 recent items
-17:01:08 feed ok   Gadgets 360 (tech): 17 recent items
-17:01:08 feed ok   The Hindu (tech): 4 recent items
-17:01:08 feed ok   Hindustan Times (tech): 2 recent items
-17:01:08 feed ok   Mint (tech): 5 recent items
-17:01:09 feed ok   BBC News (tech): 1 recent items
-17:01:09 feed ok   Mint (business): 23 recent items
-17:01:09 feed ok   Economic Times (business): 36 recent items
-17:01:09 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:01:09 feed ok   BBC News (business): 11 recent items
-17:01:10 feed ok   ESPNcricinfo (sports): 11 recent items
-17:01:10 feed ok   The Hindu (sports): 7 recent items
-17:01:10 feed ok   Times of India (sports): 20 recent items
-17:01:10 feed ok   Hindustan Times (sports): 9 recent items
-17:01:10 feed ok   The Hindu (entertainment): 7 recent items
-17:01:10 feed ok   Hindustan Times (entertainment): 23 recent items
-17:01:10 feed ok   NDTV (entertainment): 16 recent items
-17:01:10 feed ok   Times of India (entertainment): 20 recent items
-17:01:11 feed ok   News18 (entertainment): 23 recent items
-17:01:12 feed ok   Hindustan Times (auto): 0 recent items
-17:01:12 feed ok   ET Auto (auto): 3 recent items
-17:01:13 feed ok   Rushlane (auto): 5 recent items
-17:01:14 feed ok   News18 (auto): 0 recent items
-17:01:14 feed ok   Hindustan Times (viral): 18 recent items
-17:01:14 feed ok   India Today (viral): 0 recent items
-17:01:14 feed ok   NDTV (viral): 9 recent items
-17:01:15 feed ok   News18 (viral): 21 recent items
-17:01:15 feed ok   Good News Network (viral): 0 recent items
-17:01:15 collected 603 items from 37 feeds
-17:01:15 category queue (longest waiting first): tech, business, sports, entertainment, viral, auto, india, world
-17:01:15 candidate (2 sources: Gadgets 360, Mint): Samsung’s first humanoid robot could debut at CES 2027— can it challenge Tesla and Unitree? Here’s what we know
-17:03:13 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:03:54 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:04:48   amazon: card for 'robotics kit': Explorer Robotics Kit | STEM Kit for All learners Age 12+|El
-17:04:49   amazon: card for 'smart home devices': Havells Glamax 9W B22 WiFi LED Smart Bulb with Music Sync Fu
-17:04:49   amazon: card for 'tech gadgets': OlivLife Multifunctional Data Cable Converter Kit, USB Type-
-17:04:50   image: Unsplash photo for 'humanoid robot prototype laboratory' by ZHENYU LUO
-17:04:50   PUBLISHED: Samsung Layega Apna Pehla Humanoid Robot, CES 2027 Mein Ho Sakta Hai Debut  -> 2026-11-30-1704-samsung-first-humanoid-robot-ces-2027-debut.json (products: 3, sensitive: False)
-17:04:50 done: 1 published, 1 tried
+19:31:21 feed ok   The Hindu (india): 40 recent items
+19:31:21 feed ok   Times of India (india): 39 recent items
+19:31:21 feed ok   Hindustan Times (india): 40 recent items
+19:31:21 feed ok   NDTV (india): 20 recent items
+19:31:21 feed ok   India Today (india): 34 recent items
+19:31:22 feed ok   BBC News (world): 16 recent items
+19:31:22 feed ok   The Hindu (world): 16 recent items
+19:31:22 feed ok   Al Jazeera (world): 25 recent items
+19:31:22 feed ok   Hindustan Times (world): 40 recent items
+19:31:22 feed ok   BBC News (world): 5 recent items
+19:31:22 feed ok   Gadgets 360 (tech): 26 recent items
+19:31:22 feed ok   The Hindu (tech): 4 recent items
+19:31:22 feed ok   Hindustan Times (tech): 3 recent items
+19:31:22 feed ok   Mint (tech): 6 recent items
+19:31:22 feed ok   BBC News (tech): 1 recent items
+19:31:23 feed ok   Mint (business): 22 recent items
+19:31:23 feed ok   Economic Times (business): 29 recent items
+19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:31:23 feed ok   BBC News (business): 9 recent items
+19:31:24 feed ok   ESPNcricinfo (sports): 13 recent items
+19:31:24 feed ok   The Hindu (sports): 9 recent items
+19:31:24 feed ok   Times of India (sports): 18 recent items
+19:31:24 feed ok   Hindustan Times (sports): 7 recent items
+19:31:24 feed ok   The Hindu (entertainment): 8 recent items
+19:31:24 feed ok   Hindustan Times (entertainment): 28 recent items
+19:31:24 feed ok   NDTV (entertainment): 21 recent items
+19:31:24 feed ok   Times of India (entertainment): 20 recent items
+19:31:25 feed ok   News18 (entertainment): 26 recent items
+19:31:26 feed ok   Hindustan Times (auto): 0 recent items
+19:31:26 feed ok   ET Auto (auto): 3 recent items
+19:31:27 feed ok   Rushlane (auto): 7 recent items
+19:31:28 feed ok   News18 (auto): 0 recent items
+19:31:28 feed ok   Hindustan Times (viral): 19 recent items
+19:31:28 feed ok   India Today (viral): 0 recent items
+19:31:28 feed ok   NDTV (viral): 11 recent items
+19:31:29 feed ok   News18 (viral): 25 recent items
+19:31:30 feed ok   Good News Network (viral): 0 recent items
+19:31:30 collected 630 items from 37 feeds
+19:31:30 category queue (longest waiting first): business, sports, entertainment, viral, auto, india, world, tech
+19:31:30 candidate (2 sources: Economic Times, The Hindu BusinessLine): Govt raises sugar stockholding limit for dealers to 4,000 quintals, extends order till March 2027
+19:31:50   amazon: card for 'sugar container set': Birch & Co. Kitchen Containers Set - Tea Sugar Container Sto
+19:31:51   amazon: card for 'organic white sugar': Organic Tattva All Natural Sugar 1kg Fresh – Organically Pro
+19:31:51   amazon: card for 'tea coffee sugar container': Birch & Co. Kitchen Containers Set - Tea Sugar Container Sto
+19:31:52   image: Unsplash photo for 'white sugar cubes bowl' by Jason
+19:31:52   PUBLISHED: Govt Ne Badhai Sugar Stockholding Limit, Dealers Ab Rakh Sakenge 4,000 Quintals Cheeni  -> 2026-11-30-1931-govt-raises-sugar-stockholding-limit-dealers.json (products: 3, sensitive: False)
+19:31:52 done: 1 published, 1 tried
