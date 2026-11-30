@@ -1,47 +1,46 @@
-19:31:14 feed ok   The Hindu (india): 40 recent items
-19:31:14 feed ok   Times of India (india): 37 recent items
-19:31:14 feed ok   Hindustan Times (india): 40 recent items
-19:31:14 feed ok   NDTV (india): 19 recent items
-19:31:14 feed ok   India Today (india): 30 recent items
-19:31:14 feed ok   BBC News (world): 5 recent items
-19:31:14 feed ok   The Hindu (world): 17 recent items
-19:31:15 feed ok   Al Jazeera (world): 25 recent items
-19:31:15 feed ok   Hindustan Times (world): 40 recent items
-19:31:15 feed ok   BBC News (world): 2 recent items
-19:31:15 feed ok   Gadgets 360 (tech): 5 recent items
-19:31:15 feed ok   The Hindu (tech): 4 recent items
-19:31:15 feed ok   Hindustan Times (tech): 2 recent items
-19:31:16 feed ok   Mint (tech): 4 recent items
-19:31:16 feed ok   BBC News (tech): 0 recent items
-19:31:16 feed ok   Mint (business): 18 recent items
-19:31:16 feed ok   Economic Times (business): 32 recent items
-19:31:16 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:16 feed ok   BBC News (business): 2 recent items
-19:31:17 feed ok   ESPNcricinfo (sports): 8 recent items
-19:31:17 feed ok   The Hindu (sports): 10 recent items
-19:31:17 feed ok   Times of India (sports): 17 recent items
-19:31:17 feed ok   Hindustan Times (sports): 7 recent items
-19:31:17 feed ok   The Hindu (entertainment): 6 recent items
-19:31:17 feed ok   Hindustan Times (entertainment): 22 recent items
-19:31:17 feed ok   NDTV (entertainment): 20 recent items
-19:31:18 feed ok   Times of India (entertainment): 19 recent items
-19:31:18 feed ok   News18 (entertainment): 29 recent items
-19:31:19 feed ok   Hindustan Times (auto): 0 recent items
-19:31:19 feed ok   ET Auto (auto): 2 recent items
-19:31:20 feed ok   Rushlane (auto): 2 recent items
-19:31:21 feed ok   News18 (auto): 1 recent items
-19:31:21 feed ok   Hindustan Times (viral): 16 recent items
-19:31:21 feed ok   India Today (viral): 0 recent items
-19:31:21 feed ok   NDTV (viral): 6 recent items
-19:31:22 feed ok   News18 (viral): 19 recent items
-19:31:22 feed ok   Good News Network (viral): 0 recent items
-19:31:22 collected 546 items from 37 feeds
-19:31:22 category queue (longest waiting first): entertainment, viral, auto, india, world, business, sports
-19:31:22 candidate (3 sources: Hindustan Times, NDTV, News18): Chiranjeevi Reveals He Was Asked To Drink Beer To Get Film Opportunities: 'I Am A Hanuman Bhakt'
-19:33:07 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:28 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:59 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:14 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:18   image: Unsplash photo for 'Indian actor portrait stage event' by SHIRAZ HENRY
-19:35:18   PUBLISHED: Jab Megastar Chiranjeevi Ko Struggle Ke Dino Mein Beer Peene Ki Salah Mili Thi  -> 2026-11-29-1935-chiranjeevi-struggle-days-beer-hanuman-bhakt.json (products: 0, sensitive: False)
-19:35:18 done: 1 published, 1 tried
+07:01:02 feed ok   The Hindu (india): 40 recent items
+07:01:03 feed ok   Times of India (india): 35 recent items
+07:01:03 feed ok   Hindustan Times (india): 19 recent items
+07:01:03 feed ok   NDTV (india): 20 recent items
+07:01:04 feed ok   India Today (india): 29 recent items
+07:01:04 feed ok   BBC News (world): 6 recent items
+07:01:04 feed ok   The Hindu (world): 14 recent items
+07:01:04 feed ok   Al Jazeera (world): 25 recent items
+07:01:04 feed ok   Hindustan Times (world): 27 recent items
+07:01:04 feed ok   BBC News (world): 3 recent items
+07:01:04 feed ok   Gadgets 360 (tech): 0 recent items
+07:01:05 feed ok   The Hindu (tech): 0 recent items
+07:01:05 feed ok   Hindustan Times (tech): 1 recent items
+07:01:05 feed ok   Mint (tech): 1 recent items
+07:01:05 feed ok   BBC News (tech): 0 recent items
+07:01:05 feed ok   Mint (business): 16 recent items
+07:01:05 feed ok   Economic Times (business): 19 recent items
+07:01:06 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:06 feed ok   BBC News (business): 4 recent items
+07:01:06 feed ok   ESPNcricinfo (sports): 5 recent items
+07:01:07 feed ok   The Hindu (sports): 11 recent items
+07:01:07 feed ok   Times of India (sports): 13 recent items
+07:01:07 feed ok   Hindustan Times (sports): 8 recent items
+07:01:07 feed ok   The Hindu (entertainment): 1 recent items
+07:01:07 feed ok   Hindustan Times (entertainment): 9 recent items
+07:01:08 feed ok   NDTV (entertainment): 0 recent items
+07:01:08 feed ok   Times of India (entertainment): 10 recent items
+07:01:09 feed ok   News18 (entertainment): 10 recent items
+07:01:10 feed ok   Hindustan Times (auto): 0 recent items
+07:01:10 feed ok   ET Auto (auto): 0 recent items
+07:01:11 feed ok   Rushlane (auto): 1 recent items
+07:01:12 feed ok   News18 (auto): 0 recent items
+07:01:12 feed ok   Hindustan Times (viral): 4 recent items
+07:01:13 feed ok   India Today (viral): 0 recent items
+07:01:13 feed ok   NDTV (viral): 3 recent items
+07:01:14 feed ok   News18 (viral): 0 recent items
+07:01:14 feed ok   Good News Network (viral): 0 recent items
+07:01:14 collected 374 items from 37 feeds
+07:01:14 category queue (longest waiting first): viral, auto, india, world, business, sports, entertainment
+07:01:14 candidate (1 sources: Hindustan Times): Shirtless man spotted climbing window frame at Kuala Lumpur airport taken for psychiatric care
+07:01:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:52 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:02:04   image: Unsplash photo for 'airport departure terminal interior view' by CHUTTERSNAP
+07:02:04   PUBLISHED: Kuala Lumpur Airport Par Window Frame Par Chadha Shirtless Shakhs, Hospital Bheja Gaya  -> 2026-11-30-0702-kuala-lumpur-airport-man-climbs-window-frame-psychiatric-care.json (products: 0, sensitive: True)
+07:02:04 held back 2 death/violence stories (need 5+ sources, max 1 a day)
+07:02:04 done: 1 published, 1 tried
