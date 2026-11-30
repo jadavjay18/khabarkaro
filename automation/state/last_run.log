@@ -1,47 +1,48 @@
-14:31:21 feed ok   The Hindu (india): 40 recent items
-14:31:21 feed ok   Times of India (india): 38 recent items
-14:31:22 feed ok   Hindustan Times (india): 40 recent items
-14:31:22 feed ok   NDTV (india): 20 recent items
-14:31:22 feed ok   India Today (india): 31 recent items
-14:31:22 feed ok   BBC News (world): 14 recent items
-14:31:22 feed ok   The Hindu (world): 17 recent items
-14:31:23 feed ok   Al Jazeera (world): 25 recent items
-14:31:23 feed ok   Hindustan Times (world): 40 recent items
-14:31:23 feed ok   BBC News (world): 7 recent items
-14:31:23 feed ok   Gadgets 360 (tech): 11 recent items
-14:31:23 feed ok   The Hindu (tech): 3 recent items
-14:31:23 feed ok   Hindustan Times (tech): 2 recent items
-14:31:23 feed ok   Mint (tech): 2 recent items
-14:31:23 feed ok   BBC News (tech): 1 recent items
-14:31:24 feed ok   Mint (business): 17 recent items
-14:31:24 feed ok   Economic Times (business): 38 recent items
-14:31:24 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:24 feed ok   BBC News (business): 9 recent items
-14:31:25 feed ok   ESPNcricinfo (sports): 5 recent items
-14:31:25 feed ok   The Hindu (sports): 9 recent items
-14:31:25 feed ok   Times of India (sports): 19 recent items
-14:31:25 feed ok   Hindustan Times (sports): 7 recent items
-14:31:26 feed ok   The Hindu (entertainment): 3 recent items
-14:31:26 feed ok   Hindustan Times (entertainment): 17 recent items
-14:31:26 feed ok   NDTV (entertainment): 12 recent items
-14:31:26 feed ok   Times of India (entertainment): 20 recent items
-14:31:27 feed ok   News18 (entertainment): 18 recent items
-14:31:28 feed ok   Hindustan Times (auto): 0 recent items
-14:31:28 feed ok   ET Auto (auto): 2 recent items
-14:31:29 feed ok   Rushlane (auto): 4 recent items
-14:31:31 feed ok   News18 (auto): 0 recent items
-14:31:31 feed ok   Hindustan Times (viral): 11 recent items
-14:31:31 feed ok   India Today (viral): 0 recent items
-14:31:31 feed ok   NDTV (viral): 4 recent items
-14:31:32 feed ok   News18 (viral): 16 recent items
-14:31:32 feed ok   Good News Network (viral): 0 recent items
-14:31:32 collected 542 items from 37 feeds
-14:31:32 category queue (longest waiting first): world, business, sports, entertainment, viral, auto, india
-14:31:32 candidate (3 sources: Al Jazeera, Hindustan Times, Times of India): Pakistan’s first astronaut returns to Earth after historic space mission
-14:31:38 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:15 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:29   amazon: card for 'astronomy telescope for beginners': Sobrzy Telescope for Kids 8-12, 100x Magnification Beginner 
-14:32:30   amazon: card for 'space science books': Space Encyclopedia: 8-Book Collection | Space Knowledge Book
-14:32:31   image: Unsplash photo for 'space station landing capsule' by Marcus Urbenz
-14:32:31   PUBLISHED: Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Station Se Zameen Par Laute  -> 2026-11-30-1432-pakistan-first-astronaut-returns-from-space-station.json (products: 2, sensitive: False)
-14:32:31 done: 1 published, 1 tried
+17:01:07 feed ok   The Hindu (india): 40 recent items
+17:01:07 feed ok   Times of India (india): 39 recent items
+17:01:07 feed ok   Hindustan Times (india): 40 recent items
+17:01:07 feed ok   NDTV (india): 20 recent items
+17:01:08 feed ok   India Today (india): 32 recent items
+17:01:08 feed ok   BBC News (world): 15 recent items
+17:01:08 feed ok   The Hindu (world): 14 recent items
+17:01:08 feed ok   Al Jazeera (world): 25 recent items
+17:01:08 feed ok   Hindustan Times (world): 40 recent items
+17:01:08 feed ok   BBC News (world): 7 recent items
+17:01:08 feed ok   Gadgets 360 (tech): 17 recent items
+17:01:08 feed ok   The Hindu (tech): 4 recent items
+17:01:08 feed ok   Hindustan Times (tech): 2 recent items
+17:01:08 feed ok   Mint (tech): 5 recent items
+17:01:09 feed ok   BBC News (tech): 1 recent items
+17:01:09 feed ok   Mint (business): 23 recent items
+17:01:09 feed ok   Economic Times (business): 36 recent items
+17:01:09 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:01:09 feed ok   BBC News (business): 11 recent items
+17:01:10 feed ok   ESPNcricinfo (sports): 11 recent items
+17:01:10 feed ok   The Hindu (sports): 7 recent items
+17:01:10 feed ok   Times of India (sports): 20 recent items
+17:01:10 feed ok   Hindustan Times (sports): 9 recent items
+17:01:10 feed ok   The Hindu (entertainment): 7 recent items
+17:01:10 feed ok   Hindustan Times (entertainment): 23 recent items
+17:01:10 feed ok   NDTV (entertainment): 16 recent items
+17:01:10 feed ok   Times of India (entertainment): 20 recent items
+17:01:11 feed ok   News18 (entertainment): 23 recent items
+17:01:12 feed ok   Hindustan Times (auto): 0 recent items
+17:01:12 feed ok   ET Auto (auto): 3 recent items
+17:01:13 feed ok   Rushlane (auto): 5 recent items
+17:01:14 feed ok   News18 (auto): 0 recent items
+17:01:14 feed ok   Hindustan Times (viral): 18 recent items
+17:01:14 feed ok   India Today (viral): 0 recent items
+17:01:14 feed ok   NDTV (viral): 9 recent items
+17:01:15 feed ok   News18 (viral): 21 recent items
+17:01:15 feed ok   Good News Network (viral): 0 recent items
+17:01:15 collected 603 items from 37 feeds
+17:01:15 category queue (longest waiting first): tech, business, sports, entertainment, viral, auto, india, world
+17:01:15 candidate (2 sources: Gadgets 360, Mint): Samsung’s first humanoid robot could debut at CES 2027— can it challenge Tesla and Unitree? Here’s what we know
+17:03:13 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:03:54 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:04:48   amazon: card for 'robotics kit': Explorer Robotics Kit | STEM Kit for All learners Age 12+|El
+17:04:49   amazon: card for 'smart home devices': Havells Glamax 9W B22 WiFi LED Smart Bulb with Music Sync Fu
+17:04:49   amazon: card for 'tech gadgets': OlivLife Multifunctional Data Cable Converter Kit, USB Type-
+17:04:50   image: Unsplash photo for 'humanoid robot prototype laboratory' by ZHENYU LUO
+17:04:50   PUBLISHED: Samsung Layega Apna Pehla Humanoid Robot, CES 2027 Mein Ho Sakta Hai Debut  -> 2026-11-30-1704-samsung-first-humanoid-robot-ces-2027-debut.json (products: 3, sensitive: False)
+17:04:50 done: 1 published, 1 tried
