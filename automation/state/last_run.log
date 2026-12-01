@@ -1,46 +1,48 @@
-19:31:21 feed ok   The Hindu (india): 40 recent items
-19:31:21 feed ok   Times of India (india): 39 recent items
-19:31:21 feed ok   Hindustan Times (india): 40 recent items
-19:31:21 feed ok   NDTV (india): 20 recent items
-19:31:21 feed ok   India Today (india): 34 recent items
-19:31:22 feed ok   BBC News (world): 16 recent items
-19:31:22 feed ok   The Hindu (world): 16 recent items
-19:31:22 feed ok   Al Jazeera (world): 25 recent items
-19:31:22 feed ok   Hindustan Times (world): 40 recent items
-19:31:22 feed ok   BBC News (world): 5 recent items
-19:31:22 feed ok   Gadgets 360 (tech): 26 recent items
-19:31:22 feed ok   The Hindu (tech): 4 recent items
-19:31:22 feed ok   Hindustan Times (tech): 3 recent items
-19:31:22 feed ok   Mint (tech): 6 recent items
-19:31:22 feed ok   BBC News (tech): 1 recent items
-19:31:23 feed ok   Mint (business): 22 recent items
-19:31:23 feed ok   Economic Times (business): 29 recent items
-19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:23 feed ok   BBC News (business): 9 recent items
-19:31:24 feed ok   ESPNcricinfo (sports): 13 recent items
-19:31:24 feed ok   The Hindu (sports): 9 recent items
-19:31:24 feed ok   Times of India (sports): 18 recent items
-19:31:24 feed ok   Hindustan Times (sports): 7 recent items
-19:31:24 feed ok   The Hindu (entertainment): 8 recent items
-19:31:24 feed ok   Hindustan Times (entertainment): 28 recent items
-19:31:24 feed ok   NDTV (entertainment): 21 recent items
-19:31:24 feed ok   Times of India (entertainment): 20 recent items
-19:31:25 feed ok   News18 (entertainment): 26 recent items
-19:31:26 feed ok   Hindustan Times (auto): 0 recent items
-19:31:26 feed ok   ET Auto (auto): 3 recent items
-19:31:27 feed ok   Rushlane (auto): 7 recent items
-19:31:28 feed ok   News18 (auto): 0 recent items
-19:31:28 feed ok   Hindustan Times (viral): 19 recent items
-19:31:28 feed ok   India Today (viral): 0 recent items
-19:31:28 feed ok   NDTV (viral): 11 recent items
-19:31:29 feed ok   News18 (viral): 25 recent items
-19:31:30 feed ok   Good News Network (viral): 0 recent items
-19:31:30 collected 630 items from 37 feeds
-19:31:30 category queue (longest waiting first): business, sports, entertainment, viral, auto, india, world, tech
-19:31:30 candidate (2 sources: Economic Times, The Hindu BusinessLine): Govt raises sugar stockholding limit for dealers to 4,000 quintals, extends order till March 2027
-19:31:50   amazon: card for 'sugar container set': Birch & Co. Kitchen Containers Set - Tea Sugar Container Sto
-19:31:51   amazon: card for 'organic white sugar': Organic Tattva All Natural Sugar 1kg Fresh – Organically Pro
-19:31:51   amazon: card for 'tea coffee sugar container': Birch & Co. Kitchen Containers Set - Tea Sugar Container Sto
-19:31:52   image: Unsplash photo for 'white sugar cubes bowl' by Jason
-19:31:52   PUBLISHED: Govt Ne Badhai Sugar Stockholding Limit, Dealers Ab Rakh Sakenge 4,000 Quintals Cheeni  -> 2026-11-30-1931-govt-raises-sugar-stockholding-limit-dealers.json (products: 3, sensitive: False)
-19:31:52 done: 1 published, 1 tried
+07:01:04 feed ok   The Hindu (india): 40 recent items
+07:01:04 feed ok   Times of India (india): 39 recent items
+07:01:05 feed ok   Hindustan Times (india): 18 recent items
+07:01:05 feed ok   NDTV (india): 20 recent items
+07:01:05 feed ok   India Today (india): 35 recent items
+07:01:06 feed ok   BBC News (world): 15 recent items
+07:01:06 feed ok   The Hindu (world): 22 recent items
+07:01:06 feed ok   Al Jazeera (world): 25 recent items
+07:01:06 feed ok   Hindustan Times (world): 40 recent items
+07:01:06 feed ok   BBC News (world): 3 recent items
+07:01:06 feed ok   Gadgets 360 (tech): 4 recent items
+07:01:06 feed ok   The Hindu (tech): 0 recent items
+07:01:06 feed ok   Hindustan Times (tech): 2 recent items
+07:01:06 feed ok   Mint (tech): 7 recent items
+07:01:06 feed ok   BBC News (tech): 2 recent items
+07:01:07 feed ok   Mint (business): 19 recent items
+07:01:07 feed ok   Economic Times (business): 15 recent items
+07:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:07 feed ok   BBC News (business): 5 recent items
+07:01:08 feed ok   ESPNcricinfo (sports): 6 recent items
+07:01:08 feed ok   The Hindu (sports): 16 recent items
+07:01:08 feed ok   Times of India (sports): 12 recent items
+07:01:08 feed ok   Hindustan Times (sports): 7 recent items
+07:01:08 feed ok   The Hindu (entertainment): 1 recent items
+07:01:08 feed ok   Hindustan Times (entertainment): 13 recent items
+07:01:09 feed ok   NDTV (entertainment): 3 recent items
+07:01:09 feed ok   Times of India (entertainment): 19 recent items
+07:01:09 feed ok   News18 (entertainment): 8 recent items
+07:01:10 feed ok   Hindustan Times (auto): 0 recent items
+07:01:10 feed ok   ET Auto (auto): 0 recent items
+07:01:11 feed ok   Rushlane (auto): 1 recent items
+07:01:12 feed ok   News18 (auto): 0 recent items
+07:01:12 feed ok   Hindustan Times (viral): 5 recent items
+07:01:13 feed ok   India Today (viral): 0 recent items
+07:01:13 feed ok   NDTV (viral): 3 recent items
+07:01:14 feed ok   News18 (viral): 2 recent items
+07:01:14 feed ok   Good News Network (viral): 0 recent items
+07:01:14 collected 447 items from 37 feeds
+07:01:14 category queue (longest waiting first): sports, entertainment, viral, auto, india, world, tech, business
+07:01:14 candidate (3 sources: India Today, The Hindu, Times of India): IND vs NZ, Second Test, Day 5: Rain stops play as Rahul, Padikkal frustrate New Zealand
+07:01:16 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:37 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:02:59   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Full Size Bat (34” X 4
+07:02:59   amazon: search 'cricket ball set' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+07:03:00   amazon: search 'cricket kit bag' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+07:03:00   image: Unsplash photo for 'cricket stadium rain covers groundstaff' by Ajay Parthasarathy
+07:03:00   PUBLISHED: IND vs NZ 2nd Test Day 5: Rain Ki Wajah Se Khel Ruka, Rahul Aur Padikkal Maidaan Par  -> 2026-12-01-0703-ind-vs-nz-2nd-test-day-5-rain-delay-rahul-padikkal.json (products: 3, sensitive: False)
+07:03:00 done: 1 published, 1 tried
