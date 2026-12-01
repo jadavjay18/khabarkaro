@@ -1,47 +1,49 @@
-12:01:04 feed ok   The Hindu (india): 40 recent items
-12:01:04 feed ok   Times of India (india): 39 recent items
-12:01:04 feed ok   Hindustan Times (india): 40 recent items
-12:01:05 feed ok   NDTV (india): 20 recent items
-12:01:05 feed ok   India Today (india): 28 recent items
-12:01:05 feed ok   BBC News (world): 12 recent items
-12:01:05 feed ok   The Hindu (world): 21 recent items
-12:01:05 feed ok   Al Jazeera (world): 25 recent items
-12:01:05 feed ok   Hindustan Times (world): 40 recent items
-12:01:05 feed ok   BBC News (world): 6 recent items
-12:01:05 feed ok   Gadgets 360 (tech): 2 recent items
-12:01:05 feed ok   The Hindu (tech): 0 recent items
-12:01:06 feed ok   Hindustan Times (tech): 2 recent items
-12:01:06 feed ok   Mint (tech): 4 recent items
-12:01:06 feed ok   BBC News (tech): 1 recent items
-12:01:06 feed ok   Mint (business): 14 recent items
-12:01:06 feed ok   Economic Times (business): 32 recent items
-12:01:06 feed ok   The Hindu BusinessLine (business): 40 recent items
-12:01:06 feed ok   BBC News (business): 4 recent items
-12:01:07 feed ok   ESPNcricinfo (sports): 5 recent items
-12:01:07 feed ok   The Hindu (sports): 9 recent items
-12:01:07 feed ok   Times of India (sports): 14 recent items
-12:01:07 feed ok   Hindustan Times (sports): 6 recent items
-12:01:07 feed ok   The Hindu (entertainment): 4 recent items
-12:01:07 feed ok   Hindustan Times (entertainment): 12 recent items
-12:01:07 feed ok   NDTV (entertainment): 8 recent items
-12:01:07 feed ok   Times of India (entertainment): 20 recent items
-12:01:08 feed ok   News18 (entertainment): 14 recent items
-12:01:08 feed ok   Hindustan Times (auto): 0 recent items
-12:01:09 feed ok   ET Auto (auto): 2 recent items
-12:01:10 feed ok   Rushlane (auto): 4 recent items
-12:01:10 feed ok   News18 (auto): 1 recent items
-12:01:10 feed ok   Hindustan Times (viral): 9 recent items
-12:01:10 feed ok   India Today (viral): 0 recent items
-12:01:10 feed ok   NDTV (viral): 5 recent items
-12:01:12 feed ok   News18 (viral): 5 recent items
-12:01:12 feed ok   Good News Network (viral): 0 recent items
-12:01:12 collected 488 items from 37 feeds
-12:01:12 category queue (longest waiting first): viral, auto, india, world, business, sports, entertainment
-12:01:12 candidate (2 sources: Hindustan Times, News18): 'Slopaganda' Becomes Oxford's Word Of The Year 2026: Meaning, AI Connection And Surprising 1920s Origins Explained
-12:01:15 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:01:37 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:01:48   amazon: card for 'english vocabulary book': Blackbook of English vocabulary 2026 Edition (English Medium
-12:01:49   amazon: card for 'artificial intelligence book': Artificial Intelligence Essentials You Always Wanted to Know
-12:01:49   image: Unsplash photo for 'dictionary book page closeup' by Brett Jordan
-12:01:49   PUBLISHED: Oxford Ne 'Slopaganda' Ko Chuna Word Of The Year 2026, Janiye Iska Matlab  -> 2026-12-01-1201-oxford-word-of-the-year-2026-slopaganda.json (products: 2, sensitive: False)
-12:01:49 done: 1 published, 1 tried
+14:31:22 feed ok   The Hindu (india): 40 recent items
+14:31:22 feed ok   Times of India (india): 40 recent items
+14:31:22 feed ok   Hindustan Times (india): 40 recent items
+14:31:22 feed ok   NDTV (india): 20 recent items
+14:31:23 feed ok   India Today (india): 31 recent items
+14:31:23 feed ok   BBC News (world): 10 recent items
+14:31:23 feed ok   The Hindu (world): 23 recent items
+14:31:23 feed ok   Al Jazeera (world): 25 recent items
+14:31:23 feed ok   Hindustan Times (world): 40 recent items
+14:31:23 feed ok   BBC News (world): 5 recent items
+14:31:23 feed ok   Gadgets 360 (tech): 13 recent items
+14:31:23 feed ok   The Hindu (tech): 2 recent items
+14:31:24 feed ok   Hindustan Times (tech): 2 recent items
+14:31:24 feed ok   Mint (tech): 5 recent items
+14:31:24 feed ok   BBC News (tech): 2 recent items
+14:31:24 feed ok   Mint (business): 14 recent items
+14:31:24 feed ok   Economic Times (business): 39 recent items
+14:31:24 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:24 feed ok   BBC News (business): 8 recent items
+14:31:24 feed ok   ESPNcricinfo (sports): 10 recent items
+14:31:25 feed ok   The Hindu (sports): 4 recent items
+14:31:25 feed ok   Times of India (sports): 20 recent items
+14:31:25 feed ok   Hindustan Times (sports): 4 recent items
+14:31:25 feed ok   The Hindu (entertainment): 11 recent items
+14:31:25 feed ok   Hindustan Times (entertainment): 23 recent items
+14:31:25 feed ok   NDTV (entertainment): 16 recent items
+14:31:25 feed ok   Times of India (entertainment): 20 recent items
+14:31:26 feed ok   News18 (entertainment): 18 recent items
+14:31:27 feed ok   Hindustan Times (auto): 0 recent items
+14:31:27 feed ok   ET Auto (auto): 8 recent items
+14:31:28 feed ok   Rushlane (auto): 8 recent items
+14:31:29 feed ok   News18 (auto): 2 recent items
+14:31:29 feed ok   Hindustan Times (viral): 13 recent items
+14:31:30 feed ok   India Today (viral): 0 recent items
+14:31:30 feed ok   NDTV (viral): 11 recent items
+14:31:30 feed ok   News18 (viral): 11 recent items
+14:31:31 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+14:31:31 collected 578 items from 37 feeds
+14:31:31 category queue (longest waiting first): auto, india, world, tech, business, sports, entertainment, viral
+14:31:31 candidate (3 sources: ET Auto, Rushlane, The Hindu BusinessLine): Mahindra vehicle sales rise 14% to 1.05 lakh units in Nov; SUV sales reach 56,424 units
+14:31:36 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:56 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:57 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:36   amazon: card for 'car accessories': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
+14:32:36   amazon: card for 'motorcycle helmet': Vega Crux Dual Visor Flip Up Motorcycle Helmet with Lightwei
+14:32:37   amazon: card for 'car cleaning kit': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
+14:32:37   image: Unsplash photo for 'modern SUV car driving road' by Erik Mclean
+14:32:37   PUBLISHED: Mahindra Sales Nov 2026: Total Sales 1 Lakh Units Ke Paar, SUV Dispatches Rahi Flat  -> 2026-12-01-1432-mahindra-honda-auto-sales-november-2026.json (products: 3, sensitive: False)
+14:32:37 done: 1 published, 1 tried
