@@ -1,48 +1,45 @@
-07:01:04 feed ok   The Hindu (india): 40 recent items
-07:01:04 feed ok   Times of India (india): 39 recent items
-07:01:05 feed ok   Hindustan Times (india): 18 recent items
-07:01:05 feed ok   NDTV (india): 20 recent items
-07:01:05 feed ok   India Today (india): 35 recent items
-07:01:06 feed ok   BBC News (world): 15 recent items
-07:01:06 feed ok   The Hindu (world): 22 recent items
-07:01:06 feed ok   Al Jazeera (world): 25 recent items
-07:01:06 feed ok   Hindustan Times (world): 40 recent items
-07:01:06 feed ok   BBC News (world): 3 recent items
-07:01:06 feed ok   Gadgets 360 (tech): 4 recent items
-07:01:06 feed ok   The Hindu (tech): 0 recent items
-07:01:06 feed ok   Hindustan Times (tech): 2 recent items
-07:01:06 feed ok   Mint (tech): 7 recent items
-07:01:06 feed ok   BBC News (tech): 2 recent items
-07:01:07 feed ok   Mint (business): 19 recent items
-07:01:07 feed ok   Economic Times (business): 15 recent items
-07:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:01:07 feed ok   BBC News (business): 5 recent items
-07:01:08 feed ok   ESPNcricinfo (sports): 6 recent items
-07:01:08 feed ok   The Hindu (sports): 16 recent items
-07:01:08 feed ok   Times of India (sports): 12 recent items
-07:01:08 feed ok   Hindustan Times (sports): 7 recent items
-07:01:08 feed ok   The Hindu (entertainment): 1 recent items
-07:01:08 feed ok   Hindustan Times (entertainment): 13 recent items
-07:01:09 feed ok   NDTV (entertainment): 3 recent items
-07:01:09 feed ok   Times of India (entertainment): 19 recent items
-07:01:09 feed ok   News18 (entertainment): 8 recent items
-07:01:10 feed ok   Hindustan Times (auto): 0 recent items
-07:01:10 feed ok   ET Auto (auto): 0 recent items
-07:01:11 feed ok   Rushlane (auto): 1 recent items
-07:01:12 feed ok   News18 (auto): 0 recent items
-07:01:12 feed ok   Hindustan Times (viral): 5 recent items
-07:01:13 feed ok   India Today (viral): 0 recent items
-07:01:13 feed ok   NDTV (viral): 3 recent items
-07:01:14 feed ok   News18 (viral): 2 recent items
-07:01:14 feed ok   Good News Network (viral): 0 recent items
-07:01:14 collected 447 items from 37 feeds
-07:01:14 category queue (longest waiting first): sports, entertainment, viral, auto, india, world, tech, business
-07:01:14 candidate (3 sources: India Today, The Hindu, Times of India): IND vs NZ, Second Test, Day 5: Rain stops play as Rahul, Padikkal frustrate New Zealand
-07:01:16 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:01:37 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:02:59   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Full Size Bat (34” X 4
-07:02:59   amazon: search 'cricket ball set' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-07:03:00   amazon: search 'cricket kit bag' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-07:03:00   image: Unsplash photo for 'cricket stadium rain covers groundstaff' by Ajay Parthasarathy
-07:03:00   PUBLISHED: IND vs NZ 2nd Test Day 5: Rain Ki Wajah Se Khel Ruka, Rahul Aur Padikkal Maidaan Par  -> 2026-12-01-0703-ind-vs-nz-2nd-test-day-5-rain-delay-rahul-padikkal.json (products: 3, sensitive: False)
-07:03:00 done: 1 published, 1 tried
+09:31:15 feed ok   The Hindu (india): 40 recent items
+09:31:15 feed ok   Times of India (india): 37 recent items
+09:31:15 feed ok   Hindustan Times (india): 28 recent items
+09:31:16 feed ok   NDTV (india): 20 recent items
+09:31:16 feed ok   India Today (india): 30 recent items
+09:31:16 feed ok   BBC News (world): 13 recent items
+09:31:16 feed ok   The Hindu (world): 27 recent items
+09:31:16 feed ok   Al Jazeera (world): 25 recent items
+09:31:16 feed ok   Hindustan Times (world): 40 recent items
+09:31:16 feed ok   BBC News (world): 3 recent items
+09:31:17 feed ok   Gadgets 360 (tech): 0 recent items
+09:31:17 feed ok   The Hindu (tech): 1 recent items
+09:31:17 feed ok   Hindustan Times (tech): 3 recent items
+09:31:18 feed ok   Mint (tech): 3 recent items
+09:31:18 feed ok   BBC News (tech): 2 recent items
+09:31:18 feed ok   Mint (business): 18 recent items
+09:31:18 feed ok   Economic Times (business): 21 recent items
+09:31:18 feed ok   The Hindu BusinessLine (business): 38 recent items
+09:31:18 feed ok   BBC News (business): 5 recent items
+09:31:19 feed ok   ESPNcricinfo (sports): 8 recent items
+09:31:20 feed ok   The Hindu (sports): 13 recent items
+09:31:20 feed ok   Times of India (sports): 12 recent items
+09:31:20 feed ok   Hindustan Times (sports): 9 recent items
+09:31:20 feed ok   The Hindu (entertainment): 0 recent items
+09:31:20 feed ok   Hindustan Times (entertainment): 10 recent items
+09:31:20 feed ok   NDTV (entertainment): 1 recent items
+09:31:20 feed ok   Times of India (entertainment): 20 recent items
+09:31:22 feed ok   News18 (entertainment): 13 recent items
+09:31:23 feed ok   Hindustan Times (auto): 0 recent items
+09:31:23 feed ok   ET Auto (auto): 1 recent items
+09:31:24 feed ok   Rushlane (auto): 2 recent items
+09:31:25 feed ok   News18 (auto): 1 recent items
+09:31:25 feed ok   Hindustan Times (viral): 5 recent items
+09:31:25 feed ok   India Today (viral): 0 recent items
+09:31:25 feed ok   NDTV (viral): 3 recent items
+09:31:26 feed ok   News18 (viral): 1 recent items
+09:31:27 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+09:31:27 collected 453 items from 37 feeds
+09:31:27 category queue (longest waiting first): entertainment, viral, auto, india, world, business, sports
+09:31:27 candidate (2 sources: News18, Times of India): Ambika Soni files FIR against Bhuvan Bam over 'Dhindora'
+09:31:33 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:56 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:32:06   image: Unsplash photo for 'stage comedy performance audience' by davide ragusa
+09:32:06   PUBLISHED: Bhuvan Bam Ke Khilaf Ambika Soni Ne Darj Karwayi FIR, Lagaye Ye Aarop  -> 2026-12-01-0932-ambika-soni-files-fir-against-bhuvan-bam.json (products: 0, sensitive: True)
+09:32:06 done: 1 published, 1 tried
