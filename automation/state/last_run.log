@@ -1,47 +1,47 @@
-19:31:26 feed ok   The Hindu (india): 40 recent items
-19:31:26 feed ok   Times of India (india): 38 recent items
-19:31:26 feed ok   Hindustan Times (india): 40 recent items
-19:31:26 feed ok   NDTV (india): 20 recent items
-19:31:27 feed ok   India Today (india): 37 recent items
-19:31:27 feed ok   BBC News (world): 14 recent items
-19:31:27 feed ok   The Hindu (world): 17 recent items
-19:31:27 feed ok   Al Jazeera (world): 25 recent items
-19:31:28 feed ok   Hindustan Times (world): 40 recent items
-19:31:28 feed ok   BBC News (world): 7 recent items
-19:31:28 feed ok   Gadgets 360 (tech): 27 recent items
-19:31:28 feed ok   The Hindu (tech): 2 recent items
-19:31:28 feed ok   Hindustan Times (tech): 3 recent items
-19:31:28 feed ok   Mint (tech): 6 recent items
-19:31:29 feed ok   BBC News (tech): 3 recent items
-19:31:29 feed ok   Mint (business): 19 recent items
-19:31:29 feed ok   Economic Times (business): 39 recent items
-19:31:29 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:29 feed ok   BBC News (business): 7 recent items
-19:31:30 feed ok   ESPNcricinfo (sports): 17 recent items
-19:31:30 feed ok   The Hindu (sports): 11 recent items
-19:31:30 feed ok   Times of India (sports): 20 recent items
-19:31:31 feed ok   Hindustan Times (sports): 3 recent items
-19:31:31 feed ok   The Hindu (entertainment): 13 recent items
-19:31:31 feed ok   Hindustan Times (entertainment): 33 recent items
-19:31:31 feed ok   NDTV (entertainment): 34 recent items
-19:31:31 feed ok   Times of India (entertainment): 19 recent items
-19:31:32 feed ok   News18 (entertainment): 29 recent items
-19:31:33 feed ok   Hindustan Times (auto): 0 recent items
-19:31:33 feed ok   ET Auto (auto): 9 recent items
-19:31:34 feed ok   Rushlane (auto): 8 recent items
-19:31:35 feed ok   News18 (auto): 3 recent items
-19:31:36 feed ok   Hindustan Times (viral): 22 recent items
-19:31:36 feed ok   India Today (viral): 0 recent items
-19:31:36 feed ok   NDTV (viral): 11 recent items
-19:31:39 feed ok   News18 (viral): 21 recent items
-19:31:39 feed ok   Good News Network (viral): 0 recent items
-19:31:39 collected 677 items from 37 feeds
-19:31:39 category queue (longest waiting first): world, tech, business, entertainment, viral, auto, india
-19:31:39 candidate (5 sources: Al Jazeera, Hindustan Times, NDTV, The Hindu, Times of India): 'Used Scorch Earth Tactics': UN Says Israel Committed War Crimes In Lebanon
-19:31:44 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:07 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:07 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-19:34:56 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:59   image: tragedy-related story — headline card only
-19:34:59   PUBLISHED: UN Report: Israel Ne Lebanon Mein Kiye War Crimes Aur Crimes Against Humanity  -> 2026-12-01-1934-un-report-israel-war-crimes-lebanon.json (products: 0, sensitive: True)
-19:34:59 done: 1 published, 1 tried
+01:19:19 feed ok   The Hindu (india): 40 recent items
+01:19:19 feed ok   Times of India (india): 37 recent items
+01:19:19 feed ok   Hindustan Times (india): 40 recent items
+01:19:19 feed ok   NDTV (india): 20 recent items
+01:19:20 feed ok   India Today (india): 36 recent items
+01:19:20 feed ok   BBC News (world): 16 recent items
+01:19:20 feed ok   The Hindu (world): 19 recent items
+01:19:21 feed ok   Al Jazeera (world): 25 recent items
+01:19:21 feed ok   Hindustan Times (world): 40 recent items
+01:19:21 feed ok   BBC News (world): 5 recent items
+01:19:21 feed ok   Gadgets 360 (tech): 16 recent items
+01:19:21 feed ok   The Hindu (tech): 2 recent items
+01:19:21 feed ok   Hindustan Times (tech): 2 recent items
+01:19:22 feed ok   Mint (tech): 4 recent items
+01:19:22 feed ok   BBC News (tech): 4 recent items
+01:19:22 feed ok   Mint (business): 17 recent items
+01:19:22 feed ok   Economic Times (business): 36 recent items
+01:19:22 feed ok   The Hindu BusinessLine (business): 40 recent items
+01:19:23 feed ok   BBC News (business): 8 recent items
+01:19:23 feed ok   ESPNcricinfo (sports): 17 recent items
+01:19:24 feed ok   The Hindu (sports): 20 recent items
+01:19:24 feed ok   Times of India (sports): 17 recent items
+01:19:24 feed ok   Hindustan Times (sports): 5 recent items
+01:19:24 feed ok   The Hindu (entertainment): 9 recent items
+01:19:24 feed ok   Hindustan Times (entertainment): 32 recent items
+01:19:25 feed ok   NDTV (entertainment): 24 recent items
+01:19:25 feed ok   Times of India (entertainment): 20 recent items
+01:19:26 feed ok   News18 (entertainment): 28 recent items
+01:19:27 feed ok   Hindustan Times (auto): 0 recent items
+01:19:28 feed ok   ET Auto (auto): 7 recent items
+01:19:29 feed ok   Rushlane (auto): 8 recent items
+01:19:30 feed ok   News18 (auto): 2 recent items
+01:19:31 feed ok   Hindustan Times (viral): 13 recent items
+01:19:31 feed ok   India Today (viral): 0 recent items
+01:19:32 feed ok   NDTV (viral): 5 recent items
+01:19:32 feed ok   News18 (viral): 13 recent items
+01:19:33 feed ok   Good News Network (viral): 0 recent items
+01:19:33 collected 627 items from 37 feeds
+01:19:33 category queue (longest waiting first): business, sports, entertainment, viral, auto, india, world
+01:19:33 candidate (7 sources: Al Jazeera, Economic Times, Hindustan Times, India Today, NDTV, News18, Times of India): Sir Michael Caine once revealed which 3 films defined his career; One earned him an Oscar nomination, another made him laugh
+01:20:16 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+01:21:55 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+01:23:56 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+01:24:13 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+01:24:16   image: tragedy-related story — headline card only
+01:24:16   PUBLISHED: Oscar-Winning British Legend Sir Michael Caine Passes Away At 93  -> 2026-12-02-0124-michael-caine-passes-away-at-93.json (products: 0, sensitive: True)
+01:24:16 done: 1 published, 1 tried
