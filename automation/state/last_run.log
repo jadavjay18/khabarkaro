@@ -1,49 +1,48 @@
-07:01:02 feed ok   The Hindu (india): 40 recent items
-07:01:02 feed ok   Times of India (india): 40 recent items
-07:01:02 feed ok   Hindustan Times (india): 21 recent items
-07:01:02 feed ok   NDTV (india): 20 recent items
-07:01:02 feed ok   India Today (india): 26 recent items
-07:01:02 feed ok   BBC News (world): 13 recent items
-07:01:02 feed ok   The Hindu (world): 24 recent items
-07:01:03 feed ok   Al Jazeera (world): 25 recent items
-07:01:03 feed ok   Hindustan Times (world): 40 recent items
-07:01:03 feed ok   BBC News (world): 3 recent items
-07:01:03 feed ok   Gadgets 360 (tech): 2 recent items
-07:01:03 feed ok   The Hindu (tech): 1 recent items
-07:01:03 feed ok   Hindustan Times (tech): 1 recent items
-07:01:03 feed ok   Mint (tech): 2 recent items
-07:01:03 feed ok   BBC News (tech): 4 recent items
-07:01:03 feed ok   Mint (business): 11 recent items
-07:01:04 feed ok   Economic Times (business): 29 recent items
-07:01:04 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:01:04 feed ok   BBC News (business): 6 recent items
-07:01:04 feed ok   ESPNcricinfo (sports): 8 recent items
-07:01:04 feed ok   The Hindu (sports): 13 recent items
-07:01:05 feed ok   Times of India (sports): 7 recent items
-07:01:05 feed ok   Hindustan Times (sports): 5 recent items
-07:01:05 feed ok   The Hindu (entertainment): 2 recent items
-07:01:05 feed ok   Hindustan Times (entertainment): 15 recent items
-07:01:05 feed ok   NDTV (entertainment): 3 recent items
-07:01:05 feed ok   Times of India (entertainment): 17 recent items
-07:01:06 feed ok   News18 (entertainment): 16 recent items
-07:01:07 feed ok   Hindustan Times (auto): 0 recent items
-07:01:07 feed ok   ET Auto (auto): 3 recent items
-07:01:08 feed ok   Rushlane (auto): 2 recent items
-07:01:09 feed ok   News18 (auto): 0 recent items
-07:01:09 feed ok   Hindustan Times (viral): 3 recent items
-07:01:09 feed ok   India Today (viral): 0 recent items
-07:01:09 feed ok   NDTV (viral): 2 recent items
-07:01:10 feed ok   News18 (viral): 2 recent items
-07:01:10 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-07:01:10 collected 446 items from 37 feeds
-07:01:10 category queue (longest waiting first): business, sports, viral, auto, india, world, entertainment
-07:01:10 candidate (2 sources: Economic Times, News18): Ramayana Overseas Box Office Collection: Ranbir Kapoor Film Earns $7.23M In Southeast Asia, Beats Middle East
-07:01:16 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:01:40 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:01:53   amazon: card for 'home theater system': Sony SA-D40M2 All in One 4.1ch Home Theatre System with 100W
-07:01:53   amazon: card for 'streaming device': Amazon Fire TV Stick 4K Plus (newest model), Cinematic 4K st
-07:01:54   amazon: card for 'popcorn maker': AGARO Delite Electric Popcorn Maker, 1200W Hot Air Popper, O
-07:01:54   image: Unsplash photo for 'movie theater screen audience generic' by Krists Luhaers
-07:01:54   PUBLISHED: Ramayana Box Office: Overseas Aur South India Mein Film Ne Banaye Naye Records  -> 2026-12-02-0701-ramayana-box-office-collection-records-overseas-south-india.json (products: 3, sensitive: False)
-07:01:54 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-07:01:54 done: 1 published, 1 tried
+09:31:15 feed ok   The Hindu (india): 40 recent items
+09:31:16 feed ok   Times of India (india): 37 recent items
+09:31:16 feed ok   Hindustan Times (india): 38 recent items
+09:31:16 feed ok   NDTV (india): 20 recent items
+09:31:16 feed ok   India Today (india): 28 recent items
+09:31:16 feed ok   BBC News (world): 6 recent items
+09:31:16 feed ok   The Hindu (world): 26 recent items
+09:31:16 feed ok   Al Jazeera (world): 25 recent items
+09:31:16 feed ok   Hindustan Times (world): 40 recent items
+09:31:17 feed ok   BBC News (world): 3 recent items
+09:31:17 feed ok   Gadgets 360 (tech): 1 recent items
+09:31:17 feed ok   The Hindu (tech): 5 recent items
+09:31:17 feed ok   Hindustan Times (tech): 3 recent items
+09:31:17 feed ok   Mint (tech): 3 recent items
+09:31:17 feed ok   BBC News (tech): 4 recent items
+09:31:17 feed ok   Mint (business): 11 recent items
+09:31:17 feed ok   Economic Times (business): 26 recent items
+09:31:17 feed ok   The Hindu BusinessLine (business): 40 recent items
+09:31:17 feed ok   BBC News (business): 5 recent items
+09:31:18 feed ok   ESPNcricinfo (sports): 5 recent items
+09:31:18 feed ok   The Hindu (sports): 9 recent items
+09:31:18 feed ok   Times of India (sports): 11 recent items
+09:31:18 feed ok   Hindustan Times (sports): 4 recent items
+09:31:19 feed ok   The Hindu (entertainment): 4 recent items
+09:31:19 feed ok   Hindustan Times (entertainment): 16 recent items
+09:31:19 feed ok   NDTV (entertainment): 3 recent items
+09:31:19 feed ok   Times of India (entertainment): 20 recent items
+09:31:20 feed ok   News18 (entertainment): 13 recent items
+09:31:21 feed ok   Hindustan Times (auto): 0 recent items
+09:31:21 feed ok   ET Auto (auto): 2 recent items
+09:31:22 feed ok   Rushlane (auto): 1 recent items
+09:31:22 feed ok   News18 (auto): 1 recent items
+09:31:23 feed ok   Hindustan Times (viral): 5 recent items
+09:31:23 feed ok   India Today (viral): 0 recent items
+09:31:23 feed ok   NDTV (viral): 5 recent items
+09:31:23 feed ok   News18 (viral): 4 recent items
+09:31:24 feed ok   Good News Network (viral): 0 recent items
+09:31:24 collected 464 items from 37 feeds
+09:31:24 category queue (longest waiting first): tech, sports, viral, auto, india, world, entertainment, business
+09:31:24 candidate (2 sources: NDTV, The Hindu): Amazon to shut India Kindle store, move e-book sales to U.S. site
+09:31:58 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:32:23 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:33:07   amazon: card for 'kindle e reader': All-new Amazon Kindle Paperwhite (16 GB) – Our fastest Kindl
+09:33:07   amazon: card for 'kindle paperwhite cover': ProElite Cover Case for Kindle Paperwhite 12th Gen 7 inch Ca
+09:33:08   amazon: card for 'reading light for books': MoonlitDreams Plastic Study Lamp for Students, Reading Light
+09:33:09   image: Unsplash photo for 'person reading e reader device' by Lala Azizli
+09:33:09   PUBLISHED: Amazon India Mein Kindle E-Book Store Karega Band, US Site Par Hogi Shifting  -> 2026-12-02-0933-amazon-to-close-india-kindle-store-2027.json (products: 3, sensitive: False)
+09:33:09 done: 1 published, 1 tried

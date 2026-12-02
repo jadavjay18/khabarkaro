@@ -1,0 +1,61 @@
+{
+  "slug": "amazon-to-close-india-kindle-store-2027",
+  "title": "Amazon India Mein Kindle E-Book Store Karega Band, US Site Par Hogi Shifting",
+  "summary": "Amazon 27 February 2027 se India mein apna Kindle e-book store band kar raha hai. Ab bhartiya readers ko e-books khareedne ke liye Amazon.com US site ka istemal karna hoga.",
+  "category": "tech",
+  "date": "2026-12-02T09:33:08+05:30",
+  "key_points": [
+    "27 February 2027 se Amazon India Kindle e-book store band ho jayega.",
+    "Kindle Unlimited aur Prime Reading services bhi desh mein khatam hongi.",
+    "Local payment options jaise UPI aur INR pricing ab available nahi rahenge.",
+    "Readers ko e-books ke liye Amazon.com par international cards use karne honge."
+  ],
+  "body": [
+    "Amazon ne ailan kiya hai ki woh 27 February 2027 se India mein apna Kindle e-book store band kar dega. Is badlav ke baad bhartiya readers local Kindle store se e-books nahi khareed payenge. Unhein e-books lene ke liye Amazon ke international U.S. site par jana padega.",
+    "Is faisle ke sath hi India mein Kindle Unlimited aur Prime Reading services bhi discontinuing ho jayengi. Ab bhartiya customers UPI ya kisi local payment method ka upayog nahi kar sakenge. Unhein international payments enabled credit ya debit card, ya Amazon.com gift card se hi khareedari karni hogi.",
+    "Amazon ne is badlav ke peeche ki koi wajah zahir nahi ki hai. Year 2012 mein launch hua Kindle business bhartiya readers ko rupees mein e-books khareedne aur local authors ko Kindle Direct Publishing se self-publish karne ka mauka deta tha.",
+    "Yeh kadam aise waqt uthaya gaya hai jab Amazon India mein apne cloud, data centre aur quick-delivery businesses ko expand kar raha hai. Halanki, e-book services ke band hone se desh ke digital readers nirash hain."
+  ],
+  "why_it_matters": "India ke Kindle users ab local pricing aur UPI payments ka fayda nahi le payenge. Unhein international currency aur cards par depend rehna padega, jisse e-books khareedna pehle se zyada mushkil ho sakta hai.",
+  "source": {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/technology/amazon-to-shut-india-kindle-store-move-e-book-sales-to-us-site/article71767703.ece"
+  },
+  "also_reported_by": [
+    "NDTV"
+  ],
+  "products": [
+    {
+      "name": "All-new Amazon Kindle Paperwhite (16 GB) – Our fastest Kindle ever, with new 7\" glare-free display and weeks of battery ",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DKTZ6592?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31OogwH2g3L._SL500_.jpg",
+      "asin": "B0DKTZ6592"
+    },
+    {
+      "name": "ProElite Cover Case for Kindle Paperwhite 12th Gen 7 inch Case, Slim Smart Flip case Cover for Amazon Kindle Paperwhite ",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DL5XD88F?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/51vqXX7ffyL._SL500_.jpg",
+      "asin": "B0DL5XD88F"
+    },
+    {
+      "name": "MoonlitDreams Plastic Study Lamp for Students, Reading Light, Night Lamp for Study, Book Reading Light with Clip, Book L",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DDCGM48G?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41fTMsTsEZL._SL500_.jpg",
+      "asin": "B0DDCGM48G"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.6-flash",
+  "image_query": "person reading e reader device",
+  "image": "https://images.unsplash.com/photo-1676107779594-7a23bd99e07c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwcmVhZGluZyUyMGUlMjByZWFkZXIlMjBkZXZpY2V8ZW58MXwwfHx8MTc5NjE4NDE4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "a person is holding a kindle on a table",
+  "image_credit": {
+    "name": "Lala Azizli",
+    "url": "https://unsplash.com/@lazizli?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  }
+}
