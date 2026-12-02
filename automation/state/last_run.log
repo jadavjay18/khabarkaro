@@ -1,50 +1,47 @@
-17:01:03 feed ok   The Hindu (india): 40 recent items
-17:01:03 feed ok   Times of India (india): 38 recent items
-17:01:04 feed ok   Hindustan Times (india): 40 recent items
-17:01:04 feed ok   NDTV (india): 20 recent items
-17:01:04 feed ok   India Today (india): 36 recent items
-17:01:04 feed ok   BBC News (world): 16 recent items
-17:01:04 feed ok   The Hindu (world): 22 recent items
-17:01:05 feed ok   Al Jazeera (world): 25 recent items
-17:01:05 feed ok   Hindustan Times (world): 40 recent items
-17:01:05 feed ok   BBC News (world): 3 recent items
-17:01:05 feed ok   Gadgets 360 (tech): 20 recent items
-17:01:05 feed ok   The Hindu (tech): 10 recent items
-17:01:05 feed ok   Hindustan Times (tech): 3 recent items
-17:01:05 feed ok   Mint (tech): 7 recent items
-17:01:05 feed ok   BBC News (tech): 4 recent items
-17:01:05 feed ok   Mint (business): 11 recent items
-17:01:05 feed ok   Economic Times (business): 34 recent items
-17:01:05 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:01:05 feed ok   BBC News (business): 7 recent items
-17:01:06 feed ok   ESPNcricinfo (sports): 8 recent items
-17:01:06 feed ok   The Hindu (sports): 9 recent items
-17:01:06 feed ok   Times of India (sports): 20 recent items
-17:01:06 feed ok   Hindustan Times (sports): 1 recent items
-17:01:06 feed ok   The Hindu (entertainment): 14 recent items
-17:01:06 feed ok   Hindustan Times (entertainment): 31 recent items
-17:01:07 feed ok   NDTV (entertainment): 25 recent items
-17:01:07 feed ok   Times of India (entertainment): 20 recent items
-17:01:08 feed ok   News18 (entertainment): 33 recent items
-17:01:08 feed ok   Hindustan Times (auto): 0 recent items
-17:01:09 feed ok   ET Auto (auto): 7 recent items
-17:01:10 feed ok   Rushlane (auto): 6 recent items
-17:01:11 feed ok   News18 (auto): 1 recent items
-17:01:11 feed ok   Hindustan Times (viral): 15 recent items
-17:01:11 feed ok   India Today (viral): 0 recent items
-17:01:11 feed ok   NDTV (viral): 10 recent items
-17:01:12 feed ok   News18 (viral): 17 recent items
-17:01:12 feed ok   Good News Network (viral): 0 recent items
-17:01:12 collected 633 items from 37 feeds
-17:01:12 category queue (longest waiting first): auto, india, world, entertainment, business, viral, sports
-17:01:12 candidate (3 sources: Gadgets 360, India Today, Rushlane): Honda Alpha Launched as Brand’s First Made-in-India Electric SUV With 502km Range, ADAS
-17:01:16 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:02:22 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:02:25 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:02:48 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:02:52   amazon: card for 'car cover': FABTEC Waterproof Car Body Cover for Maruti Swift (2018-2023
-17:02:53   amazon: card for 'car mobile holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
-17:02:53   amazon: card for 'car air purifier': Portronics AeroDrive, Type-C Powered Car Air Purifier with H
-17:02:54   image: Unsplash photo for 'electric SUV charging modern car' by CHUTTERSNAP
-17:02:54   PUBLISHED: Honda Alpha Electric SUV Launched in India With 502km Range: Price and Features  -> 2026-12-02-1702-honda-alpha-electric-suv-launch.json (products: 3, sensitive: False)
-17:02:54 done: 1 published, 1 tried
+19:31:21 feed ok   The Hindu (india): 40 recent items
+19:31:21 feed ok   Times of India (india): 39 recent items
+19:31:21 feed ok   Hindustan Times (india): 40 recent items
+19:31:21 feed ok   NDTV (india): 20 recent items
+19:31:22 feed ok   India Today (india): 39 recent items
+19:31:22 feed ok   BBC News (world): 16 recent items
+19:31:22 feed ok   The Hindu (world): 19 recent items
+19:31:22 feed ok   Al Jazeera (world): 25 recent items
+19:31:22 feed ok   Hindustan Times (world): 40 recent items
+19:31:22 feed ok   BBC News (world): 2 recent items
+19:31:23 feed ok   Gadgets 360 (tech): 29 recent items
+19:31:23 feed ok   The Hindu (tech): 10 recent items
+19:31:23 feed ok   Hindustan Times (tech): 3 recent items
+19:31:23 feed ok   Mint (tech): 7 recent items
+19:31:23 feed ok   BBC News (tech): 4 recent items
+19:31:23 feed ok   Mint (business): 11 recent items
+19:31:23 feed ok   Economic Times (business): 35 recent items
+19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:31:24 feed ok   BBC News (business): 6 recent items
+19:31:24 feed ok   ESPNcricinfo (sports): 9 recent items
+19:31:24 feed ok   The Hindu (sports): 13 recent items
+19:31:24 feed ok   Times of India (sports): 19 recent items
+19:31:25 feed ok   Hindustan Times (sports): 3 recent items
+19:31:25 feed ok   The Hindu (entertainment): 15 recent items
+19:31:25 feed ok   Hindustan Times (entertainment): 35 recent items
+19:31:25 feed ok   NDTV (entertainment): 34 recent items
+19:31:25 feed ok   Times of India (entertainment): 20 recent items
+19:31:26 feed ok   News18 (entertainment): 38 recent items
+19:31:27 feed ok   Hindustan Times (auto): 0 recent items
+19:31:27 feed ok   ET Auto (auto): 6 recent items
+19:31:28 feed ok   Rushlane (auto): 7 recent items
+19:31:29 feed ok   News18 (auto): 1 recent items
+19:31:29 feed ok   Hindustan Times (viral): 16 recent items
+19:31:29 feed ok   India Today (viral): 0 recent items
+19:31:29 feed ok   NDTV (viral): 11 recent items
+19:31:30 feed ok   News18 (viral): 24 recent items
+19:31:30 feed ok   Good News Network (viral): 0 recent items
+19:31:30 collected 676 items from 37 feeds
+19:31:30 category queue (longest waiting first): india, world, entertainment, business, tech, viral, auto
+19:31:30 candidate (4 sources: Economic Times, Hindustan Times, The Hindu, The Hindu BusinessLine): PM Modi appeals to all parties to back delimitation bills in Rajya Sabha
+19:31:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:31:56 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:32:11   amazon: card for 'indian constitution book': The Constitution of India (Deluxe Hardbound Edition) (Latest
+19:32:12   amazon: card for 'indian polity books': Indian Polity Courseware (English), 8e by M Laxmikanth for U
+19:32:12   image: Unsplash photo for 'Indian Parliament building New Delhi' by Pixels Street
+19:32:12   PUBLISHED: Delimitation Bills: PM Modi Ki Rajya Sabha Se Apil, BJD Karegi Support  -> 2026-12-02-1932-pm-modi-rajya-sabha-delimitation-bill-bjd-support.json (products: 2, sensitive: False)
+19:32:12 done: 1 published, 1 tried
