@@ -1,49 +1,53 @@
-09:31:17 feed ok   The Hindu (india): 40 recent items
-09:31:17 feed ok   Times of India (india): 34 recent items
-09:31:17 feed ok   Hindustan Times (india): 35 recent items
-09:31:17 feed ok   NDTV (india): 20 recent items
-09:31:18 feed ok   India Today (india): 29 recent items
-09:31:18 feed ok   BBC News (world): 9 recent items
-09:31:18 feed ok   The Hindu (world): 7 recent items
-09:31:19 feed ok   Al Jazeera (world): 25 recent items
-09:31:19 feed ok   Hindustan Times (world): 40 recent items
-09:31:19 feed ok   BBC News (world): 10 recent items
-09:31:19 feed ok   Gadgets 360 (tech): 1 recent items
-09:31:19 feed ok   The Hindu (tech): 1 recent items
-09:31:20 feed ok   Hindustan Times (tech): 0 recent items
-09:31:20 feed ok   Mint (tech): 2 recent items
-09:31:21 feed ok   BBC News (tech): 6 recent items
-09:31:21 feed ok   Mint (business): 15 recent items
-09:31:21 feed ok   Economic Times (business): 30 recent items
-09:31:21 feed ok   The Hindu BusinessLine (business): 36 recent items
-09:31:21 feed ok   BBC News (business): 9 recent items
-09:31:22 feed ok   ESPNcricinfo (sports): 5 recent items
-09:31:22 feed ok   The Hindu (sports): 10 recent items
-09:31:23 feed ok   Times of India (sports): 9 recent items
-09:31:23 feed ok   Hindustan Times (sports): 5 recent items
-09:31:23 feed ok   The Hindu (entertainment): 4 recent items
-09:31:23 feed ok   Hindustan Times (entertainment): 17 recent items
-09:31:24 feed ok   NDTV (entertainment): 4 recent items
-09:31:24 feed ok   Times of India (entertainment): 20 recent items
-09:31:25 feed ok   News18 (entertainment): 12 recent items
-09:31:26 feed ok   Hindustan Times (auto): 0 recent items
-09:31:26 feed ok   ET Auto (auto): 1 recent items
-09:31:27 feed ok   Rushlane (auto): 1 recent items
-09:31:28 feed ok   News18 (auto): 0 recent items
-09:31:28 feed ok   Hindustan Times (viral): 4 recent items
-09:31:29 feed ok   India Today (viral): 0 recent items
-09:31:29 feed ok   NDTV (viral): 3 recent items
-09:31:30 feed ok   News18 (viral): 3 recent items
-09:31:30 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-09:31:30 collected 447 items from 37 feeds
-09:31:30 category queue (longest waiting first): entertainment, business, viral, sports, auto, india, world
-09:31:30 candidate (3 sources: Hindustan Times, NDTV, News18): Film Body Urges Ministry To Ban YouTube Channels Streaming Pakistani Shows In India Amid Jo Bachay Row
-09:31:33 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:31:56 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:33:04 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:33:25 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:33:28   amazon: card for 'streaming device': Amazon Fire TV Stick HD, our fastest HD stick yet, 1,500+ ap
-09:33:29   amazon: card for 'smart tv stick': Amazon Fire TV Stick HD, our fastest HD stick yet, 1,500+ ap
-09:33:29   image: Unsplash photo for 'YouTube app smartphone screen or video streaming concept' by Christian Wiediger
-09:33:29   PUBLISHED: FWICE ki I&B Ministry se maang, YouTube par Pakistani content ko kiya jaye ban  -> 2026-12-03-0933-fwice-urges-ib-ministry-ban-pakistani-content-youtube.json (products: 2, sensitive: False)
-09:33:29 done: 1 published, 1 tried
+12:01:11 feed ok   The Hindu (india): 40 recent items
+12:01:11 feed ok   Times of India (india): 36 recent items
+12:01:11 feed ok   Hindustan Times (india): 40 recent items
+12:01:12 feed ok   NDTV (india): 20 recent items
+12:01:12 feed ok   India Today (india): 31 recent items
+12:01:12 feed ok   BBC News (world): 5 recent items
+12:01:12 feed ok   The Hindu (world): 9 recent items
+12:01:12 feed ok   Al Jazeera (world): 25 recent items
+12:01:12 feed ok   Hindustan Times (world): 40 recent items
+12:01:13 feed ok   BBC News (world): 9 recent items
+12:01:13 feed ok   Gadgets 360 (tech): 2 recent items
+12:01:13 feed ok   The Hindu (tech): 4 recent items
+12:01:13 feed ok   Hindustan Times (tech): 0 recent items
+12:01:13 feed ok   Mint (tech): 3 recent items
+12:01:13 feed ok   BBC News (tech): 4 recent items
+12:01:13 feed ok   Mint (business): 16 recent items
+12:01:13 feed ok   Economic Times (business): 38 recent items
+12:01:14 feed ok   The Hindu BusinessLine (business): 40 recent items
+12:01:14 feed ok   BBC News (business): 8 recent items
+12:01:14 feed ok   ESPNcricinfo (sports): 5 recent items
+12:01:14 feed ok   The Hindu (sports): 6 recent items
+12:01:14 feed ok   Times of India (sports): 9 recent items
+12:01:14 feed ok   Hindustan Times (sports): 4 recent items
+12:01:15 feed ok   The Hindu (entertainment): 7 recent items
+12:01:15 feed ok   Hindustan Times (entertainment): 16 recent items
+12:01:15 feed ok   NDTV (entertainment): 7 recent items
+12:01:15 feed ok   Times of India (entertainment): 20 recent items
+12:01:16 feed ok   News18 (entertainment): 14 recent items
+12:01:17 feed ok   Hindustan Times (auto): 0 recent items
+12:01:17 feed ok   ET Auto (auto): 2 recent items
+12:01:18 feed ok   Rushlane (auto): 4 recent items
+12:01:19 feed ok   News18 (auto): 0 recent items
+12:01:19 feed ok   Hindustan Times (viral): 6 recent items
+12:01:19 feed ok   India Today (viral): 0 recent items
+12:01:19 feed ok   NDTV (viral): 7 recent items
+12:01:20 feed ok   News18 (viral): 7 recent items
+12:01:21 feed ok   Good News Network (viral): 0 recent items
+12:01:21 collected 484 items from 37 feeds
+12:01:21 category queue (longest waiting first): business, viral, sports, auto, india, world, entertainment
+12:01:21 candidate (3 sources: Mint, NDTV, The Hindu BusinessLine): Flipkart appoints Rohit Bhagat as Executive Chair and CEO
+12:01:24 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:03:44 gemini gemini-3.8-flash attempt 2: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+12:03:55 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:04:49 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:04:52   rejected: contains Devanagari (should be Roman Hinglish)
+12:04:52 candidate (3 sources: Al Jazeera, BBC News, The Hindu BusinessLine): US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing
+12:04:59 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:05:20 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:07:20 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+12:08:38 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:08:41   image: Unsplash photo for 'microchip semiconductor tech background' by Umberto
+12:08:41   PUBLISHED: US Lawmakers Ka Daawa: Nvidia Ke Top Lawyer Aur CEO Jensen Huang Ke Bayan Mein Farq  -> 2026-12-03-1208-nvidia-lawyer-contradicts-ceo-huang.json (products: 0, sensitive: False)
+12:08:41 done: 1 published, 2 tried
