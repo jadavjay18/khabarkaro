@@ -1,47 +1,52 @@
-19:31:21 feed ok   The Hindu (india): 40 recent items
-19:31:21 feed ok   Times of India (india): 39 recent items
-19:31:21 feed ok   Hindustan Times (india): 40 recent items
-19:31:21 feed ok   NDTV (india): 20 recent items
-19:31:22 feed ok   India Today (india): 39 recent items
-19:31:22 feed ok   BBC News (world): 16 recent items
-19:31:22 feed ok   The Hindu (world): 19 recent items
-19:31:22 feed ok   Al Jazeera (world): 25 recent items
-19:31:22 feed ok   Hindustan Times (world): 40 recent items
-19:31:22 feed ok   BBC News (world): 2 recent items
-19:31:23 feed ok   Gadgets 360 (tech): 29 recent items
-19:31:23 feed ok   The Hindu (tech): 10 recent items
-19:31:23 feed ok   Hindustan Times (tech): 3 recent items
-19:31:23 feed ok   Mint (tech): 7 recent items
-19:31:23 feed ok   BBC News (tech): 4 recent items
-19:31:23 feed ok   Mint (business): 11 recent items
-19:31:23 feed ok   Economic Times (business): 35 recent items
-19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:24 feed ok   BBC News (business): 6 recent items
-19:31:24 feed ok   ESPNcricinfo (sports): 9 recent items
-19:31:24 feed ok   The Hindu (sports): 13 recent items
-19:31:24 feed ok   Times of India (sports): 19 recent items
-19:31:25 feed ok   Hindustan Times (sports): 3 recent items
-19:31:25 feed ok   The Hindu (entertainment): 15 recent items
-19:31:25 feed ok   Hindustan Times (entertainment): 35 recent items
-19:31:25 feed ok   NDTV (entertainment): 34 recent items
-19:31:25 feed ok   Times of India (entertainment): 20 recent items
-19:31:26 feed ok   News18 (entertainment): 38 recent items
-19:31:27 feed ok   Hindustan Times (auto): 0 recent items
-19:31:27 feed ok   ET Auto (auto): 6 recent items
-19:31:28 feed ok   Rushlane (auto): 7 recent items
-19:31:29 feed ok   News18 (auto): 1 recent items
-19:31:29 feed ok   Hindustan Times (viral): 16 recent items
-19:31:29 feed ok   India Today (viral): 0 recent items
-19:31:29 feed ok   NDTV (viral): 11 recent items
-19:31:30 feed ok   News18 (viral): 24 recent items
-19:31:30 feed ok   Good News Network (viral): 0 recent items
-19:31:30 collected 676 items from 37 feeds
-19:31:30 category queue (longest waiting first): india, world, entertainment, business, tech, viral, auto
-19:31:30 candidate (4 sources: Economic Times, Hindustan Times, The Hindu, The Hindu BusinessLine): PM Modi appeals to all parties to back delimitation bills in Rajya Sabha
-19:31:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:31:56 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:11   amazon: card for 'indian constitution book': The Constitution of India (Deluxe Hardbound Edition) (Latest
-19:32:12   amazon: card for 'indian polity books': Indian Polity Courseware (English), 8e by M Laxmikanth for U
-19:32:12   image: Unsplash photo for 'Indian Parliament building New Delhi' by Pixels Street
-19:32:12   PUBLISHED: Delimitation Bills: PM Modi Ki Rajya Sabha Se Apil, BJD Karegi Support  -> 2026-12-02-1932-pm-modi-rajya-sabha-delimitation-bill-bjd-support.json (products: 2, sensitive: False)
-19:32:12 done: 1 published, 1 tried
+07:01:03 feed ok   The Hindu (india): 40 recent items
+07:01:03 feed ok   Times of India (india): 34 recent items
+07:01:03 feed ok   Hindustan Times (india): 19 recent items
+07:01:04 feed ok   NDTV (india): 20 recent items
+07:01:04 feed ok   India Today (india): 29 recent items
+07:01:04 feed ok   BBC News (world): 11 recent items
+07:01:04 feed ok   The Hindu (world): 7 recent items
+07:01:05 feed ok   Al Jazeera (world): 25 recent items
+07:01:05 feed ok   Hindustan Times (world): 40 recent items
+07:01:05 feed ok   BBC News (world): 10 recent items
+07:01:05 feed ok   Gadgets 360 (tech): 5 recent items
+07:01:05 feed ok   The Hindu (tech): 0 recent items
+07:01:05 feed ok   Hindustan Times (tech): 0 recent items
+07:01:05 feed ok   Mint (tech): 2 recent items
+07:01:05 feed ok   BBC News (tech): 6 recent items
+07:01:06 feed ok   Mint (business): 13 recent items
+07:01:06 feed ok   Economic Times (business): 21 recent items
+07:01:06 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:06 feed ok   BBC News (business): 10 recent items
+07:01:07 feed ok   ESPNcricinfo (sports): 6 recent items
+07:01:07 feed ok   The Hindu (sports): 12 recent items
+07:01:07 feed ok   Times of India (sports): 9 recent items
+07:01:07 feed ok   Hindustan Times (sports): 6 recent items
+07:01:07 feed ok   The Hindu (entertainment): 5 recent items
+07:01:08 feed ok   Hindustan Times (entertainment): 12 recent items
+07:01:08 feed ok   NDTV (entertainment): 3 recent items
+07:01:08 feed ok   Times of India (entertainment): 20 recent items
+07:01:09 feed ok   News18 (entertainment): 9 recent items
+07:01:10 feed ok   Hindustan Times (auto): 0 recent items
+07:01:10 feed ok   ET Auto (auto): 1 recent items
+07:01:11 feed ok   Rushlane (auto): 1 recent items
+07:01:12 feed ok   News18 (auto): 0 recent items
+07:01:12 feed ok   Hindustan Times (viral): 3 recent items
+07:01:13 feed ok   India Today (viral): 0 recent items
+07:01:13 feed ok   NDTV (viral): 3 recent items
+07:01:14 feed ok   News18 (viral): 2 recent items
+07:01:15 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+07:01:15 collected 424 items from 37 feeds
+07:01:15 category queue (longest waiting first): world, entertainment, business, viral, sports, auto, india
+07:01:15 candidate (4 sources: Al Jazeera, BBC News, Hindustan Times, The Hindu): Paraguay’s former first lady charged with money laundering
+07:03:15 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+07:04:48 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:04:51 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:05:12 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:05:15   rejected: contains Devanagari (should be Roman Hinglish)
+07:05:15 candidate (3 sources: Hindustan Times, The Hindu, Times of India): US court clears way for firing squad execution of Fort Hood shooter Nidal Hasan
+07:05:18 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:05:41 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:07:39   image: tragedy-related story — headline card only
+07:07:39   PUBLISHED: US Appeals Court Ne Fort Hood Shooter Nidal Hasan Ki Firing Squad Execution Ko Manjoori Di  -> 2026-12-03-0707-us-court-clears-nidal-hasan-execution.json (products: 0, sensitive: True)
+07:07:39 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+07:07:39 done: 1 published, 2 tried
