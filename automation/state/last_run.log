@@ -1,48 +1,45 @@
-12:01:08 feed ok   The Hindu (india): 40 recent items
-12:01:08 feed ok   Times of India (india): 37 recent items
-12:01:08 feed ok   Hindustan Times (india): 40 recent items
-12:01:08 feed ok   NDTV (india): 20 recent items
-12:01:09 feed ok   India Today (india): 28 recent items
-12:01:09 feed ok   BBC News (world): 16 recent items
-12:01:09 feed ok   The Hindu (world): 13 recent items
-12:01:09 feed ok   Al Jazeera (world): 25 recent items
-12:01:10 feed ok   Hindustan Times (world): 40 recent items
-12:01:10 feed ok   BBC News (world): 10 recent items
-12:01:10 feed ok   Gadgets 360 (tech): 3 recent items
-12:01:10 feed ok   The Hindu (tech): 4 recent items
-12:01:10 feed ok   Hindustan Times (tech): 1 recent items
-12:01:10 feed ok   Mint (tech): 6 recent items
-12:01:10 feed ok   BBC News (tech): 5 recent items
-12:01:10 feed ok   Mint (business): 9 recent items
-12:01:10 feed ok   Economic Times (business): 40 recent items
-12:01:10 feed ok   The Hindu BusinessLine (business): 33 recent items
-12:01:11 feed ok   BBC News (business): 7 recent items
-12:01:11 feed ok   ESPNcricinfo (sports): 4 recent items
-12:01:11 feed ok   The Hindu (sports): 4 recent items
-12:01:11 feed ok   Times of India (sports): 14 recent items
-12:01:11 feed ok   Hindustan Times (sports): 8 recent items
-12:01:12 feed ok   The Hindu (entertainment): 4 recent items
-12:01:12 feed ok   Hindustan Times (entertainment): 15 recent items
-12:01:12 feed ok   NDTV (entertainment): 7 recent items
-12:01:12 feed ok   Times of India (entertainment): 20 recent items
-12:01:13 feed ok   News18 (entertainment): 12 recent items
-12:01:14 feed ok   Hindustan Times (auto): 0 recent items
-12:01:14 feed ok   ET Auto (auto): 1 recent items
-12:01:15 feed ok   Rushlane (auto): 2 recent items
-12:01:16 feed ok   News18 (auto): 1 recent items
-12:01:16 feed ok   Hindustan Times (viral): 7 recent items
-12:01:17 feed ok   India Today (viral): 0 recent items
-12:01:17 feed ok   NDTV (viral): 5 recent items
-12:01:18 feed ok   News18 (viral): 8 recent items
-12:01:18 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-12:01:18 collected 489 items from 37 feeds
-12:01:18 category queue (longest waiting first): world, entertainment, business, viral, auto, india
-12:01:18 candidate (7 sources: BBC News, Economic Times, Hindustan Times, India Today, News18, The Hindu BusinessLine, Times of India): Jensen Huang's body language said it all during Senate grilling
-12:01:22 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:03:30   rejected: contains Devanagari (should be Roman Hinglish)
-12:03:30 candidate (4 sources: BBC News, Economic Times, India Today, The Hindu): Nasa contractor stole wheel of Moon rover, tried selling it on Facebook
-12:05:30 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-12:05:43 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:06:01   image: Unsplash photo for 'NASA lunar rover prototype space exploration' by NASA
-12:06:01   PUBLISHED: Ex-NASA Contractor Ne Chori Kiya Moon Rover Wheel, Facebook Par Bechne Ki Koshish Ki  -> 2026-12-04-1206-ex-nasa-contractor-stole-lunar-rover-wheel-facebook.json (products: 0, sensitive: True)
-12:06:01 done: 1 published, 2 tried
+14:31:22 feed ok   The Hindu (india): 40 recent items
+14:31:22 feed ok   Times of India (india): 37 recent items
+14:31:22 feed ok   Hindustan Times (india): 40 recent items
+14:31:22 feed ok   NDTV (india): 20 recent items
+14:31:22 feed ok   India Today (india): 31 recent items
+14:31:23 feed ok   BBC News (world): 13 recent items
+14:31:23 feed ok   The Hindu (world): 15 recent items
+14:31:23 feed ok   Al Jazeera (world): 25 recent items
+14:31:23 feed ok   Hindustan Times (world): 40 recent items
+14:31:23 feed ok   BBC News (world): 8 recent items
+14:31:23 feed ok   Gadgets 360 (tech): 14 recent items
+14:31:23 feed ok   The Hindu (tech): 6 recent items
+14:31:23 feed ok   Hindustan Times (tech): 2 recent items
+14:31:24 feed ok   Mint (tech): 5 recent items
+14:31:24 feed ok   BBC News (tech): 4 recent items
+14:31:24 feed ok   Mint (business): 10 recent items
+14:31:24 feed ok   Economic Times (business): 39 recent items
+14:31:24 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:24 feed ok   BBC News (business): 9 recent items
+14:31:24 feed ok   ESPNcricinfo (sports): 6 recent items
+14:31:25 feed ok   The Hindu (sports): 4 recent items
+14:31:25 feed ok   Times of India (sports): 17 recent items
+14:31:25 feed ok   Hindustan Times (sports): 7 recent items
+14:31:25 feed ok   The Hindu (entertainment): 8 recent items
+14:31:25 feed ok   Hindustan Times (entertainment): 22 recent items
+14:31:25 feed ok   NDTV (entertainment): 12 recent items
+14:31:25 feed ok   Times of India (entertainment): 20 recent items
+14:31:26 feed ok   News18 (entertainment): 20 recent items
+14:31:26 feed ok   Hindustan Times (auto): 0 recent items
+14:31:26 feed ok   ET Auto (auto): 2 recent items
+14:31:27 feed ok   Rushlane (auto): 2 recent items
+14:31:29 feed ok   News18 (auto): 1 recent items
+14:31:29 feed ok   Hindustan Times (viral): 9 recent items
+14:31:29 feed ok   India Today (viral): 0 recent items
+14:31:29 feed ok   NDTV (viral): 7 recent items
+14:31:32 feed ok   News18 (viral): 15 recent items
+14:31:32 feed ok   Good News Network (viral): 0 recent items
+14:31:32 collected 550 items from 37 feeds
+14:31:32 category queue (longest waiting first): entertainment, business, viral, auto, india, world
+14:31:32 candidate (3 sources: Hindustan Times, News18, Times of India): Maatrubhumi and Eetha review, release live updates: Salman Khan and Shraddha Kapoor's films clash at box office
+14:33:34 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+14:34:00 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:34:13   image: tragedy-related story — headline card only
+14:34:13   PUBLISHED: Box Office Clash: Salman Khan ki Maatrubhumi aur Shraddha Kapoor ki Eetha Release  -> 2026-12-04-1434-salman-khan-maatrubhumi-shraddha-kapoor-eetha-release-clash.json (products: 0, sensitive: True)
+14:34:13 done: 1 published, 1 tried
