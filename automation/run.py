@@ -62,6 +62,15 @@ def backfill_images():
             p = json.loads(path.read_text(encoding="utf-8"))
         except Exception:
             continue
+        if p.get("image") and not p.get("image_verified"):
+            # photos chosen before the relevance check: keep only if they match
+            if images.shows_subject(p.get("image_query", ""), p.get("image_alt", "")):
+                p["image_verified"] = True
+            else:
+                log(f"  image: dropping unrelated photo on {path.name} ({p.get('image_alt', '')[:60]})")
+                for k in ("image", "image_alt", "image_credit", "image_checked"):
+                    p.pop(k, None)
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("image") or p.get("image_checked") or not p.get("image_query"):
             continue
         if safety.is_tragedy(p.get("title", "") + " " + " ".join(p.get("body", []))):
@@ -71,6 +80,7 @@ def backfill_images():
             return  # no key yet; try again next run
         if photo:
             p.update(photo)
+            p["image_verified"] = True
         p["image_checked"] = True
         path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -268,6 +278,8 @@ def main():
             photo = images.find_photo(out["image_query"], log)
             if photo:
                 out.update(photo)
+                out["image_verified"] = True
+            out["image_checked"] = True
         else:
             log("  image: tragedy-related story — headline card only")
         path = POSTS / f"{now:%Y-%m-%d-%H%M}-{slug}.json"
