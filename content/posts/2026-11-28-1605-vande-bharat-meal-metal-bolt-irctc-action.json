@@ -43,12 +43,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "Indian passenger train dining seat",
-  "image": "https://images.unsplash.com/photo-1767438030801-2cd0dbd6c118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8SW5kaWFuJTIwcGFzc2VuZ2VyJTIwdHJhaW4lMjBkaW5pbmclMjBzZWF0fGVufDF8MHx8fDE3OTU4NjIxMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "Interior of a bus converted into a cafe",
+  "image": "https://images.unsplash.com/photo-1792344453167-052703d46eea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8SW5kaWFuJTIwcGFzc2VuZ2VyJTIwdHJhaW4lMjBkaW5pbmclMjBzZWF0fGVufDF8MHx8fDE3OTYzOTI4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "An empty train carriage converted into a restaurant with wooden tables and warm orange ambient lighting",
   "image_credit": {
-    "name": "You Le",
-    "url": "https://unsplash.com/@le_y0u?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Sou Jest",
+    "url": "https://unsplash.com/@soujest?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  }
+  },
+  "image_verified": true,
+  "image_checked": true
 }

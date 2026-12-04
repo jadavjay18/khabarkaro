@@ -44,12 +44,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "Indian Parliament building New Delhi",
-  "image": "https://images.unsplash.com/photo-1666175716564-94ee3375fddf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8SW5kaWFuJTIwUGFybGlhbWVudCUyMGJ1aWxkaW5nJTIwTmV3JTIwRGVsaGl8ZW58MXwwfHx8MTc5NjIyMDEzMnww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a road with a building in the background",
+  "image": "https://images.unsplash.com/photo-1666272506564-f9a8a9f667ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8SW5kaWFuJTIwUGFybGlhbWVudCUyMGJ1aWxkaW5nJTIwTmV3JTIwRGVsaGl8ZW58MXwwfHx8MTc5NjM5Mjg5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "a person walking on a road",
   "image_credit": {
-    "name": "Pixels Street",
-    "url": "https://unsplash.com/@pixelsstreet?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Brijender Dua",
+    "url": "https://unsplash.com/@bridgeofnoon?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  }
+  },
+  "image_verified": true,
+  "image_checked": true
 }

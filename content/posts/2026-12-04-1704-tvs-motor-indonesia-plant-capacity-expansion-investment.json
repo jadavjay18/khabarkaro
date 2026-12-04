@@ -48,5 +48,15 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "motorcycle factory"
+  "image_query": "motorcycle factory",
+  "image": "https://images.unsplash.com/photo-1614809856138-8942e41fc4cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8bW90b3JjeWNsZSUyMGZhY3Rvcnl8ZW58MXwwfHx8MTc5NjM5Mjg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "black motorcycle parked in front of brown concrete building",
+  "image_credit": {
+    "name": "Durmuş Kavcıoğlu",
+    "url": "https://unsplash.com/@durmusk?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -29,12 +29,14 @@
   "sensitive": true,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "government office building India",
-  "image": "https://images.unsplash.com/photo-1778362439269-1c6abae88722?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMG9mZmljZSUyMGJ1aWxkaW5nJTIwSW5kaWF8ZW58MXwwfHx8MTc5NTcyNTI4MXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "Historic building with a wooden door and official sign",
+  "image": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8aW5kaWElMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTYzOTI4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "Grand sandstone building with columns and dome",
   "image_credit": {
-    "name": "Akshat Jhingran",
-    "url": "https://unsplash.com/@akshat_jhingran?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Zoshua Colah",
+    "url": "https://unsplash.com/@zoshuacolah?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  }
+  },
+  "image_verified": true,
+  "image_checked": true
 }

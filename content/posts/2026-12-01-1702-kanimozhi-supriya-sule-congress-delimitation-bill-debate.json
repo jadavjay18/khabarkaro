@@ -30,12 +30,14 @@
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
   "image_query": "Indian Parliament House interior chamber",
-  "image": "https://images.unsplash.com/photo-1637102134162-7dc2c4995c22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8SW5kaWFuJTIwUGFybGlhbWVudCUyMEhvdXNlJTIwaW50ZXJpb3IlMjBjaGFtYmVyfGVufDF8MHx8fDE3OTYxMjQ3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a large room with rows of chairs and a podium",
+  "image": "https://images.unsplash.com/photo-1755756383877-ae81a014986b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8SW5kaWFuJTIwUGFybGlhbWVudCUyMEhvdXNlJTIwaW50ZXJpb3IlMjBjaGFtYmVyfGVufDF8MHx8fDE3OTYzOTI4OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "Grand legislative chamber with tiered seating and ornate woodwork",
   "image_credit": {
-    "name": "Gerda",
-    "url": "https://unsplash.com/@gerdadesign?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Hongwei FAN",
+    "url": "https://unsplash.com/@yokonoito0512?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  }
+  },
+  "image_verified": true,
+  "image_checked": true
 }

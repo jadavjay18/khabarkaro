@@ -43,12 +43,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "space station landing capsule",
-  "image": "https://images.unsplash.com/photo-1604111969833-dd2055a14090?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c3BhY2UlMjBzdGF0aW9uJTIwbGFuZGluZyUyMGNhcHN1bGV8ZW58MXwwfHx8MTc5NjAyOTM1MHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "white and brown ship on dock during daytime",
+  "image": "https://images.unsplash.com/photo-1601892782633-675465fa7f3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c3BhY2UlMjBzdGF0aW9uJTIwbGFuZGluZyUyMGNhcHN1bGV8ZW58MXwwfHx8MTc5NjM5Mjg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "black and white labeled box",
   "image_credit": {
-    "name": "Marcus Urbenz",
-    "url": "https://unsplash.com/@marcusurbenz?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Jeremy Straub",
+    "url": "https://unsplash.com/@jeremystraub?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  }
+  },
+  "image_verified": true,
+  "image_checked": true
 }
