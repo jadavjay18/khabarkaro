@@ -1,50 +1,48 @@
-19:31:24 feed ok   The Hindu (india): 40 recent items
-19:31:24 feed ok   Times of India (india): 39 recent items
-19:31:24 feed ok   Hindustan Times (india): 40 recent items
-19:31:24 feed ok   NDTV (india): 20 recent items
-19:31:25 feed ok   India Today (india): 37 recent items
-19:31:25 feed ok   BBC News (world): 17 recent items
-19:31:25 feed ok   The Hindu (world): 8 recent items
-19:31:26 feed ok   Al Jazeera (world): 25 recent items
-19:31:26 feed ok   Hindustan Times (world): 40 recent items
-19:31:26 feed ok   BBC News (world): 10 recent items
-19:31:26 feed ok   Gadgets 360 (tech): 29 recent items
-19:31:26 feed ok   The Hindu (tech): 6 recent items
-19:31:26 feed ok   Hindustan Times (tech): 3 recent items
-19:31:27 feed ok   Mint (tech): 12 recent items
-19:31:27 feed ok   BBC News (tech): 3 recent items
-19:31:27 feed ok   Mint (business): 20 recent items
-19:31:27 feed ok   Economic Times (business): 37 recent items
-19:31:27 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:28 feed ok   BBC News (business): 6 recent items
-19:31:28 feed ok   ESPNcricinfo (sports): 13 recent items
-19:31:28 feed ok   The Hindu (sports): 8 recent items
-19:31:29 feed ok   Times of India (sports): 18 recent items
-19:31:29 feed ok   Hindustan Times (sports): 7 recent items
-19:31:29 feed ok   The Hindu (entertainment): 23 recent items
-19:31:29 feed ok   Hindustan Times (entertainment): 32 recent items
-19:31:29 feed ok   NDTV (entertainment): 35 recent items
-19:31:29 feed ok   Times of India (entertainment): 18 recent items
-19:31:30 feed ok   News18 (entertainment): 33 recent items
-19:31:31 feed ok   Hindustan Times (auto): 0 recent items
-19:31:32 feed ok   ET Auto (auto): 3 recent items
-19:31:33 feed ok   Rushlane (auto): 8 recent items
-19:31:34 feed ok   News18 (auto): 1 recent items
-19:31:34 feed ok   Hindustan Times (viral): 21 recent items
-19:31:34 feed ok   India Today (viral): 0 recent items
-19:31:35 feed ok   NDTV (viral): 12 recent items
-19:31:37 feed ok   News18 (viral): 19 recent items
-19:31:37 feed ok   Good News Network (viral): 0 recent items
-19:31:37 collected 683 items from 37 feeds
-19:31:38 category queue (longest waiting first): sports, auto, india, world, entertainment, business, viral, tech
-19:31:38 candidate (2 sources: ESPNcricinfo, The Hindu): Langer: Bowlers' ball-tampering statement in 2021 left 'nowhere to go'
-19:31:39 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:01 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:02 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:47 gemini gemini-3.6-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:52   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Full Size Bat (34” X 4
-19:32:52   amazon: card for 'cricket ball': Nivia Heavy Weight Tennis Cricket Ball, Tennis Ball for Cric
-19:32:53   amazon: card for 'sports book': The Champion's Mind: How Great Athletes Think, Train, and Th
-19:32:54   image: Unsplash photo for 'cricket stadium pitch and ball' by Sudhakar Chandra
-19:32:54   PUBLISHED: Sandpapergate Scandal: Justin Langer Aur AB de Villiers Ke Naye Khulaase  -> 2026-12-03-1932-justin-langer-ab-de-villiers-sandpapergate-scandal.json (products: 3, sensitive: False)
-19:32:54 done: 1 published, 1 tried
+07:01:05 feed ok   The Hindu (india): 40 recent items
+07:01:05 feed ok   Times of India (india): 36 recent items
+07:01:06 feed ok   Hindustan Times (india): 19 recent items
+07:01:06 feed ok   NDTV (india): 20 recent items
+07:01:06 feed ok   India Today (india): 30 recent items
+07:01:06 feed ok   BBC News (world): 23 recent items
+07:01:06 feed ok   The Hindu (world): 11 recent items
+07:01:06 feed ok   Al Jazeera (world): 25 recent items
+07:01:07 feed ok   Hindustan Times (world): 40 recent items
+07:01:07 feed ok   BBC News (world): 14 recent items
+07:01:07 feed ok   Gadgets 360 (tech): 3 recent items
+07:01:08 feed ok   The Hindu (tech): 0 recent items
+07:01:08 feed ok   Hindustan Times (tech): 1 recent items
+07:01:08 feed ok   Mint (tech): 4 recent items
+07:01:08 feed ok   BBC News (tech): 6 recent items
+07:01:08 feed ok   Mint (business): 16 recent items
+07:01:08 feed ok   Economic Times (business): 19 recent items
+07:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:09 feed ok   BBC News (business): 7 recent items
+07:01:09 feed ok   ESPNcricinfo (sports): 6 recent items
+07:01:09 feed ok   The Hindu (sports): 8 recent items
+07:01:09 feed ok   Times of India (sports): 8 recent items
+07:01:09 feed ok   Hindustan Times (sports): 9 recent items
+07:01:09 feed ok   The Hindu (entertainment): 3 recent items
+07:01:09 feed ok   Hindustan Times (entertainment): 13 recent items
+07:01:10 feed ok   NDTV (entertainment): 3 recent items
+07:01:10 feed ok   Times of India (entertainment): 20 recent items
+07:01:11 feed ok   News18 (entertainment): 9 recent items
+07:01:11 feed ok   Hindustan Times (auto): 0 recent items
+07:01:11 feed ok   ET Auto (auto): 0 recent items
+07:01:13 feed ok   Rushlane (auto): 1 recent items
+07:01:13 feed ok   News18 (auto): 0 recent items
+07:01:13 feed ok   Hindustan Times (viral): 4 recent items
+07:01:14 feed ok   India Today (viral): 0 recent items
+07:01:14 feed ok   NDTV (viral): 1 recent items
+07:01:15 feed ok   News18 (viral): 2 recent items
+07:01:16 feed ok   Good News Network (viral): 0 recent items
+07:01:16 collected 441 items from 37 feeds
+07:01:16 category queue (longest waiting first): auto, india, world, entertainment, business, viral, sports
+07:01:16 candidate (1 sources: Rushlane): JSW Combat PHEV Launch Price Rs 40.99 L – 359 HP, 89 Km EV Range
+07:01:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:03:06 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:04:46   amazon: card for 'car accessories': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
+07:04:46   amazon: card for 'portable car tyre inflator': UN1QUE Tyre Inflator for Car, 150PSI Car Air Pump, 12V DC Po
+07:04:47   amazon: card for 'microfiber cloth for car': CARFANATICS 1200 GSM Microfiber Cloth for Car Large (60x40 C
+07:04:47   image: Unsplash photo for 'modern plug in hybrid suv car' by Markus Spiske
+07:04:47   PUBLISHED: JSW Combat PHEV SUV India Mein Launch: Price Rs 40.99 Lakh Se Shuru, Milegi 89 Km EV Range  -> 2026-12-04-0704-jsw-combat-phev-suv-launched-in-india-price-specs.json (products: 3, sensitive: False)
+07:04:47 done: 1 published, 1 tried
