@@ -1,48 +1,45 @@
-07:01:05 feed ok   The Hindu (india): 40 recent items
-07:01:05 feed ok   Times of India (india): 36 recent items
-07:01:06 feed ok   Hindustan Times (india): 19 recent items
-07:01:06 feed ok   NDTV (india): 20 recent items
-07:01:06 feed ok   India Today (india): 30 recent items
-07:01:06 feed ok   BBC News (world): 23 recent items
-07:01:06 feed ok   The Hindu (world): 11 recent items
-07:01:06 feed ok   Al Jazeera (world): 25 recent items
-07:01:07 feed ok   Hindustan Times (world): 40 recent items
-07:01:07 feed ok   BBC News (world): 14 recent items
-07:01:07 feed ok   Gadgets 360 (tech): 3 recent items
-07:01:08 feed ok   The Hindu (tech): 0 recent items
-07:01:08 feed ok   Hindustan Times (tech): 1 recent items
-07:01:08 feed ok   Mint (tech): 4 recent items
-07:01:08 feed ok   BBC News (tech): 6 recent items
-07:01:08 feed ok   Mint (business): 16 recent items
-07:01:08 feed ok   Economic Times (business): 19 recent items
-07:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:01:09 feed ok   BBC News (business): 7 recent items
-07:01:09 feed ok   ESPNcricinfo (sports): 6 recent items
-07:01:09 feed ok   The Hindu (sports): 8 recent items
-07:01:09 feed ok   Times of India (sports): 8 recent items
-07:01:09 feed ok   Hindustan Times (sports): 9 recent items
-07:01:09 feed ok   The Hindu (entertainment): 3 recent items
-07:01:09 feed ok   Hindustan Times (entertainment): 13 recent items
-07:01:10 feed ok   NDTV (entertainment): 3 recent items
-07:01:10 feed ok   Times of India (entertainment): 20 recent items
-07:01:11 feed ok   News18 (entertainment): 9 recent items
-07:01:11 feed ok   Hindustan Times (auto): 0 recent items
-07:01:11 feed ok   ET Auto (auto): 0 recent items
-07:01:13 feed ok   Rushlane (auto): 1 recent items
-07:01:13 feed ok   News18 (auto): 0 recent items
-07:01:13 feed ok   Hindustan Times (viral): 4 recent items
-07:01:14 feed ok   India Today (viral): 0 recent items
-07:01:14 feed ok   NDTV (viral): 1 recent items
-07:01:15 feed ok   News18 (viral): 2 recent items
-07:01:16 feed ok   Good News Network (viral): 0 recent items
-07:01:16 collected 441 items from 37 feeds
-07:01:16 category queue (longest waiting first): auto, india, world, entertainment, business, viral, sports
-07:01:16 candidate (1 sources: Rushlane): JSW Combat PHEV Launch Price Rs 40.99 L – 359 HP, 89 Km EV Range
-07:01:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:03:06 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:04:46   amazon: card for 'car accessories': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
-07:04:46   amazon: card for 'portable car tyre inflator': UN1QUE Tyre Inflator for Car, 150PSI Car Air Pump, 12V DC Po
-07:04:47   amazon: card for 'microfiber cloth for car': CARFANATICS 1200 GSM Microfiber Cloth for Car Large (60x40 C
-07:04:47   image: Unsplash photo for 'modern plug in hybrid suv car' by Markus Spiske
-07:04:47   PUBLISHED: JSW Combat PHEV SUV India Mein Launch: Price Rs 40.99 Lakh Se Shuru, Milegi 89 Km EV Range  -> 2026-12-04-0704-jsw-combat-phev-suv-launched-in-india-price-specs.json (products: 3, sensitive: False)
-07:04:47 done: 1 published, 1 tried
+09:31:16 feed ok   The Hindu (india): 40 recent items
+09:31:16 feed ok   Times of India (india): 36 recent items
+09:31:16 feed ok   Hindustan Times (india): 38 recent items
+09:31:16 feed ok   NDTV (india): 20 recent items
+09:31:17 feed ok   India Today (india): 29 recent items
+09:31:17 feed ok   BBC News (world): 17 recent items
+09:31:17 feed ok   The Hindu (world): 15 recent items
+09:31:17 feed ok   Al Jazeera (world): 25 recent items
+09:31:17 feed ok   Hindustan Times (world): 40 recent items
+09:31:17 feed ok   BBC News (world): 11 recent items
+09:31:18 feed ok   Gadgets 360 (tech): 0 recent items
+09:31:18 feed ok   The Hindu (tech): 4 recent items
+09:31:18 feed ok   Hindustan Times (tech): 1 recent items
+09:31:18 feed ok   Mint (tech): 6 recent items
+09:31:18 feed ok   BBC News (tech): 5 recent items
+09:31:18 feed ok   Mint (business): 13 recent items
+09:31:19 feed ok   Economic Times (business): 34 recent items
+09:31:19 feed ok   The Hindu BusinessLine (business): 40 recent items
+09:31:19 feed ok   BBC News (business): 7 recent items
+09:31:19 feed ok   ESPNcricinfo (sports): 4 recent items
+09:31:19 feed ok   The Hindu (sports): 8 recent items
+09:31:20 feed ok   Times of India (sports): 14 recent items
+09:31:20 feed ok   Hindustan Times (sports): 12 recent items
+09:31:20 feed ok   The Hindu (entertainment): 4 recent items
+09:31:20 feed ok   Hindustan Times (entertainment): 12 recent items
+09:31:21 feed ok   NDTV (entertainment): 2 recent items
+09:31:21 feed ok   Times of India (entertainment): 20 recent items
+09:31:22 feed ok   News18 (entertainment): 8 recent items
+09:31:23 feed ok   Hindustan Times (auto): 0 recent items
+09:31:23 feed ok   ET Auto (auto): 1 recent items
+09:31:24 feed ok   Rushlane (auto): 3 recent items
+09:31:25 feed ok   News18 (auto): 0 recent items
+09:31:26 feed ok   Hindustan Times (viral): 5 recent items
+09:31:27 feed ok   India Today (viral): 0 recent items
+09:31:27 feed ok   NDTV (viral): 4 recent items
+09:31:28 feed ok   News18 (viral): 3 recent items
+09:31:28 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+09:31:28 collected 481 items from 37 feeds
+09:31:28 category queue (longest waiting first): india, world, entertainment, business, viral, sports, auto
+09:31:28 candidate (5 sources: Economic Times, Hindustan Times, India Today, The Hindu, Times of India): Dog walker finds Indian woman, 24, buried in shallow grave; UK police launch murder probe
+09:31:33 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:54 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:32:39   image: tragedy-related story — headline card only
+09:32:39   PUBLISHED: London Ke Park Mein Mili Gujarat Ki 24-Saal Ki Mahila Ki Body, UK Police Ne Murder Probe Shuru Kiya  -> 2026-12-04-0932-london-park-indian-woman-body-found-murder-probe.json (products: 0, sensitive: True)
+09:32:39 done: 1 published, 1 tried
