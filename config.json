@@ -7,6 +7,7 @@
   "language": "hi-Latn",
   "base_url": "https://khabarkaro.superdealsind.com",
   "base_path": "",
+  "ga_measurement_id": "G-4MVPNS6DB2",
   "posts_per_category_section": 3,
   "categories": [
     {"slug": "india", "name": "India", "color": "#7C2D12"},
