@@ -1,46 +1,46 @@
-14:31:17 feed ok   The Hindu (india): 40 recent items
-14:31:17 feed ok   Times of India (india): 35 recent items
-14:31:17 feed ok   Hindustan Times (india): 36 recent items
-14:31:17 feed ok   NDTV (india): 20 recent items
-14:31:17 feed ok   India Today (india): 32 recent items
-14:31:17 feed ok   BBC News (world): 16 recent items
-14:31:18 feed ok   The Hindu (world): 19 recent items
-14:31:18 feed ok   Al Jazeera (world): 25 recent items
-14:31:18 feed ok   Hindustan Times (world): 40 recent items
-14:31:18 feed ok   BBC News (world): 1 recent items
-14:31:18 feed ok   Gadgets 360 (tech): 3 recent items
-14:31:18 feed ok   The Hindu (tech): 7 recent items
-14:31:18 feed ok   Hindustan Times (tech): 1 recent items
-14:31:18 feed ok   Mint (tech): 1 recent items
-14:31:18 feed ok   BBC News (tech): 5 recent items
-14:31:19 feed ok   Mint (business): 13 recent items
-14:31:19 feed ok   Economic Times (business): 28 recent items
-14:31:19 feed ok   The Hindu BusinessLine (business): 36 recent items
-14:31:19 feed ok   BBC News (business): 4 recent items
-14:31:20 feed ok   ESPNcricinfo (sports): 10 recent items
-14:31:20 feed ok   The Hindu (sports): 2 recent items
-14:31:20 feed ok   Times of India (sports): 17 recent items
-14:31:20 feed ok   Hindustan Times (sports): 4 recent items
-14:31:20 feed ok   The Hindu (entertainment): 5 recent items
-14:31:20 feed ok   Hindustan Times (entertainment): 16 recent items
-14:31:20 feed ok   NDTV (entertainment): 13 recent items
-14:31:20 feed ok   Times of India (entertainment): 17 recent items
-14:31:21 feed ok   News18 (entertainment): 27 recent items
-14:31:21 feed ok   Hindustan Times (auto): 0 recent items
-14:31:21 feed ok   ET Auto (auto): 1 recent items
-14:31:22 feed ok   Rushlane (auto): 2 recent items
-14:31:23 feed ok   News18 (auto): 1 recent items
-14:31:23 feed ok   Hindustan Times (viral): 10 recent items
-14:31:23 feed ok   India Today (viral): 0 recent items
-14:31:23 feed ok   NDTV (viral): 5 recent items
-14:31:24 feed ok   News18 (viral): 17 recent items
-14:31:24 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-14:31:24 collected 509 items from 37 feeds
-14:31:25 category queue (longest waiting first): sports, auto, india, entertainment, business, viral, tech, world
-14:31:25 candidate (2 sources: The Hindu, Times of India): World chess championship: ‘It was a crazy game,’ says Sindarov after 41-move draw with Gukesh
-14:32:21   amazon: card for 'chess board set': ToyTastic Magnetic Educational Chess Board Set with Folding 
-14:32:21   amazon: card for 'wooden chess set': Minimakers 12-Inch Foldable Wooden Chess Board Set with Stor
-14:32:22   amazon: card for 'digital chess clock': Zibuyu® Digital Chess Clock Timer, Chess Timer for Board Gam
-14:32:22   image: Unsplash photo for 'chess board pieces game' by Hassan Pasha
-14:32:22   PUBLISHED: World Chess Championship: Gukesh Ne Sindarov Ke Khilaaf Game 9 Draw Khela, Score 5.5-3.5 Hua  -> 2026-12-05-1432-world-chess-championship-gukesh-sindarov-game-9-draw.json (products: 3, sensitive: False)
-14:32:22 done: 1 published, 1 tried
+17:01:04 feed ok   The Hindu (india): 40 recent items
+17:01:04 feed ok   Times of India (india): 38 recent items
+17:01:04 feed ok   Hindustan Times (india): 40 recent items
+17:01:04 feed ok   NDTV (india): 20 recent items
+17:01:04 feed ok   India Today (india): 32 recent items
+17:01:04 feed ok   BBC News (world): 17 recent items
+17:01:04 feed ok   The Hindu (world): 17 recent items
+17:01:04 feed ok   Al Jazeera (world): 25 recent items
+17:01:04 feed ok   Hindustan Times (world): 40 recent items
+17:01:04 feed ok   BBC News (world): 3 recent items
+17:01:05 feed ok   Gadgets 360 (tech): 4 recent items
+17:01:05 feed ok   The Hindu (tech): 7 recent items
+17:01:05 feed ok   Hindustan Times (tech): 3 recent items
+17:01:05 feed ok   Mint (tech): 2 recent items
+17:01:05 feed ok   BBC News (tech): 5 recent items
+17:01:05 feed ok   Mint (business): 14 recent items
+17:01:05 feed ok   Economic Times (business): 31 recent items
+17:01:05 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:01:05 feed ok   BBC News (business): 3 recent items
+17:01:06 feed ok   ESPNcricinfo (sports): 10 recent items
+17:01:06 feed ok   The Hindu (sports): 2 recent items
+17:01:06 feed ok   Times of India (sports): 20 recent items
+17:01:06 feed ok   Hindustan Times (sports): 5 recent items
+17:01:06 feed ok   The Hindu (entertainment): 5 recent items
+17:01:06 feed ok   Hindustan Times (entertainment): 25 recent items
+17:01:06 feed ok   NDTV (entertainment): 21 recent items
+17:01:07 feed ok   Times of India (entertainment): 19 recent items
+17:01:07 feed ok   News18 (entertainment): 35 recent items
+17:01:08 feed ok   Hindustan Times (auto): 0 recent items
+17:01:08 feed ok   ET Auto (auto): 1 recent items
+17:01:10 feed ok   Rushlane (auto): 3 recent items
+17:01:11 feed ok   News18 (auto): 1 recent items
+17:01:11 feed ok   Hindustan Times (viral): 15 recent items
+17:01:11 feed ok   India Today (viral): 1 recent items
+17:01:11 feed ok   NDTV (viral): 7 recent items
+17:01:12 feed ok   News18 (viral): 22 recent items
+17:01:12 feed ok   Good News Network (viral): 0 recent items
+17:01:12 collected 573 items from 37 feeds
+17:01:13 category queue (longest waiting first): auto, india, entertainment, business, viral, tech, world, sports
+17:01:13 candidate (1 sources: Rushlane): New Honda Avancier Hybrid 7 Seater India Launch 2027 – Report
+17:02:24   amazon: card for 'car dash cam': Qubo Dashcam Pro X (2026 Edition) | 2K Resolution | Doubles 
+17:02:24   amazon: card for 'car air purifier': Reffair AX50 Car Air Purifier [New - Patented] with H13 True
+17:02:25   amazon: card for 'car accessories interior': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
+17:02:26   image: Unsplash photo for 'luxury suv highway' by Hyundai Motor Group
+17:02:26   PUBLISHED: Honda Avancier Hybrid SUV 2027 Mein Hogi Bharat Mein Launch, CBU Route Se Aayegi  -> 2026-12-05-1702-honda-avancier-hybrid-suv-india-launch-2027.json (products: 3, sensitive: False)
+17:02:26 done: 1 published, 1 tried
