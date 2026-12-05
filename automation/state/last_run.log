@@ -1,80 +1,43 @@
-19:31:21 feed ok   The Hindu (india): 40 recent items
-19:31:21 feed ok   Times of India (india): 40 recent items
-19:31:21 feed ok   Hindustan Times (india): 40 recent items
-19:31:21 feed ok   NDTV (india): 20 recent items
-19:31:22 feed ok   India Today (india): 37 recent items
-19:31:22 feed ok   BBC News (world): 9 recent items
-19:31:22 feed ok   The Hindu (world): 15 recent items
-19:31:22 feed ok   Al Jazeera (world): 25 recent items
-19:31:22 feed ok   Hindustan Times (world): 40 recent items
-19:31:22 feed ok   BBC News (world): 8 recent items
-19:31:23 feed ok   Gadgets 360 (tech): 33 recent items
-19:31:23 feed ok   The Hindu (tech): 6 recent items
-19:31:23 feed ok   Hindustan Times (tech): 4 recent items
-19:31:23 feed ok   Mint (tech): 9 recent items
-19:31:23 feed ok   BBC News (tech): 4 recent items
-19:31:23 feed ok   Mint (business): 14 recent items
-19:31:23 feed ok   Economic Times (business): 39 recent items
-19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:23 feed ok   BBC News (business): 7 recent items
-19:31:24 feed ok   ESPNcricinfo (sports): 9 recent items
-19:31:24 feed ok   The Hindu (sports): 10 recent items
-19:31:24 feed ok   Times of India (sports): 17 recent items
-19:31:24 feed ok   Hindustan Times (sports): 6 recent items
-19:31:24 feed ok   The Hindu (entertainment): 21 recent items
-19:31:24 feed ok   Hindustan Times (entertainment): 37 recent items
-19:31:24 feed ok   NDTV (entertainment): 30 recent items
-19:31:25 feed ok   Times of India (entertainment): 19 recent items
-19:31:25 feed ok   News18 (entertainment): 31 recent items
-19:31:26 feed ok   Hindustan Times (auto): 0 recent items
-19:31:26 feed ok   ET Auto (auto): 3 recent items
-19:31:28 feed ok   Rushlane (auto): 5 recent items
-19:31:28 feed ok   News18 (auto): 1 recent items
-19:31:29 feed ok   Hindustan Times (viral): 16 recent items
-19:31:29 feed ok   India Today (viral): 0 recent items
-19:31:29 feed ok   NDTV (viral): 8 recent items
-19:31:30 feed ok   News18 (viral): 22 recent items
-19:31:30 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-19:31:30 collected 665 items from 37 feeds
-19:31:30   image: dropping unrelated photo on 2026-11-27-0003-parliament-special-sitting-delimitation-womens-quota-buzz.json (Grand historic building with dome and tower reflected in wat)
-19:31:31   image: no matching Unsplash photo for 'Indian Parliament building'
-19:31:31   image: no matching Unsplash photo for 'india parliament'
-19:31:31   image: no photo clearly matches — headline card will be used
-19:31:31   image: dropping unrelated photo on 2026-11-27-0046-chennai-industrialist-donates-gold-tirupati-temple.json (lighted street light on top of brown concrete building)
-19:31:31   image: Unsplash photo for 'South Indian temple gopuram' by Aravind Thangaraj
-19:31:31   image: dropping unrelated photo on 2026-11-27-0204-tamil-nadu-paternity-leave-government-employees.json (Historic building with a wooden door and official sign)
-19:31:32   image: no matching Unsplash photo for 'government office building India'
-19:31:32   image: Unsplash photo for 'india government' by Zoshua Colah
-19:31:32   image: dropping unrelated photo on 2026-11-27-1726-cabinet-clears-delimitation-bill-lok-sabha-seats-women-reservation.json (a road with a building in the background)
-19:31:33   image: Unsplash photo for 'Indian Parliament building New Delhi' by Brijender Dua
-19:31:33   image: dropping unrelated photo on 2026-11-28-1605-vande-bharat-meal-metal-bolt-irctc-action.json (Interior of a bus converted into a cafe)
-19:31:33   image: Unsplash photo for 'Indian passenger train dining seat' by Sou Jest
-19:31:33   image: dropping unrelated photo on 2026-11-29-0705-shiv-sena-supports-delimitation-bill-parliament.json (Grand historic building with dome and tower reflected in wat)
-19:31:33   image: no matching Unsplash photo for 'Indian Parliament building exterior'
-19:31:33   image: no matching Unsplash photo for 'india parliament'
-19:31:33   image: no photo clearly matches — headline card will be used
-19:31:33   image: dropping unrelated photo on 2026-11-29-1935-chiranjeevi-struggle-days-beer-hanuman-bhakt.json (man in black button up shirt wearing yellow and red floral h)
-19:31:34   image: no matching Unsplash photo for 'Indian actor portrait stage event'
-19:31:34   image: Unsplash photo for 'india actor stage' by Jatin Saini
-19:31:34   image: dropping unrelated photo on 2026-11-30-1432-pakistan-first-astronaut-returns-from-space-station.json (white and brown ship on dock during daytime)
-19:31:35   image: Unsplash photo for 'space station landing capsule' by Jeremy Straub
-19:31:35   image: dropping unrelated photo on 2026-12-01-0703-ind-vs-nz-2nd-test-day-5-rain-delay-rahul-padikkal.json (people watching football game during daytime)
-19:31:35   image: Unsplash photo for 'cricket stadium rain covers groundstaff' by Zoshua Colah
-19:31:35   image: dropping unrelated photo on 2026-12-01-0932-ambika-soni-files-fir-against-bhuvan-bam.json (grayscale photo of people sitting on chair)
-19:31:36   image: Unsplash photo for 'stage comedy performance audience' by Erik Mclean
-19:31:36   image: dropping unrelated photo on 2026-12-01-1702-kanimozhi-supriya-sule-congress-delimitation-bill-debate.json (a large room with rows of chairs and a podium)
-19:31:36   image: Unsplash photo for 'Indian Parliament House interior chamber' by Hongwei FAN
-19:31:36   image: dropping unrelated photo on 2026-12-02-1932-pm-modi-rajya-sabha-delimitation-bill-bjd-support.json (a road with a building in the background)
-19:31:36   image: Unsplash photo for 'Indian Parliament building New Delhi' by Brijender Dua
-19:31:37   image: Unsplash photo for 'motorcycle factory' by Durmuş Kavcıoğlu
-19:31:37 category queue (longest waiting first): viral, sports, auto, india, world, entertainment, business
-19:31:37 candidate (2 sources: Hindustan Times, NDTV): WhatsApp glitch adds Bengaluru brokers to woman’s group chat, Kunal Shah promises fix
-19:33:37 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-19:33:49 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:06 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:08   amazon: card for 'smartphone stand': Portronics MODESK Universal Mobile Holder Stand with Metal B
-19:35:08   amazon: card for 'mobile screen guard': EitanshaKart Military-Grade Tempered Glass Screen Protector 
-19:35:09   amazon: card for 'phone case': Brenid Case Cover for iPhone 17, MagSafe Compatible - Lazy C
-19:35:09   image: Unsplash photo for 'smartphone messaging app' by freestocks
-19:35:09   PUBLISHED: WhatsApp Group Call Glitch Se Ek Hi Group Mein Jude Broker, Kunal Shah Ne Diya Reply  -> 2026-12-04-1935-whatsapp-group-call-glitch-bengaluru-brokers-kunal-shah.json (products: 3, sensitive: False)
-19:35:09 done: 1 published, 1 tried
+07:01:05 feed ok   The Hindu (india): 40 recent items
+07:01:05 feed ok   Times of India (india): 35 recent items
+07:01:05 feed ok   Hindustan Times (india): 21 recent items
+07:01:05 feed ok   NDTV (india): 20 recent items
+07:01:06 feed ok   India Today (india): 31 recent items
+07:01:06 feed ok   BBC News (world): 19 recent items
+07:01:06 feed ok   The Hindu (world): 17 recent items
+07:01:06 feed ok   Al Jazeera (world): 25 recent items
+07:01:06 feed ok   Hindustan Times (world): 40 recent items
+07:01:06 feed ok   BBC News (world): 2 recent items
+07:01:07 feed ok   Gadgets 360 (tech): 4 recent items
+07:01:07 feed ok   The Hindu (tech): 2 recent items
+07:01:07 feed ok   Hindustan Times (tech): 1 recent items
+07:01:07 feed ok   Mint (tech): 1 recent items
+07:01:07 feed ok   BBC News (tech): 3 recent items
+07:01:07 feed ok   Mint (business): 9 recent items
+07:01:08 feed ok   Economic Times (business): 13 recent items
+07:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:08 feed ok   BBC News (business): 6 recent items
+07:01:09 feed ok   ESPNcricinfo (sports): 10 recent items
+07:01:09 feed ok   The Hindu (sports): 13 recent items
+07:01:09 feed ok   Times of India (sports): 6 recent items
+07:01:09 feed ok   Hindustan Times (sports): 6 recent items
+07:01:09 feed ok   The Hindu (entertainment): 5 recent items
+07:01:09 feed ok   Hindustan Times (entertainment): 8 recent items
+07:01:09 feed ok   NDTV (entertainment): 1 recent items
+07:01:09 feed ok   Times of India (entertainment): 15 recent items
+07:01:10 feed ok   News18 (entertainment): 10 recent items
+07:01:11 feed ok   Hindustan Times (auto): 0 recent items
+07:01:11 feed ok   ET Auto (auto): 0 recent items
+07:01:12 feed ok   Rushlane (auto): 0 recent items
+07:01:13 feed ok   News18 (auto): 0 recent items
+07:01:13 feed ok   Hindustan Times (viral): 3 recent items
+07:01:14 feed ok   India Today (viral): 0 recent items
+07:01:14 feed ok   NDTV (viral): 1 recent items
+07:01:15 feed ok   News18 (viral): 0 recent items
+07:01:15 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+07:01:15 collected 407 items from 37 feeds
+07:01:15 category queue (longest waiting first): tech, sports, india, world, entertainment, business, viral
+07:01:15 candidate (7 sources: Al Jazeera, BBC News, Hindustan Times, India Today, Mint, NDTV, Times of India): Ex-Trump adviser John Bolton jailed for mishandling classified material
+07:02:07   image: Unsplash photo for 'courtroom gavel wooden' by Michael D Beckwith
+07:02:07   PUBLISHED: Classified Papers Mamle Mein Former US NSA John Bolton Ko 6 Mahine Ki Jail Ki Saza  -> 2026-12-05-0702-john-bolton-sentenced-classified-documents-case.json (products: 0, sensitive: True)
+07:02:07 done: 1 published, 1 tried
