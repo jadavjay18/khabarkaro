@@ -1,45 +1,46 @@
-12:01:03 feed ok   The Hindu (india): 40 recent items
-12:01:03 feed ok   Times of India (india): 34 recent items
-12:01:03 feed ok   Hindustan Times (india): 29 recent items
-12:01:03 feed ok   NDTV (india): 20 recent items
-12:01:04 feed ok   India Today (india): 29 recent items
-12:01:04 feed ok   BBC News (world): 18 recent items
-12:01:04 feed ok   The Hindu (world): 20 recent items
-12:01:04 feed ok   Al Jazeera (world): 25 recent items
-12:01:04 feed ok   Hindustan Times (world): 40 recent items
-12:01:04 feed ok   BBC News (world): 0 recent items
-12:01:04 feed ok   Gadgets 360 (tech): 2 recent items
-12:01:04 feed ok   The Hindu (tech): 6 recent items
-12:01:04 feed ok   Hindustan Times (tech): 1 recent items
-12:01:04 feed ok   Mint (tech): 1 recent items
-12:01:04 feed ok   BBC News (tech): 4 recent items
-12:01:05 feed ok   Mint (business): 10 recent items
-12:01:05 feed ok   Economic Times (business): 24 recent items
-12:01:05 feed ok   The Hindu BusinessLine (business): 15 recent items
-12:01:05 feed ok   BBC News (business): 6 recent items
-12:01:05 feed ok   ESPNcricinfo (sports): 7 recent items
-12:01:05 feed ok   The Hindu (sports): 5 recent items
-12:01:05 feed ok   Times of India (sports): 14 recent items
-12:01:06 feed ok   Hindustan Times (sports): 4 recent items
-12:01:06 feed ok   The Hindu (entertainment): 3 recent items
-12:01:06 feed ok   Hindustan Times (entertainment): 11 recent items
-12:01:06 feed ok   NDTV (entertainment): 5 recent items
-12:01:06 feed ok   Times of India (entertainment): 16 recent items
-12:01:07 feed ok   News18 (entertainment): 22 recent items
-12:01:07 feed ok   Hindustan Times (auto): 0 recent items
-12:01:07 feed ok   ET Auto (auto): 1 recent items
-12:01:08 feed ok   Rushlane (auto): 1 recent items
-12:01:10 feed ok   News18 (auto): 1 recent items
-12:01:10 feed ok   Hindustan Times (viral): 7 recent items
-12:01:10 feed ok   India Today (viral): 0 recent items
-12:01:11 feed ok   NDTV (viral): 3 recent items
-12:01:11 feed ok   News18 (viral): 11 recent items
-12:01:12 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-12:01:12 collected 435 items from 37 feeds
-12:01:12 category queue (longest waiting first): sports, auto, india, entertainment, business, viral, world, tech
-12:01:12 candidate (7 sources: BBC News, Hindustan Times, India Today, Mint, NDTV, The Hindu, Times of India): Who is Michael Waltz? Meet Army veteran, former Green Beret now appointed as Trump’s new White House press secretary
-12:02:00   amazon: card for 'international relations book': International Relations, 3e for UPSC 2027 | 25+ Author's Vid
-12:02:01   amazon: card for 'public speaking books': How to Develop Self-Confidence & Influence People By Public 
-12:02:01   image: Unsplash photo for 'press briefing podium' by Kauê Martins Bergamasco
-12:02:01   PUBLISHED: Donald Trump Ne UN Ambassador Mike Waltz Ko White House Ka Press Secretary Banaya  -> 2026-12-05-1202-mike-waltz-white-house-press-secretary.json (products: 2, sensitive: False)
-12:02:01 done: 1 published, 1 tried
+14:31:17 feed ok   The Hindu (india): 40 recent items
+14:31:17 feed ok   Times of India (india): 35 recent items
+14:31:17 feed ok   Hindustan Times (india): 36 recent items
+14:31:17 feed ok   NDTV (india): 20 recent items
+14:31:17 feed ok   India Today (india): 32 recent items
+14:31:17 feed ok   BBC News (world): 16 recent items
+14:31:18 feed ok   The Hindu (world): 19 recent items
+14:31:18 feed ok   Al Jazeera (world): 25 recent items
+14:31:18 feed ok   Hindustan Times (world): 40 recent items
+14:31:18 feed ok   BBC News (world): 1 recent items
+14:31:18 feed ok   Gadgets 360 (tech): 3 recent items
+14:31:18 feed ok   The Hindu (tech): 7 recent items
+14:31:18 feed ok   Hindustan Times (tech): 1 recent items
+14:31:18 feed ok   Mint (tech): 1 recent items
+14:31:18 feed ok   BBC News (tech): 5 recent items
+14:31:19 feed ok   Mint (business): 13 recent items
+14:31:19 feed ok   Economic Times (business): 28 recent items
+14:31:19 feed ok   The Hindu BusinessLine (business): 36 recent items
+14:31:19 feed ok   BBC News (business): 4 recent items
+14:31:20 feed ok   ESPNcricinfo (sports): 10 recent items
+14:31:20 feed ok   The Hindu (sports): 2 recent items
+14:31:20 feed ok   Times of India (sports): 17 recent items
+14:31:20 feed ok   Hindustan Times (sports): 4 recent items
+14:31:20 feed ok   The Hindu (entertainment): 5 recent items
+14:31:20 feed ok   Hindustan Times (entertainment): 16 recent items
+14:31:20 feed ok   NDTV (entertainment): 13 recent items
+14:31:20 feed ok   Times of India (entertainment): 17 recent items
+14:31:21 feed ok   News18 (entertainment): 27 recent items
+14:31:21 feed ok   Hindustan Times (auto): 0 recent items
+14:31:21 feed ok   ET Auto (auto): 1 recent items
+14:31:22 feed ok   Rushlane (auto): 2 recent items
+14:31:23 feed ok   News18 (auto): 1 recent items
+14:31:23 feed ok   Hindustan Times (viral): 10 recent items
+14:31:23 feed ok   India Today (viral): 0 recent items
+14:31:23 feed ok   NDTV (viral): 5 recent items
+14:31:24 feed ok   News18 (viral): 17 recent items
+14:31:24 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+14:31:24 collected 509 items from 37 feeds
+14:31:25 category queue (longest waiting first): sports, auto, india, entertainment, business, viral, tech, world
+14:31:25 candidate (2 sources: The Hindu, Times of India): World chess championship: ‘It was a crazy game,’ says Sindarov after 41-move draw with Gukesh
+14:32:21   amazon: card for 'chess board set': ToyTastic Magnetic Educational Chess Board Set with Folding 
+14:32:21   amazon: card for 'wooden chess set': Minimakers 12-Inch Foldable Wooden Chess Board Set with Stor
+14:32:22   amazon: card for 'digital chess clock': Zibuyu® Digital Chess Clock Timer, Chess Timer for Board Gam
+14:32:22   image: Unsplash photo for 'chess board pieces game' by Hassan Pasha
+14:32:22   PUBLISHED: World Chess Championship: Gukesh Ne Sindarov Ke Khilaaf Game 9 Draw Khela, Score 5.5-3.5 Hua  -> 2026-12-05-1432-world-chess-championship-gukesh-sindarov-game-9-draw.json (products: 3, sensitive: False)
+14:32:22 done: 1 published, 1 tried
