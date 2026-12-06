@@ -1,47 +1,47 @@
-09:31:22 feed ok   The Hindu (india): 40 recent items
-09:31:22 feed ok   Times of India (india): 37 recent items
-09:31:22 feed ok   Hindustan Times (india): 19 recent items
-09:31:23 feed ok   NDTV (india): 20 recent items
-09:31:23 feed ok   India Today (india): 26 recent items
-09:31:23 feed ok   BBC News (world): 8 recent items
-09:31:23 feed ok   The Hindu (world): 16 recent items
-09:31:23 feed ok   Al Jazeera (world): 25 recent items
-09:31:23 feed ok   Hindustan Times (world): 40 recent items
-09:31:23 feed ok   BBC News (world): 2 recent items
-09:31:24 feed ok   Gadgets 360 (tech): 1 recent items
-09:31:24 feed ok   The Hindu (tech): 2 recent items
-09:31:24 feed ok   Hindustan Times (tech): 1 recent items
-09:31:24 feed ok   Mint (tech): 2 recent items
-09:31:24 feed ok   BBC News (tech): 2 recent items
-09:31:24 feed ok   Mint (business): 13 recent items
-09:31:24 feed ok   Economic Times (business): 12 recent items
-09:31:24 feed ok   The Hindu BusinessLine (business): 25 recent items
-09:31:24 feed ok   BBC News (business): 1 recent items
-09:31:25 feed ok   ESPNcricinfo (sports): 2 recent items
-09:31:25 feed ok   The Hindu (sports): 7 recent items
-09:31:25 feed ok   Times of India (sports): 6 recent items
-09:31:25 feed ok   Hindustan Times (sports): 12 recent items
-09:31:25 feed ok   The Hindu (entertainment): 1 recent items
-09:31:25 feed ok   Hindustan Times (entertainment): 6 recent items
-09:31:26 feed ok   NDTV (entertainment): 0 recent items
-09:31:26 feed ok   Times of India (entertainment): 20 recent items
-09:31:26 feed ok   News18 (entertainment): 13 recent items
-09:31:27 feed ok   Hindustan Times (auto): 0 recent items
-09:31:27 feed ok   ET Auto (auto): 0 recent items
-09:31:29 feed ok   Rushlane (auto): 0 recent items
-09:31:29 feed ok   News18 (auto): 0 recent items
-09:31:29 feed ok   Hindustan Times (viral): 6 recent items
-09:31:30 feed ok   India Today (viral): 0 recent items
-09:31:30 feed ok   NDTV (viral): 1 recent items
-09:31:31 feed ok   News18 (viral): 3 recent items
-09:31:31 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-09:31:31 collected 369 items from 37 feeds
-09:31:31 category queue (longest waiting first): business, viral, tech, world, india, entertainment
-09:31:31 candidate (2 sources: Hindustan Times, Mint): Supreme Court bars fresh probe into Vantara, warns of contempt
-09:31:43 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:32:05 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:32:06 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:34:26 gemini gemini-3.6-flash attempt 2: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-09:34:40   image: Unsplash photo for 'wildlife conservation animal rescue center' by Oxana Lyashenko
-09:34:40   PUBLISHED: Supreme Court Ne Vantara Par Nayi Jaanch Se Roka, Diya Contempt Ka Warning  -> 2026-12-06-0934-supreme-court-bars-fresh-probe-vantara.json (products: 0, sensitive: False)
-09:34:40 done: 1 published, 1 tried
+12:00:58 feed ok   The Hindu (india): 40 recent items
+12:00:58 feed ok   Times of India (india): 38 recent items
+12:00:58 feed ok   Hindustan Times (india): 20 recent items
+12:00:58 feed ok   NDTV (india): 20 recent items
+12:00:58 feed ok   India Today (india): 29 recent items
+12:00:58 feed ok   BBC News (world): 8 recent items
+12:00:58 feed ok   The Hindu (world): 12 recent items
+12:00:58 feed ok   Al Jazeera (world): 25 recent items
+12:00:59 feed ok   Hindustan Times (world): 40 recent items
+12:00:59 feed ok   BBC News (world): 5 recent items
+12:00:59 feed ok   Gadgets 360 (tech): 2 recent items
+12:00:59 feed ok   The Hindu (tech): 1 recent items
+12:00:59 feed ok   Hindustan Times (tech): 2 recent items
+12:00:59 feed ok   Mint (tech): 1 recent items
+12:00:59 feed ok   BBC News (tech): 2 recent items
+12:00:59 feed ok   Mint (business): 10 recent items
+12:00:59 feed ok   Economic Times (business): 20 recent items
+12:00:59 feed ok   The Hindu BusinessLine (business): 15 recent items
+12:00:59 feed ok   BBC News (business): 1 recent items
+12:01:00 feed ok   ESPNcricinfo (sports): 3 recent items
+12:01:00 feed ok   The Hindu (sports): 3 recent items
+12:01:00 feed ok   Times of India (sports): 19 recent items
+12:01:00 feed ok   Hindustan Times (sports): 8 recent items
+12:01:00 feed ok   The Hindu (entertainment): 5 recent items
+12:01:00 feed ok   Hindustan Times (entertainment): 9 recent items
+12:01:01 feed ok   NDTV (entertainment): 7 recent items
+12:01:01 feed ok   Times of India (entertainment): 20 recent items
+12:01:02 feed ok   News18 (entertainment): 16 recent items
+12:01:03 feed ok   Hindustan Times (auto): 0 recent items
+12:01:03 feed ok   ET Auto (auto): 0 recent items
+12:01:04 feed ok   Rushlane (auto): 0 recent items
+12:01:08 feed ok   News18 (auto): 0 recent items
+12:01:08 feed ok   Hindustan Times (viral): 7 recent items
+12:01:08 feed ok   India Today (viral): 0 recent items
+12:01:08 feed ok   NDTV (viral): 0 recent items
+12:01:10 feed ok   News18 (viral): 7 recent items
+12:01:10 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+12:01:10 collected 395 items from 37 feeds
+12:01:10 category queue (longest waiting first): viral, tech, world, india, entertainment
+12:01:10 candidate (2 sources: Economic Times, News18): Kerala auto driver wins hearts with sweet gesture
+12:01:15 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:02:32   amazon: card for 'potato chips pack': Lay's Potato Chips - Spanish Tomato Tango, 58 Grams
+12:02:33   amazon: card for 'chocolate gift box': Ferrero Rocher Premium Chocolates 24 Pieces, 300 g
+12:02:33   amazon: card for 'kids school bag': SAFAR ENTERPRISES Kids School Bag for Boys & Girls Lightweig
+12:02:34   image: Unsplash photo for 'auto rickshaw road' by Zoshua Colah
+12:02:34   PUBLISHED: Kerala Me Auto Driver Ne School Ke Bachhon Ko Diye Snacks, Viral Video Ne Jeeta Dil  -> 2026-12-06-1202-kerala-auto-driver-surprises-school-children-snacks.json (products: 3, sensitive: False)
+12:02:34 done: 1 published, 1 tried
