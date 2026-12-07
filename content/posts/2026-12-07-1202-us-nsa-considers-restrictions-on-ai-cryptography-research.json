@@ -1,0 +1,56 @@
+{
+  "slug": "us-nsa-considers-restrictions-on-ai-cryptography-research",
+  "title": "US NSA AI Cryptography Research Par Laga Sakta Hai Strict Restrictions",
+  "summary": "US NSA AI companies ke cryptography research par strict rules laane par vichar kar raha hai. Google, OpenAI aur Anthropic ne NSA ke kehne par apna kaam filhaal rok diya hai.",
+  "category": "tech",
+  "date": "2026-12-07T12:02:05+05:30",
+  "key_points": [
+    "NSA ne AI cryptography researchers ke liye security clearances zaroori karne ka prastav diya hai.",
+    "Google, Anthropic aur OpenAI ne NSA ki request par apni research filhaal pause kar di hai.",
+    "Agency AI dwara code-breaking se judi kisi bhi badi discovery ko sabse pehle dekhna chahti hai.",
+    "Tech experts aur companies ne chinta jatayi hai ki isse doosre desh AI research mein aage nikal sakte hain."
+  ],
+  "body": [
+    "US ki National Security Agency (NSA) AI companies dwara ki ja rahi cryptography research par strict paabandiyan lagane par vichar kar rahi hai. Reports ke mutabiq, AI dwara digital economy ko security dene wale encryption algorithms ki kamzoriyaan dhoondhne ko lekar chinta badh gayi hai. Isi vajah se sarkar is sector par zyadah control paana chahti hai.",
+    "Naye rules ke tehat AI industry mein sensitive cryptography ka kaam karne wale researchers ke liye US government security clearance zaroori ho sakti hai. Iske alawa, NSA yeh bhi chahti hai ki AI-backed code-breaking se judi kisi bhi badi discovery ko sabse pehle agency ko dikhaya jaye. Google ne pichle saal November mein aur Anthropic ne October mein is research ko rok diya tha, jabki OpenAI ne bhi apna kaam pause kiya hai.",
+    "Agar yeh rules lagu hote hain, toh yeh 1990s ke baad se cryptography technology par sabse sakht US restrictions honge. Is khabar se pehle NSA aur tech firms ne kuch cryptographic protocols ke kamzor hone ki jaankari di thi, jiske baad bitcoin ki value mein girawat aayi thi aur Google aur Mozilla ne advanced encryption ki taraf kadam badhaye the.",
+    "Halanki, kuch cybersecurity experts aur AI companies ne is kadam par chinta jatayi hai. OpenAI aur Anthropic ne ek bayan mein kaha ki US labs mein research dheemi karne se doosre deshon ke research labs ko aage nikalne ka mauka mil jayega. Doosri taraf, OpenAI CEO Sam Altman ne kaha ki sarkar ke paas yeh faisla karne ka adhikar hai ki yeh kaam kaise aur kab aage badhaya jaye."
+  ],
+  "why_it_matters": "AI ki madad se internet aur digital finance ko secure karne wale algorithms mein kamzoriyaan dhoondhi ja sakti hain. Is research par paabandi se global cybersecurity aur AI tools ki development speed par seedha asar pad sakta hai.",
+  "source": {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
+  },
+  "also_reported_by": [
+    "Hindustan Times"
+  ],
+  "products": [
+    {
+      "name": "Beginners Guide to Ethical Hacking & Cybersecurity with Artificial Intelligence [Paperback]",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/9392549490?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/51vWadcWqpL._SL500_.jpg",
+      "asin": "9392549490"
+    },
+    {
+      "name": "Artificial Intelligence: Advantages, Disadvantages, Benefits, and Threats",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/1041101724?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41EgxxhQaoL._SL500_.jpg",
+      "asin": "1041101724"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.6-flash",
+  "image_query": "computer security code",
+  "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBzZWN1cml0eSUyMGNvZGV8ZW58MXwwfHx8MTc5NjYyNTEyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "Matrix movie still",
+  "image_credit": {
+    "name": "Markus Spiske",
+    "url": "https://unsplash.com/@markusspiske?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
