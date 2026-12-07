@@ -194,13 +194,30 @@ def build():
           f"<description>{escape(cfg['description'])}</description><language>hi</language>"
           + "".join(items) + "</channel></rss>")
 
-    # Sitemap + robots
-    urls = ["/"] + [f"/category/{c['slug']}/" for c in cfg["categories"]] \
-        + [f"/{pg['slug']}/" for pg in pages] + [p["url"] for p in posts]
+    # Sitemap (with last-changed dates) + Google News sitemap (posts of the last 2 days) + robots
+    newest = posts[0]["dt"].date().isoformat() if posts else datetime.now().date().isoformat()
+    entries = [("/", newest)] \
+        + [(f"/category/{c['slug']}/", next((p["dt"].date().isoformat() for p in posts if p["category"] == c["slug"]), newest))
+           for c in cfg["categories"]] \
+        + [(f"/{pg['slug']}/", None) for pg in pages] \
+        + [(p["url"], p["dt"].date().isoformat()) for p in posts]
     write("sitemap.xml",
           '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + "".join(f"<url><loc>{cfg['base_url']}{u}</loc></url>" for u in urls) + "</urlset>")
-    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {cfg['base_url']}/sitemap.xml\n")
+          + "".join(f"<url><loc>{cfg['base_url']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
+                    for u, d in entries) + "</urlset>")
+    cutoff = datetime.now(timezone.utc).timestamp() - 2 * 86400
+    news = [p for p in posts if p["dt"].timestamp() >= cutoff][:1000]
+    write("news-sitemap.xml",
+          '<?xml version="1.0" encoding="UTF-8"?>'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'
+          + "".join(
+              f"<url><loc>{cfg['base_url']}{p['url']}</loc><news:news><news:publication>"
+              f"<news:name>{escape(cfg['site_name'])}</news:name><news:language>hi</news:language></news:publication>"
+              f"<news:publication_date>{p['dt'].isoformat()}</news:publication_date>"
+              f"<news:title>{escape(p['title'])}</news:title></news:news></url>"
+              for p in news) + "</urlset>")
+    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {cfg['base_url']}/sitemap.xml\n"
+                        f"Sitemap: {cfg['base_url']}/news-sitemap.xml\n")
 
     print(f"Built {len(posts)} posts, {len(cfg['categories'])} categories, {len(pages)} pages -> {OUT}")
 
