@@ -1,48 +1,47 @@
-16:31:21 feed ok   The Hindu (india): 40 recent items
-16:31:21 feed ok   Times of India (india): 38 recent items
-16:31:21 feed ok   Hindustan Times (india): 40 recent items
-16:31:21 feed ok   NDTV (india): 20 recent items
-16:31:21 feed ok   India Today (india): 34 recent items
-16:31:21 feed ok   BBC News (world): 13 recent items
-16:31:21 feed ok   The Hindu (world): 15 recent items
-16:31:21 feed ok   Al Jazeera (world): 25 recent items
-16:31:22 feed ok   Hindustan Times (world): 40 recent items
-16:31:22 feed ok   BBC News (world): 5 recent items
-16:31:22 feed ok   Gadgets 360 (tech): 16 recent items
-16:31:22 feed ok   The Hindu (tech): 4 recent items
-16:31:23 feed ok   Hindustan Times (tech): 0 recent items
-16:31:23 feed ok   Mint (tech): 3 recent items
-16:31:23 feed ok   BBC News (tech): 2 recent items
-16:31:23 feed ok   Mint (business): 16 recent items
-16:31:23 feed ok   Economic Times (business): 37 recent items
-16:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
-16:31:23 feed ok   BBC News (business): 7 recent items
-16:31:24 feed ok   ESPNcricinfo (sports): 6 recent items
-16:31:24 feed ok   The Hindu (sports): 3 recent items
-16:31:24 feed ok   Times of India (sports): 14 recent items
-16:31:24 feed ok   Hindustan Times (sports): 8 recent items
-16:31:24 feed ok   The Hindu (entertainment): 6 recent items
-16:31:24 feed ok   Hindustan Times (entertainment): 37 recent items
-16:31:24 feed ok   NDTV (entertainment): 24 recent items
-16:31:24 feed ok   Times of India (entertainment): 20 recent items
-16:31:25 feed ok   News18 (entertainment): 24 recent items
-16:31:26 feed ok   Hindustan Times (auto): 0 recent items
-16:31:26 feed ok   ET Auto (auto): 6 recent items
-16:31:27 feed ok   Rushlane (auto): 7 recent items
-16:31:28 feed ok   News18 (auto): 0 recent items
-16:31:28 feed ok   Hindustan Times (viral): 12 recent items
-16:31:29 feed ok   India Today (viral): 0 recent items
-16:31:29 feed ok   NDTV (viral): 6 recent items
-16:31:29 feed ok   News18 (viral): 23 recent items
-16:31:30 feed ok   Good News Network (viral): 0 recent items
-16:31:30 collected 591 items from 37 feeds
-16:31:30 category queue (longest waiting first): business, viral, auto, world, india, entertainment
-16:31:30 candidate (2 sources: Economic Times, The Hindu BusinessLine): MEIL Group commits ₹27,100 crore across four initiatives at Invest Telangana Summit
-16:33:14 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-16:33:38 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-16:34:53   amazon: card for 'car charger': AGARO Pulse Car Charger, Dual Port with 51W Fast Car Charger
-16:34:53   amazon: card for 'electric vehicle accessories': SHEEBA All in One Multipurpose Liquid Polish for Car, Motorb
-16:34:54   image: no matching Unsplash photo for 'electric bus factory'
-16:34:54   image: Unsplash photo for 'electric bu' by Samuel Regan-Asante
-16:34:54   PUBLISHED: MEIL Group Telangana Mein Clean Energy Aur EV Sector Mein Karega ₹27,100 Crore Invest  -> 2026-12-07-1634-meil-group-invests-27100-crore-in-telangana-ev-energy-sector.json (products: 2, sensitive: False)
-16:34:54 done: 1 published, 1 tried
+19:01:04 feed ok   The Hindu (india): 40 recent items
+19:01:04 feed ok   Times of India (india): 38 recent items
+19:01:04 feed ok   Hindustan Times (india): 40 recent items
+19:01:04 feed ok   NDTV (india): 20 recent items
+19:01:05 feed ok   India Today (india): 35 recent items
+19:01:05 feed ok   BBC News (world): 16 recent items
+19:01:05 feed ok   The Hindu (world): 18 recent items
+19:01:05 feed ok   Al Jazeera (world): 25 recent items
+19:01:05 feed ok   Hindustan Times (world): 40 recent items
+19:01:06 feed ok   BBC News (world): 6 recent items
+19:01:06 feed ok   Gadgets 360 (tech): 26 recent items
+19:01:06 feed ok   The Hindu (tech): 6 recent items
+19:01:06 feed ok   Hindustan Times (tech): 3 recent items
+19:01:07 feed ok   Mint (tech): 6 recent items
+19:01:07 feed ok   BBC News (tech): 1 recent items
+19:01:07 feed ok   Mint (business): 19 recent items
+19:01:07 feed ok   Economic Times (business): 27 recent items
+19:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:01:08 feed ok   BBC News (business): 9 recent items
+19:01:09 feed ok   ESPNcricinfo (sports): 7 recent items
+19:01:09 feed ok   The Hindu (sports): 6 recent items
+19:01:09 feed ok   Times of India (sports): 14 recent items
+19:01:09 feed ok   Hindustan Times (sports): 11 recent items
+19:01:09 feed ok   The Hindu (entertainment): 10 recent items
+19:01:09 feed ok   Hindustan Times (entertainment): 40 recent items
+19:01:10 feed ok   NDTV (entertainment): 35 recent items
+19:01:10 feed ok   Times of India (entertainment): 20 recent items
+19:01:10 feed ok   News18 (entertainment): 29 recent items
+19:01:11 feed ok   Hindustan Times (auto): 0 recent items
+19:01:12 feed ok   ET Auto (auto): 8 recent items
+19:01:13 feed ok   Rushlane (auto): 8 recent items
+19:01:14 feed ok   News18 (auto): 0 recent items
+19:01:14 feed ok   Hindustan Times (viral): 14 recent items
+19:01:14 feed ok   India Today (viral): 0 recent items
+19:01:14 feed ok   NDTV (viral): 10 recent items
+19:01:15 feed ok   News18 (viral): 32 recent items
+19:01:16 feed ok   Good News Network (viral): 0 recent items
+19:01:16 collected 659 items from 37 feeds
+19:01:16 category queue (longest waiting first): viral, auto, world, india, tech, entertainment, business
+19:01:16 candidate (3 sources: Economic Times, NDTV, News18): Sourav Joshi to quit daily vlogging after backlash?
+19:01:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:01:37 gemini gemini-3.8-flash attempt 2: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:01:54   amazon: card for 'vlogging tripod': Kratos K9 Selfie Stick Tripod With Light, 67 inch /170CM Rei
+19:01:54   amazon: card for 'action camera': DJI Osmo Action 4 Standard Combo, Waterproof Action Camera V
+19:01:55   image: Unsplash photo for 'vlogger smartphone camera' by Casey Chae
+19:01:55   PUBLISHED: Pool Incident Par Criticism Ke Baad Sourav Joshi Ne Maafi Maangi, Daily Vlogging Par Pucha Sawaal  -> 2026-12-07-1901-sourav-joshi-apologises-after-pool-prank-backlash.json (products: 2, sensitive: False)
+19:01:55 done: 1 published, 1 tried
