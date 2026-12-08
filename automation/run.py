@@ -157,6 +157,105 @@ def tragedy_posted_today():
     return False
 
 
+DRAFTS = ROOT / "automation" / "state" / "drafts"
+
+
+def _record(post, kind, model, prods, sensitive, source=None, also=None):
+    now = datetime.now(IST)
+    rec = {
+        "type": kind,
+        "slug": writer.slugify(post.get("slug_en") or post["title"]),
+        "title": post["title"].strip(),
+        "summary": post["summary"].strip(),
+        "category": post["category"],
+        "date": now.isoformat(timespec="seconds"),
+        "key_points": post["key_points"][:5],
+        "sections": post.get("sections") or [],
+        "why_it_matters": post["why_it_matters"].strip(),
+        "faq": (post.get("faq") or [])[:5],
+        "products": prods,
+        "sensitive": sensitive,
+        "generated_by": model,
+        "image_query": (post.get("image_query") or "").strip()[:60],
+        "words": writer.post_words(post),
+    }
+    if source:
+        rec["source"] = source
+        rec["also_reported_by"] = also or []
+    return rec
+
+
+def write_samples(sample, cfg, auto, clusters, models):
+    """Write one sample of each new post type to automation/state/drafts/ for review.
+    Nothing is published and nothing is marked as seen."""
+    DRAFTS.mkdir(parents=True, exist_ok=True)
+    categories = {c["slug"] for c in cfg["categories"]}
+    tag = auto.get("amazon_tag", "")
+    done = set()
+    for c in order_for_rotation(clusters, auto, log):
+        if {"news", "explainer"} <= done:
+            break
+        if len(c["sources"]) < 2:
+            continue
+        all_text = " ".join(i["title"] + " " + i["summary"] for i in c["items"])
+        if safety.classify(all_text) != "ok" or safety.is_tragedy(all_text):
+            continue
+        kind = "news" if "news" not in done else "explainer"
+        articles = {}
+        for it in c["items"][:3]:
+            text = collect.fetch_article_text(it["link"], log)
+            if len(text) > 500:
+                articles[it["link"]] = text
+        if sum(len(t) for t in articles.values()) < 1500:
+            continue
+        log(f"sample {kind}: {c['items'][0]['title']}")
+        system = writer.NEWS_SYSTEM if kind == "news" else writer.EXPLAINER_SYSTEM
+        try:
+            post, model = writer.call_gemini(writer.build_prompt(c, articles), models, log, system=system)
+        except Exception as e:
+            log(f"  writer error: {e}")
+            return
+        err = writer.validate(post, categories, min_words=450 if kind == "news" else 600)
+        if err:
+            log(f"  rejected: {err}")
+            continue
+        sensitive = bool(post.get("sensitive"))
+        prods = [] if sensitive else products.amazon_products(post.get("product_keywords", []), tag, log)
+        primary = c["items"][0]
+        rec = _record(post, kind, model, prods, sensitive, {"name": primary["source"], "url": primary["link"]},
+                      [x for x in c["sources"] if x != primary["source"]])
+        photo = images.find_photo(rec["image_query"], log)
+        if photo:
+            rec.update(photo)
+        (DRAFTS / f"{kind}-{rec['slug']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        log(f"  SAMPLE {kind}: {rec['title']} ({rec['words']} words, products {len(prods)})")
+        done.add(kind)
+
+    topic, keyword = sample.get("guide_topic"), sample.get("guide_keyword")
+    if topic and keyword:
+        items = products.amazon_guide_items(keyword, tag, log, count=5)
+        if len(items) >= 3:
+            try:
+                post, model = writer.call_gemini(writer.build_guide_prompt(topic, items), models, log,
+                                                  system=writer.GUIDE_SYSTEM)
+                err = writer.validate(post, categories, min_words=600)
+                if err:
+                    log(f"  guide rejected: {err}")
+                else:
+                    prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
+                    rec = _record(post, "guide", model, prods, False)
+                    photo = images.find_photo(rec["image_query"], log)
+                    if photo:
+                        rec.update(photo)
+                    (DRAFTS / f"guide-{rec['slug']}.json").write_text(
+                        json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                    log(f"  SAMPLE guide: {rec['title']} ({rec['words']} words, products {len(prods)})")
+            except Exception as e:
+                log(f"  guide writer error: {e}")
+        else:
+            log("  guide: not enough Amazon products with feature data")
+
+
 def load_secrets():
     """The workflow passes every repo secret as JSON (ALL_SECRETS), so a new
     key added in GitHub settings works without editing the workflow."""
@@ -197,6 +296,11 @@ def main():
     want = auto.get("posts_per_run", 1)
     max_tries = auto.get("max_candidates_per_run", 6)
     models = auto.get("gemini_models", ["gemini-3.8-flash", "gemini-flash-latest"])
+
+    if auto.get("sample_drafts"):
+        write_samples(auto["sample_drafts"], cfg, auto, clusters, models)
+        LOG.write_text("\n".join(_lines) + "\n", encoding="utf-8")
+        return 0
 
     backfill_images()
 

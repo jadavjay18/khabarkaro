@@ -100,6 +100,47 @@ def amazon_products(keywords, tag, log, limit=3):
     return out
 
 
+def amazon_guide_items(keyword, tag, log, count=5):
+    """Products with their feature bullets, for buying guides (no prices)."""
+    token = _get_token(log)
+    if not token:
+        log("  amazon: no credentials for guide items")
+        return []
+    body = {"keywords": keyword, "searchIndex": "All", "itemCount": 10, "marketplace": MARKETPLACE,
+            "partnerTag": tag,
+            "resources": ["images.primary.large", "itemInfo.title", "itemInfo.features", "itemInfo.byLineInfo"]}
+    try:
+        r = requests.post(SEARCH_URL, json=body, timeout=25, headers={
+            "Authorization": f"Bearer {token}", "Content-Type": "application/json", "x-marketplace": MARKETPLACE})
+    except Exception as e:
+        log(f"  amazon: guide search error {e}")
+        return []
+    if r.status_code != 200:
+        log(f"  amazon: guide search '{keyword}' -> HTTP {r.status_code} {r.text[:200]}")
+        return []
+    out, brands = [], set()
+    for it in (r.json().get("searchResult") or {}).get("items") or []:
+        info = it.get("itemInfo") or {}
+        title = ((info.get("title") or {}).get("displayValue") or "").strip()
+        feats = [f.strip() for f in ((info.get("features") or {}).get("displayValues") or []) if f.strip()]
+        brand = (((info.get("byLineInfo") or {}).get("brand") or {}).get("displayValue") or "").strip()
+        url = it.get("detailPageURL")
+        if not title or not url or len(feats) < 2:
+            continue  # a guide needs real feature data to write from
+        if brand and brand.lower() in brands:
+            continue  # one product per brand keeps the guide varied
+        brands.add(brand.lower())
+        out.append({
+            "name": title[:120], "store": "Amazon", "url": url, "asin": it.get("asin"), "brand": brand,
+            "image": (((it.get("images") or {}).get("primary") or {}).get("large") or {}).get("url"),
+            "features": [f[:300] for f in feats[:6]],
+        })
+        if len(out) >= count:
+            break
+    log(f"  amazon: {len(out)} guide products for '{keyword}'")
+    return out
+
+
 # backward-compatible name
 def amazon_search_products(keywords, tag, limit=3):
     return [search_link(k.strip(), tag) for k in (keywords or [])[:limit] if k and k.strip()]
