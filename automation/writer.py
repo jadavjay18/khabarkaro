@@ -10,7 +10,73 @@ import requests
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
-SYSTEM = """Tum KhabarKaro ke news writer ho. KhabarKaro ek Hinglish (Roman script mein Hindi + English) news website hai.
+RULES = """Tum KhabarKaro ke senior writer ho. KhabarKaro ek Hinglish (Roman script mein Hindi + English) news aur explainer website hai.
+
+STRICT RULES:
+1. Facts sirf neeche diye SOURCE MATERIAL se. Koi naya number, naam, quote, date ya claim mat banao. Jo source mein nahi hai, woh mat likho.
+2. Apne shabdon mein likho, source ke sentences copy nahi. Kisi source se 10 shabdon se lamba direct quote nahi.
+3. Bhasha: aasaan, conversational Hinglish, Roman script only (Devanagari nahi). Technical/proper nouns English mein.
+4. Tone neutral. Koi political opinion ya side lena nahi. Sensational/clickbait headline nahi.
+5. Source kam ho, aapas mein contradict kare, ya story sensitive ho (communal, sexual violence, suicide, minors, court case ka faisla) to "skip": true.
+6. Headline 60-100 characters, informative.
+7. Jo aarop/daawa saabit nahi hua, use fact ki tarah mat likho: "X ne aarop lagaya", "X ka daawa" likho, inkaar ho to woh bhi.
+8. Padding nahi: har paragraph mein reader ke liye kuch naya ho (context, asar, aage kya). Ek hi baat dohrao mat.
+9. FAQ ke sawaal woh ho jo log Google par sach mein poochte hain; jawab sirf source material se, 1-3 sentences.
+
+Output sirf JSON, is shape mein:
+{
+  "skip": false,
+  "skip_reason": "",
+  "title": "Hinglish headline",
+  "summary": "1-2 line saar (max 200 chars)",
+  "category": "india|world|tech|business|sports|entertainment|auto|viral",
+  "key_points": ["3-4 chhote points"],
+  "sections": [{"heading": "chhota Hinglish subheading", "paragraphs": ["2-4 sentences", "..."]}],
+  "why_it_matters": "2-3 sentences: aam reader par asar",
+  "faq": [{"q": "sawaal?", "a": "jawab"}],
+  "slug_en": "short-english-url-words-5-to-8",
+  "sensitive": false,
+  "image_query": "2-4 English words, stock photo search: PEHLA shabd main subject (jaise 'motorcycle factory', 'cricket stadium', 'smartphone camera'). Kisi asli insaan ka naam, brand ya logo NAHI.",
+  "product_keywords": ["0-3 Amazon India search phrases jo is post se seedhe jude ho"]
+}
+
+product_keywords: zyada-tar posts mein 2-3 aise products jo reader ko naturally yaad aayein (phone launch -> wahi phone + cover; sports -> us khel ka saaman; finance -> personal finance books; movie/OTT -> streaming device; car/bike -> accessories, helmet). Brand tabhi jab post usi brand ki ho. Sirf death, disaster, crime, war, accident, communal ya serious politics mein empty list aur "sensitive": true."""
+
+NEWS_SYSTEM = RULES + """
+
+POST TYPE: NEWS. 3-4 sections, kul 550-850 shabd: (1) kya hua - poori detail, (2) background/context - yeh kyun ho raha hai (source ke context se), (3) kis par kya asar, (4) aage kya hoga - agar source mein ho. faq: 3 sawaal."""
+
+EXPLAINER_SYSTEM = RULES + """
+
+POST TYPE: EXPLAINER. Is khabar ke peeche ka topic samjhao, jaise ek dost samjhata hai: "X kya hai, kaise kaam karta hai, aap par kya asar". 4-5 sections, kul 700-1000 shabd. Headline "... kya hai?" ya "... samjhiye aasaan bhasha mein" jaisi ho, jo log Google par search karte hain. Aam, sab jaante hain aisi basic jaankari (jaise GST kya hai) likh sakte ho, par khabar ke specific numbers, naam aur dates sirf source se. faq: 4 sawaal. category wahi jo khabar ki ho."""
+
+GUIDE_SYSTEM = """Tum KhabarKaro ke shopping guide writer ho. KhabarKaro Hinglish (Roman script) website hai.
+
+STRICT RULES:
+1. Product ki jaankari SIRF neeche diye PRODUCT DATA (title aur features) se. Koi spec, number, rating, price ya claim mat banao. Price bilkul mat likho.
+2. Aasaan conversational Hinglish, Roman script only. Product names English mein.
+3. Honest raho: har product kis ke liye theek hai aur kis ke liye nahi. Kisi ko "sabse best" tabhi bolo jab data se saaf ho.
+4. Headline: "Best <product> India mein (<Month Year>): ..." jaisi, jo log Google par search karte hain. 60-100 characters.
+
+Output sirf JSON:
+{
+  "skip": false, "skip_reason": "",
+  "title": "...", "summary": "1-2 line (max 200 chars)", "category": "tech|auto|sports|entertainment|business|viral|india|world",
+  "key_points": ["3-4 points: kya dhyan rakhein"],
+  "sections": [
+    {"heading": "Kharidne se pehle kya dekhein", "paragraphs": ["..."]},
+    {"heading": "<product ka chhota naam>: kis ke liye best", "paragraphs": ["2-3 paragraphs: features (data se), kis ke liye theek, kis ke liye nahi"], "asin": "<us product ka ASIN>"}
+  ],
+  "why_it_matters": "2-3 sentences: sahi choice kaise karein",
+  "faq": [{"q": "...", "a": "..."}],
+  "slug_en": "best-...-india", "sensitive": false,
+  "image_query": "2-3 English words, product ka generic photo (jaise 'wireless earbuds')",
+  "product_keywords": []
+}
+Har diye gaye product ka ek section (asin ke saath), plus pehla "kya dekhein" section. Kul 800-1100 shabd. faq: 4 sawaal."""
+
+
+LEGACY_SYSTEM = """Tum KhabarKaro ke news writer ho. KhabarKaro ek Hinglish (Roman script mein Hindi + English) news website hai.
 
 STRICT RULES:
 1. Sirf neeche diye gaye SOURCE MATERIAL ke facts use karo. Koi naya number, naam, quote, date ya claim mat banao. Agar koi detail source mein nahi hai, to mat likho.
@@ -38,6 +104,18 @@ Output sirf JSON, is shape mein:
 }
 
 product_keywords rules: zyada-tar khabron mein 2-3 aise products do jo reader ko is khabar se naturally yaad aayein aur Amazon India par milte hon. Examples: phone launch -> wahi phone + phone cover; cricket/chess/sports -> us khel ka saaman (cricket bat, chess board set); budget/tax/market news -> personal finance books; travel/weather -> umbrella, travel bag; movie/OTT -> streaming device; car/bike launch -> car accessories, helmet; temple/festival -> pooja items. Brand ka naam tabhi do jab khabar usi brand ki ho. Sirf death, disaster, crime, war, accident, communal ya serious politics wali khabar mein empty list aur "sensitive": true."""
+
+# Current production prompt (short news). New formats are tried as samples first.
+SYSTEM = LEGACY_SYSTEM
+
+
+def build_guide_prompt(topic, items):
+    parts = [f"GUIDE TOPIC: {topic}", "", "PRODUCT DATA (Amazon India):"]
+    for i, it in enumerate(items, 1):
+        feats = "\n".join(f"  - {f}" for f in it.get("features", [])[:6])
+        parts.append(f"--- PRODUCT {i}\nASIN: {it['asin']}\nTITLE: {it['name']}\nBRAND: {it.get('brand', '')}\nFEATURES:\n{feats}")
+    parts.append("\nUpar ke PRODUCT DATA se buying guide ka JSON banao.")
+    return "\n".join(parts)
 
 
 def build_prompt(cluster, articles):
@@ -72,7 +150,7 @@ def _mark_exhausted(model):
     QUOTA_FILE.write_text(json.dumps({"day": _quota_day(), "models": sorted(used)}) + "\n", encoding="utf-8")
 
 
-def call_gemini(prompt, models, log, attempts=2):
+def call_gemini(prompt, models, log, attempts=2, system=None):
     """Try each model in order. Every request (even a failed one) counts against
     the free quota, so: at most `attempts` tries per model, and a model whose
     daily quota is used up (HTTP 429) is skipped until the quota resets."""
@@ -80,7 +158,7 @@ def call_gemini(prompt, models, log, attempts=2):
     if not key:
         raise RuntimeError("GEMINI_API_KEY secret is not set")
     body = {
-        "systemInstruction": {"parts": [{"text": SYSTEM}]},
+        "systemInstruction": {"parts": [{"text": system or SYSTEM}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
@@ -135,21 +213,37 @@ def slugify(s):
     return s[:80].strip("-") or "khabar"
 
 
-def validate(post, categories):
+def post_words(post):
+    if post.get("sections"):
+        return sum(len(par.split()) for sec in post["sections"] for par in sec.get("paragraphs", []))
+    return sum(len(p.split()) for p in post.get("body", []))
+
+
+def validate(post, categories, min_words=None):
     """Return an error string, or '' if the post is usable."""
     if post.get("skip"):
         return f"model skipped: {post.get('skip_reason', '')}"
-    for f in ("title", "summary", "body", "key_points", "why_it_matters"):
+    for f in ("title", "summary", "key_points", "why_it_matters"):
         if not post.get(f):
             return f"missing field {f}"
+    if not post.get("sections") and not post.get("body"):
+        return "missing sections"
     if post.get("category") not in categories:
         return f"bad category {post.get('category')}"
     if not (30 <= len(post["title"]) <= 140):
         return "title length out of range"
-    if not isinstance(post["body"], list) or len(post["body"]) < 2:
-        return "body too short"
-    if sum(len(p) for p in post["body"]) < 400:
-        return "body too thin"
+    if min_words is None:  # legacy short-news format
+        if post.get("body") and (not isinstance(post["body"], list) or len(post["body"]) < 2):
+            return "body too short"
+        if post.get("body") and sum(len(p) for p in post["body"]) < 400:
+            return "body too thin"
+    else:
+        words = post_words(post)
+        if words < min_words:
+            return f"too thin ({words} words, need {min_words})"
+    faq = post.get("faq") or []
+    if not isinstance(faq, list) or any(not (isinstance(x, dict) and x.get("q") and x.get("a")) for x in faq):
+        return "bad faq"
     if re.search(r"[ऀ-ॿ]", json.dumps(post, ensure_ascii=False)):
         return "contains Devanagari (should be Roman Hinglish)"
     return ""
