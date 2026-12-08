@@ -185,15 +185,30 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
     return rec
 
 
+def _expand(post, prompt, need, models, system, categories):
+    """One retry when a draft comes back too short: show the model its own draft
+    and ask for a fuller version from the same material."""
+    have = writer.post_words(post)
+    log(f"  draft too short ({have} words) - asking for a fuller version")
+    ask = (prompt + "\n\nTUMHARA PICHHLA DRAFT:\n" + json.dumps(post, ensure_ascii=False)
+           + f"\n\nYeh draft sirf {have} shabd ka hai; kam se kam {need + 100} shabd chahiye. Upar ke material se"
+           " har section mein aur detail, context aur asar jodo (naye facts mat banao, dohrao mat) aur poora JSON dobara do.")
+    try:
+        post, model = writer.call_gemini(ask, models, log, system=system)
+    except Exception as e:
+        return post, "", f"writer error: {e}"
+    return post, model, writer.validate(post, categories, min_words=need)
+
+
 def write_samples(sample, cfg, auto, clusters, models):
     """Write one sample of each new post type to automation/state/drafts/ for review.
     Nothing is published and nothing is marked as seen."""
     DRAFTS.mkdir(parents=True, exist_ok=True)
     categories = {c["slug"] for c in cfg["categories"]}
     tag = auto.get("amazon_tag", "")
-    done = set()
+    done, tries = set(), 0
     for c in order_for_rotation(clusters, auto, log):
-        if {"news", "explainer"} <= done:
+        if {"news", "explainer"} <= done or tries >= 4:
             break
         if len(c["sources"]) < 2:
             continue
@@ -206,8 +221,9 @@ def write_samples(sample, cfg, auto, clusters, models):
             text = collect.fetch_article_text(it["link"], log)
             if len(text) > 500:
                 articles[it["link"]] = text
-        if sum(len(t) for t in articles.values()) < 1500:
-            continue
+        if sum(len(t) for t in articles.values()) < 2500:
+            continue  # long posts need real source material
+        tries += 1
         log(f"sample {kind}: {c['items'][0]['title']}")
         system = writer.NEWS_SYSTEM if kind == "news" else writer.EXPLAINER_SYSTEM
         try:
@@ -215,7 +231,10 @@ def write_samples(sample, cfg, auto, clusters, models):
         except Exception as e:
             log(f"  writer error: {e}")
             return
-        err = writer.validate(post, categories, min_words=450 if kind == "news" else 600)
+        need = 450 if kind == "news" else 600
+        err = writer.validate(post, categories, min_words=need)
+        if err.startswith("too thin"):
+            post, model, err = _expand(post, writer.build_prompt(c, articles), need, models, system, categories)
         if err:
             log(f"  rejected: {err}")
             continue
@@ -239,6 +258,9 @@ def write_samples(sample, cfg, auto, clusters, models):
                 post, model = writer.call_gemini(writer.build_guide_prompt(topic, items), models, log,
                                                   system=writer.GUIDE_SYSTEM)
                 err = writer.validate(post, categories, min_words=600)
+                if err.startswith("too thin"):
+                    post, model, err = _expand(post, writer.build_guide_prompt(topic, items), 600, models,
+                                               writer.GUIDE_SYSTEM, categories)
                 if err:
                     log(f"  guide rejected: {err}")
                 else:
