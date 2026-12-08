@@ -31,7 +31,6 @@
   "automation": {
     "paused": false,
     "amazon_selftest": false,
-    "sample_drafts": {"guide_topic": "Best wireless earbuds India mein (December 2026)", "guide_keyword": "wireless earbuds bluetooth"},
     "posts_per_run": 1,
     "min_sources": 2,
     "min_sources_by_category": {"entertainment": 1, "auto": 1, "viral": 1},
