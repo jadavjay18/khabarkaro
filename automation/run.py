@@ -29,6 +29,12 @@ def log(msg):
     _lines.append(line)
 
 
+def post_text(p):
+    """Title + all paragraphs, for old (body) and new (sections) posts."""
+    paras = list(p.get("body", [])) + [x for sec in p.get("sections", []) for x in sec.get("paragraphs", [])]
+    return p.get("title", "") + " " + " ".join(paras)
+
+
 def load_seen():
     try:
         return json.loads(SEEN.read_text(encoding="utf-8"))
@@ -73,7 +79,7 @@ def backfill_images():
             path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("image") or p.get("image_checked") or not p.get("image_query"):
             continue
-        if safety.is_tragedy(p.get("title", "") + " " + " ".join(p.get("body", []))):
+        if safety.is_tragedy(post_text(p)):
             continue
         photo = images.find_photo(p["image_query"], log)
         if photo is None and not images.has_provider():
@@ -150,11 +156,94 @@ def tragedy_posted_today():
             p = json.loads(path.read_text(encoding="utf-8"))
             if datetime.fromisoformat(p["date"]).astimezone(IST).date() != today:
                 continue
-            if safety.is_tragedy(p.get("title", "") + " " + " ".join(p.get("body", []))):
+            if safety.is_tragedy(post_text(p)):
                 return True
         except Exception:
             continue
     return False
+
+
+GUIDES = ROOT / "automation" / "state" / "guides.json"
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+          "October", "November", "December"]
+
+
+def hours_since_type(kind):
+    """Hours since the last automated post of this type (None if never)."""
+    last = None
+    for path in POSTS.glob("*.json"):
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+            if p.get("type") == kind:
+                d = datetime.fromisoformat(p["date"])
+                last = d if last is None or d > last else last
+        except Exception:
+            continue
+    return None if last is None else (datetime.now(IST) - last).total_seconds() / 3600
+
+
+def next_guide_topic(auto):
+    topics = auto.get("guide_topics", [])
+    if not topics:
+        return None
+    try:
+        done = json.loads(GUIDES.read_text(encoding="utf-8")).get("done", [])
+    except Exception:
+        done = []
+    todo = [t for t in topics if t["keyword"] not in done]
+    if not todo:  # every topic covered once: start the cycle again (fresh month, fresh products)
+        done, todo = [], topics
+        GUIDES.write_text(json.dumps({"done": []}) + "\n", encoding="utf-8")
+    return todo[0]
+
+
+def mark_guide_done(topic):
+    try:
+        done = json.loads(GUIDES.read_text(encoding="utf-8")).get("done", [])
+    except Exception:
+        done = []
+    GUIDES.write_text(json.dumps({"done": done + [topic["keyword"]]}) + "\n", encoding="utf-8")
+
+
+def publish_guide(cfg, auto, models):
+    """Write one buying guide from Amazon product data. Returns the slug or None."""
+    topic = next_guide_topic(auto)
+    if not topic:
+        return None
+    categories = {c["slug"] for c in cfg["categories"]}
+    tag = auto.get("amazon_tag", "")
+    now = datetime.now(IST)
+    title_topic = f"Best {topic['name']} India mein ({MONTHS[now.month - 1]} {now.year})"
+    log(f"guide: {title_topic}")
+    items = products.amazon_guide_items(topic["keyword"], tag, log, count=5)
+    if len(items) < 3:
+        log("  guide: not enough well-reviewed products - trying again another day")
+        mark_guide_done(topic)
+        return None
+    prompt = writer.build_guide_prompt(title_topic, items)
+    post, model = writer.call_gemini(prompt, models, log, system=writer.GUIDE_SYSTEM)
+    err = writer.validate(post, categories, min_words=600)
+    if err.startswith("too thin"):
+        post, model, err = _expand(post, prompt, 600, models, writer.GUIDE_SYSTEM, categories)
+    if err:
+        log(f"  guide rejected: {err}")
+        mark_guide_done(topic)
+        return None
+    post["category"] = topic.get("category", post["category"])
+    prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
+    out = _record(post, "guide", model, prods, False)
+    out["slug"] = unique_slug(out["slug"])
+    photo = images.find_photo(out["image_query"], log)
+    if photo:
+        out.update(photo)
+        out["image_verified"] = True
+    out["image_checked"] = True
+    out.pop("words", None)
+    path = POSTS / f"{now:%Y-%m-%d-%H%M}-{out['slug']}.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    mark_guide_done(topic)
+    log(f"  PUBLISHED guide: {out['title']} -> {path.name} (products: {len(prods)})")
+    return out["slug"]
 
 
 DRAFTS = ROOT / "automation" / "state" / "drafts"
@@ -328,6 +417,20 @@ def main():
 
     published, tried = 0, 0
     new_slugs = []
+    since_guide = hours_since_type("guide")
+    now_h = datetime.now(IST).hour
+    if auto.get("guide_topics") and (since_guide is None or since_guide >= auto.get("guide_every_hours", 48)) \
+            and 10 <= now_h < 20:
+        try:
+            slug = publish_guide(cfg, auto, models)
+        except Exception as e:
+            log(f"  guide error: {e}")
+            slug = None
+        if slug:
+            published += 1
+            new_slugs.append(slug)
+    since_explainer = hours_since_type("explainer")
+    explainer_due = since_explainer is None or since_explainer >= auto.get("explainer_every_hours", 20)
     tragedy_min = auto.get("tragedy_min_sources", 5)
     tragedy_cap = auto.get("max_tragedy_posts_per_day", 1)
     tragedy_today = tragedy_posted_today()
@@ -362,45 +465,42 @@ def main():
             log(f"  skip: not enough source material ({material} chars)")
             continue
 
+        source_chars = sum(len(t) for t in articles.values())
+        kind = "explainer" if (explainer_due and c["cat_hint"] in auto.get("explainer_categories", [])
+                               and source_chars >= 4000 and len(c["sources"]) >= 2) else "news"
+        system = writer.EXPLAINER_SYSTEM if kind == "explainer" else writer.NEWS_SYSTEM
+        need = 600 if kind == "explainer" else 450
+        prompt = writer.build_prompt(c, articles)
         try:
-            post, model = writer.call_gemini(writer.build_prompt(c, articles), models, log)
+            post, model = writer.call_gemini(prompt, models, log, system=system)
         except Exception as e:
             log(f"  writer error: {e}")
             log("  Gemini unavailable — stopping this run; the story will be retried next run")
             break
-        err = writer.validate(post, categories)
+        err = writer.validate(post, categories, min_words=need)
+        if err.startswith("too thin"):
+            post, model2, err = _expand(post, prompt, need, models, system, categories)
+            model = model2 or model
         record = {"tok": sorted(c["tok"]), "links": [i["link"] for i in c["items"]]}
         if err:
-            log(f"  rejected: {err}")
+            log(f"  rejected ({kind}): {err}")
             seen.append({**record, "status": "rejected"})
             continue
 
         sensitive = verdict == "sensitive" or bool(post.get("sensitive")) \
-            or safety.classify(post["title"] + " " + " ".join(post["body"])) != "ok"
+            or safety.classify(post_text(post)) != "ok"
         prods = [] if sensitive else products.amazon_products(
             post.get("product_keywords", []), auto.get("amazon_tag", ""), log)
 
         now = datetime.now(IST)
-        slug = unique_slug(writer.slugify(post.get("slug_en") or post["title"]))
         primary = c["items"][0]
-        out = {
-            "slug": slug,
-            "title": post["title"].strip(),
-            "summary": post["summary"].strip(),
-            "category": post["category"],
-            "date": now.isoformat(timespec="seconds"),
-            "key_points": post["key_points"][:5],
-            "body": post["body"][:6],
-            "why_it_matters": post["why_it_matters"].strip(),
-            "source": {"name": primary["source"], "url": primary["link"]},
-            "also_reported_by": [s for s in c["sources"] if s != primary["source"]],
-            "products": prods,
-            "sensitive": sensitive,
-            "generated_by": model,
-            "image_query": (post.get("image_query") or "").strip()[:60],
-        }
-        text_all = out["title"] + " " + " ".join(out["body"])
-        if not safety.is_tragedy(text_all):
+        out = _record(post, kind, model, prods, sensitive, {"name": primary["source"], "url": primary["link"]},
+                      [x for x in c["sources"] if x != primary["source"]])
+        out.pop("words", None)
+        slug = out["slug"] = unique_slug(out["slug"])
+        if kind == "explainer":
+            explainer_due = False
+        if not safety.is_tragedy(post_text(out)):
             photo = images.find_photo(out["image_query"], log)
             if photo:
                 out.update(photo)
@@ -413,7 +513,7 @@ def main():
         seen.append({**record, "status": "published", "slug": slug})
         published += 1
         new_slugs.append(slug)
-        log(f"  PUBLISHED: {out['title']}  -> {path.name} (products: {len(prods)}, sensitive: {sensitive})")
+        log(f"  PUBLISHED {kind}: {out['title']}  -> {path.name} (products: {len(prods)}, sensitive: {sensitive})")
 
     if held_back:
         log(f"held back {held_back} death/violence stories (need {tragedy_min}+ sources, max {tragedy_cap} a day)")

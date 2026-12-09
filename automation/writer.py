@@ -40,7 +40,7 @@ Output sirf JSON, is shape mein:
   "product_keywords": ["0-3 Amazon India search phrases jo is post se seedhe jude ho"]
 }
 
-product_keywords: zyada-tar posts mein 2-3 aise products jo reader ko naturally yaad aayein (phone launch -> wahi phone + cover; sports -> us khel ka saaman; finance -> personal finance books; movie/OTT -> streaming device; car/bike -> accessories, helmet). Brand tabhi jab post usi brand ki ho. Sirf death, disaster, crime, war, accident, communal ya serious politics mein empty list aur "sensitive": true."""
+product_keywords: zyada-tar posts mein 2-3 aise products jo reader ko naturally yaad aayein (phone launch -> wahi phone + cover; sports -> us khel ka saaman; finance -> personal finance books; movie/OTT -> streaming device; car/bike -> accessories, helmet). Brand tabhi jab post usi brand ki ho. Product seedha post ke topic se juda ho aur reader use sach mein khareedna chahe: koi random movie DVD/CD nahi, kisi neta/celebrity/vivad se judi book nahi. Shaq ho to empty list. Sirf death, disaster, crime, war, accident, caste, religion, communal, politics ya kisi vivad wali story mein empty list aur "sensitive": true."""
 
 NEWS_SYSTEM = RULES + """
 
@@ -105,8 +105,8 @@ Output sirf JSON, is shape mein:
 
 product_keywords rules: zyada-tar khabron mein 2-3 aise products do jo reader ko is khabar se naturally yaad aayein aur Amazon India par milte hon. Examples: phone launch -> wahi phone + phone cover; cricket/chess/sports -> us khel ka saaman (cricket bat, chess board set); budget/tax/market news -> personal finance books; travel/weather -> umbrella, travel bag; movie/OTT -> streaming device; car/bike launch -> car accessories, helmet; temple/festival -> pooja items. Brand ka naam tabhi do jab khabar usi brand ki ho. Sirf death, disaster, crime, war, accident, communal ya serious politics wali khabar mein empty list aur "sensitive": true."""
 
-# Current production prompt (short news). New formats are tried as samples first.
-SYSTEM = LEGACY_SYSTEM
+# Production uses the long formats (approved 9 Dec 2026). LEGACY_SYSTEM kept for reference.
+SYSTEM = NEWS_SYSTEM
 
 
 def build_guide_prompt(topic, items):
@@ -174,9 +174,8 @@ def call_gemini(prompt, models, log, attempts=2, system=None):
                 r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, json=body, timeout=120)
             except Exception as e:
                 last_err = e
-                log(f"gemini {model} attempt {attempt + 1}: network error {e}")
-                time.sleep(10)
-                continue
+                log(f"gemini {model} attempt {attempt + 1}: network error {e} - trying next model")
+                break  # a timed-out model is usually overloaded: don't wait on it again
             if r.status_code == 200:
                 try:
                     data = r.json()
@@ -200,7 +199,9 @@ def call_gemini(prompt, models, log, attempts=2, system=None):
                 else:
                     log(f"gemini {model}: rate limit hit — switching to next model")
                 break
-            if r.status_code in (500, 503, 504):
+            if r.status_code == 503:
+                break  # "high demand": the next model is faster than waiting
+            if r.status_code in (500, 504):
                 if attempt + 1 < attempts:
                     time.sleep(20)
                 continue
