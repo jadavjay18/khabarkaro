@@ -1,105 +1,44 @@
-14:22:20 feed ok   The Hindu (india): 40 recent items
-14:22:20 feed ok   Times of India (india): 35 recent items
-14:22:20 feed ok   Hindustan Times (india): 40 recent items
-14:22:21 feed ok   NDTV (india): 20 recent items
-14:22:21 feed ok   India Today (india): 33 recent items
-14:22:21 feed ok   BBC News (world): 5 recent items
-14:22:21 feed ok   The Hindu (world): 9 recent items
-14:22:22 feed ok   Al Jazeera (world): 25 recent items
-14:22:22 feed ok   Hindustan Times (world): 40 recent items
-14:22:22 feed ok   BBC News (world): 5 recent items
-14:22:22 feed ok   Gadgets 360 (tech): 13 recent items
-14:22:22 feed ok   The Hindu (tech): 13 recent items
-14:22:22 feed ok   Hindustan Times (tech): 3 recent items
-14:22:22 feed ok   Mint (tech): 7 recent items
-14:22:22 feed ok   BBC News (tech): 5 recent items
-14:22:23 feed ok   Mint (business): 14 recent items
-14:22:23 feed ok   Economic Times (business): 38 recent items
-14:22:23 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:22:23 feed ok   BBC News (business): 9 recent items
-14:22:24 feed ok   ESPNcricinfo (sports): 9 recent items
-14:22:24 feed ok   The Hindu (sports): 5 recent items
-14:22:24 feed ok   Times of India (sports): 13 recent items
-14:22:24 feed ok   Hindustan Times (sports): 6 recent items
-14:22:25 feed ok   The Hindu (entertainment): 8 recent items
-14:22:25 feed ok   Hindustan Times (entertainment): 19 recent items
-14:22:25 feed ok   NDTV (entertainment): 11 recent items
-14:22:25 feed ok   Times of India (entertainment): 20 recent items
-14:22:26 feed ok   News18 (entertainment): 25 recent items
-14:22:27 feed ok   Hindustan Times (auto): 0 recent items
-14:22:27 feed ok   ET Auto (auto): 0 recent items
-14:22:28 feed ok   Rushlane (auto): 5 recent items
-14:22:29 feed ok   News18 (auto): 2 recent items
-14:22:30 feed ok   Hindustan Times (viral): 13 recent items
-14:22:30 feed ok   India Today (viral): 0 recent items
-14:22:30 feed ok   NDTV (viral): 4 recent items
-14:22:31 feed ok   News18 (viral): 11 recent items
-14:22:32 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-14:22:32 collected 545 items from 37 feeds
-14:22:33   image: Unsplash photo for 'smartphone shopping deals' by CardMapr.nl
-14:22:33   image: Unsplash photo for 'affiliate marketing laptop' by Alex Knight
-14:22:34   image: Unsplash photo for 'shopping parcel delivery' by Shutter Speed
-14:22:35   image: Unsplash photo for 'online shopping savings' by SumUp
-14:22:35   image: Unsplash photo for 'online shopping discount' by Money Knack
-14:22:36   image: Unsplash photo for 'mobile phone notification' by freestocks
-14:22:36   image: Unsplash photo for 'web browser address bar' by Zulfugar Karimov
-14:22:37   image: Unsplash photo for 'checking price smartphone' by Luis Villasmil
-14:22:38   image: Unsplash photo for 'cyber security phone' by Dan Nelson
-14:22:38   image: Unsplash photo for 'smartphone notifications' by William Hook
-14:22:38   evergreen: updated 2026-12-09-1420-telegram-whatsapp-deal-channels-se-asli-deals-kaise-pakdein.json
-14:22:38   image: Unsplash photo for 'affiliate marketing laptop' by Alex Knight
-14:22:39   image: Unsplash photo for 'online shopping website' by Shoper
-14:22:39   image: Unsplash photo for 'blogger writing laptop' by Corinne Kutz
-14:22:40   image: Unsplash photo for 'content writing notebook' by Thought Catalog
-14:22:41   image: Unsplash photo for 'legal document agreement' by Romain Dancre
-14:22:41   evergreen: updated 2026-12-09-1425-amazon-associates-kya-hai-kaise-shuru-karein.json
-14:22:41   image: Unsplash photo for 'shopping parcel delivery' by Shutter Speed
-14:22:41   image: no matching Unsplash photo for 'online store seller'
-14:22:42   image: Unsplash photo for 'online store' by SumUp
-14:22:42   image: Unsplash photo for 'brand store shopping' by Dark Light2021
-14:22:43   image: Unsplash photo for 'price tag' by Angèle Kamp
-14:22:43   image: Unsplash photo for 'customer review' by Cova Software
-14:22:44   image: Unsplash photo for 'unboxing package' by Daily Nouri
-14:22:44   image: Unsplash photo for 'smartphone box' by Revendo
-14:22:44   evergreen: updated 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json
-14:22:45   image: Unsplash photo for 'piggy bank savings' by Andre Taissin
-14:22:46   image: Unsplash photo for 'comparing prices smartphone' by Andrey Matveev
-14:22:46   image: Unsplash photo for 'credit card payment' by rupixen
-14:22:47   image: Unsplash photo for 'smartphone shopping app' by abillion
-14:22:47   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:47   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:47   image: no photo clearly matches — headline card will be used
-14:22:47   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:47   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:47   image: no photo clearly matches — headline card will be used
-14:22:47   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:47   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:47   image: no photo clearly matches — headline card will be used
-14:22:49   amazon: card for 'budget planner diary': RGS Stationary World Household Expense Record Diary | A4 Bud
-14:22:49   evergreen: updated 2026-12-09-1435-online-shopping-mein-paise-kaise-bachayein.json
-14:22:49   image: Unsplash photo for 'online shopping discount' by Money Knack
-14:22:49   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:49   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:49   image: no photo clearly matches — headline card will be used
-14:22:49   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:49   image: no photo clearly matches — headline card will be used
-14:22:49   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:50   image: Unsplash photo for 'customer review' by Cova Software
-14:22:50   image: Unsplash photo for 'credit card payment' by rupixen
-14:22:50   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:50   image: Unsplash HTTP 403 Rate Limit Exceeded
-14:22:50   image: no photo clearly matches — headline card will be used
-14:22:50   evergreen: updated 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json
-14:22:50 category queue (longest waiting first): world, india, entertainment, viral, sports, business, tech, auto
-14:22:50 candidate (3 sources: Hindustan Times, NDTV, Times of India): Air India's big reveal: India's first Airbus A350-1000 touches down in Delhi; watch
-14:24:51 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-14:25:12   draft too short (368 words) - asking for a fuller version
-14:25:13 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:26:27   rejected (explainer): too thin (582 words, need 600)
-14:26:27 candidate (3 sources: Economic Times, NDTV, The Hindu): India seeks Canada investment pledge in return for market access in trade deal, says envoy
-14:28:28 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-14:29:54   draft too short (364 words) - asking for a fuller version
-14:31:50   image: Unsplash photo for 'cargo shipping container port trade' by Paul .T
-14:31:50   PUBLISHED explainer: India Canada CEPA Trade Deal Kya Hai? $100 Billion Investment Plan Samjhiye  -> 2026-12-09-1431-india-canada-cepa-trade-deal-100-billion-explainer.json (products: 0, sensitive: True)
-14:31:50 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-14:31:50 done: 1 published, 2 tried
+17:01:05 feed ok   The Hindu (india): 40 recent items
+17:01:05 feed ok   Times of India (india): 38 recent items
+17:01:05 feed ok   Hindustan Times (india): 40 recent items
+17:01:05 feed ok   NDTV (india): 20 recent items
+17:01:06 feed ok   India Today (india): 35 recent items
+17:01:06 feed ok   BBC News (world): 7 recent items
+17:01:06 feed ok   The Hindu (world): 13 recent items
+17:01:06 feed ok   Al Jazeera (world): 25 recent items
+17:01:06 feed ok   Hindustan Times (world): 40 recent items
+17:01:06 feed ok   BBC News (world): 6 recent items
+17:01:07 feed ok   Gadgets 360 (tech): 24 recent items
+17:01:07 feed ok   The Hindu (tech): 13 recent items
+17:01:07 feed ok   Hindustan Times (tech): 5 recent items
+17:01:07 feed ok   Mint (tech): 8 recent items
+17:01:08 feed ok   BBC News (tech): 6 recent items
+17:01:08 feed ok   Mint (business): 21 recent items
+17:01:08 feed ok   Economic Times (business): 38 recent items
+17:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:01:08 feed ok   BBC News (business): 9 recent items
+17:01:09 feed ok   ESPNcricinfo (sports): 11 recent items
+17:01:09 feed ok   The Hindu (sports): 5 recent items
+17:01:09 feed ok   Times of India (sports): 17 recent items
+17:01:09 feed ok   Hindustan Times (sports): 6 recent items
+17:01:09 feed ok   The Hindu (entertainment): 11 recent items
+17:01:09 feed ok   Hindustan Times (entertainment): 31 recent items
+17:01:09 feed ok   NDTV (entertainment): 13 recent items
+17:01:09 feed ok   Times of India (entertainment): 20 recent items
+17:01:10 feed ok   News18 (entertainment): 37 recent items
+17:01:11 feed ok   Hindustan Times (auto): 0 recent items
+17:01:12 feed ok   ET Auto (auto): 1 recent items
+17:01:13 feed ok   Rushlane (auto): 8 recent items
+17:01:14 feed ok   News18 (auto): 2 recent items
+17:01:15 feed ok   Hindustan Times (viral): 18 recent items
+17:01:15 feed ok   India Today (viral): 0 recent items
+17:01:15 feed ok   NDTV (viral): 8 recent items
+17:01:16 feed ok   News18 (viral): 16 recent items
+17:01:16 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+17:01:16 collected 632 items from 37 feeds
+17:01:16 category queue (longest waiting first): world, entertainment, viral, sports, business, tech, auto, india
+17:01:16 candidate (3 sources: Hindustan Times, The Hindu, Times of India): Bangladesh proposes new Ganges water pact, seeks guarantee clause to prevent 'deprivation'
+17:01:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:01:35   image: tragedy-related story — headline card only
+17:01:35   PUBLISHED news: Ganges Water Pact: Bangladesh Ne Bharat Se Manga Naya Samjhauta, Guarantee Clause Ki Rakhi Maang  -> 2026-12-09-1701-bangladesh-proposes-new-ganges-water-pact-with-india.json (products: 0, sensitive: True)
+17:01:35 done: 1 published, 1 tried
