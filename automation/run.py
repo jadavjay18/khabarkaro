@@ -91,6 +91,35 @@ def backfill_images():
         path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def backfill_evergreen(auto):
+    """Hand-written evergreen posts (type 'evergreen'): add section photos and
+    Amazon cards once, using the same keys the automation already has."""
+    for path in sorted(POSTS.glob("*.json")):
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if p.get("type") != "evergreen":
+            continue
+        changed = False
+        for sec in p.get("sections", []):
+            q = sec.get("image_query")
+            if not q or sec.get("image") or sec.get("image_checked"):
+                continue
+            photo = images.find_photo(q, log)
+            if photo is None and not images.has_provider():
+                return  # no photo key available; try again next run
+            if photo:
+                sec["image"], sec["image_alt"], sec["image_credit"] = photo["image"], photo.get("image_alt", ""), photo.get("image_credit")
+            sec["image_checked"] = changed = True
+        if p.get("product_keywords") and "products" not in p:
+            p["products"] = products.amazon_products(p["product_keywords"], auto.get("amazon_tag", ""), log)
+            changed = True
+        if changed:
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            log(f"  evergreen: updated {path.name}")
+
+
 def post_is_due(auto):
     """Hourly wake-ups (GitHub may drop some): publish only inside the posting
     window and when enough time has passed since the last automated post."""
@@ -414,6 +443,7 @@ def main():
         return 0
 
     backfill_images()
+    backfill_evergreen(auto)
 
     published, tried = 0, 0
     new_slugs = []
