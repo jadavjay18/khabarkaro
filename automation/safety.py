@@ -35,7 +35,15 @@ _CRIME = [
     r"\bconvicted", r"\bsentenced", r"\bcrime", r"\bscam", r"\bfraud",
 ]
 
-SENSITIVE_PATTERNS = _VIOLENCE + _CRIME
+# Politics, caste, religion and controversies: publish, but never next to a
+# shopping card (an "Ambedkar book" card on a caste row looks exploitative).
+_POLITICS = [
+    r"\bcaste", r"\bdalit", r"\bambedkar", r"\bjaati", r"\belection", r"\bchunav", r"\bbjp\b",
+    r"\bcongress\b", r"\bopposition\b", r"\bprotest", r"\bcontrovers", r"\bvivad", r"\bbawaal",
+    r"\breligio", r"\bhindu\b", r"\bmuslim", r"\bcensor", r"\bboycott", r"\bbacklash",
+]
+
+SENSITIVE_PATTERNS = _VIOLENCE + _CRIME + _POLITICS
 
 TRAGEDY_PATTERNS = _VIOLENCE + [r"\bmaut\b", r"\bhaadsa", r"\bhadsa", r"\bnidhan\b"]
 

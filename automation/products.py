@@ -100,26 +100,48 @@ def amazon_products(keywords, tag, log, limit=3):
     return out
 
 
-def amazon_guide_items(keyword, tag, log, count=5):
-    """Products with their feature bullets, for buying guides (no prices)."""
-    token = _get_token(log)
-    if not token:
-        log("  amazon: no credentials for guide items")
-        return []
+def _guide_search(keyword, tag, token, resources, log):
     body = {"keywords": keyword, "searchIndex": "All", "itemCount": 10, "marketplace": MARKETPLACE,
-            "partnerTag": tag,
-            "resources": ["images.primary.large", "itemInfo.title", "itemInfo.features", "itemInfo.byLineInfo"]}
+            "partnerTag": tag, "resources": resources}
     try:
         r = requests.post(SEARCH_URL, json=body, timeout=25, headers={
             "Authorization": f"Bearer {token}", "Content-Type": "application/json", "x-marketplace": MARKETPLACE})
     except Exception as e:
         log(f"  amazon: guide search error {e}")
-        return []
+        return None
     if r.status_code != 200:
         log(f"  amazon: guide search '{keyword}' -> HTTP {r.status_code} {r.text[:200]}")
+        return None
+    return (r.json().get("searchResult") or {}).get("items") or []
+
+
+def _reviews(it):
+    cr = it.get("customerReviews") or {}
+    count = cr.get("count")
+    count = count.get("value") if isinstance(count, dict) else count
+    star = cr.get("starRating")
+    star = star.get("value") if isinstance(star, dict) else star
+    try:
+        return int(count or 0), float(star or 0)
+    except (TypeError, ValueError):
+        return 0, 0.0
+
+
+def amazon_guide_items(keyword, tag, log, count=5):
+    """Products with their feature bullets, for buying guides (no prices).
+    Well-reviewed, known-brand products only, one per brand."""
+    token = _get_token(log)
+    if not token:
+        log("  amazon: no credentials for guide items")
         return []
+    base = ["images.primary.large", "itemInfo.title", "itemInfo.features", "itemInfo.byLineInfo"]
+    items = _guide_search(keyword, tag, token, base + ["customerReviews.count", "customerReviews.starRating"], log)
+    if items is None:  # reviews not offered by the API: search without them
+        items = _guide_search(keyword, tag, token, base, log) or []
+    has_reviews = any(_reviews(it)[0] for it in items)
     out, brands = [], set()
-    for it in (r.json().get("searchResult") or {}).get("items") or []:
+    ranked = sorted(items, key=lambda it: _reviews(it)[0], reverse=True) if has_reviews else items
+    for it in ranked:
         info = it.get("itemInfo") or {}
         title = ((info.get("title") or {}).get("displayValue") or "").strip()
         feats = [f.strip() for f in ((info.get("features") or {}).get("displayValues") or []) if f.strip()]
@@ -127,8 +149,13 @@ def amazon_guide_items(keyword, tag, log, count=5):
         url = it.get("detailPageURL")
         if not title or not url or len(feats) < 2:
             continue  # a guide needs real feature data to write from
-        if brand and brand.lower() in brands:
+        if not brand or brand.lower() not in title.lower():
+            continue  # unbranded / generic listings make a weak recommendation
+        if brand.lower() in brands:
             continue  # one product per brand keeps the guide varied
+        n, star = _reviews(it)
+        if has_reviews and (n < 100 or star < 3.8):
+            continue  # few or poor reviews
         brands.add(brand.lower())
         out.append({
             "name": title[:120], "store": "Amazon", "url": url, "asin": it.get("asin"), "brand": brand,
@@ -137,7 +164,7 @@ def amazon_guide_items(keyword, tag, log, count=5):
         })
         if len(out) >= count:
             break
-    log(f"  amazon: {len(out)} guide products for '{keyword}'")
+    log(f"  amazon: {len(out)} guide products for '{keyword}' (reviews {'used' if has_reviews else 'not available'})")
     return out
 
 

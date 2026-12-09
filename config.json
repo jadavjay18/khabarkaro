@@ -43,7 +43,27 @@
     "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"],
     "amazon_tag": "jadavjay0f-21",
     "posting_hours_ist": [7, 22],
-    "min_hours_between_posts": 2
+    "min_hours_between_posts": 2,
+    "explainer_every_hours": 20,
+    "explainer_categories": ["business", "tech", "india", "auto", "sports", "world"],
+    "guide_every_hours": 48,
+    "guide_topics": [
+      {"name": "wireless earbuds", "keyword": "wireless earbuds bluetooth", "category": "tech"},
+      {"name": "power bank", "keyword": "power bank fast charging", "category": "tech"},
+      {"name": "smartwatch", "keyword": "smartwatch bluetooth calling", "category": "tech"},
+      {"name": "bluetooth speaker", "keyword": "portable bluetooth speaker", "category": "tech"},
+      {"name": "air fryer", "keyword": "air fryer", "category": "viral"},
+      {"name": "beard trimmer", "keyword": "beard trimmer men", "category": "viral"},
+      {"name": "neckband earphones", "keyword": "bluetooth neckband", "category": "tech"},
+      {"name": "car dash cam", "keyword": "car dash camera", "category": "auto"},
+      {"name": "electric kettle", "keyword": "electric kettle", "category": "viral"},
+      {"name": "wifi router", "keyword": "wifi router dual band", "category": "tech"},
+      {"name": "mixer grinder", "keyword": "mixer grinder", "category": "viral"},
+      {"name": "bike helmet", "keyword": "full face helmet ISI", "category": "auto"},
+      {"name": "gaming mouse", "keyword": "gaming mouse rgb", "category": "tech"},
+      {"name": "hair dryer", "keyword": "hair dryer", "category": "viral"},
+      {"name": "cricket bat", "keyword": "kashmir willow cricket bat", "category": "sports"}
+    ]
   },
   "telegram_channel": "@Khabar_Karo"
 }
