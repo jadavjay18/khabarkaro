@@ -1,44 +1,46 @@
-17:01:05 feed ok   The Hindu (india): 40 recent items
-17:01:05 feed ok   Times of India (india): 38 recent items
-17:01:05 feed ok   Hindustan Times (india): 40 recent items
-17:01:05 feed ok   NDTV (india): 20 recent items
-17:01:06 feed ok   India Today (india): 35 recent items
-17:01:06 feed ok   BBC News (world): 7 recent items
-17:01:06 feed ok   The Hindu (world): 13 recent items
-17:01:06 feed ok   Al Jazeera (world): 25 recent items
-17:01:06 feed ok   Hindustan Times (world): 40 recent items
-17:01:06 feed ok   BBC News (world): 6 recent items
-17:01:07 feed ok   Gadgets 360 (tech): 24 recent items
-17:01:07 feed ok   The Hindu (tech): 13 recent items
-17:01:07 feed ok   Hindustan Times (tech): 5 recent items
-17:01:07 feed ok   Mint (tech): 8 recent items
-17:01:08 feed ok   BBC News (tech): 6 recent items
-17:01:08 feed ok   Mint (business): 21 recent items
-17:01:08 feed ok   Economic Times (business): 38 recent items
-17:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:01:08 feed ok   BBC News (business): 9 recent items
-17:01:09 feed ok   ESPNcricinfo (sports): 11 recent items
-17:01:09 feed ok   The Hindu (sports): 5 recent items
-17:01:09 feed ok   Times of India (sports): 17 recent items
-17:01:09 feed ok   Hindustan Times (sports): 6 recent items
-17:01:09 feed ok   The Hindu (entertainment): 11 recent items
-17:01:09 feed ok   Hindustan Times (entertainment): 31 recent items
-17:01:09 feed ok   NDTV (entertainment): 13 recent items
-17:01:09 feed ok   Times of India (entertainment): 20 recent items
-17:01:10 feed ok   News18 (entertainment): 37 recent items
-17:01:11 feed ok   Hindustan Times (auto): 0 recent items
-17:01:12 feed ok   ET Auto (auto): 1 recent items
-17:01:13 feed ok   Rushlane (auto): 8 recent items
-17:01:14 feed ok   News18 (auto): 2 recent items
-17:01:15 feed ok   Hindustan Times (viral): 18 recent items
-17:01:15 feed ok   India Today (viral): 0 recent items
-17:01:15 feed ok   NDTV (viral): 8 recent items
-17:01:16 feed ok   News18 (viral): 16 recent items
-17:01:16 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-17:01:16 collected 632 items from 37 feeds
-17:01:16 category queue (longest waiting first): world, entertainment, viral, sports, business, tech, auto, india
-17:01:16 candidate (3 sources: Hindustan Times, The Hindu, Times of India): Bangladesh proposes new Ganges water pact, seeks guarantee clause to prevent 'deprivation'
-17:01:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:01:35   image: tragedy-related story — headline card only
-17:01:35   PUBLISHED news: Ganges Water Pact: Bangladesh Ne Bharat Se Manga Naya Samjhauta, Guarantee Clause Ki Rakhi Maang  -> 2026-12-09-1701-bangladesh-proposes-new-ganges-water-pact-with-india.json (products: 0, sensitive: True)
-17:01:35 done: 1 published, 1 tried
+19:31:34 feed ok   The Hindu (india): 40 recent items
+19:31:34 feed ok   Times of India (india): 37 recent items
+19:31:34 feed ok   Hindustan Times (india): 40 recent items
+19:31:34 feed ok   NDTV (india): 20 recent items
+19:31:34 feed ok   India Today (india): 34 recent items
+19:31:34 feed ok   BBC News (world): 9 recent items
+19:31:35 feed ok   The Hindu (world): 14 recent items
+19:31:35 feed ok   Al Jazeera (world): 25 recent items
+19:31:35 feed ok   Hindustan Times (world): 40 recent items
+19:31:35 feed ok   BBC News (world): 3 recent items
+19:31:35 feed ok   Gadgets 360 (tech): 28 recent items
+19:31:35 feed ok   The Hindu (tech): 13 recent items
+19:31:35 feed ok   Hindustan Times (tech): 6 recent items
+19:31:36 feed ok   Mint (tech): 10 recent items
+19:31:36 feed ok   BBC News (tech): 5 recent items
+19:31:36 feed ok   Mint (business): 21 recent items
+19:31:36 feed ok   Economic Times (business): 38 recent items
+19:31:36 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:31:36 feed ok   BBC News (business): 8 recent items
+19:31:36 feed ok   ESPNcricinfo (sports): 13 recent items
+19:31:37 feed ok   The Hindu (sports): 10 recent items
+19:31:37 feed ok   Times of India (sports): 16 recent items
+19:31:37 feed ok   Hindustan Times (sports): 9 recent items
+19:31:37 feed ok   The Hindu (entertainment): 14 recent items
+19:31:37 feed ok   Hindustan Times (entertainment): 32 recent items
+19:31:37 feed ok   NDTV (entertainment): 33 recent items
+19:31:37 feed ok   Times of India (entertainment): 20 recent items
+19:31:38 feed ok   News18 (entertainment): 40 recent items
+19:31:38 feed ok   Hindustan Times (auto): 0 recent items
+19:31:38 feed ok   ET Auto (auto): 1 recent items
+19:31:40 feed ok   Rushlane (auto): 8 recent items
+19:31:40 feed ok   News18 (auto): 2 recent items
+19:31:40 feed ok   Hindustan Times (viral): 21 recent items
+19:31:40 feed ok   India Today (viral): 0 recent items
+19:31:41 feed ok   NDTV (viral): 11 recent items
+19:31:41 feed ok   News18 (viral): 22 recent items
+19:31:42 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+19:31:42 collected 683 items from 37 feeds
+19:31:42 category queue (longest waiting first): entertainment, viral, sports, business, tech, auto, india, world
+19:31:42 candidate (4 sources: Hindustan Times, NDTV, News18, Times of India): Katrina Kaif hugs Vicky Kaushal, gives him a sweet kiss in unseen pics on their 5th wedding anniversary
+19:31:44 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:32:01   draft too short (433 words) - asking for a fuller version
+19:32:03 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:33:19   image: tragedy-related story — headline card only
+19:33:19   PUBLISHED news: Katrina Kaif Aur Vicky Kaushal Ne Manayi Shaadi Ki 5th Anniversary, Share Ki Unseen Photos  -> 2026-12-09-1933-katrina-kaif-vicky-kaushal-5th-wedding-anniversary-unseen-photos.json (products: 0, sensitive: True)
+19:33:19 done: 1 published, 1 tried
