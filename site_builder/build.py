@@ -56,7 +56,12 @@ def load_posts(cfg):
             continue
         d = parse_date(p["date"])
         body = p.get("body", [])
-        words = sum(len(x.split()) for x in body) + len(" ".join(p.get("key_points", [])).split())
+        sec_text = [par for sec in p.get("sections", []) for par in sec.get("paragraphs", [])]
+        words = sum(len(x.split()) for x in body + sec_text) + len(" ".join(p.get("key_points", [])).split())
+        by_asin = {pr.get("asin"): pr for pr in p.get("products", []) if pr.get("asin")}
+        for sec in p.get("sections", []):
+            sec["product"] = by_asin.get(sec.get("asin"))
+        p["inline_asins"] = [s["asin"] for s in p.get("sections", []) if s.get("product")]
         p.update(
             cat=cats[p["category"]],
             dt=d,
@@ -87,6 +92,14 @@ def jsonld(p, cfg):
     }
     if p.get("share_image"):
         data["image"] = [p["share_image"]]
+    if p.get("type") in ("explainer", "guide"):
+        data["@type"] = "Article"
+    if p.get("faq"):
+        faq = {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+            for f in p["faq"] if f.get("q") and f.get("a")]}
+        ctx = data.pop("@context")
+        data = {"@context": ctx, "@graph": [data, faq]}
     # escape "</" so the JSON can't close the <script> tag
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
