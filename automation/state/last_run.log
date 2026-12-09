@@ -1,46 +1,46 @@
-19:31:32 feed ok   The Hindu (india): 40 recent items
-19:31:32 feed ok   Times of India (india): 39 recent items
-19:31:33 feed ok   Hindustan Times (india): 40 recent items
-19:31:33 feed ok   NDTV (india): 20 recent items
-19:31:33 feed ok   India Today (india): 39 recent items
-19:31:33 feed ok   BBC News (world): 14 recent items
-19:31:33 feed ok   The Hindu (world): 17 recent items
-19:31:33 feed ok   Al Jazeera (world): 25 recent items
-19:31:34 feed ok   Hindustan Times (world): 40 recent items
-19:31:34 feed ok   BBC News (world): 4 recent items
-19:31:34 feed ok   Gadgets 360 (tech): 24 recent items
-19:31:34 feed ok   The Hindu (tech): 6 recent items
-19:31:35 feed ok   Hindustan Times (tech): 3 recent items
-19:31:35 feed ok   Mint (tech): 8 recent items
-19:31:35 feed ok   BBC News (tech): 3 recent items
-19:31:35 feed ok   Mint (business): 15 recent items
-19:31:35 feed ok   Economic Times (business): 37 recent items
-19:31:35 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:35 feed ok   BBC News (business): 9 recent items
-19:31:36 feed ok   ESPNcricinfo (sports): 14 recent items
-19:31:36 feed ok   The Hindu (sports): 8 recent items
-19:31:36 feed ok   Times of India (sports): 20 recent items
-19:31:36 feed ok   Hindustan Times (sports): 11 recent items
-19:31:36 feed ok   The Hindu (entertainment): 22 recent items
-19:31:36 feed ok   Hindustan Times (entertainment): 38 recent items
-19:31:37 feed ok   NDTV (entertainment): 30 recent items
-19:31:37 feed ok   Times of India (entertainment): 20 recent items
-19:31:37 feed ok   News18 (entertainment): 32 recent items
-19:31:38 feed ok   Hindustan Times (auto): 0 recent items
-19:31:38 feed ok   ET Auto (auto): 2 recent items
-19:31:39 feed ok   Rushlane (auto): 7 recent items
-19:31:40 feed ok   News18 (auto): 1 recent items
-19:31:40 feed ok   Hindustan Times (viral): 11 recent items
-19:31:40 feed ok   India Today (viral): 0 recent items
-19:31:40 feed ok   NDTV (viral): 10 recent items
-19:31:41 feed ok   News18 (viral): 30 recent items
-19:31:41 feed ok   Good News Network (viral): 0 recent items
-19:31:41 collected 679 items from 37 feeds
-19:31:42 category queue (longest waiting first): viral, sports, auto, world, india, tech, entertainment
-19:31:42 candidate (2 sources: Hindustan Times, News18): Ankur Warikoo’s 2009 Startup Idea Was Unlimited Desserts For ₹199. Here’s Why He Dropped It
-19:31:42 gemini: skipping models out of quota today: gemini-3.8-flash
-19:32:06   amazon: card for 'dessert bowls': AGARO Glass Elegant Ice Cream Bowl 140ml Set of 6, Ice Cream
-19:32:06   amazon: card for 'baking recipe books': Dessert Person: Recipes and Guidance for Baking with Confide
-19:32:07   image: Unsplash photo for 'dessert buffet sweets' by kaouther djouada
-19:32:07   PUBLISHED: Ankur Warikoo Ne Bataya ₹199 Unlimited Desserts Startup Idea Kyon Hua Reject  -> 2026-12-08-1932-ankur-warikoo-2009-dessert-startup-idea-rejected.json (products: 2, sensitive: False)
-19:32:07 done: 1 published, 1 tried
+07:01:04 feed ok   The Hindu (india): 40 recent items
+07:01:04 feed ok   Times of India (india): 37 recent items
+07:01:04 feed ok   Hindustan Times (india): 23 recent items
+07:01:05 feed ok   NDTV (india): 20 recent items
+07:01:05 feed ok   India Today (india): 23 recent items
+07:01:05 feed ok   BBC News (world): 9 recent items
+07:01:05 feed ok   The Hindu (world): 15 recent items
+07:01:05 feed ok   Al Jazeera (world): 25 recent items
+07:01:05 feed ok   Hindustan Times (world): 40 recent items
+07:01:06 feed ok   BBC News (world): 7 recent items
+07:01:06 feed ok   Gadgets 360 (tech): 3 recent items
+07:01:06 feed ok   The Hindu (tech): 1 recent items
+07:01:06 feed ok   Hindustan Times (tech): 0 recent items
+07:01:07 feed ok   Mint (tech): 2 recent items
+07:01:07 feed ok   BBC News (tech): 7 recent items
+07:01:07 feed ok   Mint (business): 11 recent items
+07:01:07 feed ok   Economic Times (business): 16 recent items
+07:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:07 feed ok   BBC News (business): 10 recent items
+07:01:08 feed ok   ESPNcricinfo (sports): 9 recent items
+07:01:08 feed ok   The Hindu (sports): 16 recent items
+07:01:08 feed ok   Times of India (sports): 7 recent items
+07:01:08 feed ok   Hindustan Times (sports): 7 recent items
+07:01:08 feed ok   The Hindu (entertainment): 1 recent items
+07:01:08 feed ok   Hindustan Times (entertainment): 9 recent items
+07:01:08 feed ok   NDTV (entertainment): 5 recent items
+07:01:09 feed ok   Times of India (entertainment): 17 recent items
+07:01:09 feed ok   News18 (entertainment): 14 recent items
+07:01:10 feed ok   Hindustan Times (auto): 0 recent items
+07:01:10 feed ok   ET Auto (auto): 0 recent items
+07:01:11 feed ok   Rushlane (auto): 0 recent items
+07:01:12 feed ok   News18 (auto): 0 recent items
+07:01:12 feed ok   Hindustan Times (viral): 2 recent items
+07:01:12 feed ok   India Today (viral): 0 recent items
+07:01:12 feed ok   NDTV (viral): 4 recent items
+07:01:13 feed ok   News18 (viral): 4 recent items
+07:01:14 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+07:01:14 collected 424 items from 37 feeds
+07:01:14 category queue (longest waiting first): sports, world, india, entertainment, viral
+07:01:14 candidate (3 sources: Hindustan Times, The Hindu, Times of India): World Chess Championship: After a high, D Gukesh crashes to defeat as Javokhir Sindarov on verge of victory
+07:01:14 gemini: skipping models out of quota today: gemini-3.8-flash
+07:01:26   amazon: card for 'chess board set': ToyTastic Magnetic Educational Chess Board Set with Folding 
+07:01:27   amazon: card for 'wooden chess board': Minimakers 12-Inch Foldable Wooden Chess Board Set with Stor
+07:01:27   image: Unsplash photo for 'chess board pieces' by Randy Fath
+07:01:27   PUBLISHED: World Chess Championship: Game 12 Mein Gukesh Ki Haar, Sindarov Title Ke Karib  -> 2026-12-09-0701-gukesh-sindarov-world-chess-championship-game-12.json (products: 2, sensitive: False)
+07:01:27 done: 1 published, 1 tried
