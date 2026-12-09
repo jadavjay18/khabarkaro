@@ -1,46 +1,46 @@
-07:01:04 feed ok   The Hindu (india): 40 recent items
-07:01:04 feed ok   Times of India (india): 37 recent items
-07:01:04 feed ok   Hindustan Times (india): 23 recent items
-07:01:05 feed ok   NDTV (india): 20 recent items
-07:01:05 feed ok   India Today (india): 23 recent items
-07:01:05 feed ok   BBC News (world): 9 recent items
-07:01:05 feed ok   The Hindu (world): 15 recent items
-07:01:05 feed ok   Al Jazeera (world): 25 recent items
-07:01:05 feed ok   Hindustan Times (world): 40 recent items
-07:01:06 feed ok   BBC News (world): 7 recent items
-07:01:06 feed ok   Gadgets 360 (tech): 3 recent items
-07:01:06 feed ok   The Hindu (tech): 1 recent items
-07:01:06 feed ok   Hindustan Times (tech): 0 recent items
-07:01:07 feed ok   Mint (tech): 2 recent items
-07:01:07 feed ok   BBC News (tech): 7 recent items
-07:01:07 feed ok   Mint (business): 11 recent items
-07:01:07 feed ok   Economic Times (business): 16 recent items
-07:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:01:07 feed ok   BBC News (business): 10 recent items
-07:01:08 feed ok   ESPNcricinfo (sports): 9 recent items
-07:01:08 feed ok   The Hindu (sports): 16 recent items
-07:01:08 feed ok   Times of India (sports): 7 recent items
-07:01:08 feed ok   Hindustan Times (sports): 7 recent items
-07:01:08 feed ok   The Hindu (entertainment): 1 recent items
-07:01:08 feed ok   Hindustan Times (entertainment): 9 recent items
-07:01:08 feed ok   NDTV (entertainment): 5 recent items
-07:01:09 feed ok   Times of India (entertainment): 17 recent items
-07:01:09 feed ok   News18 (entertainment): 14 recent items
-07:01:10 feed ok   Hindustan Times (auto): 0 recent items
-07:01:10 feed ok   ET Auto (auto): 0 recent items
-07:01:11 feed ok   Rushlane (auto): 0 recent items
-07:01:12 feed ok   News18 (auto): 0 recent items
-07:01:12 feed ok   Hindustan Times (viral): 2 recent items
-07:01:12 feed ok   India Today (viral): 0 recent items
-07:01:12 feed ok   NDTV (viral): 4 recent items
-07:01:13 feed ok   News18 (viral): 4 recent items
-07:01:14 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-07:01:14 collected 424 items from 37 feeds
-07:01:14 category queue (longest waiting first): sports, world, india, entertainment, viral
-07:01:14 candidate (3 sources: Hindustan Times, The Hindu, Times of India): World Chess Championship: After a high, D Gukesh crashes to defeat as Javokhir Sindarov on verge of victory
-07:01:14 gemini: skipping models out of quota today: gemini-3.8-flash
-07:01:26   amazon: card for 'chess board set': ToyTastic Magnetic Educational Chess Board Set with Folding 
-07:01:27   amazon: card for 'wooden chess board': Minimakers 12-Inch Foldable Wooden Chess Board Set with Stor
-07:01:27   image: Unsplash photo for 'chess board pieces' by Randy Fath
-07:01:27   PUBLISHED: World Chess Championship: Game 12 Mein Gukesh Ki Haar, Sindarov Title Ke Karib  -> 2026-12-09-0701-gukesh-sindarov-world-chess-championship-game-12.json (products: 2, sensitive: False)
-07:01:27 done: 1 published, 1 tried
+09:31:17 feed ok   The Hindu (india): 40 recent items
+09:31:17 feed ok   Times of India (india): 35 recent items
+09:31:17 feed ok   Hindustan Times (india): 26 recent items
+09:31:17 feed ok   NDTV (india): 20 recent items
+09:31:18 feed ok   India Today (india): 27 recent items
+09:31:18 feed ok   BBC News (world): 8 recent items
+09:31:18 feed ok   The Hindu (world): 13 recent items
+09:31:18 feed ok   Al Jazeera (world): 25 recent items
+09:31:18 feed ok   Hindustan Times (world): 40 recent items
+09:31:18 feed ok   BBC News (world): 6 recent items
+09:31:18 feed ok   Gadgets 360 (tech): 3 recent items
+09:31:19 feed ok   The Hindu (tech): 3 recent items
+09:31:19 feed ok   Hindustan Times (tech): 1 recent items
+09:31:19 feed ok   Mint (tech): 2 recent items
+09:31:19 feed ok   BBC News (tech): 7 recent items
+09:31:19 feed ok   Mint (business): 16 recent items
+09:31:19 feed ok   Economic Times (business): 22 recent items
+09:31:19 feed ok   The Hindu BusinessLine (business): 27 recent items
+09:31:20 feed ok   BBC News (business): 7 recent items
+09:31:20 feed ok   ESPNcricinfo (sports): 5 recent items
+09:31:20 feed ok   The Hindu (sports): 10 recent items
+09:31:20 feed ok   Times of India (sports): 10 recent items
+09:31:20 feed ok   Hindustan Times (sports): 7 recent items
+09:31:20 feed ok   The Hindu (entertainment): 1 recent items
+09:31:20 feed ok   Hindustan Times (entertainment): 11 recent items
+09:31:21 feed ok   NDTV (entertainment): 4 recent items
+09:31:21 feed ok   Times of India (entertainment): 17 recent items
+09:31:21 feed ok   News18 (entertainment): 12 recent items
+09:31:23 feed ok   Hindustan Times (auto): 0 recent items
+09:31:23 feed ok   ET Auto (auto): 0 recent items
+09:31:24 feed ok   Rushlane (auto): 2 recent items
+09:31:25 feed ok   News18 (auto): 1 recent items
+09:31:25 feed ok   Hindustan Times (viral): 4 recent items
+09:31:26 feed ok   India Today (viral): 0 recent items
+09:31:26 feed ok   NDTV (viral): 2 recent items
+09:31:27 feed ok   News18 (viral): 2 recent items
+09:31:27 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+09:31:27 collected 416 items from 37 feeds
+09:31:27 category queue (longest waiting first): business, auto, world, india, entertainment, viral, sports
+09:31:27 candidate (2 sources: NDTV, The Hindu BusinessLine): Sensex today | Stock Market Live Updates: Gift Nifty points to a steady start for Indian stocks despite weak Asian markets
+09:31:28 gemini: skipping models out of quota today: gemini-3.8-flash
+09:31:47   amazon: card for 'personal finance books': Let's Talk Money: You've Worked Hard for It, Now Make It Wor
+09:31:48   amazon: card for 'investing books': The Intelligent Investor : The Definitive Book on Value Inve
+09:31:49   image: Unsplash photo for 'stock market trading display' by Nick Chong
+09:31:49   PUBLISHED: US Fed Decision Se Pehle Indian Stock Market Flat, Sensex Aur Nifty Mein Chhoti Tezi  -> 2026-12-09-0931-indian-stock-market-sensex-nifty-us-fed-decision.json (products: 2, sensitive: False)
+09:31:49 done: 1 published, 1 tried
