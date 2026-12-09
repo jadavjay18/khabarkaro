@@ -1,47 +1,47 @@
-10:29:18 feed ok   The Hindu (india): 40 recent items
-10:29:18 feed ok   Times of India (india): 35 recent items
-10:29:18 feed ok   Hindustan Times (india): 32 recent items
-10:29:18 feed ok   NDTV (india): 20 recent items
-10:29:18 feed ok   India Today (india): 29 recent items
-10:29:18 feed ok   BBC News (world): 6 recent items
-10:29:19 feed ok   The Hindu (world): 14 recent items
-10:29:19 feed ok   Al Jazeera (world): 25 recent items
-10:29:19 feed ok   Hindustan Times (world): 40 recent items
-10:29:19 feed ok   BBC News (world): 5 recent items
-10:29:19 feed ok   Gadgets 360 (tech): 6 recent items
-10:29:20 feed ok   The Hindu (tech): 7 recent items
-10:29:20 feed ok   Hindustan Times (tech): 1 recent items
-10:29:20 feed ok   Mint (tech): 4 recent items
-10:29:20 feed ok   BBC News (tech): 7 recent items
-10:29:20 feed ok   Mint (business): 15 recent items
-10:29:21 feed ok   Economic Times (business): 20 recent items
-10:29:21 feed ok   The Hindu BusinessLine (business): 26 recent items
-10:29:21 feed ok   BBC News (business): 7 recent items
-10:29:22 feed ok   ESPNcricinfo (sports): 7 recent items
-10:29:22 feed ok   The Hindu (sports): 9 recent items
-10:29:22 feed ok   Times of India (sports): 10 recent items
-10:29:22 feed ok   Hindustan Times (sports): 8 recent items
-10:29:23 feed ok   The Hindu (entertainment): 1 recent items
-10:29:23 feed ok   Hindustan Times (entertainment): 9 recent items
-10:29:23 feed ok   NDTV (entertainment): 2 recent items
-10:29:23 feed ok   Times of India (entertainment): 16 recent items
-10:29:24 feed ok   News18 (entertainment): 14 recent items
-10:29:24 feed ok   Hindustan Times (auto): 0 recent items
-10:29:24 feed ok   ET Auto (auto): 0 recent items
-10:29:25 feed ok   Rushlane (auto): 2 recent items
-10:29:26 feed ok   News18 (auto): 1 recent items
-10:29:26 feed ok   Hindustan Times (viral): 6 recent items
-10:29:26 feed ok   India Today (viral): 0 recent items
-10:29:26 feed ok   NDTV (viral): 2 recent items
-10:29:27 feed ok   News18 (viral): 5 recent items
-10:29:27 feed ok   Good News Network (viral): 0 recent items
-10:29:27 collected 431 items from 37 feeds
-10:29:27 guide: Best wireless earbuds India mein (December 2026)
-10:29:29   amazon: 5 guide products for 'wireless earbuds bluetooth' (reviews not available)
-10:29:29 gemini: skipping models out of quota today: gemini-3.8-flash
-10:29:48   draft too short (535 words) - asking for a fuller version
-10:29:48 gemini: skipping models out of quota today: gemini-3.8-flash
-10:30:17   image: Unsplash photo for 'wireless earbuds' by TheRegisti
-10:30:17   PUBLISHED guide: Best wireless earbuds India mein (December 2026): Top TWS options -> 2026-12-09-1029-best-wireless-earbuds-india.json (products: 5)
-10:30:17 category queue (longest waiting first): auto, world, india, entertainment, viral, sports, business, tech
-10:30:17 done: 1 published, 0 tried
+12:31:22 feed ok   The Hindu (india): 40 recent items
+12:31:22 feed ok   Times of India (india): 34 recent items
+12:31:22 feed ok   Hindustan Times (india): 40 recent items
+12:31:22 feed ok   NDTV (india): 20 recent items
+12:31:23 feed ok   India Today (india): 31 recent items
+12:31:23 feed ok   BBC News (world): 3 recent items
+12:31:23 feed ok   The Hindu (world): 9 recent items
+12:31:23 feed ok   Al Jazeera (world): 25 recent items
+12:31:23 feed ok   Hindustan Times (world): 40 recent items
+12:31:24 feed ok   BBC News (world): 5 recent items
+12:31:24 feed ok   Gadgets 360 (tech): 7 recent items
+12:31:24 feed ok   The Hindu (tech): 11 recent items
+12:31:24 feed ok   Hindustan Times (tech): 1 recent items
+12:31:24 feed ok   Mint (tech): 5 recent items
+12:31:24 feed ok   BBC News (tech): 5 recent items
+12:31:24 feed ok   Mint (business): 14 recent items
+12:31:25 feed ok   Economic Times (business): 35 recent items
+12:31:25 feed ok   The Hindu BusinessLine (business): 40 recent items
+12:31:25 feed ok   BBC News (business): 7 recent items
+12:31:25 feed ok   ESPNcricinfo (sports): 7 recent items
+12:31:25 feed ok   The Hindu (sports): 6 recent items
+12:31:25 feed ok   Times of India (sports): 11 recent items
+12:31:26 feed ok   Hindustan Times (sports): 6 recent items
+12:31:26 feed ok   The Hindu (entertainment): 5 recent items
+12:31:26 feed ok   Hindustan Times (entertainment): 16 recent items
+12:31:26 feed ok   NDTV (entertainment): 7 recent items
+12:31:26 feed ok   Times of India (entertainment): 20 recent items
+12:31:27 feed ok   News18 (entertainment): 18 recent items
+12:31:28 feed ok   Hindustan Times (auto): 0 recent items
+12:31:28 feed ok   ET Auto (auto): 0 recent items
+12:31:29 feed ok   Rushlane (auto): 4 recent items
+12:31:29 feed ok   News18 (auto): 1 recent items
+12:31:30 feed ok   Hindustan Times (viral): 9 recent items
+12:31:31 feed ok   India Today (viral): 0 recent items
+12:31:31 feed ok   NDTV (viral): 4 recent items
+12:31:32 feed ok   News18 (viral): 8 recent items
+12:31:32 feed ok   Good News Network (viral): 0 recent items
+12:31:32 collected 494 items from 37 feeds
+12:31:32 category queue (longest waiting first): auto, world, india, entertainment, viral, sports, business, tech
+12:31:32 candidate (1 sources: Rushlane): Electric 2W Sales Nov 2026 – TVS, Bajaj, Ather, Hero Vida, Ampere, Ola, Rive, Bgauss, Simple
+12:31:34 gemini: skipping models out of quota today: gemini-3.8-flash
+12:32:24   amazon: card for 'electric scooter helmet': OTO2EYE Open Face Cap/Half Cap with Strap All Purpose Size M
+12:32:25   amazon: card for 'electric scooter cover': BIR Water Resistant Scooty Cover for Deltic Electric, Univer
+12:32:25   amazon: card for 'scooter body cover': Water Resistant & Dustproof Scooty Cover Compatible with Hon
+12:32:26   image: Unsplash photo for 'electric scooter charging station road' by Scott Evans
+12:32:26   PUBLISHED news: Electric Two-Wheeler Sales Nov 2026: TVS Top Par Bakaar, Bajaj Aur Ather Aage Badhe  -> 2026-12-09-1232-electric-two-wheeler-sales-november-2026-tvs-bajaj.json (products: 3, sensitive: False)
+12:32:26 done: 1 published, 1 tried
