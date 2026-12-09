@@ -92,14 +92,21 @@ def jsonld(p, cfg):
     }
     if p.get("share_image"):
         data["image"] = [p["share_image"]]
-    if p.get("type") in ("explainer", "guide"):
+    if p.get("type") in ("explainer", "guide", "evergreen"):
         data["@type"] = "Article"
+    if p.get("updated"):
+        data["dateModified"] = parse_date(p["updated"]).isoformat()
+    graph = [data]
     if p.get("faq"):
-        faq = {"@type": "FAQPage", "mainEntity": [
+        graph.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
-            for f in p["faq"] if f.get("q") and f.get("a")]}
-        ctx = data.pop("@context")
-        data = {"@context": ctx, "@graph": [data, faq]}
+            for f in p["faq"] if f.get("q") and f.get("a")]})
+    graph.append({"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg["base_url"] + "/"},
+        {"@type": "ListItem", "position": 2, "name": p["cat"]["name"], "item": f"{cfg['base_url']}/category/{p['cat']['slug']}/"},
+        {"@type": "ListItem", "position": 3, "name": p["title"][:110]}]})
+    ctx = data.pop("@context")
+    data = {"@context": ctx, "@graph": graph}
     # escape "</" so the JSON can't close the <script> tag
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
@@ -219,7 +226,7 @@ def build():
           + "".join(f"<url><loc>{cfg['base_url']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
                     for u, d in entries) + "</urlset>")
     cutoff = datetime.now(timezone.utc).timestamp() - 2 * 86400
-    news = [p for p in posts if p["dt"].timestamp() >= cutoff][:1000]
+    news = [p for p in posts if p["dt"].timestamp() >= cutoff and p.get("type") != "evergreen"][:1000]
     write("news-sitemap.xml",
           '<?xml version="1.0" encoding="UTF-8"?>'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'

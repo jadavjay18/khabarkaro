@@ -12,6 +12,7 @@
 .inline-prod .pimg img{max-width:100%;max-height:100%;object-fit:contain}
 .inline-prod .ip-txt{display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.4}
 .inline-prod .btn{align-self:flex-start}
+.sec-fig{margin:0 0 16px}.sec-fig img{width:100%;border-radius:var(--radius);display:block}.sec-fig figcaption{margin-top:6px}
 .faq{margin:24px 0}
 .faq details{border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:8px 0;background:#F9FAFB}
 .faq summary{font-weight:700;cursor:pointer}
@@ -50,6 +51,7 @@
     {% for para in p.body %}<p>{{ para }}</p>{% endfor %}
     {% for sec in p.sections %}
     <h2 class="hl">{{ sec.heading }}</h2>
+    {% if sec.image %}<figure class="sec-fig"><img src="{{ sec.image }}" alt="{{ sec.image_alt or sec.heading }}" loading="lazy">{% if sec.image_credit %}<figcaption class="meta">Photo: <a href="{{ sec.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ sec.image_credit.name }}</a> on <a href="{{ sec.image_credit.site_url or sec.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ sec.image_credit.site }}</a></figcaption>{% endif %}</figure>{% endif %}
     {% for para in sec.paragraphs %}<p>{{ para }}</p>{% endfor %}
     {% if sec.product and not p.sensitive %}
     <div class="inline-prod">

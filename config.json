@@ -17,7 +17,8 @@
     {"slug": "sports", "name": "Sports", "color": "#9A3412"},
     {"slug": "entertainment", "name": "Entertainment", "color": "#581C87"},
     {"slug": "auto", "name": "Auto", "color": "#334155"},
-    {"slug": "viral", "name": "Viral", "color": "#9D174D"}
+    {"slug": "viral", "name": "Viral", "color": "#9D174D"},
+    {"slug": "guides", "name": "Guides", "color": "#0F766E"}
   ],
   "super_deals_india": {
     "name": "Super Deals India",
