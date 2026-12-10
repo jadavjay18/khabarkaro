@@ -1,46 +1,46 @@
-17:01:06 feed ok   The Hindu (india): 40 recent items
-17:01:06 feed ok   Times of India (india): 40 recent items
-17:01:06 feed ok   Hindustan Times (india): 40 recent items
-17:01:06 feed ok   NDTV (india): 20 recent items
-17:01:07 feed ok   India Today (india): 35 recent items
-17:01:07 feed ok   BBC News (world): 16 recent items
-17:01:07 feed ok   The Hindu (world): 19 recent items
-17:01:07 feed ok   Al Jazeera (world): 25 recent items
-17:01:07 feed ok   Hindustan Times (world): 40 recent items
-17:01:07 feed ok   BBC News (world): 8 recent items
-17:01:08 feed ok   Gadgets 360 (tech): 24 recent items
-17:01:08 feed ok   The Hindu (tech): 8 recent items
-17:01:08 feed ok   Hindustan Times (tech): 2 recent items
-17:01:08 feed ok   Mint (tech): 8 recent items
-17:01:08 feed ok   BBC News (tech): 3 recent items
-17:01:08 feed ok   Mint (business): 21 recent items
-17:01:08 feed ok   Economic Times (business): 38 recent items
-17:01:09 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:01:09 feed ok   BBC News (business): 5 recent items
-17:01:09 feed ok   ESPNcricinfo (sports): 8 recent items
-17:01:09 feed ok   The Hindu (sports): 4 recent items
-17:01:09 feed ok   Times of India (sports): 20 recent items
-17:01:09 feed ok   Hindustan Times (sports): 7 recent items
-17:01:10 feed ok   The Hindu (entertainment): 18 recent items
-17:01:10 feed ok   Hindustan Times (entertainment): 29 recent items
-17:01:10 feed ok   NDTV (entertainment): 32 recent items
-17:01:10 feed ok   Times of India (entertainment): 20 recent items
-17:01:11 feed ok   News18 (entertainment): 24 recent items
-17:01:12 feed ok   Hindustan Times (auto): 0 recent items
-17:01:12 feed ok   ET Auto (auto): 3 recent items
-17:01:13 feed ok   Rushlane (auto): 7 recent items
-17:01:14 feed ok   News18 (auto): 3 recent items
-17:01:14 feed ok   Hindustan Times (viral): 11 recent items
-17:01:14 feed ok   India Today (viral): 0 recent items
-17:01:14 feed ok   NDTV (viral): 12 recent items
-17:01:15 feed ok   News18 (viral): 22 recent items
-17:01:15 feed ok   Good News Network (viral): 0 recent items
-17:01:15 collected 652 items from 37 feeds
-17:01:15 category queue (longest waiting first): tech, auto, india, entertainment, viral, world, business, sports
-17:01:15 candidate (2 sources: Gadgets 360, Mint): Apple's robotic HomeView could launch in 2027 with 9-inch display, AI features; WWDC preview likely
-17:01:18 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:01:36   amazon: card for 'smart home speaker': Amazon Echo Dot (5th Gen), smart speaker with Alexa+, vibran
-17:01:37   amazon: card for 'apple ipad display stand': Dyazo Aluminium Tablet Stand Holder with 360° Rotating Base,
-17:01:38   image: Unsplash photo for 'smart home display table' by Siân Wynn-Jones
-17:01:38   PUBLISHED news: Apple Robotic HomeView Smart Device 2027 Mein Ho Sakta Hai Launch: Reports  -> 2026-12-10-1701-apple-robotic-homeview-smart-device-launch-2027.json (products: 2, sensitive: False)
-17:01:38 done: 1 published, 1 tried
+19:31:20 feed ok   The Hindu (india): 40 recent items
+19:31:20 feed ok   Times of India (india): 35 recent items
+19:31:21 feed ok   Hindustan Times (india): 40 recent items
+19:31:21 feed ok   NDTV (india): 20 recent items
+19:31:21 feed ok   India Today (india): 33 recent items
+19:31:21 feed ok   BBC News (world): 15 recent items
+19:31:21 feed ok   The Hindu (world): 24 recent items
+19:31:21 feed ok   Al Jazeera (world): 25 recent items
+19:31:21 feed ok   Hindustan Times (world): 40 recent items
+19:31:22 feed ok   BBC News (world): 5 recent items
+19:31:22 feed ok   Gadgets 360 (tech): 30 recent items
+19:31:22 feed ok   The Hindu (tech): 8 recent items
+19:31:22 feed ok   Hindustan Times (tech): 3 recent items
+19:31:22 feed ok   Mint (tech): 8 recent items
+19:31:22 feed ok   BBC News (tech): 6 recent items
+19:31:22 feed ok   Mint (business): 22 recent items
+19:31:23 feed ok   Economic Times (business): 38 recent items
+19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:31:23 feed ok   BBC News (business): 10 recent items
+19:31:23 feed ok   ESPNcricinfo (sports): 9 recent items
+19:31:24 feed ok   The Hindu (sports): 11 recent items
+19:31:24 feed ok   Times of India (sports): 20 recent items
+19:31:24 feed ok   Hindustan Times (sports): 7 recent items
+19:31:24 feed ok   The Hindu (entertainment): 26 recent items
+19:31:24 feed ok   Hindustan Times (entertainment): 33 recent items
+19:31:24 feed ok   NDTV (entertainment): 35 recent items
+19:31:24 feed ok   Times of India (entertainment): 20 recent items
+19:31:25 feed ok   News18 (entertainment): 28 recent items
+19:31:26 feed ok   Hindustan Times (auto): 0 recent items
+19:31:26 feed ok   ET Auto (auto): 4 recent items
+19:31:28 feed ok   Rushlane (auto): 7 recent items
+19:31:28 feed ok   News18 (auto): 3 recent items
+19:31:29 feed ok   Hindustan Times (viral): 12 recent items
+19:31:29 feed ok   India Today (viral): 0 recent items
+19:31:29 feed ok   NDTV (viral): 15 recent items
+19:31:30 feed ok   News18 (viral): 27 recent items
+19:31:31 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+19:31:31 collected 699 items from 37 feeds
+19:31:31 category queue (longest waiting first): auto, india, entertainment, viral, world, business, sports, tech
+19:31:31 candidate (1 sources: ET Auto): JSW Group raises stake in MG Motor India to 47.5% with ₹1,750 crore investment: Report
+19:31:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:31:42   draft too short (241 words) - asking for a fuller version
+19:31:42 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:31:59   image: Unsplash photo for 'car factory assembly line' by Lilian Do Khac
+19:31:59   PUBLISHED news: JSW Group Ne MG Motor India Mein ₹1,750 Cr Nivesh Se Stake 47.5% Kiya  -> 2026-12-10-1931-jsw-group-raises-stake-in-mg-motor-india.json (products: 0, sensitive: True)
+19:31:59 done: 1 published, 1 tried
