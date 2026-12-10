@@ -1,50 +1,46 @@
-14:31:22 feed ok   The Hindu (india): 40 recent items
-14:31:22 feed ok   Times of India (india): 36 recent items
-14:31:22 feed ok   Hindustan Times (india): 40 recent items
-14:31:22 feed ok   NDTV (india): 20 recent items
-14:31:22 feed ok   India Today (india): 31 recent items
-14:31:22 feed ok   BBC News (world): 11 recent items
-14:31:22 feed ok   The Hindu (world): 17 recent items
-14:31:22 feed ok   Al Jazeera (world): 25 recent items
-14:31:23 feed ok   Hindustan Times (world): 40 recent items
-14:31:23 feed ok   BBC News (world): 4 recent items
-14:31:23 feed ok   Gadgets 360 (tech): 17 recent items
-14:31:23 feed ok   The Hindu (tech): 8 recent items
-14:31:23 feed ok   Hindustan Times (tech): 2 recent items
-14:31:23 feed ok   Mint (tech): 7 recent items
-14:31:23 feed ok   BBC News (tech): 3 recent items
-14:31:23 feed ok   Mint (business): 17 recent items
-14:31:23 feed ok   Economic Times (business): 38 recent items
-14:31:24 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:24 feed ok   BBC News (business): 7 recent items
-14:31:24 feed ok   ESPNcricinfo (sports): 6 recent items
-14:31:24 feed ok   The Hindu (sports): 1 recent items
-14:31:24 feed ok   Times of India (sports): 19 recent items
-14:31:24 feed ok   Hindustan Times (sports): 6 recent items
-14:31:24 feed ok   The Hindu (entertainment): 18 recent items
-14:31:24 feed ok   Hindustan Times (entertainment): 23 recent items
-14:31:25 feed ok   NDTV (entertainment): 22 recent items
-14:31:25 feed ok   Times of India (entertainment): 20 recent items
-14:31:26 feed ok   News18 (entertainment): 20 recent items
-14:31:26 feed ok   Hindustan Times (auto): 0 recent items
-14:31:27 feed ok   ET Auto (auto): 3 recent items
-14:31:28 feed ok   Rushlane (auto): 6 recent items
-14:31:29 feed ok   News18 (auto): 2 recent items
-14:31:29 feed ok   Hindustan Times (viral): 8 recent items
-14:31:29 feed ok   India Today (viral): 0 recent items
-14:31:29 feed ok   NDTV (viral): 10 recent items
-14:31:30 feed ok   News18 (viral): 16 recent items
-14:31:30 feed ok   Good News Network (viral): 0 recent items
-14:31:30 collected 583 items from 37 feeds
-14:31:30 category queue (longest waiting first): sports, tech, auto, india, entertainment, viral, world, business
-14:31:30 candidate (2 sources: India Today, Times of India): SA vs IND Live, one-off Test Day 2: Smriti fights on as India lose Shafali early
-14:31:31 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:31:44   draft too short (271 words) - asking for a fuller version
-14:31:52 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:31:57 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:04   amazon: card for 'cricket helmet': Cricket Helmet SG BLAZETECH Medium
-14:32:05   amazon: card for 'leather cricket ball': Club Leather Cricket Ball - Two Piece Club Size Match Cricke
-14:32:05   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Junior Size Bat (28 in
-14:32:05   image: tragedy-related story — headline card only
-14:32:05   PUBLISHED news: SA vs IND Women Test Day 2: Shafali Ke Jaldi Out Hone Ke Baad Smriti Aur Yastika Ka Sangharsh  -> 2026-12-10-1432-sa-vs-ind-women-test-day-2-report.json (products: 3, sensitive: False)
-14:32:05 done: 1 published, 1 tried
+17:01:06 feed ok   The Hindu (india): 40 recent items
+17:01:06 feed ok   Times of India (india): 40 recent items
+17:01:06 feed ok   Hindustan Times (india): 40 recent items
+17:01:06 feed ok   NDTV (india): 20 recent items
+17:01:07 feed ok   India Today (india): 35 recent items
+17:01:07 feed ok   BBC News (world): 16 recent items
+17:01:07 feed ok   The Hindu (world): 19 recent items
+17:01:07 feed ok   Al Jazeera (world): 25 recent items
+17:01:07 feed ok   Hindustan Times (world): 40 recent items
+17:01:07 feed ok   BBC News (world): 8 recent items
+17:01:08 feed ok   Gadgets 360 (tech): 24 recent items
+17:01:08 feed ok   The Hindu (tech): 8 recent items
+17:01:08 feed ok   Hindustan Times (tech): 2 recent items
+17:01:08 feed ok   Mint (tech): 8 recent items
+17:01:08 feed ok   BBC News (tech): 3 recent items
+17:01:08 feed ok   Mint (business): 21 recent items
+17:01:08 feed ok   Economic Times (business): 38 recent items
+17:01:09 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:01:09 feed ok   BBC News (business): 5 recent items
+17:01:09 feed ok   ESPNcricinfo (sports): 8 recent items
+17:01:09 feed ok   The Hindu (sports): 4 recent items
+17:01:09 feed ok   Times of India (sports): 20 recent items
+17:01:09 feed ok   Hindustan Times (sports): 7 recent items
+17:01:10 feed ok   The Hindu (entertainment): 18 recent items
+17:01:10 feed ok   Hindustan Times (entertainment): 29 recent items
+17:01:10 feed ok   NDTV (entertainment): 32 recent items
+17:01:10 feed ok   Times of India (entertainment): 20 recent items
+17:01:11 feed ok   News18 (entertainment): 24 recent items
+17:01:12 feed ok   Hindustan Times (auto): 0 recent items
+17:01:12 feed ok   ET Auto (auto): 3 recent items
+17:01:13 feed ok   Rushlane (auto): 7 recent items
+17:01:14 feed ok   News18 (auto): 3 recent items
+17:01:14 feed ok   Hindustan Times (viral): 11 recent items
+17:01:14 feed ok   India Today (viral): 0 recent items
+17:01:14 feed ok   NDTV (viral): 12 recent items
+17:01:15 feed ok   News18 (viral): 22 recent items
+17:01:15 feed ok   Good News Network (viral): 0 recent items
+17:01:15 collected 652 items from 37 feeds
+17:01:15 category queue (longest waiting first): tech, auto, india, entertainment, viral, world, business, sports
+17:01:15 candidate (2 sources: Gadgets 360, Mint): Apple's robotic HomeView could launch in 2027 with 9-inch display, AI features; WWDC preview likely
+17:01:18 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:01:36   amazon: card for 'smart home speaker': Amazon Echo Dot (5th Gen), smart speaker with Alexa+, vibran
+17:01:37   amazon: card for 'apple ipad display stand': Dyazo Aluminium Tablet Stand Holder with 360° Rotating Base,
+17:01:38   image: Unsplash photo for 'smart home display table' by Siân Wynn-Jones
+17:01:38   PUBLISHED news: Apple Robotic HomeView Smart Device 2027 Mein Ho Sakta Hai Launch: Reports  -> 2026-12-10-1701-apple-robotic-homeview-smart-device-launch-2027.json (products: 2, sensitive: False)
+17:01:38 done: 1 published, 1 tried
