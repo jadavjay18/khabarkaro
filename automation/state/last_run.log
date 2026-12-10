@@ -1,46 +1,50 @@
-19:31:34 feed ok   The Hindu (india): 40 recent items
-19:31:34 feed ok   Times of India (india): 37 recent items
-19:31:34 feed ok   Hindustan Times (india): 40 recent items
-19:31:34 feed ok   NDTV (india): 20 recent items
-19:31:34 feed ok   India Today (india): 34 recent items
-19:31:34 feed ok   BBC News (world): 9 recent items
-19:31:35 feed ok   The Hindu (world): 14 recent items
-19:31:35 feed ok   Al Jazeera (world): 25 recent items
-19:31:35 feed ok   Hindustan Times (world): 40 recent items
-19:31:35 feed ok   BBC News (world): 3 recent items
-19:31:35 feed ok   Gadgets 360 (tech): 28 recent items
-19:31:35 feed ok   The Hindu (tech): 13 recent items
-19:31:35 feed ok   Hindustan Times (tech): 6 recent items
-19:31:36 feed ok   Mint (tech): 10 recent items
-19:31:36 feed ok   BBC News (tech): 5 recent items
-19:31:36 feed ok   Mint (business): 21 recent items
-19:31:36 feed ok   Economic Times (business): 38 recent items
-19:31:36 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:36 feed ok   BBC News (business): 8 recent items
-19:31:36 feed ok   ESPNcricinfo (sports): 13 recent items
-19:31:37 feed ok   The Hindu (sports): 10 recent items
-19:31:37 feed ok   Times of India (sports): 16 recent items
-19:31:37 feed ok   Hindustan Times (sports): 9 recent items
-19:31:37 feed ok   The Hindu (entertainment): 14 recent items
-19:31:37 feed ok   Hindustan Times (entertainment): 32 recent items
-19:31:37 feed ok   NDTV (entertainment): 33 recent items
-19:31:37 feed ok   Times of India (entertainment): 20 recent items
-19:31:38 feed ok   News18 (entertainment): 40 recent items
-19:31:38 feed ok   Hindustan Times (auto): 0 recent items
-19:31:38 feed ok   ET Auto (auto): 1 recent items
-19:31:40 feed ok   Rushlane (auto): 8 recent items
-19:31:40 feed ok   News18 (auto): 2 recent items
-19:31:40 feed ok   Hindustan Times (viral): 21 recent items
-19:31:40 feed ok   India Today (viral): 0 recent items
-19:31:41 feed ok   NDTV (viral): 11 recent items
-19:31:41 feed ok   News18 (viral): 22 recent items
-19:31:42 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-19:31:42 collected 683 items from 37 feeds
-19:31:42 category queue (longest waiting first): entertainment, viral, sports, business, tech, auto, india, world
-19:31:42 candidate (4 sources: Hindustan Times, NDTV, News18, Times of India): Katrina Kaif hugs Vicky Kaushal, gives him a sweet kiss in unseen pics on their 5th wedding anniversary
-19:31:44 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:01   draft too short (433 words) - asking for a fuller version
-19:32:03 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:19   image: tragedy-related story — headline card only
-19:33:19   PUBLISHED news: Katrina Kaif Aur Vicky Kaushal Ne Manayi Shaadi Ki 5th Anniversary, Share Ki Unseen Photos  -> 2026-12-09-1933-katrina-kaif-vicky-kaushal-5th-wedding-anniversary-unseen-photos.json (products: 0, sensitive: True)
-19:33:19 done: 1 published, 1 tried
+07:01:05 feed ok   The Hindu (india): 40 recent items
+07:01:05 feed ok   Times of India (india): 33 recent items
+07:01:05 feed ok   Hindustan Times (india): 26 recent items
+07:01:05 feed ok   NDTV (india): 20 recent items
+07:01:05 feed ok   India Today (india): 35 recent items
+07:01:06 feed ok   BBC News (world): 9 recent items
+07:01:06 feed ok   The Hindu (world): 20 recent items
+07:01:06 feed ok   Al Jazeera (world): 25 recent items
+07:01:06 feed ok   Hindustan Times (world): 40 recent items
+07:01:06 feed ok   BBC News (world): 5 recent items
+07:01:06 feed ok   Gadgets 360 (tech): 3 recent items
+07:01:06 feed ok   The Hindu (tech): 1 recent items
+07:01:06 feed ok   Hindustan Times (tech): 0 recent items
+07:01:07 feed ok   Mint (tech): 2 recent items
+07:01:07 feed ok   BBC News (tech): 4 recent items
+07:01:07 feed ok   Mint (business): 16 recent items
+07:01:07 feed ok   Economic Times (business): 17 recent items
+07:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:07 feed ok   BBC News (business): 13 recent items
+07:01:08 feed ok   ESPNcricinfo (sports): 7 recent items
+07:01:08 feed ok   The Hindu (sports): 13 recent items
+07:01:08 feed ok   Times of India (sports): 7 recent items
+07:01:08 feed ok   Hindustan Times (sports): 7 recent items
+07:01:08 feed ok   The Hindu (entertainment): 5 recent items
+07:01:08 feed ok   Hindustan Times (entertainment): 10 recent items
+07:01:08 feed ok   NDTV (entertainment): 5 recent items
+07:01:08 feed ok   Times of India (entertainment): 17 recent items
+07:01:09 feed ok   News18 (entertainment): 9 recent items
+07:01:10 feed ok   Hindustan Times (auto): 0 recent items
+07:01:10 feed ok   ET Auto (auto): 1 recent items
+07:01:11 feed ok   Rushlane (auto): 1 recent items
+07:01:13 feed ok   News18 (auto): 0 recent items
+07:01:13 feed ok   Hindustan Times (viral): 3 recent items
+07:01:13 feed ok   India Today (viral): 0 recent items
+07:01:14 feed ok   NDTV (viral): 1 recent items
+07:01:15 feed ok   News18 (viral): 2 recent items
+07:01:15 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+07:01:15 collected 437 items from 37 feeds
+07:01:15 category queue (longest waiting first): viral, sports, business, auto, india, world, entertainment
+07:01:15 candidate (1 sources: NDTV): Siberian Tigers Turn Snow-Covered Slope Into A Slide At China Wildlife Park, Video Delights Internet
+07:01:15   skip: not enough source material (88 chars)
+07:01:15 candidate (1 sources: Hindustan Times): Bonjour Singh adds Punjabi twist to French lessons as language-learning AI reels gain traction
+07:02:30   draft too short (442 words) - asking for a fuller version
+07:03:19   amazon: card for 'french learning book': Practice Makes Perfect: Complete French All-in-One, Premium 
+07:03:20   amazon: card for 'wireless earphones': boAt Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment f
+07:03:21   amazon: card for 'french grammar practice': Easy Learning French Grammar and Practice: Trusted support f
+07:03:21   image: Unsplash photo for 'smartphone screen video' by Luciano Oliveira
+07:03:21   PUBLISHED news: Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha French Lessons  -> 2026-12-10-0703-bonjour-singh-ai-french-punjabi-lessons.json (products: 3, sensitive: False)
+07:03:21 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+07:03:21 done: 1 published, 2 tried
