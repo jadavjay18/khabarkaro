@@ -1,44 +1,45 @@
-09:31:27 feed ok   The Hindu (india): 40 recent items
-09:31:27 feed ok   Times of India (india): 36 recent items
-09:31:27 feed ok   Hindustan Times (india): 31 recent items
-09:31:28 feed ok   NDTV (india): 20 recent items
-09:31:28 feed ok   India Today (india): 31 recent items
-09:31:28 feed ok   BBC News (world): 7 recent items
-09:31:28 feed ok   The Hindu (world): 18 recent items
-09:31:28 feed ok   Al Jazeera (world): 25 recent items
-09:31:28 feed ok   Hindustan Times (world): 40 recent items
-09:31:29 feed ok   BBC News (world): 5 recent items
-09:31:29 feed ok   Gadgets 360 (tech): 0 recent items
-09:31:29 feed ok   The Hindu (tech): 2 recent items
-09:31:29 feed ok   Hindustan Times (tech): 0 recent items
-09:31:30 feed ok   Mint (tech): 2 recent items
-09:31:30 feed ok   BBC News (tech): 5 recent items
-09:31:30 feed ok   Mint (business): 16 recent items
-09:31:30 feed ok   Economic Times (business): 28 recent items
-09:31:30 feed ok   The Hindu BusinessLine (business): 22 recent items
-09:31:30 feed ok   BBC News (business): 9 recent items
-09:31:31 feed ok   ESPNcricinfo (sports): 6 recent items
-09:31:31 feed ok   The Hindu (sports): 8 recent items
-09:31:31 feed ok   Times of India (sports): 11 recent items
-09:31:31 feed ok   Hindustan Times (sports): 6 recent items
-09:31:31 feed ok   The Hindu (entertainment): 6 recent items
-09:31:31 feed ok   Hindustan Times (entertainment): 10 recent items
-09:31:32 feed ok   NDTV (entertainment): 4 recent items
-09:31:32 feed ok   Times of India (entertainment): 18 recent items
-09:31:32 feed ok   News18 (entertainment): 12 recent items
-09:31:33 feed ok   Hindustan Times (auto): 0 recent items
-09:31:33 feed ok   ET Auto (auto): 2 recent items
-09:31:34 feed ok   Rushlane (auto): 2 recent items
-09:31:35 feed ok   News18 (auto): 0 recent items
-09:31:35 feed ok   Hindustan Times (viral): 4 recent items
-09:31:35 feed ok   India Today (viral): 0 recent items
-09:31:35 feed ok   NDTV (viral): 2 recent items
-09:31:36 feed ok   News18 (viral): 4 recent items
-09:31:37 feed ok   Good News Network (viral): 0 recent items
-09:31:37 collected 432 items from 37 feeds
-09:31:37 category queue (longest waiting first): sports, business, auto, india, world, entertainment, viral
-09:31:37 candidate (7 sources: Al Jazeera, BBC News, Economic Times, Hindustan Times, India Today, The Hindu, Times of India): Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
-09:33:37 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-09:34:25   image: Unsplash photo for 'microchip circuit board electronics tech' by Umberto
-09:34:25   PUBLISHED news: Nvidia CEO Jensen Huang Ki Salary Bahi $1, Spy Scandal Aur Fines Ke Bich Bada Faisla  -> 2026-12-10-0934-nvidia-cuts-ceo-jensen-huang-salary-1-china-spy-scandal.json (products: 0, sensitive: True)
-09:34:25 done: 1 published, 1 tried
+12:01:05 feed ok   The Hindu (india): 40 recent items
+12:01:05 feed ok   Times of India (india): 36 recent items
+12:01:05 feed ok   Hindustan Times (india): 40 recent items
+12:01:05 feed ok   NDTV (india): 20 recent items
+12:01:06 feed ok   India Today (india): 32 recent items
+12:01:06 feed ok   BBC News (world): 12 recent items
+12:01:06 feed ok   The Hindu (world): 13 recent items
+12:01:06 feed ok   Al Jazeera (world): 25 recent items
+12:01:06 feed ok   Hindustan Times (world): 40 recent items
+12:01:07 feed ok   BBC News (world): 4 recent items
+12:01:07 feed ok   Gadgets 360 (tech): 3 recent items
+12:01:07 feed ok   The Hindu (tech): 4 recent items
+12:01:07 feed ok   Hindustan Times (tech): 1 recent items
+12:01:07 feed ok   Mint (tech): 5 recent items
+12:01:07 feed ok   BBC News (tech): 4 recent items
+12:01:07 feed ok   Mint (business): 15 recent items
+12:01:08 feed ok   Economic Times (business): 32 recent items
+12:01:08 feed ok   The Hindu BusinessLine (business): 34 recent items
+12:01:08 feed ok   BBC News (business): 9 recent items
+12:01:09 feed ok   ESPNcricinfo (sports): 6 recent items
+12:01:09 feed ok   The Hindu (sports): 1 recent items
+12:01:09 feed ok   Times of India (sports): 13 recent items
+12:01:09 feed ok   Hindustan Times (sports): 5 recent items
+12:01:09 feed ok   The Hindu (entertainment): 14 recent items
+12:01:09 feed ok   Hindustan Times (entertainment): 16 recent items
+12:01:09 feed ok   NDTV (entertainment): 9 recent items
+12:01:09 feed ok   Times of India (entertainment): 20 recent items
+12:01:10 feed ok   News18 (entertainment): 17 recent items
+12:01:11 feed ok   Hindustan Times (auto): 0 recent items
+12:01:11 feed ok   ET Auto (auto): 2 recent items
+12:01:13 feed ok   Rushlane (auto): 3 recent items
+12:01:13 feed ok   News18 (auto): 2 recent items
+12:01:14 feed ok   Hindustan Times (viral): 5 recent items
+12:01:14 feed ok   India Today (viral): 0 recent items
+12:01:14 feed ok   NDTV (viral): 6 recent items
+12:01:15 feed ok   News18 (viral): 11 recent items
+12:01:15 feed ok   Good News Network (viral): 0 recent items
+12:01:15 collected 499 items from 37 feeds
+12:01:15 category queue (longest waiting first): business, tech, auto, india, entertainment, viral, world
+12:01:15 candidate (4 sources: Economic Times, Mint, The Hindu, The Hindu BusinessLine): US not prepared to announce trade deal with India at G20: Secretary of State Rubio
+12:01:38   draft too short (594 words) - asking for a fuller version
+12:01:40 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:02:03   image: Unsplash photo for 'cargo container port shipping logistics' by Barrett Ward
+12:02:03   PUBLISHED explainer: India US Trade Deal Status: Miami G20 Summit Mein Elaan Kyu Nahi? Samjhiye Aasaan Bhasha Mein  -> 2026-12-10-1202-india-us-trade-deal-status-g20-summit-explainer.json (products: 0, sensitive: False)
+12:02:03 done: 1 published, 1 tried
