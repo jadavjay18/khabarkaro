@@ -1,45 +1,50 @@
-12:01:05 feed ok   The Hindu (india): 40 recent items
-12:01:05 feed ok   Times of India (india): 36 recent items
-12:01:05 feed ok   Hindustan Times (india): 40 recent items
-12:01:05 feed ok   NDTV (india): 20 recent items
-12:01:06 feed ok   India Today (india): 32 recent items
-12:01:06 feed ok   BBC News (world): 12 recent items
-12:01:06 feed ok   The Hindu (world): 13 recent items
-12:01:06 feed ok   Al Jazeera (world): 25 recent items
-12:01:06 feed ok   Hindustan Times (world): 40 recent items
-12:01:07 feed ok   BBC News (world): 4 recent items
-12:01:07 feed ok   Gadgets 360 (tech): 3 recent items
-12:01:07 feed ok   The Hindu (tech): 4 recent items
-12:01:07 feed ok   Hindustan Times (tech): 1 recent items
-12:01:07 feed ok   Mint (tech): 5 recent items
-12:01:07 feed ok   BBC News (tech): 4 recent items
-12:01:07 feed ok   Mint (business): 15 recent items
-12:01:08 feed ok   Economic Times (business): 32 recent items
-12:01:08 feed ok   The Hindu BusinessLine (business): 34 recent items
-12:01:08 feed ok   BBC News (business): 9 recent items
-12:01:09 feed ok   ESPNcricinfo (sports): 6 recent items
-12:01:09 feed ok   The Hindu (sports): 1 recent items
-12:01:09 feed ok   Times of India (sports): 13 recent items
-12:01:09 feed ok   Hindustan Times (sports): 5 recent items
-12:01:09 feed ok   The Hindu (entertainment): 14 recent items
-12:01:09 feed ok   Hindustan Times (entertainment): 16 recent items
-12:01:09 feed ok   NDTV (entertainment): 9 recent items
-12:01:09 feed ok   Times of India (entertainment): 20 recent items
-12:01:10 feed ok   News18 (entertainment): 17 recent items
-12:01:11 feed ok   Hindustan Times (auto): 0 recent items
-12:01:11 feed ok   ET Auto (auto): 2 recent items
-12:01:13 feed ok   Rushlane (auto): 3 recent items
-12:01:13 feed ok   News18 (auto): 2 recent items
-12:01:14 feed ok   Hindustan Times (viral): 5 recent items
-12:01:14 feed ok   India Today (viral): 0 recent items
-12:01:14 feed ok   NDTV (viral): 6 recent items
-12:01:15 feed ok   News18 (viral): 11 recent items
-12:01:15 feed ok   Good News Network (viral): 0 recent items
-12:01:15 collected 499 items from 37 feeds
-12:01:15 category queue (longest waiting first): business, tech, auto, india, entertainment, viral, world
-12:01:15 candidate (4 sources: Economic Times, Mint, The Hindu, The Hindu BusinessLine): US not prepared to announce trade deal with India at G20: Secretary of State Rubio
-12:01:38   draft too short (594 words) - asking for a fuller version
-12:01:40 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:02:03   image: Unsplash photo for 'cargo container port shipping logistics' by Barrett Ward
-12:02:03   PUBLISHED explainer: India US Trade Deal Status: Miami G20 Summit Mein Elaan Kyu Nahi? Samjhiye Aasaan Bhasha Mein  -> 2026-12-10-1202-india-us-trade-deal-status-g20-summit-explainer.json (products: 0, sensitive: False)
-12:02:03 done: 1 published, 1 tried
+14:31:22 feed ok   The Hindu (india): 40 recent items
+14:31:22 feed ok   Times of India (india): 36 recent items
+14:31:22 feed ok   Hindustan Times (india): 40 recent items
+14:31:22 feed ok   NDTV (india): 20 recent items
+14:31:22 feed ok   India Today (india): 31 recent items
+14:31:22 feed ok   BBC News (world): 11 recent items
+14:31:22 feed ok   The Hindu (world): 17 recent items
+14:31:22 feed ok   Al Jazeera (world): 25 recent items
+14:31:23 feed ok   Hindustan Times (world): 40 recent items
+14:31:23 feed ok   BBC News (world): 4 recent items
+14:31:23 feed ok   Gadgets 360 (tech): 17 recent items
+14:31:23 feed ok   The Hindu (tech): 8 recent items
+14:31:23 feed ok   Hindustan Times (tech): 2 recent items
+14:31:23 feed ok   Mint (tech): 7 recent items
+14:31:23 feed ok   BBC News (tech): 3 recent items
+14:31:23 feed ok   Mint (business): 17 recent items
+14:31:23 feed ok   Economic Times (business): 38 recent items
+14:31:24 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:24 feed ok   BBC News (business): 7 recent items
+14:31:24 feed ok   ESPNcricinfo (sports): 6 recent items
+14:31:24 feed ok   The Hindu (sports): 1 recent items
+14:31:24 feed ok   Times of India (sports): 19 recent items
+14:31:24 feed ok   Hindustan Times (sports): 6 recent items
+14:31:24 feed ok   The Hindu (entertainment): 18 recent items
+14:31:24 feed ok   Hindustan Times (entertainment): 23 recent items
+14:31:25 feed ok   NDTV (entertainment): 22 recent items
+14:31:25 feed ok   Times of India (entertainment): 20 recent items
+14:31:26 feed ok   News18 (entertainment): 20 recent items
+14:31:26 feed ok   Hindustan Times (auto): 0 recent items
+14:31:27 feed ok   ET Auto (auto): 3 recent items
+14:31:28 feed ok   Rushlane (auto): 6 recent items
+14:31:29 feed ok   News18 (auto): 2 recent items
+14:31:29 feed ok   Hindustan Times (viral): 8 recent items
+14:31:29 feed ok   India Today (viral): 0 recent items
+14:31:29 feed ok   NDTV (viral): 10 recent items
+14:31:30 feed ok   News18 (viral): 16 recent items
+14:31:30 feed ok   Good News Network (viral): 0 recent items
+14:31:30 collected 583 items from 37 feeds
+14:31:30 category queue (longest waiting first): sports, tech, auto, india, entertainment, viral, world, business
+14:31:30 candidate (2 sources: India Today, Times of India): SA vs IND Live, one-off Test Day 2: Smriti fights on as India lose Shafali early
+14:31:31 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:44   draft too short (271 words) - asking for a fuller version
+14:31:52 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:57 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:04   amazon: card for 'cricket helmet': Cricket Helmet SG BLAZETECH Medium
+14:32:05   amazon: card for 'leather cricket ball': Club Leather Cricket Ball - Two Piece Club Size Match Cricke
+14:32:05   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Junior Size Bat (28 in
+14:32:05   image: tragedy-related story — headline card only
+14:32:05   PUBLISHED news: SA vs IND Women Test Day 2: Shafali Ke Jaldi Out Hone Ke Baad Smriti Aur Yastika Ka Sangharsh  -> 2026-12-10-1432-sa-vs-ind-women-test-day-2-report.json (products: 3, sensitive: False)
+14:32:05 done: 1 published, 1 tried
