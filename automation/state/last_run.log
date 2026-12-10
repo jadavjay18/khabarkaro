@@ -1,50 +1,44 @@
-07:01:05 feed ok   The Hindu (india): 40 recent items
-07:01:05 feed ok   Times of India (india): 33 recent items
-07:01:05 feed ok   Hindustan Times (india): 26 recent items
-07:01:05 feed ok   NDTV (india): 20 recent items
-07:01:05 feed ok   India Today (india): 35 recent items
-07:01:06 feed ok   BBC News (world): 9 recent items
-07:01:06 feed ok   The Hindu (world): 20 recent items
-07:01:06 feed ok   Al Jazeera (world): 25 recent items
-07:01:06 feed ok   Hindustan Times (world): 40 recent items
-07:01:06 feed ok   BBC News (world): 5 recent items
-07:01:06 feed ok   Gadgets 360 (tech): 3 recent items
-07:01:06 feed ok   The Hindu (tech): 1 recent items
-07:01:06 feed ok   Hindustan Times (tech): 0 recent items
-07:01:07 feed ok   Mint (tech): 2 recent items
-07:01:07 feed ok   BBC News (tech): 4 recent items
-07:01:07 feed ok   Mint (business): 16 recent items
-07:01:07 feed ok   Economic Times (business): 17 recent items
-07:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:01:07 feed ok   BBC News (business): 13 recent items
-07:01:08 feed ok   ESPNcricinfo (sports): 7 recent items
-07:01:08 feed ok   The Hindu (sports): 13 recent items
-07:01:08 feed ok   Times of India (sports): 7 recent items
-07:01:08 feed ok   Hindustan Times (sports): 7 recent items
-07:01:08 feed ok   The Hindu (entertainment): 5 recent items
-07:01:08 feed ok   Hindustan Times (entertainment): 10 recent items
-07:01:08 feed ok   NDTV (entertainment): 5 recent items
-07:01:08 feed ok   Times of India (entertainment): 17 recent items
-07:01:09 feed ok   News18 (entertainment): 9 recent items
-07:01:10 feed ok   Hindustan Times (auto): 0 recent items
-07:01:10 feed ok   ET Auto (auto): 1 recent items
-07:01:11 feed ok   Rushlane (auto): 1 recent items
-07:01:13 feed ok   News18 (auto): 0 recent items
-07:01:13 feed ok   Hindustan Times (viral): 3 recent items
-07:01:13 feed ok   India Today (viral): 0 recent items
-07:01:14 feed ok   NDTV (viral): 1 recent items
-07:01:15 feed ok   News18 (viral): 2 recent items
-07:01:15 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
-07:01:15 collected 437 items from 37 feeds
-07:01:15 category queue (longest waiting first): viral, sports, business, auto, india, world, entertainment
-07:01:15 candidate (1 sources: NDTV): Siberian Tigers Turn Snow-Covered Slope Into A Slide At China Wildlife Park, Video Delights Internet
-07:01:15   skip: not enough source material (88 chars)
-07:01:15 candidate (1 sources: Hindustan Times): Bonjour Singh adds Punjabi twist to French lessons as language-learning AI reels gain traction
-07:02:30   draft too short (442 words) - asking for a fuller version
-07:03:19   amazon: card for 'french learning book': Practice Makes Perfect: Complete French All-in-One, Premium 
-07:03:20   amazon: card for 'wireless earphones': boAt Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment f
-07:03:21   amazon: card for 'french grammar practice': Easy Learning French Grammar and Practice: Trusted support f
-07:03:21   image: Unsplash photo for 'smartphone screen video' by Luciano Oliveira
-07:03:21   PUBLISHED news: Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha French Lessons  -> 2026-12-10-0703-bonjour-singh-ai-french-punjabi-lessons.json (products: 3, sensitive: False)
-07:03:21 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-07:03:21 done: 1 published, 2 tried
+09:31:27 feed ok   The Hindu (india): 40 recent items
+09:31:27 feed ok   Times of India (india): 36 recent items
+09:31:27 feed ok   Hindustan Times (india): 31 recent items
+09:31:28 feed ok   NDTV (india): 20 recent items
+09:31:28 feed ok   India Today (india): 31 recent items
+09:31:28 feed ok   BBC News (world): 7 recent items
+09:31:28 feed ok   The Hindu (world): 18 recent items
+09:31:28 feed ok   Al Jazeera (world): 25 recent items
+09:31:28 feed ok   Hindustan Times (world): 40 recent items
+09:31:29 feed ok   BBC News (world): 5 recent items
+09:31:29 feed ok   Gadgets 360 (tech): 0 recent items
+09:31:29 feed ok   The Hindu (tech): 2 recent items
+09:31:29 feed ok   Hindustan Times (tech): 0 recent items
+09:31:30 feed ok   Mint (tech): 2 recent items
+09:31:30 feed ok   BBC News (tech): 5 recent items
+09:31:30 feed ok   Mint (business): 16 recent items
+09:31:30 feed ok   Economic Times (business): 28 recent items
+09:31:30 feed ok   The Hindu BusinessLine (business): 22 recent items
+09:31:30 feed ok   BBC News (business): 9 recent items
+09:31:31 feed ok   ESPNcricinfo (sports): 6 recent items
+09:31:31 feed ok   The Hindu (sports): 8 recent items
+09:31:31 feed ok   Times of India (sports): 11 recent items
+09:31:31 feed ok   Hindustan Times (sports): 6 recent items
+09:31:31 feed ok   The Hindu (entertainment): 6 recent items
+09:31:31 feed ok   Hindustan Times (entertainment): 10 recent items
+09:31:32 feed ok   NDTV (entertainment): 4 recent items
+09:31:32 feed ok   Times of India (entertainment): 18 recent items
+09:31:32 feed ok   News18 (entertainment): 12 recent items
+09:31:33 feed ok   Hindustan Times (auto): 0 recent items
+09:31:33 feed ok   ET Auto (auto): 2 recent items
+09:31:34 feed ok   Rushlane (auto): 2 recent items
+09:31:35 feed ok   News18 (auto): 0 recent items
+09:31:35 feed ok   Hindustan Times (viral): 4 recent items
+09:31:35 feed ok   India Today (viral): 0 recent items
+09:31:35 feed ok   NDTV (viral): 2 recent items
+09:31:36 feed ok   News18 (viral): 4 recent items
+09:31:37 feed ok   Good News Network (viral): 0 recent items
+09:31:37 collected 432 items from 37 feeds
+09:31:37 category queue (longest waiting first): sports, business, auto, india, world, entertainment, viral
+09:31:37 candidate (7 sources: Al Jazeera, BBC News, Economic Times, Hindustan Times, India Today, The Hindu, Times of India): Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
+09:33:37 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+09:34:25   image: Unsplash photo for 'microchip circuit board electronics tech' by Umberto
+09:34:25   PUBLISHED news: Nvidia CEO Jensen Huang Ki Salary Bahi $1, Spy Scandal Aur Fines Ke Bich Bada Faisla  -> 2026-12-10-0934-nvidia-cuts-ceo-jensen-huang-salary-1-china-spy-scandal.json (products: 0, sensitive: True)
+09:34:25 done: 1 published, 1 tried
