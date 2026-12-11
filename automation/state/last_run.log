@@ -1,45 +1,44 @@
-12:00:58 feed ok   The Hindu (india): 40 recent items
-12:00:58 feed ok   Times of India (india): 36 recent items
-12:00:59 feed ok   Hindustan Times (india): 40 recent items
-12:00:59 feed ok   NDTV (india): 20 recent items
-12:00:59 feed ok   India Today (india): 30 recent items
-12:00:59 feed ok   BBC News (world): 17 recent items
-12:00:59 feed ok   The Hindu (world): 16 recent items
-12:00:59 feed ok   Al Jazeera (world): 25 recent items
-12:01:00 feed ok   Hindustan Times (world): 40 recent items
-12:01:00 feed ok   BBC News (world): 3 recent items
-12:01:00 feed ok   Gadgets 360 (tech): 4 recent items
-12:01:00 feed ok   The Hindu (tech): 6 recent items
-12:01:00 feed ok   Hindustan Times (tech): 1 recent items
-12:01:00 feed ok   Mint (tech): 3 recent items
-12:01:00 feed ok   BBC News (tech): 4 recent items
-12:01:00 feed ok   Mint (business): 9 recent items
-12:01:01 feed ok   Economic Times (business): 33 recent items
-12:01:01 feed ok   The Hindu BusinessLine (business): 40 recent items
-12:01:01 feed ok   BBC News (business): 8 recent items
-12:01:01 feed ok   ESPNcricinfo (sports): 6 recent items
-12:01:01 feed ok   The Hindu (sports): 4 recent items
-12:01:01 feed ok   Times of India (sports): 16 recent items
-12:01:02 feed ok   Hindustan Times (sports): 8 recent items
-12:01:02 feed ok   The Hindu (entertainment): 8 recent items
-12:01:02 feed ok   Hindustan Times (entertainment): 21 recent items
-12:01:02 feed ok   NDTV (entertainment): 10 recent items
-12:01:02 feed ok   Times of India (entertainment): 20 recent items
-12:01:03 feed ok   News18 (entertainment): 19 recent items
-12:01:04 feed ok   Hindustan Times (auto): 0 recent items
-12:01:04 feed ok   ET Auto (auto): 0 recent items
-12:01:05 feed ok   Rushlane (auto): 2 recent items
-12:01:06 feed ok   News18 (auto): 1 recent items
-12:01:07 feed ok   Hindustan Times (viral): 7 recent items
-12:01:07 feed ok   India Today (viral): 0 recent items
-12:01:07 feed ok   NDTV (viral): 2 recent items
-12:01:08 feed ok   News18 (viral): 8 recent items
-12:01:08 feed ok   Good News Network (viral): 0 recent items
-12:01:08 collected 507 items from 37 feeds
-12:01:09   image: Unsplash photo for 'business finance office' by Jakub Żerdzicki
-12:01:09 guide: Best power bank India mein (December 2026)
-12:01:10   amazon: 5 guide products for 'power bank fast charging' (reviews not available)
-12:01:51   image: Unsplash photo for 'power bank' by Sai Balaji Varma Gadhiraju
-12:01:51   PUBLISHED guide: Best Power Bank India Mein (December 2026): Top 5 Reliable Options -> 2026-12-11-1201-best-power-bank-india.json (products: 5)
-12:01:51 category queue (longest waiting first): india, entertainment, viral, sports, auto, business, world, tech
-12:01:51 done: 1 published, 0 tried
+14:31:23 feed ok   The Hindu (india): 40 recent items
+14:31:23 feed ok   Times of India (india): 36 recent items
+14:31:23 feed ok   Hindustan Times (india): 40 recent items
+14:31:23 feed ok   NDTV (india): 20 recent items
+14:31:23 feed ok   India Today (india): 32 recent items
+14:31:24 feed ok   BBC News (world): 16 recent items
+14:31:24 feed ok   The Hindu (world): 26 recent items
+14:31:24 feed ok   Al Jazeera (world): 25 recent items
+14:31:24 feed ok   Hindustan Times (world): 40 recent items
+14:31:24 feed ok   BBC News (world): 2 recent items
+14:31:24 feed ok   Gadgets 360 (tech): 10 recent items
+14:31:24 feed ok   The Hindu (tech): 7 recent items
+14:31:24 feed ok   Hindustan Times (tech): 2 recent items
+14:31:25 feed ok   Mint (tech): 3 recent items
+14:31:25 feed ok   BBC News (tech): 3 recent items
+14:31:25 feed ok   Mint (business): 10 recent items
+14:31:25 feed ok   Economic Times (business): 37 recent items
+14:31:25 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:25 feed ok   BBC News (business): 9 recent items
+14:31:26 feed ok   ESPNcricinfo (sports): 3 recent items
+14:31:26 feed ok   The Hindu (sports): 2 recent items
+14:31:26 feed ok   Times of India (sports): 17 recent items
+14:31:26 feed ok   Hindustan Times (sports): 8 recent items
+14:31:26 feed ok   The Hindu (entertainment): 12 recent items
+14:31:26 feed ok   Hindustan Times (entertainment): 28 recent items
+14:31:26 feed ok   NDTV (entertainment): 17 recent items
+14:31:26 feed ok   Times of India (entertainment): 20 recent items
+14:31:27 feed ok   News18 (entertainment): 24 recent items
+14:31:28 feed ok   Hindustan Times (auto): 0 recent items
+14:31:28 feed ok   ET Auto (auto): 1 recent items
+14:31:29 feed ok   Rushlane (auto): 3 recent items
+14:31:30 feed ok   News18 (auto): 1 recent items
+14:31:30 feed ok   Hindustan Times (viral): 10 recent items
+14:31:30 feed ok   India Today (viral): 0 recent items
+14:31:30 feed ok   NDTV (viral): 2 recent items
+14:31:31 feed ok   News18 (viral): 16 recent items
+14:31:31 feed ok   Good News Network (viral): 0 recent items
+14:31:31 collected 562 items from 37 feeds
+14:31:31 category queue (longest waiting first): india, entertainment, viral, sports, auto, business, world, tech
+14:31:31 candidate (4 sources: Hindustan Times, The Hindu, The Hindu BusinessLine, Times of India): PM Modi Arrives in Prague for India-Czech Republic Strategic Partnership Talks
+14:31:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:54   image: Unsplash photo for 'diplomatic meeting flags' by Zulfugar Karimov
+14:31:54   PUBLISHED news: India-Czech Republic Ties Strategic Partnership Mein Elevate: PM Modi Ka Prague Daura  -> 2026-12-11-1431-india-czech-republic-strategic-partnership-pm-modi-prague-visit.json (products: 0, sensitive: True)
+14:31:54 done: 1 published, 1 tried
