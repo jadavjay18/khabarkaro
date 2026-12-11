@@ -5,7 +5,11 @@ Both are free for commercial use. We show a credit on every photo, and for
 Unsplash we follow their API guidelines: hotlink the image URL they return,
 credit the photographer + Unsplash with UTM links, and ping the download
 endpoint when a photo is used.
+
+Posts about a named person also try Wikimedia Commons first (only CC BY,
+CC BY-SA, CC0 or public-domain photos, credited with photographer and licence).
 """
+import html
 import os
 import re
 
@@ -63,6 +67,8 @@ _ELSEWHERE = {"london", "westminster", "british", "england", "washington", "capi
               "america", "american", "usa", "rome", "italy", "germany", "berlin", "thailand", "bangkok",
               "japan", "china", "chinese", "hungary", "budapest", "canada", "australia"}
 
+_RELAXED = False  # generic category fallback: any safe photo for the query is fine
+
 
 def _india_query(query):
     return bool(re.search(r"\bindian?\b", query or "", re.I))
@@ -72,6 +78,8 @@ def _shows_subject(query, description):
     """True when the photo description mentions a specific word of the query
     (not just 'building' or 'people'), allowing simple synonyms. For an India
     query, a photo described as being in another country is rejected."""
+    if _RELAXED:
+        return True
     desc = set(_words(description))
     if _india_query(query) and desc & _ELSEWHERE:
         return False
@@ -177,7 +185,84 @@ def has_provider():
     return bool(os.environ.get("UNSPLASH_ACCESS_KEY", "").strip() or os.environ.get("PEXELS_API_KEY", "").strip())
 
 
-def find_photo(query, log):
+# --- Wikimedia Commons: real photos of named people, only freely licensed ---
+_NAME_SKIP = {"aaj", "kal", "ka", "ki", "ke", "ko", "ne", "par", "mein", "se", "aur", "ya", "hai", "hain", "kya",
+              "kaise", "kyun", "big", "new", "top", "best", "how", "why", "what", "the", "and", "for", "india",
+              "indian", "news", "live", "update", "updates", "sales", "price", "prices", "guide", "explained",
+              "nov", "dec", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "bada",
+              "badi", "pehli", "pehla", "naya", "nayi", "bharat", "desh", "sarkar", "khabar", "video", "photo"}
+_LICENSE_OK = re.compile(r"^(cc[ -]by(?![ -]n[cd])|cc0|public domain|pd\b)", re.I)
+
+
+def person_names(title):
+    """Likely names of people/organisations in a headline: 2-3 capitalised words in a row."""
+    out = []
+    for m in re.finditer(r"\b([A-Z][a-z]{3,}(?:\s+[A-Z][a-z]{3,}){1,2})\b", title or ""):
+        words = m.group(1).split()
+        if any(w.lower() in _NAME_SKIP for w in words):
+            continue
+        out.append(m.group(1))
+    return out[:2]
+
+
+def _commons(name, log):
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "generator": "search", "gsrsearch": f'"{name}"', "gsrnamespace": 6,
+            "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1200,
+            "format": "json"}, headers={"User-Agent": "KhabarKaro/1.0 (support@superdealsind.com)"}, timeout=20)
+        pages = list((r.json().get("query") or {}).get("pages", {}).values())
+    except Exception as e:
+        log(f"  image: Commons error {e}")
+        return None
+    tokens = [t.lower() for t in name.split()]
+    for pg in sorted(pages, key=lambda x: x.get("index", 99)):
+        info = (pg.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        title = pg.get("title", "").lower()
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        if info.get("mime") != "image/jpeg" or not all(t in title for t in tokens):
+            continue
+        if not _LICENSE_OK.search(lic) or (info.get("width") or 0) < 800 or not info.get("thumburl"):
+            continue
+        year = re.search(r"(20\d\d|19\d\d)", (meta.get("DateTimeOriginal") or {}).get("value", ""))
+        if year and int(year.group(1)) < 2012:
+            continue
+        artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"
+        log(f"  image: Wikimedia Commons photo of '{name}' ({lic}) by {artist}")
+        return {
+            "image": info["thumburl"],
+            "image_alt": name,
+            "image_credit": {"name": artist, "url": info.get("descriptionurl") or "https://commons.wikimedia.org",
+                             "site": f"Wikimedia Commons, {lic}", "site_url": "https://commons.wikimedia.org"},
+        }
+    return None
+
+
+CATEGORY_QUERY = {"india": "india city street", "world": "world globe map", "tech": "technology gadgets",
+                  "business": "business finance office", "sports": "sports stadium", "entertainment": "cinema theater",
+                  "auto": "car road", "viral": "smartphone social media", "guides": "online shopping"}
+
+
+def category_photo(category, log):
+    """Last resort so no safe post is left without a picture: a generic photo for its section."""
+    global _RELAXED
+    q = CATEGORY_QUERY.get(category)
+    if not q:
+        return None
+    _RELAXED = True
+    try:
+        return find_photo(q, log)
+    finally:
+        _RELAXED = False
+
+
+def find_photo(query, log, title=None, sensitive=False):
+    if title and not sensitive:
+        for name in person_names(title):
+            photo = _commons(name, log)
+            if photo:
+                return photo
     query = (query or "").strip()
     if not query:
         return None
