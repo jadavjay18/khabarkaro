@@ -43,5 +43,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "gold jewelry and fuel pump station",
-  "image_checked": true
+  "image_checked": true,
+  "image": "https://images.unsplash.com/photo-1711097383282-28097ae16b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjBmaW5hbmNlJTIwb2ZmaWNlfGVufDF8MHx8fDE3OTY5NzA2Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "a person holding a piece of paper over a laptop",
+  "image_credit": {
+    "name": "Jakub Żerdzicki",
+    "url": "https://unsplash.com/@jakubzerdzicki?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "fallback_checked": true
 }
