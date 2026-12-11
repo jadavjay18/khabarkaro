@@ -1,44 +1,46 @@
-14:31:23 feed ok   The Hindu (india): 40 recent items
-14:31:23 feed ok   Times of India (india): 36 recent items
-14:31:23 feed ok   Hindustan Times (india): 40 recent items
-14:31:23 feed ok   NDTV (india): 20 recent items
-14:31:23 feed ok   India Today (india): 32 recent items
-14:31:24 feed ok   BBC News (world): 16 recent items
-14:31:24 feed ok   The Hindu (world): 26 recent items
-14:31:24 feed ok   Al Jazeera (world): 25 recent items
-14:31:24 feed ok   Hindustan Times (world): 40 recent items
-14:31:24 feed ok   BBC News (world): 2 recent items
-14:31:24 feed ok   Gadgets 360 (tech): 10 recent items
-14:31:24 feed ok   The Hindu (tech): 7 recent items
-14:31:24 feed ok   Hindustan Times (tech): 2 recent items
-14:31:25 feed ok   Mint (tech): 3 recent items
-14:31:25 feed ok   BBC News (tech): 3 recent items
-14:31:25 feed ok   Mint (business): 10 recent items
-14:31:25 feed ok   Economic Times (business): 37 recent items
-14:31:25 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:25 feed ok   BBC News (business): 9 recent items
-14:31:26 feed ok   ESPNcricinfo (sports): 3 recent items
-14:31:26 feed ok   The Hindu (sports): 2 recent items
-14:31:26 feed ok   Times of India (sports): 17 recent items
-14:31:26 feed ok   Hindustan Times (sports): 8 recent items
-14:31:26 feed ok   The Hindu (entertainment): 12 recent items
-14:31:26 feed ok   Hindustan Times (entertainment): 28 recent items
-14:31:26 feed ok   NDTV (entertainment): 17 recent items
-14:31:26 feed ok   Times of India (entertainment): 20 recent items
-14:31:27 feed ok   News18 (entertainment): 24 recent items
-14:31:28 feed ok   Hindustan Times (auto): 0 recent items
-14:31:28 feed ok   ET Auto (auto): 1 recent items
-14:31:29 feed ok   Rushlane (auto): 3 recent items
-14:31:30 feed ok   News18 (auto): 1 recent items
-14:31:30 feed ok   Hindustan Times (viral): 10 recent items
-14:31:30 feed ok   India Today (viral): 0 recent items
-14:31:30 feed ok   NDTV (viral): 2 recent items
-14:31:31 feed ok   News18 (viral): 16 recent items
-14:31:31 feed ok   Good News Network (viral): 0 recent items
-14:31:31 collected 562 items from 37 feeds
-14:31:31 category queue (longest waiting first): india, entertainment, viral, sports, auto, business, world, tech
-14:31:31 candidate (4 sources: Hindustan Times, The Hindu, The Hindu BusinessLine, Times of India): PM Modi Arrives in Prague for India-Czech Republic Strategic Partnership Talks
-14:31:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:31:54   image: Unsplash photo for 'diplomatic meeting flags' by Zulfugar Karimov
-14:31:54   PUBLISHED news: India-Czech Republic Ties Strategic Partnership Mein Elevate: PM Modi Ka Prague Daura  -> 2026-12-11-1431-india-czech-republic-strategic-partnership-pm-modi-prague-visit.json (products: 0, sensitive: True)
-14:31:54 done: 1 published, 1 tried
+17:01:04 feed ok   The Hindu (india): 40 recent items
+17:01:04 feed ok   Times of India (india): 40 recent items
+17:01:04 feed ok   Hindustan Times (india): 40 recent items
+17:01:05 feed ok   NDTV (india): 20 recent items
+17:01:05 feed ok   India Today (india): 34 recent items
+17:01:05 feed ok   BBC News (world): 14 recent items
+17:01:05 feed ok   The Hindu (world): 30 recent items
+17:01:06 feed ok   Al Jazeera (world): 25 recent items
+17:01:06 feed ok   Hindustan Times (world): 40 recent items
+17:01:06 feed ok   BBC News (world): 3 recent items
+17:01:06 feed ok   Gadgets 360 (tech): 23 recent items
+17:01:06 feed ok   The Hindu (tech): 7 recent items
+17:01:07 feed ok   Hindustan Times (tech): 2 recent items
+17:01:07 feed ok   Mint (tech): 3 recent items
+17:01:07 feed ok   BBC News (tech): 4 recent items
+17:01:07 feed ok   Mint (business): 13 recent items
+17:01:07 feed ok   Economic Times (business): 37 recent items
+17:01:08 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:01:08 feed ok   BBC News (business): 11 recent items
+17:01:08 feed ok   ESPNcricinfo (sports): 4 recent items
+17:01:09 feed ok   The Hindu (sports): 5 recent items
+17:01:09 feed ok   Times of India (sports): 18 recent items
+17:01:09 feed ok   Hindustan Times (sports): 12 recent items
+17:01:09 feed ok   The Hindu (entertainment): 13 recent items
+17:01:10 feed ok   Hindustan Times (entertainment): 38 recent items
+17:01:10 feed ok   NDTV (entertainment): 29 recent items
+17:01:10 feed ok   Times of India (entertainment): 20 recent items
+17:01:10 feed ok   News18 (entertainment): 31 recent items
+17:01:11 feed ok   Hindustan Times (auto): 0 recent items
+17:01:11 feed ok   ET Auto (auto): 1 recent items
+17:01:12 feed ok   Rushlane (auto): 4 recent items
+17:01:13 feed ok   News18 (auto): 2 recent items
+17:01:13 feed ok   Hindustan Times (viral): 14 recent items
+17:01:13 feed ok   India Today (viral): 0 recent items
+17:01:14 feed ok   NDTV (viral): 2 recent items
+17:01:14 feed ok   News18 (viral): 25 recent items
+17:01:15 feed ok   Good News Network (viral): 0 recent items
+17:01:15 collected 644 items from 37 feeds
+17:01:15 category queue (longest waiting first): entertainment, viral, sports, auto, business, world, tech, india
+17:01:15 candidate (4 sources: Hindustan Times, NDTV, News18, Times of India): Eetha director Laxman Utekar clarifies Nana Patekar was never part of Shraddha Kapoor-starrer
+17:01:20 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:02:00   draft too short (364 words) - asking for a fuller version
+17:02:02 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:02:52   image: tragedy-related story — headline card only
+17:02:52   PUBLISHED news: Laxman Utekar Clarifies: Shraddha Kapoor Ki 'Eetha' Mein Nahi The Late Nana Patekar  -> 2026-12-11-1702-laxman-utekar-clarifies-nana-patekar-not-in-eetha.json (products: 0, sensitive: True)
+17:02:52 done: 1 published, 1 tried
