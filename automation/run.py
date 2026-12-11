@@ -77,11 +77,24 @@ def backfill_images():
                 for k in ("image", "image_alt", "image_credit", "image_checked"):
                     p.pop(k, None)
             path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        if p.get("image") or p.get("image_checked") or not p.get("image_query"):
+        if p.get("image") or p.get("fallback_checked") or p.get("type") == "evergreen":
             continue
-        if safety.is_tragedy(post_text(p)):
+        if safety.is_tragedy(post_text(p)) or p.get("sensitive"):
             continue
-        photo = images.find_photo(p["image_query"], log)
+        if p.get("image_checked"):
+            # earlier try found nothing: one more go with a generic photo for its section
+            photo = images.category_photo(p.get("category"), log)
+            if photo is None and not images.has_provider():
+                return
+            if photo:
+                p.update(photo)
+                p["image_verified"] = True
+            p["fallback_checked"] = True
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            continue
+        if not p.get("image_query"):
+            continue
+        photo = images.find_photo(p["image_query"], log, title=p.get("title"))
         if photo is None and not images.has_provider():
             return  # no key yet; try again next run
         if photo:
@@ -262,7 +275,7 @@ def publish_guide(cfg, auto, models):
     prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
     out = _record(post, "guide", model, prods, False)
     out["slug"] = unique_slug(out["slug"])
-    photo = images.find_photo(out["image_query"], log)
+    photo = images.find_photo(out["image_query"], log) or images.category_photo(out["category"], log)
     if photo:
         out.update(photo)
         out["image_verified"] = True
@@ -531,7 +544,8 @@ def main():
         if kind == "explainer":
             explainer_due = False
         if not safety.is_tragedy(post_text(out)):
-            photo = images.find_photo(out["image_query"], log)
+            photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive) \
+                or images.category_photo(out["category"], log)
             if photo:
                 out.update(photo)
                 out["image_verified"] = True
