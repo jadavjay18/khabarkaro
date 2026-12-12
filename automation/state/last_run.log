@@ -1,97 +1,83 @@
-16:54:17 feed ok   The Hindu (india): 40 recent items
-16:54:17 feed ok   Times of India (india): 38 recent items
-16:54:18 feed ok   Hindustan Times (india): 40 recent items
-16:54:18 feed ok   NDTV (india): 20 recent items
-16:54:18 feed ok   India Today (india): 33 recent items
-16:54:18 feed ok   BBC News (world): 8 recent items
-16:54:18 feed ok   The Hindu (world): 19 recent items
-16:54:18 feed ok   Al Jazeera (world): 25 recent items
-16:54:18 feed ok   Hindustan Times (world): 29 recent items
-16:54:19 feed ok   BBC News (world): 2 recent items
-16:54:19 feed ok   Gadgets 360 (tech): 5 recent items
-16:54:19 feed ok   The Hindu (tech): 1 recent items
-16:54:19 feed ok   Hindustan Times (tech): 1 recent items
-16:54:19 feed ok   Mint (tech): 4 recent items
-16:54:19 feed ok   BBC News (tech): 2 recent items
-16:54:19 feed ok   Mint (business): 21 recent items
-16:54:20 feed ok   Economic Times (business): 34 recent items
-16:54:20 feed ok   The Hindu BusinessLine (business): 40 recent items
-16:54:20 feed ok   BBC News (business): 2 recent items
-16:54:20 feed ok   ESPNcricinfo (sports): 4 recent items
-16:54:20 feed ok   The Hindu (sports): 4 recent items
-16:54:20 feed ok   Times of India (sports): 18 recent items
-16:54:21 feed ok   Hindustan Times (sports): 4 recent items
-16:54:21 feed ok   The Hindu (entertainment): 11 recent items
-16:54:21 feed ok   Hindustan Times (entertainment): 27 recent items
-16:54:21 feed ok   NDTV (entertainment): 21 recent items
-16:54:21 feed ok   Times of India (entertainment): 20 recent items
-16:54:22 feed ok   News18 (entertainment): 28 recent items
-16:54:22 feed ok   ET Auto (auto): 2 recent items
-16:54:23 feed ok   Rushlane (auto): 4 recent items
-16:54:23 feed ok   CarToq (auto): 10 recent items
-16:54:23 feed ok   Gaadiwaadi (auto): 6 recent items
-16:54:24 feed ok   Hindustan Times (viral): 13 recent items
-16:54:24 feed ok   NDTV (viral): 5 recent items
-16:54:25 feed ok   News18 (viral): 19 recent items
-16:54:25 feed ok   The Better India (viral): 3 recent items
-16:54:25 collected 563 items from 36 feeds
-16:54:25   image: Unsplash photo for 'sale shopping bags' by Jacek Dylag
-16:54:26   image: Unsplash photo for 'delivery boxes' by Claudio Schwarz
-16:54:26   image: Unsplash photo for 'grocery shopping basket' by Amigo Mobility
-16:54:26   evergreen: updated 2026-12-09-1435-online-shopping-mein-paise-kaise-bachayein.json
-16:54:27   image: no matching Unsplash photo for 'financial chart screen'
-16:54:27   image: Unsplash photo for 'financial chart' by Markus Spiske
-16:54:28   image: no matching Unsplash photo for 'calculator shopping'
-16:54:28   image: no photo clearly matches — headline card will be used
-16:54:28   image: no matching Unsplash photo for 'wishlist online shopping'
-16:54:29   image: no matching Unsplash photo for 'wishlist online'
-16:54:29   image: no photo clearly matches — headline card will be used
-16:54:29   evergreen: updated 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json
-16:54:30   image: Unsplash photo for 'credit card online payment' by rupixen
-16:54:30   image: Unsplash photo for 'credit card shopping' by rupixen
-16:54:31   image: no matching Unsplash photo for 'bank statement calculator'
-16:54:31   image: no matching Unsplash photo for 'bank statement'
-16:54:31   image: no photo clearly matches — headline card will be used
-16:54:32   image: Unsplash photo for 'comparing prices smartphone' by PiggyBank
-16:54:32   image: Unsplash photo for 'credit card wallet' by Emil Kalibradov
-16:54:33   image: Unsplash photo for 'person planning budget notebook' by Jakub Żerdzicki
-16:54:33   evergreen: updated 2026-12-12-1640-no-cost-emi-kya-hai-sach-mein-free-hai.json
-16:54:33   image: Unsplash photo for 'credit card shopping' by rupixen
-16:54:33   image: Unsplash photo for 'online payment smartphone' by CardMapr.nl
-16:54:34   image: Unsplash photo for 'wallet money cash' by Allef Vinicius
-16:54:34   image: no matching Unsplash photo for 'reading terms smartphone'
-16:54:35   image: no matching Unsplash photo for 'reading term'
-16:54:35   image: no photo clearly matches — headline card will be used
-16:54:35   image: no matching Unsplash photo for 'calculator shopping'
-16:54:35   image: no photo clearly matches — headline card will be used
-16:54:35   image: Unsplash photo for 'shopping bags sale' by Jacek Dylag
-16:54:35   evergreen: updated 2026-12-12-1643-bank-offer-instant-discount-cashback-mein-fark.json
-16:54:36   image: Unsplash photo for 'delivery package boxes' by Claudio Schwarz
-16:54:36   image: Unsplash photo for 'smartphone shopping app' by abillion
-16:54:37   image: Unsplash photo for 'person using smartphone app' by Rob Hampson
-16:54:37   image: Unsplash photo for 'opening cardboard box' by Kelli McClintock
-16:54:38   image: no matching Unsplash photo for 'bank account mobile banking'
-16:54:38   image: no matching Unsplash photo for 'bank account'
-16:54:38   image: no photo clearly matches — headline card will be used
-16:54:38   image: Unsplash photo for 'customer support headset' by Siwawut Phoophinyo
-16:54:38   evergreen: updated 2026-12-12-1646-amazon-flipkart-par-return-refund-kaise-karein.json
-16:54:39   image: Unsplash photo for 'cyber security phone lock' by Dan Nelson
-16:54:39   image: Unsplash photo for 'laptop online shopping website' by SumUp
-16:54:40   image: Unsplash photo for 'smartphone text message' by Brett Wharton
-16:54:40   image: Unsplash HTTP 403 Rate Limit Exceeded
-16:54:40   image: Unsplash HTTP 403 Rate Limit Exceeded
-16:54:40   image: no photo clearly matches — headline card will be used
-16:54:40 category queue (longest waiting first): sports, india, entertainment, viral, auto, business, world
-16:54:40 candidate (2 sources: Economic Times, The Hindu): Iyer’s ODI future under cloud as skipper Gill ‘earmarks’ Ishan as No. 4 for SA World Cup
-16:55:08   amazon: card for 'cricket leather ball': Club Leather Cricket Ball - Two Piece Club Size Match Cricke
-16:55:09   amazon: card for 'cricket batting gloves': SSS Sports PVC Dotted Cricket Batting Gloves for Soft Tennis
-16:55:10   amazon: card for 'english willow cricket bat': English Willow Cricket Bat for Leather Ball Full Size 6 – Hi
-16:55:10   image: Unsplash HTTP 403 Rate Limit Exceeded
-16:55:10   image: Unsplash HTTP 403 Rate Limit Exceeded
-16:55:10   image: no photo clearly matches — headline card will be used
-16:55:11   image: Unsplash HTTP 403 Rate Limit Exceeded
-16:55:11   image: Unsplash HTTP 403 Rate Limit Exceeded
-16:55:11   image: no photo clearly matches — headline card will be used
-16:55:11   PUBLISHED news: IND vs SL: Ishan Kishan Bane No. 4 Batter, Shreyas Iyer Playing 11 Se Bahar  -> 2026-12-12-1655-ishan-kishan-replaces-shreyas-iyer-odi-number-four.json (products: 3, sensitive: False)
-16:55:11 held back 2 death/violence stories (need 5+ sources, max 1 a day)
-16:55:11 done: 1 published, 1 tried
+19:01:01 feed ok   The Hindu (india): 40 recent items
+19:01:01 feed ok   Times of India (india): 39 recent items
+19:01:01 feed ok   Hindustan Times (india): 40 recent items
+19:01:01 feed ok   NDTV (india): 20 recent items
+19:01:02 feed ok   India Today (india): 32 recent items
+19:01:02 feed ok   BBC News (world): 8 recent items
+19:01:02 feed ok   The Hindu (world): 16 recent items
+19:01:02 feed ok   Al Jazeera (world): 25 recent items
+19:01:03 feed ok   Hindustan Times (world): 32 recent items
+19:01:03 feed ok   BBC News (world): 2 recent items
+19:01:03 feed ok   Gadgets 360 (tech): 7 recent items
+19:01:03 feed ok   The Hindu (tech): 1 recent items
+19:01:04 feed ok   Hindustan Times (tech): 1 recent items
+19:01:04 feed ok   Mint (tech): 5 recent items
+19:01:04 feed ok   BBC News (tech): 1 recent items
+19:01:04 feed ok   Mint (business): 25 recent items
+19:01:04 feed ok   Economic Times (business): 35 recent items
+19:01:05 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:01:05 feed ok   BBC News (business): 2 recent items
+19:01:05 feed ok   ESPNcricinfo (sports): 6 recent items
+19:01:05 feed ok   The Hindu (sports): 9 recent items
+19:01:05 feed ok   Times of India (sports): 17 recent items
+19:01:05 feed ok   Hindustan Times (sports): 4 recent items
+19:01:05 feed ok   The Hindu (entertainment): 13 recent items
+19:01:05 feed ok   Hindustan Times (entertainment): 28 recent items
+19:01:05 feed ok   NDTV (entertainment): 28 recent items
+19:01:05 feed ok   Times of India (entertainment): 20 recent items
+19:01:06 feed ok   News18 (entertainment): 32 recent items
+19:01:06 feed ok   ET Auto (auto): 2 recent items
+19:01:08 feed ok   Rushlane (auto): 5 recent items
+19:01:08 feed ok   CarToq (auto): 11 recent items
+19:01:08 feed ok   Gaadiwaadi (auto): 6 recent items
+19:01:08 feed ok   Hindustan Times (viral): 16 recent items
+19:01:08 feed ok   NDTV (viral): 6 recent items
+19:01:09 feed ok   News18 (viral): 26 recent items
+19:01:09 feed ok   The Better India (viral): 3 recent items
+19:01:09 collected 603 items from 36 feeds
+19:01:10   image: Unsplash photo for 'sports stadium' by Krzysztof Dubiel
+19:01:10   image: no matching Unsplash photo for 'calculator finance'
+19:01:10   image: no photo clearly matches — headline card will be used
+19:01:10   evergreen: updated 2026-12-12-1640-no-cost-emi-kya-hai-sach-mein-free-hai.json
+19:01:11   image: Unsplash photo for 'smartphone reading' by Mohamed M
+19:01:11   image: Unsplash photo for 'calculator' by Aaron Lefler
+19:01:11   evergreen: updated 2026-12-12-1643-bank-offer-instant-discount-cashback-mein-fark.json
+19:01:11   image: Unsplash photo for 'mobile banking app' by Atlantic Money
+19:01:11   evergreen: updated 2026-12-12-1646-amazon-flipkart-par-return-refund-kaise-karein.json
+19:01:12   image: Unsplash photo for 'cyber security phone lock' by Dan Nelson
+19:01:12   image: Unsplash photo for 'laptop online shopping website' by SumUp
+19:01:13   image: Unsplash photo for 'smartphone text message' by Brett Wharton
+19:01:13   image: Unsplash photo for 'phone call scam warning' by David Hahn
+19:01:14   image: Unsplash photo for 'secure online payment' by SumUp
+19:01:14   image: Unsplash photo for 'emergency phone call' by Timur Repin
+19:01:14   evergreen: updated 2026-12-12-1649-online-shopping-fraud-se-kaise-bachein.json
+19:01:15   image: Unsplash photo for 'price chart graph' by Nicholas Cappello
+19:01:15   image: Unsplash photo for 'sale tag discount' by Sasun Bughdaryan
+19:01:15   image: Unsplash photo for 'laptop analytics graph' by Luke Chesser
+19:01:16   image: no matching Unsplash photo for 'smartphone notification'
+19:01:16   image: no photo clearly matches — headline card will be used
+19:01:16   image: no matching Unsplash photo for 'wishlist online shopping'
+19:01:17   image: no matching Unsplash photo for 'wishlist online'
+19:01:17   image: no photo clearly matches — headline card will be used
+19:01:17   image: no matching Unsplash photo for 'person checking phone deals'
+19:01:18   image: Unsplash photo for 'checking phone' by Daria Nepriakhina 🇺🇦
+19:01:18   evergreen: updated 2026-12-12-1652-price-history-kaise-check-karein-sale-asli-hai-ya-nahi.json
+19:01:18   image: Unsplash photo for 'wireless earbuds' by TheRegisti
+19:01:18   image: Unsplash photo for 'person wearing earbuds' by Hc Digital
+19:01:19   image: Unsplash photo for 'earbuds charging case' by Aaina Sharma
+19:01:19   image: no matching Unsplash photo for 'noise cancelling headphones'
+19:01:19   image: Unsplash photo for 'noise cancelling' by SJ 📸
+19:01:20   image: Unsplash photo for 'running with earbuds' by Vitaly Gariev
+19:01:20   image: no matching Unsplash photo for 'smartphone bluetooth connection'
+19:01:20   image: no matching Unsplash photo for 'smartphone bluetooth'
+19:01:20   image: no photo clearly matches — headline card will be used
+19:01:22   amazon: card for 'tws earbuds bluetooth': OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-
+19:01:22   amazon: card for 'earbuds with anc': OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-
+19:01:22   evergreen: updated 2026-12-12-1655-earbuds-kharidne-se-pehle-zaroori-baatein.json
+19:01:22 category queue (longest waiting first): india, entertainment, viral, auto, business, world, sports
+19:01:22 candidate (5 sources: Economic Times, Hindustan Times, India Today, NDTV, The Hindu BusinessLine): Rajnath Singh gets 'SHER', India's first 100% indigenous AK-203 rifle
+19:02:39   draft too short (415 words) - asking for a fuller version
+19:02:44 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:03:08   image: Unsplash photo for 'assault rifle military equipment' by Specna Arms
+19:03:08   PUBLISHED news: Defence Minister Rajnath Singh Ko Mili 100% Desi AK-203 Rifle 'SHER', Amethi Plant Mein Hui Handover  -> 2026-12-12-1903-rajnath-singh-indigenous-ak-203-rifle-sher.json (products: 0, sensitive: False)
+19:03:08 done: 1 published, 1 tried

@@ -37,7 +37,8 @@
       "paragraphs": [
         "Kai banks EMI banane par ek processing fee lete hain jo order ke baad statement mein dikhti hai. Iske alawa jo byaaj discount se adjust hota hai, us byaaj par GST lagta hai — yeh GST aapko dena padta hai. Isliye 'No Cost' EMI par bhi kul kharch thoda zyada ho sakta hai.",
         "Checkout page par EMI plan ke details ya 'know more' link kholkar dekhein ki processing fee kitni hai. Bank ki website ya app par bhi EMI charges ki list hoti hai. Agar fee aur GST milakar discount se zyada ho jaayein to yeh deal fayde ki nahi rahti."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Full payment price se tulna karein",

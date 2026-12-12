@@ -20,7 +20,16 @@
       "paragraphs": [
         "'70% OFF' dekh kar lagta hai ki badi bachat hai, par discount MRP se calculate hota hai, aur kai products asal mein hamesha MRP se kaafi neeche hi bikte hain. Asli sawaal yeh hai: kya aaj ki keemat pichhle kuch hafton ya mahino se kam hai?",
         "Kai baar sale se pehle keemat thodi badha di jaati hai aur sale mein wapas laakar 'discount' dikhaya jaata hai. Price history dekhne se yeh khel saaf dikh jaata hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1768839721483-c4501b5d6eb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c2FsZSUyMHRhZyUyMGRpc2NvdW50fGVufDF8MHx8fDE3OTcwODIyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "Red tag with \"sale 50%\" text on black background",
+      "image_credit": {
+        "name": "Sasun Bughdaryan",
+        "url": "https://unsplash.com/@sasun1990?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Price tracker kya hota hai?",
@@ -28,7 +37,16 @@
       "paragraphs": [
         "Price tracker websites aur browser extensions products ki keemat roz record karte hain aur ek graph dikhate hain — kab keemat sabse kam thi, kab zyada. Product ka link paste karke ya product page par extension se yeh graph dekh sakte hain.",
         "Kai trackers 'lowest price' aur 'average price' bhi dikhate hain. Agar aaj ki keemat lowest ke kareeb hai to deal achhi hai; average se upar hai to intezaar karna behtar hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8bGFwdG9wJTIwYW5hbHl0aWNzJTIwZ3JhcGh8ZW58MXwwfHx8MTc5NzA4MjI3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "graphs of performance analytics on a laptop screen",
+      "image_credit": {
+        "name": "Luke Chesser",
+        "url": "https://unsplash.com/@lukechesser?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Price alert lagakar sahi time par kharidein",
@@ -36,7 +54,8 @@
       "paragraphs": [
         "Zyadatar price trackers mein alert ka option hota hai: apni pasand ki keemat daalein, aur jab product us keemat par aaye to email ya notification aa jaata hai. Isse baar-baar app kholne ki zaroorat nahi padti.",
         "Shopping apps ki wishlist bhi kaam aati hai — kuch apps wishlist ke products par price drop ki suchna dete hain. Jo cheez turant nahi chahiye, use wishlist mein daalkar chhod dena achhi aadat hai."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Sale se pehle ki taiyari",
@@ -44,7 +63,8 @@
       "paragraphs": [
         "Badi sale se ek-do hafte pehle jo products lene hain unki list aur aaj ki keemat note kar lein. Sale ke din tulna karna aasaan ho jaata hai aur impulse mein galat cheez lene se bachte hain.",
         "Bank offer, coupon aur exchange offer milakar final price nikaalein, phir price history se compare karein. Tabhi pata chalega ki sale ka 'best price' sach mein best hai."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Deal channels ke saath price history",
@@ -52,7 +72,16 @@
       "paragraphs": [
         "Deal channels par roz kai offers aate hain. Kisi deal par order karne se pehle ek baar price history dekh lena achha rehta hai, khaas kar mehenge electronics par.",
         "Jo deal lowest price ke kareeb ho aur jaana-pehchana seller ho, wahi sabse bharosemand hoti hai. Jaldbaazi mein 'sirf 10 minute' wale offer ko bhi ek nazar check karein."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1485712207830-8a665e701494?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8OHx8Y2hlY2tpbmclMjBwaG9uZXxlbnwxfDB8fHwxNzk3MDgyMjc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "woman holding phone",
+      "image_credit": {
+        "name": "Daria Nepriakhina 🇺🇦",
+        "url": "https://unsplash.com/@epicantus?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     }
   ],
   "why_it_matters": "Price history dekhna 30 second ka kaam hai, par isse aap nakli discount se bachte hain aur sahi waqt par kharidte hain. Sale ka asli faayda wahi uthata hai jo keemat ka record jaanta ho.",
@@ -73,5 +102,15 @@
       "q": "MRP se discount kyun bharosemand nahi?",
       "a": "Kyunki product aksar MRP se kaafi neeche bikta hai. Pichhli asli keemat se tulna karna sahi tareeka hai."
     }
-  ]
+  ],
+  "image": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8cHJpY2UlMjBjaGFydCUyMGdyYXBofGVufDF8MHx8fDE3OTcwODIyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "close-up photo of monitor displaying graph",
+  "image_credit": {
+    "name": "Nicholas Cappello",
+    "url": "https://unsplash.com/@bash__profile?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
