@@ -1,0 +1,96 @@
+{
+  "type": "explainer",
+  "slug": "airline-data-breach-ryanair-wizz-air-explained",
+  "title": "Airlines Data Breach Kya Hai? Ryanair Aur Wizz Air Hack Ka Asar Samjhiye",
+  "summary": "Ryanair aur Wizz Air samet kayi airlines ka data leak hua hai. Janiye third-party data breach kya hota hai aur passengers par iska kya asar padta hai.",
+  "category": "business",
+  "date": "2026-12-12T09:32:01+05:30",
+  "key_points": [
+    "Ryanair ke lagbhag 500,000 customers ka personal data third-party vendor Apexx ke system se leak hua.",
+    "Jet2 ke kareeb 75,000 customers ka data aur 23 logon ki payment details bhi prabhavit hui hain.",
+    "Wizz Air ne ek alag security incident mein customer accounts ke email aur passwords leak hone ki jaankari di.",
+    "Experts ke mutabik bina banking details ke bhi chori hua data phishing aur social engineering scams mein use ho sakta hai."
+  ],
+  "sections": [
+    {
+      "heading": "Ryanair Aur Doosri Airlines Ke Saath Aakhir Hua Kya?",
+      "paragraphs": [
+        "Europe ki mashhoor budget airline Ryanair, Jet2 aur Hungarian carrier Wizz Air haal hi mein bade cyberattacks ka shikar bani hain. Ryanair ke mutabik uske lagbhag 5 lakh (500,000) passengers ke naam, pata aur booking reference numbers leak ho gaye hain. Halanki, airline ne saaf kiya hai ki customers ke payment card details ya passport information safe hain aur unka apna IT infrastructure hack nahi hua hai.",
+        "Is mamle mein gadbadi Ryanair ke main systems mein nahi, balki unke payment processor 'Apexx' ke IT systems mein hui. Apexx par huye is cyberattack ka asar UK-based airline Jet2 par bhi pada, jahan 75,000 customers ka data chori hua aur unme se 23 customers ki payment details bhi access kar li gayi. Apexx ne bataya hai ki unhone security incident ko contain kar liya hai aur independent specialists ke sath jaanch kar rahe hain.",
+        "Wahi doosri taraf, Wizz Air ne ek alag incident report kiya hai jiska Apexx se koi lena-dena nahi tha. Wizz Air ke system mein ek unauthorised third party ne kuch accounts ke email addresses aur passwords tak pahunch bana li. Airline ne data protection authorities ko suchit kar diya hai aur affected users ko turant passwords badalne ko kaha hai."
+      ]
+    },
+    {
+      "heading": "Third-Party Data Breach Kya Hota Hai Aur Ye Kaise Kaam Karta Hai?",
+      "paragraphs": [
+        "Aamtaur par badi companies har kaam khud nahi karti hain. Payment gateway handle karna ho, customer database manage karna ho ya delivery logistics dekhna ho, companiyaan external vendors ya third-party partners ka sahara leti hain. Is case mein Apexx ek payment services provider hai jo aviation industry ke kai bade brands jaise Ryanair, Jet2 aur doosri firms ke transaction flow ko sambhalta hai.",
+        "Third-party data breach tab hota hai jab hackers main brand (jaise airline) ki mazboot security todne ke bajaye unke kisi vendor ya service partner ke network ko target karte hain. Kyunki vendor ke paas client company ke customers ka data hota hai, isliye agar vendor ka network compromise ho jaye, to aam consumers ka data hackers ke haath lag jata hai.",
+        "Haal ke dino mein aisi supply-chain ya vendor hacking ki ghatnayein tezi se badhi hain. Tesco Whoosh delivery partner ke breach se lekar alag-alag global platforms tak, hackers kamzor links dhoondh kar sensitive systems mein dakhil ho rahe hain."
+      ]
+    },
+    {
+      "heading": "Card Details Chori Nahi Hui, Phir Bhi Khatra Kyun Hai?",
+      "paragraphs": [
+        "Aamtaur par log sochte hain ki jab tak credit card number ya CVV leak nahi hua, tab tak sab theek hai. Lekin cybersecurity experts ke mutabik aam personal data leak hona bhi kafi gambhir mamla hai. Agar kisi hacker ke paas aapka pura naam, email address, ghar ka pata aur flight booking reference number aa jaye, to wo aapke khilaf targeted phishing attack chala sakta hai.",
+        "Former government tech officials aur consumer protection experts ne bataya hai ki con-artists is tarah ke personal data ka istemal karke bilkul asli jaisi lagne wali fake emails ya phone calls kar sakte hain. Jaise ki aapko airline customer support ban kar call aana, aapki booking ka sahi reference number batana aur phir kisi bahane se aapse paise ya account access mangna.",
+        "Is tarah ke social engineering attacks mein log aasaani se bharosa kar lete hain kyunki call karne wale ke paas unki sachhi flight details hoti hain. Personal information ka use impersonation scams aur identity theft ke liye kiya ja sakta hai."
+      ]
+    },
+    {
+      "heading": "Global Level Par Cyberattacks Kyun Badh Rahe Hain?",
+      "paragraphs": [
+        "Ye airline breach koi akeli ghatna nahi hai. Haal ke dino mein poori duniya ke kai bade platforms hackers ke nishane par aaye hain. UK ke online sales platform Gumtree ne bhi hal hi mein personal data aur passwords access hone ki baat kahi hai. Singapore ke Changi Airport se kareeb 17 lakh (1.7 million) passengers ka data chori hone ki report aayi.",
+        "Iske alawa Australia mein Woolworths aur Australia Post samet 20 se zyada business cyber incidents ki chapet mein aaye hain. Global food company Nestle ne bhi apne staff aur customers ke data access hone ki pushti ki hai. Wealth management platforms jaise Hargreaves Lansdown aur builders merchant Travis Perkins par bhi aise hamle dekhe gaye hain.",
+        "Digital technology par badhti reliance aur systems ke upkeep mein laparwahi ki wajah se attackers ko naye mauke mil rahe hain. Criminal groups aur state-backed actors dono hi corporate databases ko continuously scan karte rehte hain taaki unhe koi bhi security hole mil sake."
+      ]
+    },
+    {
+      "heading": "Aam Users Ko Aise Incidents Ke Baad Kya Savdhani Bartani Chahiye?",
+      "paragraphs": [
+        "Agar aap kisi aise service provider ya airline ke customer hain jahan data breach hua hai, to sabse pehla kadam apne account ke login credentials ko update karna hona chahiye. Wizz Air aur Gumtree jaisi companiyon ne bhi apne users ko yahi salah di hai ki wo apna password turant badal lein.",
+        "Doosra sabse zaroori kadam hai suspicious communication se bachna. Agar aapko koi anjaan email, message ya call aati hai jo airline ya ticket booking agent ki tarah baat karti hai aur koi payment mangti hai, to us par bina official channel se verify kiye vishwas na karein. Khas kar social media par customer support ke fake handles se satark rehna zaroori hai."
+      ]
+    }
+  ],
+  "why_it_matters": "Flight booking ya online services use karte waqt agar payment info na bhi chori ho, to bhi aapka naam aur booking number use karke thag targeted scams kar sakte hain. Data safety ke liye har user ko vendor leaks aur phishing calls ke baare mein alert rehna chahiye.",
+  "faq": [
+    {
+      "q": "Ryanair ke kitne passengers ka data is breach mein leak hua hai?",
+      "a": "Ryanair ke mutabik lagbhag 5 lakh (500,000) customers ke naam, contact details aur booking references Apexx ke system compromise hone se leak huye hain."
+    },
+    {
+      "q": "Kya hackers ke paas passengers ki bank details ya passport chala gaya hai?",
+      "a": "Ryanair ne kaha hai ki koi payment info ya passport details leak nahi hui hain. Halanki Jet2 ke mamle mein 23 customers ki payment details access hone ki baat samne aayi hai."
+    },
+    {
+      "q": "Wizz Air ke security issue mein kya data leak hua?",
+      "a": "Wizz Air ke mutabik ek unauthorised third party ne kuch customer accounts ke email addresses aur passwords tak access kiya, jiske baad company ne sabhi ko password change karne ki salah di."
+    },
+    {
+      "q": "Apexx kya hai aur airlines se iska kya connection hai?",
+      "a": "Apexx London-based ek payment processing service provider hai jo aviation aur retail industry ke liye payments process karta hai, jisme Ryanair aur Jet2 jaise clients shamil hain."
+    }
+  ],
+  "products": [],
+  "sensitive": true,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "airplane terminal security",
+  "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/news/world/european-airlines-including-ryanair-wizz-air-jet2-hit-by-data-breach-over-575-000-customers-affected-what-we-know-11797042932117.html"
+  },
+  "also_reported_by": [
+    "Al Jazeera",
+    "BBC News"
+  ],
+  "image": "https://images.unsplash.com/photo-1758531491352-7887c1fe45b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8YWlycGxhbmUlMjB0ZXJtaW5hbCUyMHNlY3VyaXR5fGVufDF8MHx8fDE3OTcwNDgxMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "Airplane at airport gate viewed through window",
+  "image_credit": {
+    "name": "D YQ",
+    "url": "https://unsplash.com/@18180604860d?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
