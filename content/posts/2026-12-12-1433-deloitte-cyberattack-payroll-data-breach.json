@@ -1,0 +1,103 @@
+{
+  "type": "news",
+  "slug": "deloitte-cyberattack-payroll-data-breach",
+  "title": "Deloitte Par Cyberattack: US Employees Ke Payroll Aur Personal Data Me Hui Breach",
+  "summary": "Big Four firm Deloitte par cyberattack hua hai, jisme US employees ke payroll aur personal data leak hue hain. Company ke mutabiq clients ka data bilkul safe hai.",
+  "category": "tech",
+  "date": "2026-12-12T14:33:16+05:30",
+  "key_points": [
+    "Deloitte ke US operations ke kuch employees ka payroll aur personal data leak hua.",
+    "Unauthorised login ka mamla 21 September ko samne aaya tha, breach November mein confirm hui.",
+    "Company MD Jonathan Gandal ne kaha ki kisi client ya client system par koi asar nahi pada hai.",
+    "Deloitte ne law enforcement agencies ko inform kar diya hai aur affected staff ko support diya ja raha hai."
+  ],
+  "sections": [
+    {
+      "heading": "Deloitte ke internal network par unauthorized access",
+      "paragraphs": [
+        "Duniya ki Big Four accounting aur professional services firms mein shaamil Deloitte ek bade cyberattack ka shikar hui hai. Company ne official taur par confirm kiya hai ki uske US arm ke kuch employees ke payroll records aur personal data ko unauthorised third party ne access kar liya tha. Halanki company ne abhi yeh saaf nahi kiya hai ki kitne employees is breach se prabhavit hue hain aur kis tarah ki personal details expose hui hain.",
+        "Bloomberg ke mutabiq, Deloitte ne US arm ke apne karmiyon ko ek internal email bhej kar is pure mamle ki jankari di. Is email mein bataya gaya ki third party ne company ke internal payroll records se jude data ko access kar liya tha. Company ka kehna hai ki breach ka pata chalte hi turant containment action liya gaya tha, jisse systems ko further nuksan se bachaya ja sake."
+      ]
+    },
+    {
+      "heading": "September mein hua attack, November mein badhi chinta",
+      "paragraphs": [
+        "Reports ke mutabiq, Deloitte ke internal systems mein unauthorised login 21 September ko dekhi gayi thi. Shuruat mein company ne is hamle ko rokne ke liye immediate measures liye. Lekin aage ki jaanch ke dauran November mein yeh samne aaya ki payroll records ke alawa kuch employees ki doosri personal information bhi compromise ho chuki thi.",
+        "Deloitte ke Managing Director Jonathan Gandal ne is incident ko confirm karte hue ek statement diya. Unhone clearly clarify kiya ki is hamle se kisi bhi client ka data ya client systems affect nahi hue hain. Iske sath hi company ne bataya ki abhi tak aisa koi saboot nahi mila hai jisse yeh pata chale ki leak hua data publically leak ya publish kiya gaya hai. Deloitte ne relevant law enforcement authorities aur regulatory agencies ko is breach ki official report de di hai."
+      ]
+    },
+    {
+      "heading": "AI aur cyber threats par badhti chinta",
+      "paragraphs": [
+        "Deloitte ke Chief Risk Officer aur General Counsel ne apne employees ko batate hue kaha ki corporate organisations ke samne cybersecurity risks haal ke dino mein 'unprecedented levels' par pahunch chuke hain. Company ne is incident par afsos jataya hai aur security controls ko lekar chinta zahir ki hai.",
+        "Industry experts aur reports bhi is baat ki tasdeeq karti hain ki cybercriminals ab advanced artificial intelligence (AI) tools ka sahara le rahe hain. IBM ki X-Force 2026 report ke anusar, public-facing applications ko exploit karke shuru hone wale cyberattacks mein 44 percent ka izafa dekha gaya hai. Is izafe ki ek badi wajah AI-powered vulnerability discovery ko bataya gaya hai.",
+        "Isi tarah CrowdStrike ki 2026 Global Threat Report ke mutabiq, AI-enabled adversary operations mein saal-dar-saal 89 percent ki growth hui hai. Sirf Deloitte hi nahi, doosri badi global companies bhi in attacks ka shikar ho rahi hain. October 2026 mein Japanese company GMO Internet Group ke foreign exchange trading platform par hue hamle ke baad unke CEO Masatoshi Kumagai ne alert karte hue kaha tha ki pura internet breakdown hone ki sthiti ki taraf badh raha hai."
+      ]
+    },
+    {
+      "heading": "Affected employees ke liye aage ka rasta",
+      "paragraphs": [
+        "Deloitte ne clear kiya hai ki jin US employees ka data expose hua hai, unhe company directly mail ke zariye detailed information aur assistance provide kar rahi hai. Company administration affected employees ko monitoring aur security related support dene par focus kar raha hai.",
+        "Halanki attackers ne system mein enter hone ke liye kaun sa software loop hole ya tariqa use kiya tha, is par Deloitte ne koi technical statement release nahi kiya hai. Regulators aur cyber enforcement teams is data leak ki timing aur potential source ki investigation mein lagi hui hain."
+      ]
+    }
+  ],
+  "why_it_matters": "Deloitte jaisi badi global firm par attack yeh dikhata hai ki AI-driven cyber threats kitne khatarnak ho chuke hain. Iska seedha asar employees ke sensitive payroll aur personal data ki security par padta hai.",
+  "faq": [
+    {
+      "q": "Kya Deloitte ke clients ka data bhi leak hua hai?",
+      "a": "Nahi, Deloitte ke MD Jonathan Gandal ne confirm kiya hai ki kisi client data ya client systems par is cyberattack ka koi asar nahi pada hai."
+    },
+    {
+      "q": "Deloitte cyberattack mein kis tarah ka data breach hua?",
+      "a": "Deloitte ke US operations ke kuch employees ke internal payroll records aur unki personal information unauthorised third party dwara access ki gayi."
+    },
+    {
+      "q": "Kya leak hua data internet par publically available hai?",
+      "a": "Company ke mutabiq, abhi tak aisa koi saboot nahi mila hai jisse yeh saabit ho ki compromised data ko publicly share ya leak kiya gaya hai."
+    }
+  ],
+  "products": [
+    {
+      "name": "Yubico - Security Key C NFC - Basic Compatibility - Multi-Factor authentication (MFA) Security Key and passkey, Connect ",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0BVNRXFHT?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31+G38dLekL._SL500_.jpg",
+      "asin": "B0BVNRXFHT"
+    },
+    {
+      "name": "Lapster Laptop Camera Cover Webcam Cover Slider, Ultra Thin Slide Blocker for All Laptop PC Tablet (Pack of 10 pcs)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B09SQ57YKY?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31q4V68affL._SL500_.jpg",
+      "asin": "B09SQ57YKY"
+    },
+    {
+      "name": "Cybersecurity Essentials You Always Wanted to Know: A Practical Guide to Cybersecurity, Risk Management, Encryption, Clo",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/163651488X?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41PHx07RXtL._SL500_.jpg",
+      "asin": "163651488X"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "cybersecurity server lock",
+  "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/technology/deloitte-hacked-payroll-records-and-personal-data-of-us-employees-exposed-in-cyberattack-11797064575785.html"
+  },
+  "also_reported_by": [
+    "India Today"
+  ],
+  "image": "https://images.unsplash.com/photo-1768839720936-87ce3adf2d08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8OHx8Y3liZXJzZWN1cml0eSUyMHNlcnZlciUyMGxvY2t8ZW58MXwwfHx8MTc5NzA2NjE5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "A combination lock rests on a computer keyboard",
+  "image_credit": {
+    "name": "Sasun Bughdaryan",
+    "url": "https://unsplash.com/@sasun1990?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}

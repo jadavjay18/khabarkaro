@@ -1,43 +1,47 @@
-12:01:02 feed ok   The Hindu (india): 40 recent items
-12:01:02 feed ok   Times of India (india): 37 recent items
-12:01:02 feed ok   Hindustan Times (india): 31 recent items
-12:01:02 feed ok   NDTV (india): 20 recent items
-12:01:02 feed ok   India Today (india): 31 recent items
-12:01:02 feed ok   BBC News (world): 6 recent items
-12:01:02 feed ok   The Hindu (world): 17 recent items
-12:01:02 feed ok   Al Jazeera (world): 25 recent items
-12:01:03 feed ok   Hindustan Times (world): 39 recent items
-12:01:03 feed ok   BBC News (world): 2 recent items
-12:01:03 feed ok   Gadgets 360 (tech): 2 recent items
-12:01:03 feed ok   The Hindu (tech): 0 recent items
-12:01:03 feed ok   Hindustan Times (tech): 0 recent items
-12:01:03 feed ok   Mint (tech): 1 recent items
-12:01:03 feed ok   BBC News (tech): 4 recent items
-12:01:03 feed ok   Mint (business): 10 recent items
-12:01:03 feed ok   Economic Times (business): 21 recent items
-12:01:04 feed ok   The Hindu BusinessLine (business): 18 recent items
-12:01:04 feed ok   BBC News (business): 2 recent items
-12:01:04 feed ok   ESPNcricinfo (sports): 3 recent items
-12:01:04 feed ok   The Hindu (sports): 1 recent items
-12:01:04 feed ok   Times of India (sports): 8 recent items
-12:01:04 feed ok   Hindustan Times (sports): 6 recent items
-12:01:04 feed ok   The Hindu (entertainment): 6 recent items
-12:01:05 feed ok   Hindustan Times (entertainment): 11 recent items
-12:01:05 feed ok   NDTV (entertainment): 7 recent items
-12:01:05 feed ok   Times of India (entertainment): 20 recent items
-12:01:06 feed ok   News18 (entertainment): 16 recent items
-12:01:06 feed ok   Hindustan Times (auto): 0 recent items
-12:01:07 feed ok   ET Auto (auto): 2 recent items
-12:01:08 feed ok   Rushlane (auto): 3 recent items
-12:01:09 feed ok   News18 (auto): 0 recent items
-12:01:09 feed ok   Hindustan Times (viral): 4 recent items
-12:01:09 feed ok   India Today (viral): 0 recent items
-12:01:09 feed ok   NDTV (viral): 3 recent items
-12:01:10 feed ok   News18 (viral): 9 recent items
-12:01:10 feed ok   Good News Network (viral): 0 recent items
-12:01:10 collected 405 items from 37 feeds
-12:01:10 category queue (longest waiting first): world, india, entertainment, viral, auto, business
-12:01:10 candidate (4 sources: Al Jazeera, BBC News, Economic Times, Times of India): Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-12:02:02   image: tragedy-related story — headline card only
-12:02:02   PUBLISHED news: Russia-Ukraine War: Trump Ke Ceasefire Proposal Par Dono Desh Razi, Swap Bhi Hoga  -> 2026-12-12-1202-russia-ukraine-trump-holiday-ceasefire-prisoner-swap.json (products: 0, sensitive: True)
-12:02:02 done: 1 published, 1 tried
+14:31:15 feed ok   The Hindu (india): 40 recent items
+14:31:15 feed ok   Times of India (india): 37 recent items
+14:31:15 feed ok   Hindustan Times (india): 38 recent items
+14:31:15 feed ok   NDTV (india): 20 recent items
+14:31:16 feed ok   India Today (india): 32 recent items
+14:31:16 feed ok   BBC News (world): 9 recent items
+14:31:16 feed ok   The Hindu (world): 19 recent items
+14:31:16 feed ok   Al Jazeera (world): 25 recent items
+14:31:16 feed ok   Hindustan Times (world): 30 recent items
+14:31:16 feed ok   BBC News (world): 2 recent items
+14:31:17 feed ok   Gadgets 360 (tech): 4 recent items
+14:31:17 feed ok   The Hindu (tech): 1 recent items
+14:31:17 feed ok   Hindustan Times (tech): 1 recent items
+14:31:17 feed ok   Mint (tech): 2 recent items
+14:31:17 feed ok   BBC News (tech): 3 recent items
+14:31:18 feed ok   Mint (business): 17 recent items
+14:31:18 feed ok   Economic Times (business): 25 recent items
+14:31:18 feed ok   The Hindu BusinessLine (business): 27 recent items
+14:31:18 feed ok   BBC News (business): 3 recent items
+14:31:19 feed ok   ESPNcricinfo (sports): 4 recent items
+14:31:19 feed ok   The Hindu (sports): 3 recent items
+14:31:19 feed ok   Times of India (sports): 12 recent items
+14:31:19 feed ok   Hindustan Times (sports): 5 recent items
+14:31:19 feed ok   The Hindu (entertainment): 9 recent items
+14:31:19 feed ok   Hindustan Times (entertainment): 18 recent items
+14:31:19 feed ok   NDTV (entertainment): 11 recent items
+14:31:19 feed ok   Times of India (entertainment): 20 recent items
+14:31:20 feed ok   News18 (entertainment): 23 recent items
+14:31:21 feed ok   Hindustan Times (auto): 0 recent items
+14:31:21 feed ok   ET Auto (auto): 2 recent items
+14:31:23 feed ok   Rushlane (auto): 3 recent items
+14:31:24 feed ok   News18 (auto): 0 recent items
+14:31:24 feed ok   Hindustan Times (viral): 8 recent items
+14:31:24 feed ok   India Today (viral): 0 recent items
+14:31:24 feed ok   NDTV (viral): 3 recent items
+14:31:25 feed ok   News18 (viral): 14 recent items
+14:31:25 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+14:31:25 collected 470 items from 37 feeds
+14:31:25 category queue (longest waiting first): sports, tech, india, entertainment, viral, auto, business, world
+14:31:25 candidate (2 sources: India Today, Mint): Deloitte hacked: Payroll records and personal data of US employees exposed in cyberattack
+14:33:15   amazon: card for 'security key type c': Yubico - Security Key C NFC - Basic Compatibility - Multi-Fa
+14:33:16   amazon: card for 'webcam cover slider': Lapster Laptop Camera Cover Webcam Cover Slider, Ultra Thin 
+14:33:16   amazon: card for 'cyber security essentials book': Cybersecurity Essentials You Always Wanted to Know: A Practi
+14:33:18   image: Unsplash photo for 'cybersecurity server lock' by Sasun Bughdaryan
+14:33:18   PUBLISHED news: Deloitte Par Cyberattack: US Employees Ke Payroll Aur Personal Data Me Hui Breach  -> 2026-12-12-1433-deloitte-cyberattack-payroll-data-breach.json (products: 3, sensitive: False)
+14:33:18 held back 2 death/violence stories (need 5+ sources, max 1 a day)
+14:33:18 done: 1 published, 1 tried
