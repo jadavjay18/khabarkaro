@@ -29,8 +29,8 @@ jobs:
     outputs:
       new_posts: ${{ steps.write.outputs.new_posts }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -57,8 +57,16 @@ jobs:
             git pull --rebase
             git push
           fi
+      - name: Restore headline-card and font cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .card-cache
+            .font-cache
+          key: cards-${{ github.run_id }}
+          restore-keys: cards-
       - run: python -m site_builder.build
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
@@ -77,10 +85,10 @@ jobs:
     if: needs.build.outputs.new_posts != ''
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install requests
