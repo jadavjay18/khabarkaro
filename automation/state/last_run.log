@@ -1,45 +1,43 @@
-19:31:18 feed ok   The Hindu (india): 40 recent items
-19:31:18 feed ok   Times of India (india): 35 recent items
-19:31:19 feed ok   Hindustan Times (india): 40 recent items
-19:31:19 feed ok   NDTV (india): 20 recent items
-19:31:19 feed ok   India Today (india): 33 recent items
-19:31:19 feed ok   BBC News (world): 12 recent items
-19:31:19 feed ok   The Hindu (world): 32 recent items
-19:31:19 feed ok   Al Jazeera (world): 25 recent items
-19:31:19 feed ok   Hindustan Times (world): 40 recent items
-19:31:19 feed ok   BBC News (world): 3 recent items
-19:31:20 feed ok   Gadgets 360 (tech): 33 recent items
-19:31:20 feed ok   The Hindu (tech): 7 recent items
-19:31:20 feed ok   Hindustan Times (tech): 3 recent items
-19:31:20 feed ok   Mint (tech): 2 recent items
-19:31:20 feed ok   BBC News (tech): 4 recent items
-19:31:20 feed ok   Mint (business): 18 recent items
-19:31:20 feed ok   Economic Times (business): 37 recent items
-19:31:20 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:20 feed ok   BBC News (business): 8 recent items
-19:31:21 feed ok   ESPNcricinfo (sports): 6 recent items
-19:31:21 feed ok   The Hindu (sports): 10 recent items
-19:31:21 feed ok   Times of India (sports): 17 recent items
-19:31:21 feed ok   Hindustan Times (sports): 12 recent items
-19:31:21 feed ok   The Hindu (entertainment): 14 recent items
-19:31:22 feed ok   Hindustan Times (entertainment): 40 recent items
-19:31:22 feed ok   NDTV (entertainment): 33 recent items
-19:31:22 feed ok   Times of India (entertainment): 20 recent items
-19:31:23 feed ok   News18 (entertainment): 34 recent items
-19:31:23 feed ok   Hindustan Times (auto): 0 recent items
-19:31:23 feed ok   ET Auto (auto): 2 recent items
-19:31:25 feed ok   Rushlane (auto): 6 recent items
-19:31:25 feed ok   News18 (auto): 2 recent items
-19:31:26 feed ok   Hindustan Times (viral): 17 recent items
-19:31:26 feed ok   India Today (viral): 1 recent items
-19:31:26 feed ok   NDTV (viral): 4 recent items
-19:31:27 feed ok   News18 (viral): 30 recent items
-19:31:27 feed ok   Good News Network (viral): 0 recent items
-19:31:27 collected 680 items from 37 feeds
-19:31:27 category queue (longest waiting first): viral, sports, auto, business, world, tech, india, entertainment
-19:31:27 candidate (3 sources: India Today, NDTV, News18): 32 People Started The Challenge, Only 10 Remain: Bihar Mall’s Rs 16 Lakh Car Contest Enters Day 7 | Pics Inside
-19:32:17   amazon: card for 'car cleaning kit': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
-19:32:17   amazon: card for 'car interior accessories': VELVERI Car Neck Rest Pillow | Ergonomic Memory Foam Headres
-19:32:18   image: Unsplash photo for 'car showroom contest' by Alex Suprun
-19:32:18   PUBLISHED news: Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hain Log  -> 2026-12-11-1932-bihar-mall-car-endurance-challenge-day-seven.json (products: 2, sensitive: False)
-19:32:18 done: 1 published, 1 tried
+07:01:01 feed ok   The Hindu (india): 40 recent items
+07:01:02 feed ok   Times of India (india): 35 recent items
+07:01:02 feed ok   Hindustan Times (india): 17 recent items
+07:01:02 feed ok   NDTV (india): 20 recent items
+07:01:02 feed ok   India Today (india): 31 recent items
+07:01:02 feed ok   BBC News (world): 10 recent items
+07:01:03 feed ok   The Hindu (world): 14 recent items
+07:01:03 feed ok   Al Jazeera (world): 25 recent items
+07:01:03 feed ok   Hindustan Times (world): 40 recent items
+07:01:03 feed ok   BBC News (world): 3 recent items
+07:01:03 feed ok   Gadgets 360 (tech): 4 recent items
+07:01:03 feed ok   The Hindu (tech): 0 recent items
+07:01:03 feed ok   Hindustan Times (tech): 1 recent items
+07:01:04 feed ok   Mint (tech): 4 recent items
+07:01:04 feed ok   BBC News (tech): 7 recent items
+07:01:04 feed ok   Mint (business): 14 recent items
+07:01:04 feed ok   Economic Times (business): 17 recent items
+07:01:04 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:04 feed ok   BBC News (business): 6 recent items
+07:01:05 feed ok   ESPNcricinfo (sports): 6 recent items
+07:01:05 feed ok   The Hindu (sports): 8 recent items
+07:01:05 feed ok   Times of India (sports): 11 recent items
+07:01:05 feed ok   Hindustan Times (sports): 6 recent items
+07:01:05 feed ok   The Hindu (entertainment): 8 recent items
+07:01:05 feed ok   Hindustan Times (entertainment): 8 recent items
+07:01:06 feed ok   NDTV (entertainment): 0 recent items
+07:01:06 feed ok   Times of India (entertainment): 19 recent items
+07:01:06 feed ok   News18 (entertainment): 7 recent items
+07:01:07 feed ok   Hindustan Times (auto): 0 recent items
+07:01:07 feed ok   ET Auto (auto): 0 recent items
+07:01:08 feed ok   Rushlane (auto): 1 recent items
+07:01:09 feed ok   News18 (auto): 1 recent items
+07:01:09 feed ok   Hindustan Times (viral): 2 recent items
+07:01:09 feed ok   India Today (viral): 0 recent items
+07:01:09 feed ok   NDTV (viral): 2 recent items
+07:01:10 feed ok   News18 (viral): 2 recent items
+07:01:10 feed FAIL Good News Network (viral): 403 Client Error: Forbidden for url: https://www.goodnewsnetwork.org/feed/
+07:01:10 collected 409 items from 37 feeds
+07:01:10 category queue (longest waiting first): auto, business, world, tech, india, entertainment, viral
+07:01:10 candidate (1 sources: News18): Goodbye ‘WB’, Hello ‘PB-G’? How West Bengal’s Renaming As Paschimbanga May Change Vehicle Number Plates
+07:02:20   image: Unsplash photo for 'license plate car registration' by Semyon Borisov
+07:02:20   PUBLISHED news: West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plate? Janein Naya Rule  -> 2026-12-12-0702-west-bengal-vehicle-plate-change-wb-to-pbg.json (products: 0, sensitive: True)
+07:02:20 done: 1 published, 1 tried
