@@ -12,10 +12,10 @@
 {% block scripts %}
 <script>
 (function(){
-  var q=(new URLSearchParams(location.search).get('q')||'').trim().toLowerCase();
+  var raw=(new URLSearchParams(location.search).get('q')||'').trim(), q=raw.toLowerCase();
   var box=document.getElementById('results'), none=document.getElementById('none');
-  document.getElementById('q-title').textContent = q ? 'Results: "' + q + '"' : 'Search';
-  document.querySelector('.search input').value = q;
+  document.getElementById('q-title').textContent = q ? 'Results: "' + raw + '"' : 'Search';
+  document.querySelector('.search input').value = raw;
   if(!q){return;}
   fetch('{{ base }}/search.json').then(function(r){return r.json()}).then(function(items){
     var words=q.split(/\s+/);
@@ -24,11 +24,12 @@
     hits.slice(0,30).forEach(function(it){
       var a=document.createElement('a');a.className='card';a.href='{{ base }}'+it.url;
       var th=document.createElement('div');th.className='thumb';th.style.background=it.color;
+      if(it.thumb){var im=document.createElement('img');im.src=it.thumb;im.alt='';im.loading='lazy';th.appendChild(im);}
       var ch=document.createElement('span');ch.className='chip';ch.textContent=it.cat;th.appendChild(ch);
       var b=document.createElement('div');b.className='card-body';
       var h=document.createElement('h3');h.className='hl';h.textContent=it.title;
       var m=document.createElement('span');m.className='meta';m.textContent=it.date;
-      b.appendChild(h);b.appendChild(m);a.appendChild(th);a.appendChild(b);box.appendChild(a);
+      b.appendChild(h);if(it.summary){var sp=document.createElement('p');sp.textContent=it.summary;b.appendChild(sp);}b.appendChild(m);a.appendChild(th);a.appendChild(b);box.appendChild(a);
     });
   });
 })();

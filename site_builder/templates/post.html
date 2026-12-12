@@ -4,6 +4,7 @@
 {% block description %}{{ p.summary }}{% endblock %}
 {% block canonical %}{{ p.url }}{% endblock %}
 {% block og_type %}article{% endblock %}
+{% block slug %}{{ p.slug }}{% endblock %}
 {% block og_image %}{% if p.share_image %}<meta property="og:image" content="{{ p.share_image }}"><meta name="twitter:image" content="{{ p.share_image }}">{% endif %}{% endblock %}
 {% block head_extra %}
 {% if p.sections or p.faq %}<style>
@@ -30,14 +31,15 @@
     <span class="avatar" aria-hidden="true">KK</span>
     <span class="who"><b>{{ p.author }}</b><span class="meta">{{ p.date_label }} · {{ p.read_min }} MIN READ</span></span>
     <a class="btn share" href="https://wa.me/?text={{ (p.title ~ ' ' ~ cfg.base_url ~ p.url) | urlencode }}" target="_blank" rel="noopener">Share on WhatsApp</a>
+    <button type="button" class="btn share copy" data-copy="{{ cfg.base_url }}{{ p.url }}" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Link copied ✓'})">Copy link</button>
   </div>
   {% if p.image %}
   <figure class="post-fig">
-    <div class="post-img"><img src="{{ p.image }}" alt="{{ p.image_alt or p.title }}"></div>
+    <div class="post-img"><img src="{{ p.image }}" alt="{{ p.image_alt or p.title }}" fetchpriority="high"></div>
     {% if p.image_credit %}<figcaption class="meta">Photo: <a href="{{ p.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ p.image_credit.name }}</a> on <a href="{{ p.image_credit.site_url or p.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ p.image_credit.site }}</a> (representational image)</figcaption>{% endif %}
   </figure>
   {% elif p.card %}
-  <figure class="post-fig"><div class="post-img"><img src="{{ p.card }}" alt=""></div></figure>
+  <figure class="post-fig"><div class="post-img"><img src="{{ p.card }}" alt="" fetchpriority="high"></div></figure>
   {% endif %}
 
   {% if p.key_points %}
@@ -100,6 +102,15 @@
 </article>
 
 <aside class="sidebar">
+  {% set pg = popular_guides | rejectattr("slug", "equalto", p.slug) | list %}
+  {% if pg %}
+  <div class="side-list guides-box">
+    <h2 class="chip">Popular Guides</h2>
+    {% for r in pg[:4] %}
+    <a href="{{ base }}{{ r.url }}"><span class="t"><span>{{ r.title }}</span><span class="meta">Guide · {{ r.read_min }} min</span></span></a>
+    {% endfor %}
+  </div>
+  {% endif %}
   {% if related %}
   <div class="side-list">
     <h2 class="chip">Aur Padho</h2>

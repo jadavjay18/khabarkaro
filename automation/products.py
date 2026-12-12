@@ -71,7 +71,7 @@ def _search(keyword, tag, token, log):
             continue
         img = (((it.get("images") or {}).get("primary") or {}).get("large") or {}).get("url")
         return {
-            "name": title[:120],
+            "name": clean_title(title),
             "store": "Amazon",
             "url": url,
             "image": img,
@@ -79,6 +79,20 @@ def _search(keyword, tag, token, log):
         }
     log(f"  amazon: no items for '{keyword}'")
     return None
+
+
+def clean_title(title, limit=100):
+    """Short, editorial product name: drop the spec tail after ' | ' and cut on a
+    word boundary instead of mid-word."""
+    t = " ".join(title.split())
+    for sep in (" | ", " || "):
+        head = t.split(sep)[0].strip()
+        if len(head) >= 25:
+            t = head
+    if len(t) <= limit:
+        return t
+    cut = t[:limit].rsplit(" ", 1)[0].rstrip(" ,-–(/|")
+    return cut + "…"
 
 
 def search_link(kw, tag):
@@ -158,7 +172,7 @@ def amazon_guide_items(keyword, tag, log, count=5):
             continue  # few or poor reviews
         brands.add(brand.lower())
         out.append({
-            "name": title[:120], "store": "Amazon", "url": url, "asin": it.get("asin"), "brand": brand,
+            "name": clean_title(title), "store": "Amazon", "url": url, "asin": it.get("asin"), "brand": brand,
             "image": (((it.get("images") or {}).get("primary") or {}).get("large") or {}).get("url"),
             "features": [f[:300] for f in feats[:6]],
         })

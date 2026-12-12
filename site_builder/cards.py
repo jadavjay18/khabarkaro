@@ -123,3 +123,41 @@ def make_card(title, category, color, site_first, site_second, out_path):
     img.save(out_path, "PNG", optimize=True)
     stamp.write_text(key)
     return out_path
+
+
+def make_brand_images(cfg, out_dir):
+    """PNG versions of the logo for places that need a raster image:
+    logo.png (600x60, schema.org publisher logo), og-default.png (1200x630,
+    share image for non-post pages), apple-touch-icon.png (180x180)."""
+    out_dir = Path(out_dir)
+    first, second = cfg["name_first"], cfg["name_second"]
+    ink, accent = (17, 24, 39), (194, 65, 12)
+
+    # logo.png — wordmark, transparent background
+    img = Image.new("RGBA", (600, 60), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    f = _font("serif", 48)
+    w1 = d.textlength(first, font=f)
+    d.text((0, 30), first, font=f, fill=ink, anchor="lm")
+    d.text((w1, 30), second, font=f, fill=accent, anchor="lm")
+    img.save(out_dir / "logo.png")
+
+    # og-default.png — brand share card
+    img = Image.new("RGB", (W, H), accent)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, H - 110, W, H], fill=ink)
+    f = _font("serif", 120)
+    w1, w2 = d.textlength(first, font=f), d.textlength(second, font=f)
+    x = (W - w1 - w2) / 2
+    d.text((x, 250), first, font=f, fill=(255, 255, 255), anchor="lm")
+    d.text((x + w1, 250), second, font=f, fill=(255, 237, 213), anchor="lm")
+    tf = _font("sans", 34, bold=False)
+    d.text((W / 2, 370), cfg.get("tagline", ""), font=tf, fill=(255, 255, 255), anchor="mm")
+    d.text((W / 2, H - 55), cfg["base_url"].replace("https://", ""), font=_font("sans", 28), fill=(255, 255, 255), anchor="mm")
+    img.save(out_dir / "og-default.png")
+
+    # apple-touch-icon.png — "K" monogram
+    img = Image.new("RGB", (180, 180), accent)
+    d = ImageDraw.Draw(img)
+    d.text((90, 92), first[:1] + second[:1], font=_font("serif", 92), fill=(255, 255, 255), anchor="mm")
+    img.save(out_dir / "apple-touch-icon.png")

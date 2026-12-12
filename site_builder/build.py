@@ -17,7 +17,7 @@ from xml.sax.saxutils import escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from .cards import make_card
+from .cards import make_card, make_brand_images
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
@@ -58,6 +58,10 @@ def load_posts(cfg):
         body = p.get("body", [])
         sec_text = [par for sec in p.get("sections", []) for par in sec.get("paragraphs", [])]
         words = sum(len(x.split()) for x in body + sec_text) + len(" ".join(p.get("key_points", [])).split())
+        for pr in p.get("products", []):  # older posts stored names cut mid-word at 120 chars
+            n = pr.get("name") or ""
+            if len(n) >= 110 and not n.endswith("…"):
+                pr["name"] = n[:100].rsplit(" ", 1)[0].rstrip(" ,-–(/|") + "…"
         by_asin = {pr.get("asin"): pr for pr in p.get("products", []) if pr.get("asin")}
         for sec in p.get("sections", []):
             sec["product"] = by_asin.get(sec.get("asin"))
@@ -88,7 +92,8 @@ def jsonld(p, cfg):
         "inLanguage": cfg["language"],
         "mainEntityOfPage": cfg["base_url"] + p["url"],
         "author": {"@type": "Organization", "name": p["author"]},
-        "publisher": {"@type": "Organization", "name": cfg["site_name"]},
+        "publisher": {"@type": "Organization", "name": cfg["site_name"], "url": cfg["base_url"] + "/",
+                      "logo": {"@type": "ImageObject", "url": cfg["base_url"] + "/assets/logo.png", "width": 600, "height": 60}},
     }
     if p.get("share_image"):
         data["image"] = [p["share_image"]]
@@ -111,6 +116,21 @@ def jsonld(p, cfg):
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 
+def site_jsonld(cfg):
+    """WebSite (with search box) + Organization for the homepage."""
+    org = {"@type": "Organization", "@id": cfg["base_url"] + "/#org", "name": cfg["site_name"],
+           "url": cfg["base_url"] + "/",
+           "logo": {"@type": "ImageObject", "url": cfg["base_url"] + "/assets/logo.png", "width": 600, "height": 60},
+           "sameAs": [u for u in ["https://t.me/" + cfg["telegram_channel"].lstrip("@") if cfg.get("telegram_channel") else None,
+                                  cfg["super_deals_india"].get("website")] if u]}
+    site = {"@type": "WebSite", "@id": cfg["base_url"] + "/#website", "name": cfg["site_name"],
+            "url": cfg["base_url"] + "/", "inLanguage": cfg["language"], "publisher": {"@id": cfg["base_url"] + "/#org"},
+            "potentialAction": {"@type": "SearchAction",
+                                "target": cfg["base_url"] + "/search/?q={search_term_string}",
+                                "query-input": "required name=search_term_string"}}
+    return json.dumps({"@context": "https://schema.org", "@graph": [site, org]}, ensure_ascii=False).replace("</", "<\\/")
+
+
 def write(rel, html):
     path = OUT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -127,6 +147,10 @@ def build():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / ".nojekyll").write_text("")
+    try:  # logo.png (schema publisher logo), og-default.png, apple-touch-icon.png
+        make_brand_images(cfg, OUT / "assets")
+    except Exception as e:
+        print(f"brand images failed: {e}")
 
     # Headline cards: share image for every post, picture when no photo
     for p in posts:
@@ -144,19 +168,22 @@ def build():
         p["share_image"] = p.get("image") or (cfg["base_url"] + f"/cards/{p['slug']}.png" if card else None)
 
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
-    common = dict(cfg=cfg, base=base, year=datetime.now().year, build_id=int(time.time()))
+    guides = [p for p in posts if p.get("type") in ("evergreen", "guide")][:5]
+    common = dict(cfg=cfg, base=base, year=datetime.now().year, build_id=int(time.time()), popular_guides=guides)
 
     # Homepage
     featured = posts[0] if posts else None
     trending = posts[1:5]
     latest = posts[5:17] if len(posts) > 5 else []
     cat_sections = []
-    for c in cfg["categories"]:
+    # Guides first: evergreen buying/how-to guides are the pages that earn
+    cats_order = sorted(cfg["categories"], key=lambda c: c["slug"] != "guides")
+    for c in cats_order:
         cp = [p for p in posts if p["category"] == c["slug"]][: cfg.get("posts_per_category_section", 3)]
         if cp:
             cat_sections.append({"cat": c, "posts": cp})
     write("index.html", env.get_template("index.html").render(
-        **common, active="home", featured=featured, trending=trending, latest=latest, cat_sections=cat_sections[:6]))
+        **common, active="home", featured=featured, trending=trending, latest=latest, cat_sections=cat_sections, site_ld=site_jsonld(cfg)))
 
     # Posts
     tpl = env.get_template("post.html")
@@ -186,7 +213,7 @@ def build():
     write("search/index.html", env.get_template("search.html").render(**common, active=None))
     search_items = [
         {"title": p["title"], "summary": p.get("summary", ""), "cat": p["cat"]["name"],
-         "color": p["cat"]["color"], "url": p["url"], "date": p["date_label"]}
+         "color": p["cat"]["color"], "url": p["url"], "date": p["date_label"], "thumb": p.get("thumb")}
         for p in posts
     ]
     write("search.json", json.dumps(search_items, ensure_ascii=False))

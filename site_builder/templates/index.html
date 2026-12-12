@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, promo %}
+{% block head_extra %}<script type="application/ld+json">{{ site_ld | safe }}</script>{% endblock %}
 {% block ticker %}
 {% if trending %}
 <div class="ticker"><div class="wrap">

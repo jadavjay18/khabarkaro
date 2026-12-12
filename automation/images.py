@@ -67,28 +67,37 @@ _ELSEWHERE = {"london", "westminster", "british", "england", "washington", "capi
               "america", "american", "usa", "rome", "italy", "germany", "berlin", "thailand", "bangkok",
               "japan", "china", "chinese", "hungary", "budapest", "canada", "australia"}
 
-_RELAXED = False  # generic category fallback: any safe photo for the query is fine
+_RELAXED = False  # generic category fallback: one specific word is enough
+RATE_LIMITED = False  # set when Unsplash says the hourly limit is used up
 
 
 def _india_query(query):
     return bool(re.search(r"\bindian?\b", query or "", re.I))
 
 
-def _shows_subject(query, description):
-    """True when the photo description mentions a specific word of the query
-    (not just 'building' or 'people'), allowing simple synonyms. For an India
-    query, a photo described as being in another country is rejected."""
-    if _RELAXED:
-        return True
-    desc = set(_words(description))
+def _shows_subject(query, description, tags=""):
+    """True when the photo shows the main subject of the query.
+
+    The photo's own description (alt text / caption) is what counts. Stock-site
+    tags are loose ("red leather case" tagged "power bank"), so they are used
+    only when the photo has no description at all. A query with two or more
+    specific words needs two of them to match (a "power bank" photo must say
+    both, not just "power"). For an India query, a photo described as being in
+    another country is rejected. The generic category fallback (_RELAXED)
+    needs just one specific word."""
+    text = description if (description or "").strip() else tags
+    desc = set(_words(text))
     if _india_query(query) and desc & _ELSEWHERE:
         return False
-    for key in _words(query):
-        if key in _WEAK:
-            continue
-        if desc & (_SYN.get(key, set()) | {key}):
-            return True
-    return False
+    keys = []
+    for k in _words(query):
+        if k not in _WEAK and k not in keys:
+            keys.append(k)
+    if not keys:
+        return _RELAXED
+    hits = sum(1 for k in keys if desc & (_SYN.get(k, set()) | {k}))
+    need = 1 if _RELAXED else min(2, len(keys))
+    return hits >= need
 
 
 def shows_subject(query, description):
@@ -114,6 +123,9 @@ def _unsplash(query, key, log):
                          timeout=20)
         if r.status_code != 200:
             log(f"  image: Unsplash HTTP {r.status_code} {r.text[:200]}")
+            if r.status_code in (403, 429) and "rate limit" in r.text.lower():
+                global RATE_LIMITED
+                RATE_LIMITED = True
             return None
         results = r.json().get("results", [])
     except Exception as e:
@@ -123,9 +135,9 @@ def _unsplash(query, key, log):
         url = (p.get("urls") or {}).get("regular")
         if not url:
             continue
-        about = " ".join(filter(None, [p.get("alt_description"), p.get("description"),
-                                       " ".join(t.get("title", "") for t in (p.get("tags") or []))]))
-        if not _shows_subject(query, about):
+        about = " ".join(filter(None, [p.get("alt_description"), p.get("description")]))
+        tags = " ".join(t.get("title", "") for t in (p.get("tags") or []))
+        if not _shows_subject(query, about, tags):
             continue
         user = p.get("user") or {}
         try:  # required by Unsplash guidelines when a photo is used

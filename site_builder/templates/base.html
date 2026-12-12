@@ -13,7 +13,9 @@
 <meta property="og:description" content="{{ self.description() }}">
 <meta property="og:type" content="{% block og_type %}website{% endblock %}">
 <meta property="og:url" content="{{ cfg.base_url }}{{ self.canonical() }}">
-{% block og_image %}{% endblock %}
+{% block og_image %}<meta property="og:image" content="{{ cfg.base_url }}/assets/og-default.png"><meta name="twitter:image" content="{{ cfg.base_url }}/assets/og-default.png">{% endblock %}
+<link rel="icon" href="{{ base }}/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ base }}/assets/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{{ cfg.site_name }}" href="{{ base }}/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +29,7 @@
 {% endif %}
 {% block head_extra %}{% endblock %}
 </head>
-<body>
+<body data-slug="{% block slug %}{% endblock %}" data-cat="{{ active or '' }}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -81,6 +83,32 @@
   <a class="btn btn-wa sm" href="{{ cfg.super_deals_india.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a>
   <a class="btn btn-tg sm" href="{{ cfg.super_deals_india.telegram }}" target="_blank" rel="noopener">Telegram</a>
 </div>
+{% if cfg.ga_measurement_id %}
+<script>
+/* GA4 click tracking: which posts and placements bring Amazon clicks and channel joins */
+(function(){
+  var P=[['.inline-prod','product_inline'],['.products','product_grid'],['.joinbar','sticky_bar'],['.promo','promo_box'],
+         ['.deal-box','sidebar_deals'],['.side-list','sidebar_links'],['header','header'],['footer','footer'],['.byline','byline']];
+  function place(a){for(var i=0;i<P.length;i++){if(a.closest(P[i][0]))return P[i][1];}return 'body';}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href],button[data-copy]');
+    if(!a||typeof gtag!=='function')return;
+    var h=a.href||'',host='',ev=null,extra={};
+    try{host=new URL(h).hostname;}catch(_){}
+    if(a.hasAttribute('data-copy')){ev='article_share';extra.method='copy_link';}
+    else if(/(^|\.)amazon\.|amzn\.(to|in)/.test(host)){ev='amazon_click';}
+    else if(host==='wa.me'||/whatsapp:\/\/send/.test(h)){ev='article_share';extra.method='whatsapp';}
+    else if(/whatsapp\.com$/.test(host)){ev='sdi_join';extra.channel='whatsapp';}
+    else if(host==='t.me'){ev='sdi_join';extra.channel='telegram';}
+    else if(host==='superdealsind.com'||host==='www.superdealsind.com'){ev='sdi_join';extra.channel='website';}
+    if(!ev)return;
+    var b=document.body,d={post_slug:b.dataset.slug||'(none)',category:b.dataset.cat||'',placement:place(a),link_url:h.slice(0,100),transport_type:'beacon'};
+    for(var k in extra)d[k]=extra[k];
+    gtag('event',ev,d);
+  },true);
+})();
+</script>
+{% endif %}
 {% block scripts %}{% endblock %}
 </body>
 </html>
