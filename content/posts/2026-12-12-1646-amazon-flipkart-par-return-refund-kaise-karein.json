@@ -67,12 +67,11 @@
     },
     {
       "heading": "Refund kitne din mein aata hai?",
-      "image_query": "bank account mobile banking",
+      "image_query": "mobile banking app",
       "paragraphs": [
         "Pickup ke baad product check hota hai, phir refund shuru hota hai. Wallet ya gift card balance mein refund aksar jaldi aata hai. UPI, debit ya credit card mein bank ke hisaab se kuch working days lagte hain. Cash on Delivery orders mein refund bank account ya wallet mein liya jaata hai.",
         "Refund 'initiated' dikhne ke baad bhi paisa na aaye to app mein refund ka reference number dekhein aur usi ke saath apne bank se poochein. Zyadatar der bank ki processing mein hoti hai."
-      ],
-      "image_checked": true
+      ]
     },
     {
       "heading": "Return reject ho jaaye to kya karein?",

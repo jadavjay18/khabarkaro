@@ -149,6 +149,8 @@ def backfill_evergreen(auto):
                 continue
             photo = images.find_photo(q, log)
             if photo is None and (images.RATE_LIMITED or not images.has_provider()):
+                if changed:  # keep the photos already found for this post
+                    path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 return  # no photo key / hourly limit used up; try again next run
             if photo:
                 sec["image"], sec["image_alt"], sec["image_credit"] = photo["image"], photo.get("image_alt", ""), photo.get("image_credit")

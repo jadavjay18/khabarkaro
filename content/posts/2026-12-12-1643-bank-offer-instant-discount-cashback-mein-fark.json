@@ -50,21 +50,19 @@
     },
     {
       "heading": "Offer ki sharten jo log miss karte hain",
-      "image_query": "reading terms smartphone",
+      "image_query": "smartphone reading",
       "paragraphs": [
         "Har bank offer ke saath 'T&C apply' hota hai. Isme aksar likha hota hai ki offer ek card par kitni baar mil sakta hai, kin products par nahi milega, aur EMI par alag rate hai. Kai baar ek hi card se pure sale mein sirf ek ya do baar offer milta hai.",
         "Corporate, business ya kuch khaas variants ke cards par offer nahi milta. Checkout par discount dikhne ke baad hi order place karein; agar discount nahi dikh raha to usse milega maan kar order na karein."
-      ],
-      "image_checked": true
+      ]
     },
     {
       "heading": "Coupon + bank offer jodkar final price nikaalein",
-      "image_query": "calculator shopping",
+      "image_query": "calculator",
       "paragraphs": [
         "Asli bachat tab hoti hai jab aap seller coupon, platform coupon aur bank offer ko saath jodte hain. Bank offer aksar coupon lagne ke baad wale amount par calculate hota hai, isliye final number checkout par hi dekhein.",
         "Do-teen card ho to har card ke saath final amount check kar lein. Thoda samay lagta hai, par mehenge saamaan par fark achha khaasa nikal sakta hai."
-      ],
-      "image_checked": true
+      ]
     },
     {
       "heading": "Kaun sa offer sabse achha?",
