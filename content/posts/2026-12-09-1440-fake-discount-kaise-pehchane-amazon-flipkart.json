@@ -37,7 +37,16 @@
       "paragraphs": [
         "Sabse bharosemand tareeka hai product ki price history dekhna. Keepa jaise price tracker tools aur browser extensions kisi bhi product ka pichhle kuch mahino ka price graph dikha dete hain. Dekhiye ki sabse kam price kab tha, aam taur par kitne mein bikta tha, aur aaj ka price in dono se kitna door hai.",
         "Agar aaj ka price pichhle 3 mahine ke sabse kam price ke aas-paas hai, to deal acchi hai. Agar graph mein price sale se ek-do din pehle badha kar phir 'discount' dikhaya gaya hai, to samajh jaiye ki yeh asli bachat nahi hai. Zaroorat ho to do alag tools se graph milaan kar lein."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1618044733300-9472054094ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8OHx8ZmluYW5jaWFsJTIwY2hhcnR8ZW58MXwwfHx8MTc5NzA3NDY2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "financial newspaper with stock chart",
+      "image_credit": {
+        "name": "Markus Spiske",
+        "url": "https://unsplash.com/@markusspiske?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Tareeka 2: MRP nahi, final price compare karein",
@@ -45,7 +54,8 @@
       "paragraphs": [
         "Discount ka percentage bhool jaiye aur sirf woh rupaye dekhiye jo checkout par aapko dene padenge. Ek hi product ko Amazon, Flipkart aur brand ki official website par check karein. Kai baar ek jagah '60% off' wala product doosri jagah bina kisi tag ke usse sasta mil jata hai.",
         "Compare karte waqt delivery charge, installation charge aur COD fee bhi jodein. Do ek jaise dikhne wale models mein se sasta wala tabhi lein jab model number, RAM/storage ya size jaisi cheezein bilkul same ho. Chhoti si variant ki farak ko 'same product' maan lena sabse aam galti hai."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Tareeka 3: Seller, brand aur reviews dekhein",
@@ -87,7 +97,8 @@
       "paragraphs": [
         "Agar aap kisi bade sale (festive sale, end-of-season sale) mein kuch kharidna chahte hain, to sale se 1-2 hafte pehle us product ka price note kar lein ya wishlist mein daal dein. Sale ke din phir wahi product dekhiye: agar sach mein price gira hai to aap turant pehchaan jaayenge, aur agar nahi gira to aap bina pachtaye aage badh sakte hain.",
         "Wishlist ya cart mein rakhne se kai baar price drop ka alert bhi mil jata hai. Is aadat se aap 'jaldi karo, sirf aaj' jaise dabaav se bhi bachte hain."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Fake discount ke red flags",

@@ -91,7 +91,16 @@
       "paragraphs": [
         "Bade festive sales aur end-of-season sale mein kai products par kaafi achchi bachat milti hai, khaaskar electronics, kapde aur ghar ka saaman. Agar kharidari taali ja sakti hai to sale ka intezaar karna faydemand ho sakta hai.",
         "Sale se pehle wishlist banayiye aur price note kijiye. Sale ke din price history se verify kar lijiye ki discount asli hai. Jis cheez ki aapko turant zaroorat hai uske liye sale ka intezaar na karein, kyunki zaroorat ke samay ka nuksan bachat se bada ho sakta hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c2FsZSUyMHNob3BwaW5nJTIwYmFnc3xlbnwxfDB8fHwxNzk3MDc0NjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "brown Henry paper bag",
+      "image_credit": {
+        "name": "Jacek Dylag",
+        "url": "https://unsplash.com/@dylu?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Hidden charges aur return ka dhyan rakhein",
@@ -99,14 +108,32 @@
       "paragraphs": [
         "Final price mein delivery fee, handling fee, COD charge aur installation shamil hote hain ya nahi, yeh check karein. Kuch listings mein 'free delivery' ke liye minimum order value hoti hai, jiske chakkar mein log zaroorat se zyada kharid lete hain.",
         "Return policy bhi paise ka hi hissa hai. Agar product wapas nahi ho sakta (kuch categories mein return limited hota hai) to kharidne se pehle size, colour aur specification ko achchhe se confirm kar lein."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1580674285054-bed31e145f59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8ZGVsaXZlcnklMjBib3hlc3xlbnwxfDB8fHwxNzk3MDc0NjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "A stack of cardboard shipping boxes inside the back of a delivery van",
+      "image_credit": {
+        "name": "Claudio Schwarz",
+        "url": "https://unsplash.com/@purzlbaum?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Rozmarra ki cheezon mein subscription aur bulk",
       "image_query": "grocery shopping basket",
       "paragraphs": [
         "Jo cheezein aap har mahine kharidte hain, jaise ration, personal care ya cleaning ka saaman, unmein kai platforms subscription ya bulk discount dete hain. Aise orders ko ek saath plan karne se per-unit kharch ghat sakta hai. Bas itna dhyan rakhiye ki jo cheez jaldi kharab ho jaati hai woh zyada na khareedein."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1646836390736-ee0af3b6e9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Z3JvY2VyeSUyMHNob3BwaW5nJTIwYmFza2V0fGVufDF8MHx8fDE3OTcwNzQ2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "image_alt": "a woman sitting in a grocery cart with a sandwich in her hand",
+      "image_credit": {
+        "name": "Amigo Mobility",
+        "url": "https://unsplash.com/@amigomobility?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Deal alert channels ka istemaal",
