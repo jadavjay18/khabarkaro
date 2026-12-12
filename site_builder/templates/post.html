@@ -49,10 +49,21 @@
   </section>
   {% endif %}
 
+  {% if p.sections | length >= 3 %}
+  <nav class="toc" aria-label="Is article mein">
+    <h2>Is article mein</h2>
+    <ol>
+      {% for sec in p.sections %}<li><a href="#s{{ loop.index }}">{{ sec.heading }}</a></li>{% endfor %}
+      {% if p.products and not p.sensitive and p.inline_asins | length < p.products | length %}<li><a href="#products">Recommended products</a></li>{% endif %}
+      {% if p.faq %}<li><a href="#faq">Aksar pooche jaane wale sawaal</a></li>{% endif %}
+    </ol>
+  </nav>
+  {% endif %}
+
   <div class="body">
     {% for para in p.body %}<p>{{ para }}</p>{% endfor %}
     {% for sec in p.sections %}
-    <h2 class="hl">{{ sec.heading }}</h2>
+    <h2 class="hl" id="s{{ loop.index }}">{{ sec.heading }}</h2>
     {% if sec.image %}<figure class="sec-fig"><img src="{{ sec.image }}" alt="{{ sec.image_alt or sec.heading }}" loading="lazy">{% if sec.image_credit %}<figcaption class="meta">Photo: <a href="{{ sec.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ sec.image_credit.name }}</a> on <a href="{{ sec.image_credit.site_url or sec.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ sec.image_credit.site }}</a></figcaption>{% endif %}</figure>{% endif %}
     {% for para in sec.paragraphs %}<p>{{ para }}</p>{% endfor %}
     {% if sec.product and not p.sensitive %}
@@ -70,14 +81,14 @@
   </div>
 
   {% if p.faq %}
-  <section class="faq">
+  <section class="faq" id="faq">
     <h2 class="hl">Aksar pooche jaane wale sawaal</h2>
     {% for f in p.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
   </section>
   {% endif %}
 
   {% if p.products and not p.sensitive and p.inline_asins | length < p.products | length %}
-  <section class="products" aria-label="Recommended products">
+  <section class="products" id="products" aria-label="Recommended products">
     <div class="sec-head"><h2 class="hl">Recommended for you</h2><span class="meta">Affiliate links</span></div>
     <p class="meta" style="margin:0">As an Amazon Associate we earn from qualifying purchases.</p>
     <div class="prod-grid">

@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "price-history-kaise-check-karein-sale-asli-hai-ya-nahi",
+  "title": "Price history kaise check karein? Sale mein discount asli hai ya nahi, aise pata karein",
+  "summary": "Price tracker aur price history se pata karein ki sale ka discount sach mein bada hai ya MRP badha kar dikhaya gaya hai, aur price alert kaise lagayein.",
+  "category": "guides",
+  "date": "2026-12-12T16:52:00+05:30",
+  "sensitive": false,
+  "image_query": "price chart graph",
+  "key_points": [
+    "MRP se discount nahi, pichhle mahino ki keemat se tulna karein",
+    "Price tracker tools product ki keemat ka graph dikhate hain",
+    "Price alert lagakar sahi time par kharid sakte hain",
+    "Lowest price ke kareeb ho tabhi 'deal' maanein"
+  ],
+  "sections": [
+    {
+      "heading": "MRP wala discount dhokha kyun de sakta hai",
+      "image_query": "sale tag discount",
+      "paragraphs": [
+        "'70% OFF' dekh kar lagta hai ki badi bachat hai, par discount MRP se calculate hota hai, aur kai products asal mein hamesha MRP se kaafi neeche hi bikte hain. Asli sawaal yeh hai: kya aaj ki keemat pichhle kuch hafton ya mahino se kam hai?",
+        "Kai baar sale se pehle keemat thodi badha di jaati hai aur sale mein wapas laakar 'discount' dikhaya jaata hai. Price history dekhne se yeh khel saaf dikh jaata hai."
+      ]
+    },
+    {
+      "heading": "Price tracker kya hota hai?",
+      "image_query": "laptop analytics graph",
+      "paragraphs": [
+        "Price tracker websites aur browser extensions products ki keemat roz record karte hain aur ek graph dikhate hain — kab keemat sabse kam thi, kab zyada. Product ka link paste karke ya product page par extension se yeh graph dekh sakte hain.",
+        "Kai trackers 'lowest price' aur 'average price' bhi dikhate hain. Agar aaj ki keemat lowest ke kareeb hai to deal achhi hai; average se upar hai to intezaar karna behtar hai."
+      ]
+    },
+    {
+      "heading": "Price alert lagakar sahi time par kharidein",
+      "image_query": "smartphone notification",
+      "paragraphs": [
+        "Zyadatar price trackers mein alert ka option hota hai: apni pasand ki keemat daalein, aur jab product us keemat par aaye to email ya notification aa jaata hai. Isse baar-baar app kholne ki zaroorat nahi padti.",
+        "Shopping apps ki wishlist bhi kaam aati hai — kuch apps wishlist ke products par price drop ki suchna dete hain. Jo cheez turant nahi chahiye, use wishlist mein daalkar chhod dena achhi aadat hai."
+      ]
+    },
+    {
+      "heading": "Sale se pehle ki taiyari",
+      "image_query": "wishlist online shopping",
+      "paragraphs": [
+        "Badi sale se ek-do hafte pehle jo products lene hain unki list aur aaj ki keemat note kar lein. Sale ke din tulna karna aasaan ho jaata hai aur impulse mein galat cheez lene se bachte hain.",
+        "Bank offer, coupon aur exchange offer milakar final price nikaalein, phir price history se compare karein. Tabhi pata chalega ki sale ka 'best price' sach mein best hai."
+      ]
+    },
+    {
+      "heading": "Deal channels ke saath price history",
+      "image_query": "person checking phone deals",
+      "paragraphs": [
+        "Deal channels par roz kai offers aate hain. Kisi deal par order karne se pehle ek baar price history dekh lena achha rehta hai, khaas kar mehenge electronics par.",
+        "Jo deal lowest price ke kareeb ho aur jaana-pehchana seller ho, wahi sabse bharosemand hoti hai. Jaldbaazi mein 'sirf 10 minute' wale offer ko bhi ek nazar check karein."
+      ]
+    }
+  ],
+  "why_it_matters": "Price history dekhna 30 second ka kaam hai, par isse aap nakli discount se bachte hain aur sahi waqt par kharidte hain. Sale ka asli faayda wahi uthata hai jo keemat ka record jaanta ho.",
+  "faq": [
+    {
+      "q": "Price history kahan dekh sakte hain?",
+      "a": "Price tracker websites aur browser extensions par product ka link daal kar uski keemat ka graph dekha ja sakta hai."
+    },
+    {
+      "q": "Kya sale mein hamesha sabse kam keemat hoti hai?",
+      "a": "Hamesha nahi. Kai products sale ke bahar bhi utni hi ya kam keemat par milte hain, isliye price history se confirm karein."
+    },
+    {
+      "q": "Price alert kaise lagayein?",
+      "a": "Price tracker mein product ka link aur apni target keemat daalein. Keemat girne par email ya notification aata hai."
+    },
+    {
+      "q": "MRP se discount kyun bharosemand nahi?",
+      "a": "Kyunki product aksar MRP se kaafi neeche bikta hai. Pichhli asli keemat se tulna karna sahi tareeka hai."
+    }
+  ]
+}

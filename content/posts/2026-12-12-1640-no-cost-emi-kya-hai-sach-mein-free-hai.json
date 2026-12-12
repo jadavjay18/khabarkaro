@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "no-cost-emi-kya-hai-sach-mein-free-hai",
+  "title": "No Cost EMI kya hai? Sach mein free hai ya chhupa kharch hai — poori jaankari",
+  "summary": "No Cost EMI mein byaaj kaise 'gayab' hota hai, kab ye sach mein faydemand hai aur kin chhupe kharchon par dhyan dena chahiye.",
+  "category": "guides",
+  "date": "2026-12-12T16:40:00+05:30",
+  "sensitive": false,
+  "image_query": "credit card online payment",
+  "key_points": [
+    "No Cost EMI mein byaaj product ke discount se adjust hota hai, maafi nahi hoti",
+    "Processing fee aur byaaj par GST alag se lag sakta hai",
+    "Same product ka EMI ke bina 'full payment' price bhi zaroor dekhein",
+    "Sirf tab lein jab har kisht samay par bhar sakein"
+  ],
+  "sections": [
+    {
+      "heading": "No Cost EMI ka matlab kya hai?",
+      "image_query": "credit card shopping",
+      "paragraphs": [
+        "No Cost EMI ka seedha matlab hai: product ki keemat ko kuch mahino mein baraabar kishton mein chukana, aur kul milakar utna hi dena jitna product ka price hai. Normal EMI mein bank byaaj leta hai, isliye kul payment product ke price se zyada ho jaata hai.",
+        "Yahan ek baat samajhna zaroori hai: bank apna byaaj chhodta nahi hai. No Cost EMI mein seller ya brand utna discount de deta hai jitna byaaj banta hai. Discount aur byaaj ek-doosre ko cancel kar dete hain, isliye aapko 'zero byaaj' dikhta hai."
+      ]
+    },
+    {
+      "heading": "Chhupe kharch: processing fee aur GST",
+      "image_query": "bank statement calculator",
+      "paragraphs": [
+        "Kai banks EMI banane par ek processing fee lete hain jo order ke baad statement mein dikhti hai. Iske alawa jo byaaj discount se adjust hota hai, us byaaj par GST lagta hai — yeh GST aapko dena padta hai. Isliye 'No Cost' EMI par bhi kul kharch thoda zyada ho sakta hai.",
+        "Checkout page par EMI plan ke details ya 'know more' link kholkar dekhein ki processing fee kitni hai. Bank ki website ya app par bhi EMI charges ki list hoti hai. Agar fee aur GST milakar discount se zyada ho jaayein to yeh deal fayde ki nahi rahti."
+      ]
+    },
+    {
+      "heading": "Full payment price se tulna karein",
+      "image_query": "comparing prices smartphone",
+      "paragraphs": [
+        "Kabhi kabhi ek hi product par 'full payment' karne wale ko instant bank discount milta hai, par No Cost EMI lene wale ko woh discount nahi milta. Aise mein EMI lene ka matlab hai discount chhodna. Dono options ka final amount nikal kar hi faisla karein.",
+        "Ek aasaan tareeka: cart mein product daalkar dono payment options ke saath final amount note karein. Jo sasta ho aur aapki jeb par bojh na daale, wahi chunein."
+      ]
+    },
+    {
+      "heading": "Credit card limit aur kisht na bharne ka risk",
+      "image_query": "credit card wallet",
+      "paragraphs": [
+        "EMI lene par poora amount aapke credit card ki limit se block ho jaata hai aur har mahine thoda-thoda khulta hai. Agar limit kam hai to doosre kharchon ke liye jagah nahi bachegi.",
+        "Sabse bada risk hai kisht miss hona. Late fee aur byaaj dono lag sakte hain aur credit score par bhi asar padta hai. Isliye EMI tabhi lein jab har mahine ki kisht aaram se bhar sakte hon."
+      ]
+    },
+    {
+      "heading": "No Cost EMI kab lena samajhdaari hai?",
+      "image_query": "person planning budget notebook",
+      "paragraphs": [
+        "Jab aapko zaroori cheez abhi chahiye (jaise kaam ke liye laptop ya phone), price full payment ke barabar hai, processing fee kam hai aur kisht aapke budget mein fit hoti hai — tab No Cost EMI ek achha tareeka hai paise ko kuch mahino mein baantne ka.",
+        "Sirf isliye mehenga product na lein ki EMI chhoti dikh rahi hai. Kisht chhoti dikhne se cheez sasti nahi ho jaati; kul kharch hamesha dekhein."
+      ]
+    }
+  ],
+  "why_it_matters": "No Cost EMI ek suvidha hai, muft paisa nahi. Processing fee, GST aur chhoota hua bank discount jodkar dekhein; tabhi pata chalega ki EMI aapke liye sach mein sasti hai ya nahi.",
+  "faq": [
+    {
+      "q": "Kya No Cost EMI par sach mein byaaj nahi lagta?",
+      "a": "Byaaj lagta hai, par utna hi discount seller deta hai, isliye kul amount product price ke kareeb rehta hai. Byaaj par GST aur processing fee alag se lag sakti hai."
+    },
+    {
+      "q": "No Cost EMI ke liye debit card chal sakta hai?",
+      "a": "Kuch banks chune hue customers ko debit card EMI dete hain. Checkout par EMI options mein apna bank aur card type check karein."
+    },
+    {
+      "q": "Kya No Cost EMI se credit score kharab hota hai?",
+      "a": "Samay par kisht bharne se score par bura asar nahi padta. Kisht miss karne par late fee lagti hai aur score gir sakta hai."
+    },
+    {
+      "q": "EMI beech mein band kar sakte hain?",
+      "a": "Zyadatar banks EMI ko foreclose karne dete hain, par uski fee lag sakti hai. Apne bank ke customer care ya app se details lein."
+    }
+  ]
+}

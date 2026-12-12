@@ -196,9 +196,17 @@ def build():
 
     # Categories
     tpl = env.get_template("category.html")
+    per = cfg.get("posts_per_category_page", 24)
+    cat_pages = []
     for c in cfg["categories"]:
         cp = [p for p in posts if p["category"] == c["slug"]]
-        write(f"category/{c['slug']}/index.html", tpl.render(**common, active=c["slug"], cat=c, posts=cp))
+        pages_n = max(1, math.ceil(len(cp) / per))
+        for n in range(1, pages_n + 1):
+            rel = f"category/{c['slug']}/" + (f"page/{n}/" if n > 1 else "")
+            if n > 1:
+                cat_pages.append((f"/{rel}", cp[(n - 1) * per]["dt"].date().isoformat()))
+            write(rel + "index.html", tpl.render(**common, active=c["slug"], cat=c, posts=cp[(n - 1) * per:n * per],
+                                                 total=len(cp), page_no=n, pages=pages_n))
 
     # Static pages
     tpl = env.get_template("page.html")
@@ -246,6 +254,7 @@ def build():
     entries = [("/", newest)] \
         + [(f"/category/{c['slug']}/", next((p["dt"].date().isoformat() for p in posts if p["category"] == c["slug"]), newest))
            for c in cfg["categories"]] \
+        + cat_pages \
         + [(f"/{pg['slug']}/", None) for pg in pages] \
         + [(p["url"], p["dt"].date().isoformat()) for p in posts]
     write("sitemap.xml",

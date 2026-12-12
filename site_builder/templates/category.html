@@ -1,13 +1,20 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, promo %}
-{% block title %}{{ cat.name }} News in Hinglish | {{ cfg.site_name }}{% endblock %}
+{% block title %}{{ cat.name }} News in Hinglish{% if page_no > 1 %} — Page {{ page_no }}{% endif %} | {{ cfg.site_name }}{% endblock %}
 {% block description %}{{ cat.name }} ki latest aur trending khabar, aasaan Hinglish mein — {{ cfg.site_name }}.{% endblock %}
-{% block canonical %}/category/{{ cat.slug }}/{% endblock %}
+{% block canonical %}/category/{{ cat.slug }}/{% if page_no > 1 %}page/{{ page_no }}/{% endif %}{% endblock %}
 {% block content %}
 <section>
-  <div class="sec-head"><h1 class="hl" style="font-size:30px">{{ cat.name }}</h1><span class="meta">{{ posts|length }} stories</span></div>
+  <div class="sec-head"><h1 class="hl" style="font-size:30px">{{ cat.name }}</h1><span class="meta">{{ total }} stories{% if pages > 1 %} · Page {{ page_no }}/{{ pages }}{% endif %}</span></div>
   {% if posts %}
   <div class="grid">{% for p in posts %}{{ card(p, base) }}{% endfor %}</div>
+  {% if pages > 1 %}
+  <nav class="pager" aria-label="Pages">
+    {% if page_no > 1 %}<a class="btn" rel="prev" href="{{ base }}/category/{{ cat.slug }}/{% if page_no > 2 %}page/{{ page_no - 1 }}/{% endif %}">← Newer</a>{% endif %}
+    {% for n in range(1, pages + 1) %}<a class="pg{% if n == page_no %} on{% endif %}" href="{{ base }}/category/{{ cat.slug }}/{% if n > 1 %}page/{{ n }}/{% endif %}">{{ n }}</a>{% endfor %}
+    {% if page_no < pages %}<a class="btn" rel="next" href="{{ base }}/category/{{ cat.slug }}/page/{{ page_no + 1 }}/">Older →</a>{% endif %}
+  </nav>
+  {% endif %}
   {% else %}
   <p class="empty">Is category mein khabar jald aa rahi hai…</p>
   {% endif %}

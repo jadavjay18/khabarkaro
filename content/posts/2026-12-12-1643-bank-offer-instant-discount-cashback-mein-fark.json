@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "bank-offer-instant-discount-cashback-mein-fark",
+  "title": "Bank offer, instant discount aur cashback mein kya fark hai? Asli bachat aise samjhein",
+  "summary": "Sale mein dikhne wale bank offers, instant discount aur cashback kaise kaam karte hain, inki sharten kya hoti hain aur kaun sa sabse zyada bachata hai.",
+  "category": "guides",
+  "date": "2026-12-12T16:43:00+05:30",
+  "sensitive": false,
+  "image_query": "credit card shopping",
+  "key_points": [
+    "Instant discount checkout par hi price kam kar deta hai",
+    "Cashback baad mein milta hai, aur kabhi kabhi points ya voucher ke roop mein",
+    "Har offer ki minimum order value aur maximum limit hoti hai",
+    "EMI aur full payment par offer alag-alag ho sakta hai"
+  ],
+  "sections": [
+    {
+      "heading": "Instant discount: turant kam hone wala price",
+      "image_query": "online payment smartphone",
+      "paragraphs": [
+        "Instant discount mein bank ka card use karte hi checkout page par price kam ho jaata hai. Aap order karte waqt hi kam amount pay karte hain, isliye yeh sabse saaf aur bharosemand offer maana jaata hai.",
+        "Iski sharten dhyan se padhein: offer kis bank ke kaun se card (credit ya debit) par hai, minimum order kitne ka hona chahiye aur discount ki upper limit kya hai. Limit ke upar kitna bhi kharidein, discount utna hi milega."
+      ]
+    },
+    {
+      "heading": "Cashback: paisa baad mein wapas",
+      "image_query": "wallet money cash",
+      "paragraphs": [
+        "Cashback mein aap poora amount pay karte hain aur kuch din ya hafton baad paisa wapas aata hai — bank statement mein, app wallet mein ya kabhi points/voucher ke roop mein. Agar cashback wallet mein aata hai to use wahi app par kharch karna padta hai.",
+        "Cashback order cancel ya return karne par wapas le liya jaata hai. Kuch offers 'pehle itne customers' tak hi seemit hote hain, isliye cashback pakka hai, yeh maan kar na chalein."
+      ]
+    },
+    {
+      "heading": "Offer ki sharten jo log miss karte hain",
+      "image_query": "reading terms smartphone",
+      "paragraphs": [
+        "Har bank offer ke saath 'T&C apply' hota hai. Isme aksar likha hota hai ki offer ek card par kitni baar mil sakta hai, kin products par nahi milega, aur EMI par alag rate hai. Kai baar ek hi card se pure sale mein sirf ek ya do baar offer milta hai.",
+        "Corporate, business ya kuch khaas variants ke cards par offer nahi milta. Checkout par discount dikhne ke baad hi order place karein; agar discount nahi dikh raha to usse milega maan kar order na karein."
+      ]
+    },
+    {
+      "heading": "Coupon + bank offer jodkar final price nikaalein",
+      "image_query": "calculator shopping",
+      "paragraphs": [
+        "Asli bachat tab hoti hai jab aap seller coupon, platform coupon aur bank offer ko saath jodte hain. Bank offer aksar coupon lagne ke baad wale amount par calculate hota hai, isliye final number checkout par hi dekhein.",
+        "Do-teen card ho to har card ke saath final amount check kar lein. Thoda samay lagta hai, par mehenge saamaan par fark achha khaasa nikal sakta hai."
+      ]
+    },
+    {
+      "heading": "Kaun sa offer sabse achha?",
+      "image_query": "shopping bags sale",
+      "paragraphs": [
+        "Aam taur par instant discount sabse achha hota hai kyunki bachat turant aur pakki milti hai. Cashback tab achha hai jab woh seedha bank account mein aaye aur aap product wapas karne ka iraada na rakhte hon.",
+        "Points ya voucher wale cashback ko poori value na maanein. Jab tak use kharch na karein, woh bachat sirf kaagaz par hai."
+      ]
+    }
+  ],
+  "why_it_matters": "Bank offer dikhne mein bada lagta hai, par asli faayda sharton mein chhupa hota hai. Instant discount, cashback aur limit ko samajh kar order karenge to har sale mein sach mein paisa bachega.",
+  "faq": [
+    {
+      "q": "Instant discount aur cashback mein kaun behtar hai?",
+      "a": "Instant discount behtar maana jaata hai kyunki price usi waqt kam hota hai. Cashback baad mein aata hai aur return par wapas liya ja sakta hai."
+    },
+    {
+      "q": "Kya debit card par bhi bank offer milta hai?",
+      "a": "Kuch offers debit card par bhi milte hain, par bahut se sirf credit card ke liye hote hain. Offer ki sharton mein card type likha hota hai."
+    },
+    {
+      "q": "Return karne par bank discount ka kya hota hai?",
+      "a": "Refund mein aapko utna hi amount milta hai jitna aapne pay kiya tha. Cashback mil chuka ho to woh wapas kat sakta hai."
+    },
+    {
+      "q": "Ek card par offer kitni baar mil sakta hai?",
+      "a": "Yeh har offer mein alag hota hai. Sharton mein 'per card' limit likhi hoti hai; checkout par discount na dikhe to limit poori ho chuki ho sakti hai."
+    }
+  ]
+}

@@ -7,6 +7,7 @@ Run:  python -m automation.run
 Settings live in config.json under "automation".
 """
 import json
+import time
 import os
 import sys
 from datetime import datetime, timedelta, timezone
@@ -49,6 +50,25 @@ def already_seen(cluster, seen):
         if links & set(s.get("links", [])):
             return True
         if collect.similar(tok, set(s.get("tok", []))) >= 0.6:
+            return True
+    return False
+
+
+def is_followup(cluster, seen, log, hours=48):
+    """A new angle on a story we published in the last two days (same people,
+    same event, new headline) — e.g. "X removed" then "X gets new post".
+    Looser than already_seen: 3+ shared headline words and 45% overlap."""
+    tok = cluster["tok"]
+    now = time.time()
+    for s in reversed(seen[-80:]):
+        if s.get("status") != "published":
+            continue
+        if s.get("ts") and now - s["ts"] > hours * 3600:
+            continue
+        old = set(s.get("tok", []))
+        shared = tok & old
+        if len(shared) >= 3 and collect.similar(tok, old) >= 0.45:
+            log(f"FOLLOW-UP SKIP (same story as {s.get('slug')}): {', '.join(sorted(shared))}")
             return True
     return False
 
@@ -115,6 +135,14 @@ def backfill_evergreen(auto):
         if p.get("type") != "evergreen":
             continue
         changed = False
+        if p.get("image_query") and not p.get("image") and not p.get("image_checked"):
+            photo = images.find_photo(p["image_query"], log)
+            if photo is None and (images.RATE_LIMITED or not images.has_provider()):
+                return
+            if photo:
+                p.update(photo)
+                p["image_verified"] = True
+            p["image_checked"] = changed = True
         for sec in p.get("sections", []):
             q = sec.get("image_query")
             if not q or sec.get("image") or sec.get("image_checked"):
@@ -482,7 +510,7 @@ def main():
         if published >= want or tried >= max_tries:
             break
         head = c["items"][0]["title"]
-        if already_seen(c, seen):
+        if already_seen(c, seen) or is_followup(c, seen, log):
             continue
         all_text = " ".join(i["title"] + " " + i["summary"] for i in c["items"])
         verdict = safety.classify(all_text)
@@ -524,7 +552,7 @@ def main():
         if err.startswith("too thin"):
             post, model2, err = _expand(post, prompt, need, models, system, categories)
             model = model2 or model
-        record = {"tok": sorted(c["tok"]), "links": [i["link"] for i in c["items"]]}
+        record = {"tok": sorted(c["tok"]), "links": [i["link"] for i in c["items"]], "ts": int(time.time())}
         if err:
             log(f"  rejected ({kind}): {err}")
             seen.append({**record, "status": "rejected"})

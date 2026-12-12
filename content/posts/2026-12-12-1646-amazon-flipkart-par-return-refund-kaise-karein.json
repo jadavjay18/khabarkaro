@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "amazon-flipkart-par-return-refund-kaise-karein",
+  "title": "Amazon aur Flipkart par return aur refund kaise karein? Step-by-step tareeka aur zaroori sawdhaniyan",
+  "summary": "Galat, kharab ya pasand na aaye product ko return karne ka tareeka, refund kitne din mein aata hai aur return reject hone se kaise bachein.",
+  "category": "guides",
+  "date": "2026-12-12T16:46:00+05:30",
+  "sensitive": false,
+  "image_query": "delivery package boxes",
+  "key_points": [
+    "Return window product ke page par 'return policy' mein likhi hoti hai",
+    "Packaging, tags aur accessories sambhal kar rakhein",
+    "Delivery ke waqt unboxing video bana lena kaam aata hai",
+    "Refund ka time payment method par nirbhar karta hai"
+  ],
+  "sections": [
+    {
+      "heading": "Order karne se pehle return policy dekhein",
+      "image_query": "smartphone shopping app",
+      "paragraphs": [
+        "Har product ki return policy alag hoti hai. Kuch cheezein sirf 'replacement' wali hoti hain, kuch non-returnable hoti hain (jaise kuch personal care ya khule hue items), aur kuch par 7 ya 10 din jaisi return window hoti hai. Product page par 'return policy' ya 'returnable' wala hissa padh kar hi order karein.",
+        "Mehenge electronics mein aksar sirf kharab ya galat item ke liye replacement milta hai, 'pasand nahi aaya' wala return nahi. Yeh baat pehle jaan lena baad ki pareshani bachata hai."
+      ]
+    },
+    {
+      "heading": "Return request kaise daalein",
+      "image_query": "person using smartphone app",
+      "paragraphs": [
+        "App mein 'Your Orders' ya 'My Orders' mein jaakar product chunein aur 'Return' ya 'Replace' option dabaayein. Return ki wajah sahi chunein aur zaroorat ho to photo upload karein. Pickup ka din aur refund ka tareeka (original payment ya wallet) wahi chunna hota hai.",
+        "Pickup se pehle product ko uski asli packaging mein, saare accessories, manual, free gifts aur tags ke saath taiyaar rakhein. Kuch cheez kam hone par pickup agent return lene se mana kar sakta hai."
+      ]
+    },
+    {
+      "heading": "Unboxing video: sabse bada saboot",
+      "image_query": "opening cardboard box",
+      "paragraphs": [
+        "Mehenge saamaan ka parcel kholte waqt shuru se aakhir tak video bana lein, jisme seal aur label saaf dikhe. Agar box mein galat product, khaali dabba ya toota saamaan nikle to yeh video aapka sabse mazboot saboot hota hai.",
+        "Seal ya box pehle se khula ya damaged lage to delivery ke waqt hi photo le lein. Open-box delivery wale orders mein agent ke saamne check karke hi accept karein."
+      ]
+    },
+    {
+      "heading": "Refund kitne din mein aata hai?",
+      "image_query": "bank account mobile banking",
+      "paragraphs": [
+        "Pickup ke baad product check hota hai, phir refund shuru hota hai. Wallet ya gift card balance mein refund aksar jaldi aata hai. UPI, debit ya credit card mein bank ke hisaab se kuch working days lagte hain. Cash on Delivery orders mein refund bank account ya wallet mein liya jaata hai.",
+        "Refund 'initiated' dikhne ke baad bhi paisa na aaye to app mein refund ka reference number dekhein aur usi ke saath apne bank se poochein. Zyadatar der bank ki processing mein hoti hai."
+      ]
+    },
+    {
+      "heading": "Return reject ho jaaye to kya karein?",
+      "image_query": "customer support headset",
+      "paragraphs": [
+        "Agar return reject ho ya galat refund aaye to app ke help section se customer support se baat karein aur apni photos, video aur order details dein. Shaant aur saaf shabdon mein likhit shikayat rakhna aage kaam aata hai.",
+        "Phir bhi baat na bane to National Consumer Helpline (1915) ya consumerhelpline.gov.in par shikayat darj kar sakte hain. Yeh sarkari platform online shopping ki shikayaton ke liye bhi hai."
+      ]
+    }
+  ],
+  "why_it_matters": "Return aur refund ka tareeka pata ho to online shopping ka risk kaafi kam ho jaata hai. Policy padhna, packaging sambhalna aur unboxing video banana — teen aadatein aapko zyadatar jhanjhat se bacha leti hain.",
+  "faq": [
+    {
+      "q": "Kya har product return ho sakta hai?",
+      "a": "Nahi. Kuch products non-returnable ya sirf replacement wale hote hain. Product page par return policy likhi hoti hai."
+    },
+    {
+      "q": "COD order ka refund kaise milta hai?",
+      "a": "Cash on Delivery orders ka refund aapke bank account ya platform wallet mein diya jaata hai; return request ke waqt option chunna hota hai."
+    },
+    {
+      "q": "Refund nahi aaya to kahan shikayat karein?",
+      "a": "Pehle app ke customer support se refund reference number lein aur bank se check karein. Hal na ho to National Consumer Helpline 1915 par shikayat kar sakte hain."
+    },
+    {
+      "q": "Box khaali nikle to kya karein?",
+      "a": "Turant app mein issue report karein aur unboxing video ya photos jama karein. Isi wajah se mehenge parcel kholte waqt video banana zaroori hai."
+    }
+  ]
+}
