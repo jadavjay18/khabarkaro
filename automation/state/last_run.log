@@ -1,45 +1,44 @@
-21:31:17 feed ok   The Hindu (india): 40 recent items
-21:31:17 feed ok   Times of India (india): 37 recent items
-21:31:17 feed ok   Hindustan Times (india): 40 recent items
-21:31:18 feed ok   NDTV (india): 20 recent items
-21:31:18 feed ok   India Today (india): 32 recent items
-21:31:18 feed ok   BBC News (world): 7 recent items
-21:31:18 feed ok   The Hindu (world): 14 recent items
-21:31:18 feed ok   Al Jazeera (world): 25 recent items
-21:31:19 feed ok   Hindustan Times (world): 29 recent items
-21:31:19 feed ok   BBC News (world): 3 recent items
-21:31:19 feed ok   Gadgets 360 (tech): 6 recent items
-21:31:19 feed ok   The Hindu (tech): 2 recent items
-21:31:19 feed ok   Hindustan Times (tech): 1 recent items
-21:31:19 feed ok   Mint (tech): 5 recent items
-21:31:20 feed ok   BBC News (tech): 1 recent items
-21:31:20 feed ok   Mint (business): 27 recent items
-21:31:20 feed ok   Economic Times (business): 35 recent items
-21:31:20 feed ok   The Hindu BusinessLine (business): 40 recent items
-21:31:20 feed ok   BBC News (business): 2 recent items
-21:31:21 feed ok   ESPNcricinfo (sports): 9 recent items
-21:31:21 feed ok   The Hindu (sports): 16 recent items
-21:31:21 feed ok   Times of India (sports): 17 recent items
-21:31:21 feed ok   Hindustan Times (sports): 6 recent items
-21:31:21 feed ok   The Hindu (entertainment): 14 recent items
-21:31:21 feed ok   Hindustan Times (entertainment): 27 recent items
-21:31:21 feed ok   NDTV (entertainment): 26 recent items
-21:31:22 feed ok   Times of India (entertainment): 20 recent items
-21:31:23 feed ok   News18 (entertainment): 29 recent items
-21:31:23 feed ok   ET Auto (auto): 2 recent items
-21:31:24 feed ok   Rushlane (auto): 4 recent items
-21:31:24 feed ok   CarToq (auto): 9 recent items
-21:31:24 feed ok   Gaadiwaadi (auto): 4 recent items
-21:31:25 feed ok   Hindustan Times (viral): 14 recent items
-21:31:25 feed ok   NDTV (viral): 6 recent items
-21:31:26 feed ok   News18 (viral): 26 recent items
-21:31:26 feed ok   The Better India (viral): 2 recent items
-21:31:26 collected 597 items from 36 feeds
-21:31:26 category queue (longest waiting first): entertainment, viral, auto, business, world, sports, india
-21:31:26 candidate (4 sources: Hindustan Times, NDTV, News18, Times of India): Ram Charan Shares Inside Pics From Cousin Sai Durgha Tej's Wedding To Kiran
-21:31:30 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-21:31:49   draft too short (442 words) - asking for a fuller version
-21:32:20 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-21:32:51   image: tragedy-related story — headline card only
-21:32:51   PUBLISHED news: Ram Charan Ne Share Ki Cousin Sai Durgha Tej Ki Wedding Photos, Mega Family Ne Celebrations Mein Banayi Raunak  -> 2026-12-12-2132-ram-charan-shares-sai-durgha-tej-wedding-photos-kiran.json (products: 0, sensitive: True)
-21:32:51 done: 1 published, 1 tried
+07:01:04 feed ok   The Hindu (india): 40 recent items
+07:01:04 feed ok   Times of India (india): 35 recent items
+07:01:04 feed ok   Hindustan Times (india): 27 recent items
+07:01:04 feed ok   NDTV (india): 19 recent items
+07:01:05 feed ok   India Today (india): 27 recent items
+07:01:05 feed ok   BBC News (world): 10 recent items
+07:01:05 feed ok   The Hindu (world): 21 recent items
+07:01:05 feed ok   Al Jazeera (world): 25 recent items
+07:01:05 feed ok   Hindustan Times (world): 20 recent items
+07:01:05 feed ok   BBC News (world): 1 recent items
+07:01:06 feed ok   Gadgets 360 (tech): 0 recent items
+07:01:06 feed ok   The Hindu (tech): 2 recent items
+07:01:06 feed ok   Hindustan Times (tech): 3 recent items
+07:01:06 feed ok   Mint (tech): 1 recent items
+07:01:06 feed ok   BBC News (tech): 0 recent items
+07:01:06 feed ok   Mint (business): 12 recent items
+07:01:06 feed ok   Economic Times (business): 18 recent items
+07:01:06 feed ok   The Hindu BusinessLine (business): 28 recent items
+07:01:06 feed ok   BBC News (business): 0 recent items
+07:01:07 feed ok   ESPNcricinfo (sports): 10 recent items
+07:01:07 feed ok   The Hindu (sports): 12 recent items
+07:01:07 feed ok   Times of India (sports): 8 recent items
+07:01:07 feed ok   Hindustan Times (sports): 13 recent items
+07:01:08 feed ok   The Hindu (entertainment): 2 recent items
+07:01:08 feed ok   Hindustan Times (entertainment): 4 recent items
+07:01:08 feed ok   NDTV (entertainment): 0 recent items
+07:01:08 feed ok   Times of India (entertainment): 13 recent items
+07:01:09 feed ok   News18 (entertainment): 9 recent items
+07:01:09 feed ok   ET Auto (auto): 0 recent items
+07:01:10 feed ok   Rushlane (auto): 0 recent items
+07:01:11 feed ok   CarToq (auto): 3 recent items
+07:01:12 feed ok   Gaadiwaadi (auto): 0 recent items
+07:01:12 feed ok   Hindustan Times (viral): 3 recent items
+07:01:12 feed ok   NDTV (viral): 0 recent items
+07:01:13 feed ok   News18 (viral): 2 recent items
+07:01:13 feed ok   The Better India (viral): 0 recent items
+07:01:13 collected 368 items from 36 feeds
+07:01:13 category queue (longest waiting first): viral, auto, business, world, india, entertainment
+07:01:13 candidate (1 sources: Hindustan Times): Elon Musk claims Tesla has ‘superhuman vision’ after driver shares video of car navigating dense fog
+07:01:46   amazon: card for 'car dashboard camera': LOVMOTO 3 Channel Dash Cam Front and Rear Inside, 1080P Dash
+07:01:46   amazon: card for 'car anti fog spray': Car Glass Oil Film Cleaning Brush with Anti-Fog Hydrophobic 
+07:01:48   image: Unsplash photo for 'foggy highway car' by Vlad Calin
+07:01:48   PUBLISHED news: Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai Superhuman Vision  -> 2026-12-13-0701-elon-musk-tesla-superhuman-vision-dense-fog.json (products: 2, sensitive: False)
+07:01:48 done: 1 published, 1 tried

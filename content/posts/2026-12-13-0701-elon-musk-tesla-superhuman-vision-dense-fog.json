@@ -1,0 +1,86 @@
+{
+  "type": "news",
+  "slug": "elon-musk-tesla-superhuman-vision-dense-fog",
+  "title": "Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai Superhuman Vision",
+  "summary": "Ghane kohre mein Tesla car ke FSD system ka video viral hone ke baad Elon Musk ne use superhuman vision bataya, halanki safety warnings barkarar hain.",
+  "category": "viral",
+  "date": "2026-12-13T07:01:46+05:30",
+  "key_points": [
+    "X par ek user ne thick fog ke beech Tesla ke FSD v15.0.3 ka video share kiya.",
+    "Elon Musk ne quote-post karke kaha ki Tesla ke paas superhuman vision hai.",
+    "Tesla ke manual ke mutabik fog, rain aur snow mein FSD par poori tarah depend nahi rehna chahiye.",
+    "US NHTSA poor visibility conditions ko lekar lagbhag 32 lakh Tesla gaadiyon ki jaanch kar raha hai."
+  ],
+  "sections": [
+    {
+      "heading": "Viral video par Elon Musk ka reaction",
+      "paragraphs": [
+        "Social media platform X par ek Tesla driver ka video tezi se viral ho raha hai, jismein gaadi behad ghane kohre ke beech sadak par aage badhti dikhayi de rahi hai. Is video ko TeslaAiGirl naam ke user ne share kiya tha. Driver ka daawa tha ki unhe khud aage chal rahi gaadi theek se nazar nahi aa rahi thi, lekin Tesla ka driver-assistance system bina kisi dikkat ke lane markings, aas-paas ke vehicles aur dusre elements ko aasani se pehchan raha tha.",
+        "User ne post mein likha ki FSD version 15.0.3 thick fog mein bhi har lane line, vehicle aur shadow ko dekh pa raha tha. Sath hi driver ne yeh bhi bataya ki woh aisi weather conditions mein khud drive nahi karte aur sirf system ko supervise kar rahe the. Is post par Tesla CEO Elon Musk ki nazar padi aur unhone is video ko quote-post karte hue likha ki Tesla ke paas superhuman vision hai."
+      ]
+    },
+    {
+      "heading": "Kaise kaam karta hai Tesla ka FSD system",
+      "paragraphs": [
+        "Tesla ki official website ke mutabik, Full Self-Driving (Supervised) ek advanced driver-assistance system hai, jise active human supervision ke tahat kaam karne ke liye design kiya gaya hai. Is technology mein onboard cameras ka istemaal kiya jata hai, jo car ke chaaron taraf ke mahaul par lagataar nazar rakhte hain. Iski madad se gaadi city streets aur highways par chal sakti hai, lane badal sakti hai, intersections aur roundabouts par navigate kar sakti hai, aur dusre vehicles se bachkar nikal sakti hai.",
+        "Halanki, naam mein 'Full Self-Driving' hone ke bavajood yeh technology car ko poori tarah se autonomous ya bina driver ke chalne wali gaadi nahi banati. Company ka saaf kehna hai ki steering par baithe vyakti ko har waqt alert rehna zaroori hai aur zaroorat padne par turant control apne haath mein lena chahiye. Tesla is system ki capabilities ko behtar banane ke liye over-the-air software updates jari karti rehti hai, jinki availability hardware, software version aur location par depend karti hai."
+      ]
+    },
+    {
+      "heading": "Company manual ki warning aur regulator ki jaanch",
+      "paragraphs": [
+        "Elon Musk ke is daawe ke beech Tesla ka official owner's manual drivers ko savdhan karta hai. Manual mein spasht likha hai ki kharab mausam jaise ghana kohra, tez baarish ya barfbaari system ki performance ko kaafi hadd tak prabhavit kar sakti hai. Is wajah se company drivers ko salaah deti hai ki jab driver-assistance system on ho, tab bhi unhe aas-paas ke traffic aur sadak ki sthiti par poora dhyan dena chahiye.",
+        "Dusri taraf, poor visibility conditions mein is system ki safety ko lekar regulatory level par bhi sawal uth rahe hain. US National Highway Traffic Safety Administration (NHTSA) lagbhag 32 lakh FSD-equipped Tesla vehicles ki safety concerns par jaanch kar raha hai. Reuters ke mutabik, is jaanch ka maqsad yeh pata lagana hai ki kya camera-based system kam visibility ko pehchan kar driver ko samay rehte warning de pata hai taaki woh control le sake."
+      ]
+    }
+  ],
+  "why_it_matters": "Driver-assistance systems kitne bhi smart ho jayein, extreme mausam jaise kohre mein unpar aankh band karke bharosa karna khatarnak ho sakta hai. Yeh ghatna dikhati hai ki technology chahe kitni advanced ho, final safety aur control hamesha human driver ke hath mein hi rehna zaroori hai.",
+  "faq": [
+    {
+      "q": "Elon Musk ne Tesla ke vision ko superhuman kyun kaha?",
+      "a": "Ek user ne video share kiya tha jismein dense fog ke bavajood Tesla ka FSD system lanes aur vehicles ko identify kar raha tha, jispar react karte hue Musk ne ise superhuman vision kaha."
+    },
+    {
+      "q": "Kya Tesla ka FSD system kharab mausam mein poori tarah safe hai?",
+      "a": "Tesla ke official owner's manual ke mutabik kohra, baarish aur barfbaari system ki performance ko prabhavit kar sakti hai, isliye drivers ko hamesha alert rehne ki salaah di jati hai."
+    },
+    {
+      "q": "Tesla FSD ke khilaf regulatory jaanch kis baare mein hai?",
+      "a": "US NHTSA lagbhag 32 lakh Tesla cars ki jaanch kar raha hai taaki yeh jaana ja sake ki camera system kam visibility ko detect karke driver ko waqt par warning deta hai ya nahi."
+    }
+  ],
+  "products": [
+    {
+      "name": "LOVMOTO 3 Channel Dash Cam Front and Rear Inside, 1080P Dashboard Camera for Cars with Super Night…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0F6ZMK5GS?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/417L-dgFn3L._SL500_.jpg",
+      "asin": "B0F6ZMK5GS"
+    },
+    {
+      "name": "Car Glass Oil Film Cleaning Brush with Anti-Fog Hydrophobic Coating Spray, 100ml, Windshield…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H5L51TKW?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41ilg5XOyoL._SL500_.jpg",
+      "asin": "B0H5L51TKW"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "foggy highway car",
+  "source": {
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com/trending/elon-musk-claims-tesla-has-superhuman-vision-after-driver-shares-video-of-car-navigating-dense-fog-101797123548819.html"
+  },
+  "also_reported_by": [],
+  "image": "https://images.unsplash.com/photo-1542542008521-cf5d1c1cfc4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Nnx8Zm9nZ3klMjBoaWdod2F5JTIwY2FyfGVufDF8MHx8fDE3OTcxMjU1MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "car on road",
+  "image_credit": {
+    "name": "Vlad Calin",
+    "url": "https://unsplash.com/@vladootz_art?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
