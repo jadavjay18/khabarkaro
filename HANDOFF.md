@@ -1,46 +1,79 @@
-# KhabarKaro — Complete Handoff (as of 12 Dec 2026)
+# KhabarKaro — Master Handoff (updated 13 Dec 2026)
 
-Live: https://khabarkaro.superdealsind.com  |  Repo: jadavjay18/khabarkaro (GitHub Pages)  |  Telegram: @Khabar_Karo
-Owner: Jay (Super Deals India). Language: Hinglish. Amazon cards: NO prices.
+> Is file ko har update ke baad update karna hai. Copy: Claude Project folder `khabarkaro/` + repo root `HANDOFF.md`.
 
-## What it is
-Fully automated Hinglish trending-news blog. Gemini writes posts; Amazon product cards; Unsplash/Pexels/Wikimedia Commons photos; auto-share to Telegram.
+## Basics
+- Live: https://khabarkaro.superdealsind.com (GitHub Pages, custom subdomain on Hostinger domain superdealsind.com)
+- Repo: github.com/jadavjay18/khabarkaro (branch main)
+- Telegram: @Khabar_Karo (own bot, auto-share of new posts)
+- Contact: support@superdealsind.com
+- Owner: Jay (Super Deals India). Language: Hinglish. Fully automatic publishing.
+- GA4: G-4MVPNS6DB2 (account a416708365, property p567468847). Search Console: URL-prefix property https://khabarkaro.superdealsind.com/
 
-## Folder map
-- `automation/` — run.py (main flow, backfills, due-check), images.py (Unsplash/Pexels/Commons/category fallback), other helpers
-- `site_builder/` — build.py (static site, sitemap, news-sitemap, JSON-LD), templates/
-- `content/posts/*.json` — all posts (news/explainer/guide + hand-written "evergreen" guides)
-- `content/pages/` — about, contact, disclaimer, privacy-policy
-- `config.json` — site settings, 9 categories (incl. Guides)
-- `.github/workflows/publish.yml` — cron + manual + push; jobs build -> deploy -> notify
-- `assets/`, `requirements.txt`
+## Jay's rules (must follow)
+- Amazon product cards: NO prices.
+- Super Deals India promos use original SDI logo/theme.
+- World section must not be dominated by death/war news; tragedy posts max 1/day, need 5+ sources, headline card only (no photo).
+- Keep Amazon Associates statement on product posts + Disclaimer page (footer disclosure removed on Jay's request).
+- Never paste tokens in chat; Jay adds secrets himself. Account creation / accepting terms = Jay.
+- Celebrity/politician photos: only legal sources (Wikimedia Commons CC/PD, PIB/govt press, official press kits, embedded Instagram/X posts). No screenshots from Instagram / random internet images (DMCA, Google, Associates risk).
+- Replies to Jay: short, Hinglish, low credit usage.
+
+## Folder map (repo)
+- `automation/run.py` — main flow: due-check, collect, cluster, dedupe, write (Gemini), products, images, backfills, Telegram notify state
+- `automation/collect.py` — RSS fetch + clustering; `automation/feeds.json` — feed list
+- `automation/images.py` — Wikimedia Commons (people) -> Unsplash -> Pexels -> category fallback; strict match; RATE_LIMITED flag
+- `automation/products.py` — Amazon cards (clean_title, no price); `writer.py` Gemini; `safety.py`
+- `site_builder/build.py` — static build, sitemap, news-sitemap, JSON-LD, pagination; `cards.py` headline cards + brand PNGs
+- `site_builder/templates/` — base, index, post, category, search, page, _macros
+- `assets/` — style.css, logo.svg, favicon.svg
+- `content/posts/*.json` — posts; `content/pages/` — about, contact, disclaimer, privacy-policy
+- `config.json` — site config, 9 categories (india, world, tech, business, sports, entertainment, auto, viral, guides), posting_hours_ist [7, 23]
+- `.github/workflows/publish.yml` — cron 41 * * * *, workflow_dispatch (force), push; jobs build -> deploy -> notify; cache for .card-cache/.font-cache; checkout@v5, setup-python@v6, upload-pages-artifact@v4
 
 ## How it runs
-- cron-job.org job 8959570 triggers workflow every 30 min (force=false). Its GitHub PAT "khabarkaro-timer" EXPIRES 26 Nov 2027 — renew.
-- Post is due only in IST 7-22 with min 2h gap (posts with `generated_by`).
-- Push-triggered runs only rebuild/deploy; they do NOT run automation/commit. Backfills (photos, cards) need a manual run: Actions > Run workflow > force checked.
-- Secrets needed in repo: Gemini key, Telegram bot token/chat, Amazon tag, Unsplash/Pexels keys (set by Jay in GitHub secrets; none included here).
+- cron-job.org job 8959570 every 30 min (force=false) + GitHub cron hourly. PAT "khabarkaro-timer" EXPIRES 26 Nov 2027 — renew.
+- Post due only IST 7–23, min 2h gap. Not-due runs exit before backfills.
+- Push runs: only build+deploy (no automation, no photo backfill). Backfills need a due timed run or manual "Run workflow" (force checked).
+- Secrets: GEMINI_API_KEY, UNSPLASH_ACCESS_KEY, PEXELS_API_KEY (not set yet), AMAZON_CLIENT_ID/SECRET, Telegram bot token/chat.
+- Unsplash free = 50 req/hour; on limit, run stops image work and retries next run (partial photos saved).
 
-## Features done
-1. Technical SEO: robots meta, sitemap.xml (lastmod), news-sitemap (excl. evergreen), NewsArticle/Article JSON-LD @graph with FAQPage + BreadcrumbList, GA4 G-4MVPNS6DB2.
-2. Long-form formats: explainer, guide ("Best X in India"), evergreen Q&A guides (5 live) with per-section photos, FAQ, why-it-matters.
-3. Trust: About page (editorial policy, AI disclosure, corrections, affiliate disclosure), Disclaimer, Privacy, Contact.
-4. Images: 3 layers — person photos from Wikimedia Commons (CC BY/CC BY-SA/CC0/PD, with credit) -> Unsplash/Pexels relatable photo -> category fallback photo. Tragedy/sensitive posts: headline card only.
-5. Search Console: sitemap submitted; 5 guide URLs Request-Indexed. GA4 live.
+## Post types
+- news / explainer / guide ("Best X in India", 5 products) — Gemini, has `generated_by`
+- evergreen — hand-written Hinglish Q&A guides (category guides): sections with image_query, key_points, faq, why_it_matters, optional product_keywords. 11 live:
+  fake discount, online shopping savings, original product on Amazon, Amazon Associates, deal channels (9 Dec);
+  No Cost EMI, bank offer vs cashback, return/refund, online fraud, price history, earbuds tips (12 Dec)
 
-## Status (11-12 Dec 2026)
-Search Console: 49 indexed / 8 "Crawled - not indexed". 7 days: 4 clicks, 13 impressions, avg pos 9.6. GA4: ~3 users/7d, 9 organic sessions, 0 key events.
+## Done (timeline)
+- Step 1 technical SEO: robots, sitemap.xml (lastmod), news-sitemap (excl. evergreen), Article/NewsArticle @graph + FAQPage + BreadcrumbList, dateModified
+- Step 2 long-form formats (explainer, guide, evergreen)
+- Step 3 trust: About (editorial policy, AI disclosure, corrections, affiliate disclosure), Disclaimer, Privacy, Contact
+- Images: Commons + Unsplash + category fallback; tragedy = card only
+- 12 Dec: GA4 click tracking (amazon_click, sdi_join[whatsapp/telegram/website], article_share[whatsapp/copy_link]) with post_slug/category/placement; homepage shows all categories (Guides first); Popular Guides sidebar box; WebSite+Organization schema, publisher.logo; logo.svg/favicon.svg + logo.png/og-default.png/apple-touch-icon.png; default og:image; copy-link button; fetchpriority on lead image; search page thumbs+summary; mobile header fix; Amazon title clean cut; stricter photo match (description first, 2-word match); RSS fixes (CarToq, Gaadiwaadi, The Better India in; HT Auto, News18 Auto, India Today Viral, Good News Network out); workflow cache + action updates
+- 12 Dec (2): 6 evergreen guides; TOC "Is article mein" (3+ sections); category pagination 24/page (/page/N/, canonical, sitemap); follow-up dedupe (48h, 3+ shared words, 45% overlap); posting till 11 PM; evergreen hero photo backfill; partial-photo save on rate limit
+- Search Console: sitemap resubmitted; 5 guides Request-Indexed (9–10 Dec); Breadcrumbs 4 valid/0 invalid
 
-## Pending / ideas
-- GA4 click tracking for Amazon links + WhatsApp/Telegram buttons (not built yet)
-- Link Search Console to GA4; add site + t.me/Khabar_Karo to Amazon Associates; separate Amazon tracking ID
-- Re-check Pages report 24-48h after indexing requests
-- Retry sections that missed photos (Unsplash 50/hr rate limit; posts marked image_checked/fallback_checked)
-- More evergreen guides; Quora/Pinterest answers; backlinks (own profiles, Medium/LinkedIn, directories, guest posts)
-- Skipped by Jay for now: Step 4 distribution via SDI channels; superdealsind.com -> KhabarKaro link
-- Update Node 20 GitHub actions; optional posting window to 11 PM; KhabarKaro logo as editable SVG
+## Status (latest check 11–12 Dec)
+- Search Console: 49 indexed / 8 "Crawled – currently not indexed"; 7 days: 4 clicks, 13 impressions, avg pos 9.6
+- GA4 (7 days): ~3–6 users, 9 organic sessions, 0 key events
 
-## Notes / gotchas
-- Gemini daily quota often exhausted; 503/timeouts make runs 8-10 min.
-- Direct git push was blocked in the Claude sandbox; pushes were done via GitHub MCP push_files (can't edit .github/workflows that way).
-- Never paste tokens in chat; add them as GitHub secrets yourself.
+## Pending tasks
+Images (Jay noted 13 Dec, not started):
+1. Speed up image loading (smaller Unsplash size/srcset, WebP, lazy-load, width/height)
+2. Stop repeated photos across posts (track used photo IDs)
+3. More sources: Pexels key, Pixabay, Commons, PIB; AI-generated images for generic/guide topics
+4. Real celebrity/politician photos only from legal sources / Instagram-X embeds
+Other:
+- GA4: star amazon_click + sdi_join as key events (after events appear, ~14 Dec)
+- Jay: create Pexels API key -> GitHub secret PEXELS_API_KEY
+- Jay: link Search Console to GA4; add site + t.me/Khabar_Karo to Amazon Associates; separate Amazon tracking ID; promote @Khabar_Karo
+- Request indexing for 6 new guides; re-check Pages report
+- Post Quora/Pinterest answers (file: KhabarKaro_Quora_Pinterest_Answers.md) 1–2/day
+- Weekly SEO/GA report (optional); watch first Commons person photo
+- Skipped for now: Step 4 distribution via SDI channels; superdealsind.com -> KhabarKaro link
+
+## Gotchas
+- Gemini daily quota often exhausted; 503/timeouts -> runs 8–10 min.
+- Claude sandbox can't open the live site (proxy 403) — use built-in browser.
+- Claude can push code via git, but NOT .github/workflows (Jay edits those on GitHub).
+- GitHub web editor: Backspace in leading spaces deletes 2 spaces (indent unit) — verify YAML before commit.
