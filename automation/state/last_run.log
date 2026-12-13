@@ -1,42 +1,46 @@
-09:31:14 feed ok   The Hindu (india): 40 recent items
-09:31:14 feed ok   Times of India (india): 35 recent items
-09:31:14 feed ok   Hindustan Times (india): 15 recent items
-09:31:14 feed ok   NDTV (india): 20 recent items
-09:31:14 feed ok   India Today (india): 28 recent items
-09:31:14 feed ok   BBC News (world): 8 recent items
-09:31:14 feed ok   The Hindu (world): 19 recent items
-09:31:15 feed ok   Al Jazeera (world): 25 recent items
-09:31:15 feed ok   Hindustan Times (world): 23 recent items
-09:31:15 feed ok   BBC News (world): 1 recent items
-09:31:15 feed ok   Gadgets 360 (tech): 1 recent items
-09:31:15 feed ok   The Hindu (tech): 1 recent items
-09:31:15 feed ok   Hindustan Times (tech): 3 recent items
-09:31:15 feed ok   Mint (tech): 1 recent items
-09:31:16 feed ok   BBC News (tech): 0 recent items
-09:31:16 feed ok   Mint (business): 12 recent items
-09:31:16 feed ok   Economic Times (business): 20 recent items
-09:31:16 feed ok   The Hindu BusinessLine (business): 19 recent items
-09:31:16 feed ok   BBC News (business): 0 recent items
-09:31:17 feed ok   ESPNcricinfo (sports): 7 recent items
-09:31:17 feed ok   The Hindu (sports): 3 recent items
-09:31:17 feed ok   Times of India (sports): 8 recent items
-09:31:17 feed ok   Hindustan Times (sports): 13 recent items
-09:31:17 feed ok   The Hindu (entertainment): 1 recent items
-09:31:17 feed ok   Hindustan Times (entertainment): 6 recent items
-09:31:18 feed ok   NDTV (entertainment): 2 recent items
-09:31:18 feed ok   Times of India (entertainment): 19 recent items
-09:31:18 feed ok   News18 (entertainment): 10 recent items
-09:31:18 feed ok   ET Auto (auto): 0 recent items
-09:31:19 feed ok   Rushlane (auto): 0 recent items
-09:31:19 feed ok   CarToq (auto): 5 recent items
-09:31:20 feed ok   Gaadiwaadi (auto): 1 recent items
-09:31:20 feed ok   Hindustan Times (viral): 3 recent items
-09:31:20 feed ok   NDTV (viral): 1 recent items
-09:31:21 feed ok   News18 (viral): 3 recent items
-09:31:21 feed ok   The Better India (viral): 1 recent items
-09:31:21 collected 354 items from 36 feeds
-09:31:21 category queue (longest waiting first): auto, business, world, india, entertainment, viral
-09:31:21 candidate (7 sources: BBC News, Economic Times, Hindustan Times, India Today, NDTV, The Hindu, Times of India): Escaped Vandalur tiger recaptured after eight-day search
-09:32:09   image: Unsplash photo for 'tiger forest enclosure wildlife' by Gaurav Sharma
-09:32:09   PUBLISHED explainer: Vandalur Zoo Tiger Recapture: 8 Din Ka Massive Search Operation Samjhiye  -> 2026-12-13-0932-vandalur-zoo-escaped-tiger-recaptured-explainer.json (products: 0, sensitive: True)
-09:32:09 done: 1 published, 1 tried
+12:01:04 feed ok   The Hindu (india): 40 recent items
+12:01:04 feed ok   Times of India (india): 37 recent items
+12:01:05 feed ok   Hindustan Times (india): 24 recent items
+12:01:05 feed ok   NDTV (india): 20 recent items
+12:01:05 feed ok   India Today (india): 28 recent items
+12:01:05 feed ok   BBC News (world): 10 recent items
+12:01:05 feed ok   The Hindu (world): 19 recent items
+12:01:05 feed ok   Al Jazeera (world): 25 recent items
+12:01:06 feed ok   Hindustan Times (world): 28 recent items
+12:01:06 feed ok   BBC News (world): 1 recent items
+12:01:06 feed ok   Gadgets 360 (tech): 1 recent items
+12:01:06 feed ok   The Hindu (tech): 1 recent items
+12:01:06 feed ok   Hindustan Times (tech): 3 recent items
+12:01:06 feed ok   Mint (tech): 1 recent items
+12:01:06 feed ok   BBC News (tech): 0 recent items
+12:01:06 feed ok   Mint (business): 12 recent items
+12:01:07 feed ok   Economic Times (business): 17 recent items
+12:01:07 feed ok   The Hindu BusinessLine (business): 19 recent items
+12:01:07 feed ok   BBC News (business): 1 recent items
+12:01:08 feed ok   ESPNcricinfo (sports): 6 recent items
+12:01:08 feed ok   The Hindu (sports): 4 recent items
+12:01:08 feed ok   Times of India (sports): 8 recent items
+12:01:08 feed ok   Hindustan Times (sports): 9 recent items
+12:01:09 feed ok   The Hindu (entertainment): 0 recent items
+12:01:09 feed ok   Hindustan Times (entertainment): 8 recent items
+12:01:09 feed ok   NDTV (entertainment): 6 recent items
+12:01:09 feed ok   Times of India (entertainment): 20 recent items
+12:01:10 feed ok   News18 (entertainment): 14 recent items
+12:01:10 feed ok   ET Auto (auto): 0 recent items
+12:01:11 feed ok   Rushlane (auto): 0 recent items
+12:01:12 feed ok   CarToq (auto): 8 recent items
+12:01:14 feed ok   Gaadiwaadi (auto): 3 recent items
+12:01:14 feed ok   Hindustan Times (viral): 5 recent items
+12:01:14 feed ok   NDTV (viral): 3 recent items
+12:01:15 feed ok   News18 (viral): 6 recent items
+12:01:15 feed ok   The Better India (viral): 2 recent items
+12:01:15 collected 389 items from 36 feeds
+12:01:15 category queue (longest waiting first): auto, business, world, sports, entertainment, viral, india
+12:01:15 candidate (1 sources: CarToq): Electric Effect: Kia Syros Sales Show Nearly 400% Improvement Thanks To Syros EV
+12:02:11   draft too short (436 words) - asking for a fuller version
+12:03:05   amazon: card for 'car dashboard camera': LOVMOTO 3 Channel Dash Cam Front and Rear Inside, 1080P Dash
+12:03:06   amazon: card for 'electric car charger cable': FEDUS 12v Charger for Kids Ride on Car Toys, 12 Volt Battery
+12:03:06   amazon: card for 'car tire inflator': Portronics Vayu Lite Portable Tyre Inflator for Car, Bike, C
+12:03:07   image: Unsplash photo for 'electric car charging' by CHUTTERSNAP
+12:03:07   PUBLISHED news: Kia Syros Sales: Syros EV Ke Launch Ke Baad Dispatches Mein Karib 400% Ka Uchhal  -> 2026-12-13-1203-kia-syros-sales-jump-syros-ev-launch.json (products: 3, sensitive: False)
+12:03:07 done: 1 published, 1 tried
