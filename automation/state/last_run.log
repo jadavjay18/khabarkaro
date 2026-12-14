@@ -1,42 +1,45 @@
-17:01:03 feed ok   The Hindu (india): 40 recent items
-17:01:04 feed ok   Times of India (india): 36 recent items
-17:01:04 feed ok   Hindustan Times (india): 40 recent items
-17:01:04 feed ok   NDTV (india): 20 recent items
-17:01:05 feed ok   India Today (india): 32 recent items
-17:01:05 feed ok   BBC News (world): 15 recent items
-17:01:05 feed ok   The Hindu (world): 25 recent items
-17:01:05 feed ok   Al Jazeera (world): 25 recent items
-17:01:06 feed ok   Hindustan Times (world): 40 recent items
-17:01:06 feed ok   BBC News (world): 5 recent items
-17:01:06 feed ok   Gadgets 360 (tech): 16 recent items
-17:01:06 feed ok   The Hindu (tech): 11 recent items
-17:01:06 feed ok   Hindustan Times (tech): 1 recent items
-17:01:07 feed ok   Mint (tech): 10 recent items
-17:01:07 feed ok   BBC News (tech): 3 recent items
-17:01:07 feed ok   Mint (business): 35 recent items
-17:01:07 feed ok   Economic Times (business): 39 recent items
-17:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:01:07 feed ok   BBC News (business): 6 recent items
-17:01:08 feed ok   ESPNcricinfo (sports): 9 recent items
-17:01:08 feed ok   The Hindu (sports): 7 recent items
-17:01:08 feed ok   Times of India (sports): 19 recent items
-17:01:08 feed ok   Hindustan Times (sports): 5 recent items
-17:01:08 feed ok   The Hindu (entertainment): 5 recent items
-17:01:08 feed ok   Hindustan Times (entertainment): 33 recent items
-17:01:08 feed ok   NDTV (entertainment): 21 recent items
-17:01:08 feed ok   Times of India (entertainment): 20 recent items
-17:01:09 feed ok   News18 (entertainment): 22 recent items
-17:01:10 feed ok   ET Auto (auto): 4 recent items
-17:01:11 feed ok   Rushlane (auto): 8 recent items
-17:01:11 feed ok   CarToq (auto): 10 recent items
-17:01:11 feed ok   Gaadiwaadi (auto): 6 recent items
-17:01:12 feed ok   Hindustan Times (viral): 14 recent items
-17:01:12 feed ok   NDTV (viral): 6 recent items
-17:01:13 feed ok   News18 (viral): 22 recent items
-17:01:13 feed ok   The Better India (viral): 4 recent items
-17:01:13 collected 654 items from 36 feeds
-17:01:13 category queue (longest waiting first): auto, business, world, sports, entertainment, india, tech, viral
-17:01:13 candidate (5 sources: CarToq, ET Auto, Hindustan Times, Rushlane, The Hindu BusinessLine): Bombay High Court Dismisses Volkswagen Rs 12,000 Crore Customs Duty Plea
-17:02:47   image: Unsplash photo for 'car assembly line' by Michael Satterfield
-17:02:47   PUBLISHED news: Bombay HC Se Volkswagen Ko Jhatka: Rs 12,000 Crore Customs Case Mein Yachika Kharij  -> 2026-12-14-1702-bombay-high-court-rejects-volkswagen-customs-plea.json (products: 0, sensitive: True)
-17:02:47 done: 1 published, 1 tried
+19:31:19 feed ok   The Hindu (india): 40 recent items
+19:31:19 feed ok   Times of India (india): 34 recent items
+19:31:20 feed ok   Hindustan Times (india): 40 recent items
+19:31:20 feed ok   NDTV (india): 20 recent items
+19:31:20 feed ok   India Today (india): 34 recent items
+19:31:20 feed ok   BBC News (world): 13 recent items
+19:31:20 feed ok   The Hindu (world): 25 recent items
+19:31:21 feed ok   Al Jazeera (world): 25 recent items
+19:31:21 feed ok   Hindustan Times (world): 40 recent items
+19:31:21 feed ok   BBC News (world): 2 recent items
+19:31:21 feed ok   Gadgets 360 (tech): 25 recent items
+19:31:21 feed ok   The Hindu (tech): 12 recent items
+19:31:21 feed ok   Hindustan Times (tech): 2 recent items
+19:31:22 feed ok   Mint (tech): 12 recent items
+19:31:22 feed ok   BBC News (tech): 2 recent items
+19:31:22 feed ok   Mint (business): 35 recent items
+19:31:22 feed ok   Economic Times (business): 30 recent items
+19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:31:23 feed ok   BBC News (business): 5 recent items
+19:31:24 feed ok   ESPNcricinfo (sports): 11 recent items
+19:31:25 feed ok   The Hindu (sports): 13 recent items
+19:31:25 feed ok   Times of India (sports): 19 recent items
+19:31:25 feed ok   Hindustan Times (sports): 6 recent items
+19:31:26 feed ok   The Hindu (entertainment): 10 recent items
+19:31:26 feed ok   Hindustan Times (entertainment): 38 recent items
+19:31:27 feed ok   NDTV (entertainment): 30 recent items
+19:31:27 feed ok   Times of India (entertainment): 20 recent items
+19:31:28 feed ok   News18 (entertainment): 25 recent items
+19:31:28 feed ok   ET Auto (auto): 4 recent items
+19:31:29 feed ok   Rushlane (auto): 8 recent items
+19:31:29 feed ok   CarToq (auto): 11 recent items
+19:31:30 feed ok   Gaadiwaadi (auto): 7 recent items
+19:31:30 feed ok   Hindustan Times (viral): 15 recent items
+19:31:30 feed ok   NDTV (viral): 10 recent items
+19:31:31 feed ok   News18 (viral): 27 recent items
+19:31:31 feed ok   The Better India (viral): 5 recent items
+19:31:31 collected 695 items from 36 feeds
+19:31:32 category queue (longest waiting first): business, world, sports, entertainment, india, tech, viral, auto
+19:31:32 candidate (2 sources: Economic Times, Mint): SC gives Baba Kalyani more time to decide on arbitration to resolve family feud
+19:32:45   image: no matching Unsplash photo for 'courtroom gavel scales'
+19:32:45   image: no matching Unsplash photo for 'courtroom gavel'
+19:32:45   image: no photo clearly matches — headline card will be used
+19:32:46   image: Unsplash photo for 'business finance office' by Jakub Żerdzicki
+19:32:46   PUBLISHED news: Kalyani Family Dispute: SC Ne Baba Kalyani Ko Diya Arbitration Par Faisle Ka Waqt  -> 2026-12-14-1932-kalyani-family-dispute-sc-arbitration-decision.json (products: 0, sensitive: True)
+19:32:46 done: 1 published, 1 tried
