@@ -1,0 +1,87 @@
+{
+  "type": "news",
+  "slug": "meta-outage-whatsapp-instagram-down",
+  "title": "Meta Outage: WhatsApp, Instagram Aur Facebook Down, Users Pareshan",
+  "summary": "Meta ke popular platforms WhatsApp, Instagram aur Facebook par aayi technical kharabi; media delivery aur feed loading mein hui dikkat.",
+  "category": "tech",
+  "date": "2026-12-14T12:02:29+05:30",
+  "key_points": [
+    "WhatsApp, Instagram, Facebook aur Messenger jaise Meta apps par ek saath dikhi technical problem.",
+    "Downdetector par hazaron complaints darj hui, jisme media sending aur feeds load na hone ki shikayatein aayi.",
+    "Meta ki status page par business messaging aur advertising tools mein bhi disruption note kiya gaya.",
+    "Apps band hone par users ne X par jaakar memes share kiye aur #MetaDown trend karne laga."
+  ],
+  "sections": [
+    {
+      "heading": "Kharabi Ki Wajah Se Kya-Kya Hua Asar",
+      "paragraphs": [
+        "Duniya bhar ke laakhon users ke liye Meta ke pramukh digital services achaanak ruk gayi. WhatsApp, Instagram aur Facebook ke mobile applications ke saath-saath unke web versions chalane mein bhi logon ko dikkaton ka saamna karna pada. Outage tracking platform Downdetector par achanak complaints ki sankhya badh gayi, jahan akeli Instagram service ke liye 32,900 se zyada reports aayi thin.",
+        "Users ne report kiya ki WhatsApp par text messages to kisi tarah send ho rahe the, lekin photos, videos aur voice notes fail ho rahe the. Dusri taraf, Instagram par users ki feeds refresh nahi ho rahi thin aur Facebook par bhi naya content load karne ya account access karne mein error messages show ho rahe the. Is outage ka asar Threads, Messenger aur Meta ke AI agent Muse par bhi pada."
+      ]
+    },
+    {
+      "heading": "Business Tools Aur Ad Platforms Par Bhi Padi Maar",
+      "paragraphs": [
+        "Yeh pareshani sirf aam users ke chat ya entertainment tak seemit nahi rahi. The Hindu BusinessLine ke mutabiq, Meta ke official status page par business messaging aur advertising tools mein bhi disruptions darj kiye gaye. Jo companies customer support ke liye WhatsApp Business ya ads ke liye Facebook aur Instagram ka sahara leti hain, unka digital workflow bhi is dauran prabhavit hua.",
+        "Shuruat mein users ko laga ki shayaad unke device ya local Wi-Fi router mein koi dikkat hai. Kayi logon ne phone ka aeroplane mode on-off kiya aur internet restart kiya. Lekin jab Meta ke tamaam services ek sath atakne lage, tab saaf ho gaya ki yeh problem globally Meta ke backend servers ki taraf se aayi thi."
+      ]
+    },
+    {
+      "heading": "Users Pahunche X Par, Social Media Par Chhaye Memes",
+      "paragraphs": [
+        "Jaise hi Meta ke platforms ruk gaye, hamesha ki tarah users ne microblogging platform X ka rukh kiya. Wahan #WhatsAppDown, #InstagramDown aur #MetaDown jaise hashtags top trends mein shamil ho gaye. Logon ne apne screen shots post karke confirm kiya ki problem sabke sath ho rahi hai ya sirf unke phone mein.",
+        "Social media par mazeedaar memes ki baadh aa gayi, jisme Mark Zuckerberg ki purani tasveerein aur router check karne ke tareeqon ka mazaak udaya gaya. Logon ne yeh bhi comment kiya ki har bar kisi bade app ke down hote hi X hi ekmatra aisi jagah bachti hai jahan log aakar digital downtime par baatein karte hain."
+      ]
+    },
+    {
+      "heading": "Meta Ka Response Aur Current Status",
+      "paragraphs": [
+        "Outage shuru hone ke kaafi samay baad tak Meta ki taraf se koi vistrit karan samne nahi aaya tha ki yeh technical issue kis wajah se paida hua. Company ke status tracker par services ko monitor zaroor kiya ja raha tha, lekin backend glitch ka mukhya karan spasht nahi bataya gaya tha.",
+        "Technical teams is disruption ko theek karne mein lagi hui thin aur dheere-dheere services normalise hona shuru ho gayi thin. Aise widespread server issues aamtaur par kisi internal software update ya networking configuration mein aayi kharabi ki wajah se dekhne ko milte hain."
+      ]
+    }
+  ],
+  "why_it_matters": "Hamari daily communication, personal chats aur online business poori tarah in apps par depend karte hain. Aise outages se na sirf aam logon ka connect toot-ta hai, balki digital businesses aur customer messaging par bhi sidha asar padta hai.",
+  "faq": [
+    {
+      "q": "Meta ke kaun-kaun se platforms outage se prabhavit hue?",
+      "a": "WhatsApp, Instagram, Facebook, Messenger, Threads aur Meta ka AI agent Muse is technical disruption se prabhavit hue."
+    },
+    {
+      "q": "WhatsApp users ko mukhya roop se kis tarah ki samasya aayi?",
+      "a": "Users ke anusar text messages to chal rahe the lekin photos aur media deliver hone mein dikkat aa rahi thi, sath hi web version access nahi ho raha tha."
+    },
+    {
+      "q": "Kya Meta ne outage ka koi official reason bataya hai?",
+      "a": "Outage ke shuruati ghanton tak Meta ne is technical dikkat ka koi spasht ya vistrit karan officially announce nahi kiya tha."
+    }
+  ],
+  "products": [],
+  "sensitive": true,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "smartphone server screen technology",
+  "source": {
+    "name": "NDTV",
+    "url": "https://www.ndtv.com/world-news/meta-outage-whatsapp-instagram-facebook-down-for-many-users-12460167#publisher=newsstand"
+  },
+  "also_reported_by": [
+    "Gadgets 360",
+    "Hindustan Times",
+    "India Today",
+    "Mint",
+    "News18",
+    "The Hindu",
+    "The Hindu BusinessLine",
+    "Times of India"
+  ],
+  "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8N3x8dGVjaG5vbG9neSUyMGdhZGdldHN8ZW58MXwwfHx8MTc5NzIyOTk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "black cordless headphones beside closed black laptop computer and smartphone",
+  "image_credit": {
+    "name": "Christopher Gower",
+    "url": "https://unsplash.com/@cgower?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}

@@ -1,46 +1,45 @@
-09:31:15 feed ok   The Hindu (india): 40 recent items
-09:31:15 feed ok   Times of India (india): 35 recent items
-09:31:15 feed ok   Hindustan Times (india): 30 recent items
-09:31:16 feed ok   NDTV (india): 20 recent items
-09:31:16 feed ok   India Today (india): 29 recent items
-09:31:16 feed ok   BBC News (world): 10 recent items
-09:31:16 feed ok   The Hindu (world): 22 recent items
-09:31:16 feed ok   Al Jazeera (world): 25 recent items
-09:31:16 feed ok   Hindustan Times (world): 40 recent items
-09:31:17 feed ok   BBC News (world): 3 recent items
-09:31:17 feed ok   Gadgets 360 (tech): 0 recent items
-09:31:17 feed ok   The Hindu (tech): 5 recent items
-09:31:17 feed ok   Hindustan Times (tech): 0 recent items
-09:31:17 feed ok   Mint (tech): 2 recent items
-09:31:18 feed ok   BBC News (tech): 1 recent items
-09:31:18 feed ok   Mint (business): 17 recent items
-09:31:18 feed ok   Economic Times (business): 18 recent items
-09:31:18 feed ok   The Hindu BusinessLine (business): 40 recent items
-09:31:18 feed ok   BBC News (business): 3 recent items
-09:31:19 feed ok   ESPNcricinfo (sports): 7 recent items
-09:31:19 feed ok   The Hindu (sports): 9 recent items
-09:31:19 feed ok   Times of India (sports): 9 recent items
-09:31:19 feed ok   Hindustan Times (sports): 9 recent items
-09:31:20 feed ok   The Hindu (entertainment): 0 recent items
-09:31:20 feed ok   Hindustan Times (entertainment): 9 recent items
-09:31:20 feed ok   NDTV (entertainment): 1 recent items
-09:31:20 feed ok   Times of India (entertainment): 20 recent items
-09:31:21 feed ok   News18 (entertainment): 11 recent items
-09:31:21 feed ok   ET Auto (auto): 0 recent items
-09:31:23 feed ok   Rushlane (auto): 0 recent items
-09:31:23 feed ok   CarToq (auto): 6 recent items
-09:31:24 feed ok   Gaadiwaadi (auto): 1 recent items
-09:31:25 feed ok   Hindustan Times (viral): 3 recent items
-09:31:25 feed ok   NDTV (viral): 0 recent items
-09:31:26 feed ok   News18 (viral): 4 recent items
-09:31:26 feed ok   The Better India (viral): 1 recent items
-09:31:26 collected 430 items from 36 feeds
-09:31:26 category queue (longest waiting first): viral, india, auto, business, world, sports, entertainment
-09:31:26 candidate (7 sources: Economic Times, Hindustan Times, India Today, NDTV, The Hindu, The Hindu BusinessLine, Times of India): Microsoft Azure disruption LIVE: Over 250 IndiGo flights cancelled; Delhi most affected
-09:31:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:31:58   draft too short (331 words) - asking for a fuller version
-09:33:04   amazon: card for 'travel backpack for laptop': Wesley Luxur 45 Ltrs Overnighter Expandable Travel Laptop Ba
-09:33:05   amazon: card for 'power bank fast charging': Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Sm
-09:33:06   image: Unsplash photo for 'airport terminal departures display' by Joseph Bobadilla
-09:33:06   PUBLISHED explainer: Microsoft Azure Outage Kya Hai? IndiGo Flights Cancel Hone Ki Wajah Samjhiye  -> 2026-12-14-0933-microsoft-azure-outage-indigo-flights-cancelled-explainer.json (products: 2, sensitive: False)
-09:33:06 done: 1 published, 1 tried
+12:01:03 feed ok   The Hindu (india): 40 recent items
+12:01:03 feed ok   Times of India (india): 38 recent items
+12:01:03 feed ok   Hindustan Times (india): 36 recent items
+12:01:03 feed ok   NDTV (india): 20 recent items
+12:01:04 feed ok   India Today (india): 31 recent items
+12:01:04 feed ok   BBC News (world): 9 recent items
+12:01:04 feed ok   The Hindu (world): 22 recent items
+12:01:04 feed ok   Al Jazeera (world): 25 recent items
+12:01:04 feed ok   Hindustan Times (world): 40 recent items
+12:01:04 feed ok   BBC News (world): 4 recent items
+12:01:05 feed ok   Gadgets 360 (tech): 3 recent items
+12:01:05 feed ok   The Hindu (tech): 7 recent items
+12:01:05 feed ok   Hindustan Times (tech): 1 recent items
+12:01:05 feed ok   Mint (tech): 4 recent items
+12:01:05 feed ok   BBC News (tech): 2 recent items
+12:01:05 feed ok   Mint (business): 14 recent items
+12:01:05 feed ok   Economic Times (business): 37 recent items
+12:01:06 feed ok   The Hindu BusinessLine (business): 40 recent items
+12:01:06 feed ok   BBC News (business): 5 recent items
+12:01:07 feed ok   ESPNcricinfo (sports): 4 recent items
+12:01:07 feed ok   The Hindu (sports): 7 recent items
+12:01:07 feed ok   Times of India (sports): 10 recent items
+12:01:07 feed ok   Hindustan Times (sports): 7 recent items
+12:01:07 feed ok   The Hindu (entertainment): 2 recent items
+12:01:07 feed ok   Hindustan Times (entertainment): 14 recent items
+12:01:08 feed ok   NDTV (entertainment): 10 recent items
+12:01:08 feed ok   Times of India (entertainment): 20 recent items
+12:01:09 feed ok   News18 (entertainment): 12 recent items
+12:01:09 feed ok   ET Auto (auto): 2 recent items
+12:01:10 feed ok   Rushlane (auto): 2 recent items
+12:01:11 feed ok   CarToq (auto): 5 recent items
+12:01:13 feed ok   Gaadiwaadi (auto): 3 recent items
+12:01:13 feed ok   Hindustan Times (viral): 6 recent items
+12:01:13 feed ok   NDTV (viral): 4 recent items
+12:01:14 feed ok   News18 (viral): 9 recent items
+12:01:14 feed ok   The Better India (viral): 2 recent items
+12:01:14 collected 497 items from 36 feeds
+12:01:14 category queue (longest waiting first): viral, auto, tech, business, world, sports, entertainment, india
+12:01:14 candidate (9 sources: Gadgets 360, Hindustan Times, India Today, Mint, NDTV, News18, The Hindu, The Hindu BusinessLine, Times of India): Meta Outage: WhatsApp, Instagram, Facebook Down For Many Users
+12:02:29   image: no matching Unsplash photo for 'smartphone server screen technology'
+12:02:30   image: no matching Unsplash photo for 'smartphone server'
+12:02:30   image: no photo clearly matches — headline card will be used
+12:02:30   image: Unsplash photo for 'technology gadgets' by Christopher Gower
+12:02:30   PUBLISHED news: Meta Outage: WhatsApp, Instagram Aur Facebook Down, Users Pareshan  -> 2026-12-14-1202-meta-outage-whatsapp-instagram-down.json (products: 0, sensitive: True)
+12:02:30 done: 1 published, 1 tried
