@@ -1,0 +1,111 @@
+{
+  "type": "explainer",
+  "slug": "microsoft-azure-outage-indigo-flights-cancelled-explainer",
+  "title": "Microsoft Azure Outage Kya Hai? IndiGo Flights Cancel Hone Ki Wajah Samjhiye",
+  "summary": "Microsoft Azure cloud me technical dikkat ke chalte IndiGo ki 250 se zyada flights cancel hui hain. Samjhiye cloud outage se airports par kaise asar padta hai aur yatriyo ke paas kya options hain.",
+  "category": "india",
+  "date": "2026-12-14T09:33:05+05:30",
+  "key_points": [
+    "Microsoft Azure Storage outage ke chalte IndiGo ke reservation aur operational systems me intermittent takleef aayi.",
+    "Desh bhar me 250 se zyada IndiGo flights cancel hui hain, jisme Delhi airport sabse zyada affected raha.",
+    "Microsoft ke mutabiq yeh dikkat Host Agent software me memory corruption ki wajah se hui, cyber attack ka koi saboot nahi mila.",
+    "Ministry of Civil Aviation situation ko monitor kar rahi hai aur IndiGo affected passengers ko free reschedule ya full refund de raha hai."
+  ],
+  "sections": [
+    {
+      "heading": "Aakhir hua kya hai aur achanak itni flights kyu ruki?",
+      "paragraphs": [
+        "December 14 ki subah hazaron hawai yatriyo ke liye pareshani bhari rahi jab desh bhar ke alag-alag hawai addo par IndiGo ki services achanak rukne lagi. Subah hote-hote pata chala ki yeh pareshani kisi ek airport ki nahi, balki ek bade technical issue ka natija thi. Microsoft Azure ke global cloud network me aayi kharabi ne airline ke reservation aur operation se jude softwares ko direct hit kiya, jiske baad flights ke schedules bigad gaye.",
+        "IndiGo ne bataya ki subah 2 baje ke kareeb unke systems me ruk-ruk kar takleefein aane lagi thi, jiska seedha asar ticket booking, check-in aur airport dispatch process par pada. Systems thap hone ki wajah se desh bhar me 250 se zyada flights cancel karni padi aur saikdo flights ghanto late ho gayi. Airlines ko kai jagaho par computer systems ke bajay purane manual tarike se check-in aur boarding karwani padi, jisse counters par lambi-lambi lines lag gayi aur yatriyo ko bhari asuvidha ka samna karna pada."
+      ]
+    },
+    {
+      "heading": "Microsoft Azure kya hai aur airline operations se iska kya connection hai?",
+      "paragraphs": [
+        "Aam bhasha me samjhe to Microsoft Azure ek cloud computing platform hai, jo poori duniya ki badi-badi companies ko digital infrastructure provide karta hai. Pehle ke zamane me har company apne physical servers lagati thi, par aaj aviation se lekar banking tak ke systems cloud servers par chalte hain. Yatri kab ticket book kar raha hai, kaun si seat khali hai, luggage ka status kya hai aur crew kis flight par assigned hai, yeh poora data cloud ke zariye hi real time me process hota hai.",
+        "IndiGo jaise bade airline network me har roz hazaron flights operate hoti hain. Jab Azure Storage jaisa basic cloud component fail hota hai, to airline ka reservation system aur operational database aapas me coordinate nahi kar paate. Airport par baithe staff ke monitors par yatriyo ka data show hona band ho jata hai ya slow ho jata hai. Aise me boarding pass issue karna, security clearance check karna aur aircraft ka load sheet banana mushkil ho jata hai, jisse flight ko ground par hi rokna padta hai."
+      ]
+    },
+    {
+      "heading": "Technical dikkat ki jadd: Host Agent aur Azure Storage me kya gadbad hui?",
+      "paragraphs": [
+        "Is bade disruption ke baad Microsoft ne investigation shuru ki aur paya ki yeh dikkat unke Azure Storage system se judi thi. Company ke mutabiq, yeh technical issue Host Agent software me dekha gaya jo cloud storage ko support karta hai. Initial reports ke mutabiq wahan possible memory corruption ki samasya aayi, jisse cloud storage servers ne expected tarike se react karna band kar diya.",
+        "Aksar aisi ghatnao ke baad cyber attack ya data breach ka darr ban jata hai, lekin Microsoft ne saaf kiya hai ki unhe is mamle me kisi bhi tarah ke cyber incident ya bahari attack ka koi saboot nahi mila hai. Halaanki, is glitch ka asar behad vyapak tha kyunki Microsoft ke 30 se zyada regions is outage se mutasir hue the. Subah tak Microsoft aur IndiGo ki technical teams ne repairs shuru kiye aur subah lagbhag 7 baje ke kareeb airline ne bataya ki systems dobara online aa gaye hain aur dheere-dheere normalise ho rahe hain."
+      ]
+    },
+    {
+      "heading": "Desh bhar ke airports par asar: Delhi se lekar Chennai tak ka haal",
+      "paragraphs": [
+        "Is outage ka asar desh ke lagbhag har bade airport par mehsoos kiya gaya. Aviation analytics firm Cirium ke mutabiq, Delhi ka Indira Gandhi International Airport sabse zyada prabhavit raha. Delhi me IndiGo ki lagbhag 17 percent flights cancel karni padi aur keval aadhi flights hi apne tay samay ke 1 ghante ke bheetar udan bhar saki.",
+        "South India ke airports par bhi bhari asar pada. Chennai airport par computer down hone ki wajah se manual mode par kaam karna pada aur wahan kul 38 flights (19 aane wali aur 19 jaane wali) cancel karni padi. Bengaluru airport par 27 departing flights cancel hui aur 38 flights delay hui, yani kul 65 services par asar pada, halaanki wahan subah ke baad halat normal hone lage the. Cochin se Bengaluru aur Chennai ki 3 domestic flights cancel hui, jabki Thiruvananthapuram airport par koi cancellation nahi hua par delays dekhe gaye. Iske alawa Hyderabad aur Abu Dhabi jaise shahro me bhi is outage ke cascading effect se passenger operations prabhavit hue."
+      ]
+    },
+    {
+      "heading": "Yatriyo ke liye aage kya vikalp hain aur Sarkar ka kya stand hai?",
+      "paragraphs": [
+        "Aviation sector me jab ek flight delay ya cancel hoti hai, to uska cascading effect din bhar ki doosri connecting flights par padta hai kyunki wahi aircraft aur crew doosre routes par jaane hote hain. Is situation ko dekhte hue Ministry of Civil Aviation (MoCA) ne bataya ki unki team 24 ghante situation par nazar banaye hue hai aur airports authority wa IndiGo management ke saath continuously coordinate kar rahi hai.",
+        "IndiGo ne pareshan yatriyo ke liye travel advisory jaari karte hue bataya hai ki jin logo ki flights is technical outage ke chalte cancel ya affect hui hain, unhe free booking change ya phir full refund ka option diya ja raha hai. Agar aapka aane wale ghanto me travel plan hai, to airport ke liye nikalne se pehle airline ki official website ya helpline par apni flight ka live status zaroor check kar lein taaki airport par lambi lines aur intezaar se bacha ja sake."
+      ]
+    }
+  ],
+  "why_it_matters": "Digital aur cloud systems par badhti nirbharta ke daur me ek single software glitch poore desh ke transport network ko rok sakta hai. Aise incidents dikhate hain ki critical aviation infra me cloud backups aur manual contingency planning kitni zaroori hai.",
+  "faq": [
+    {
+      "q": "Microsoft Azure outage se IndiGo ki kitni flights prabhavit hui hain?",
+      "a": "Is technical dikkat ke karan desh bhar me IndiGo ki 250 se zyada flights cancel ho gayi hain aur kai shahro me darzano flights late hui hain."
+    },
+    {
+      "q": "Khabar ke mutabiq sabse zyada asar kis airport par pada hai?",
+      "a": "Aviation data firm Cirium ke mutabiq Delhi airport sabse zyada affected raha, jahan IndiGo ki lagbhag 17 percent flights cancel hui hain."
+    },
+    {
+      "q": "Kya yeh Microsoft par hua koi cyber attack tha?",
+      "a": "Nahi, Microsoft ne clearly bataya hai ki Host Agent software me memory corruption ki wajah se glitch hua tha aur kisi cyber incident ka saboot nahi mila."
+    },
+    {
+      "q": "Agar meri flight cancel hui hai to mujhe kya suvidha milegi?",
+      "a": "IndiGo ne announce kiya hai ki affected yatri bina kisi extra charge ke apni flight reschedule kar sakte hain ya poora refund le sakte hain."
+    }
+  ],
+  "products": [
+    {
+      "name": "Wesley Luxur 45 Ltrs Overnighter Expandable Travel Laptop Backpack, Flight Cabin Approved Carry On…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CL72GGSF?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31ygLvCA8BL._SL500_.jpg",
+      "asin": "B0CL72GGSF"
+    },
+    {
+      "name": "Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Smart 12 Layer Protection|Type C Input &…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31ma3UQESZL._SL500_.jpg",
+      "asin": "B0DCZ3WDTB"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "airport terminal departures display",
+  "source": {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
+  },
+  "also_reported_by": [
+    "Economic Times",
+    "Hindustan Times",
+    "India Today",
+    "NDTV",
+    "The Hindu BusinessLine",
+    "Times of India"
+  ],
+  "image": "https://images.unsplash.com/photo-1664190426381-5f2cf0ea4ef4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8YWlycG9ydCUyMHRlcm1pbmFsJTIwZGVwYXJ0dXJlcyUyMGRpc3BsYXl8ZW58MXwwfHx8MTc5NzIyMDk4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "a group of people in a room",
+  "image_credit": {
+    "name": "Joseph Bobadilla",
+    "url": "https://unsplash.com/@josephbobadilla?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
