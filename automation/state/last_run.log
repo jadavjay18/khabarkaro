@@ -1,45 +1,50 @@
-19:31:19 feed ok   The Hindu (india): 40 recent items
-19:31:19 feed ok   Times of India (india): 34 recent items
-19:31:20 feed ok   Hindustan Times (india): 40 recent items
-19:31:20 feed ok   NDTV (india): 20 recent items
-19:31:20 feed ok   India Today (india): 34 recent items
-19:31:20 feed ok   BBC News (world): 13 recent items
-19:31:20 feed ok   The Hindu (world): 25 recent items
-19:31:21 feed ok   Al Jazeera (world): 25 recent items
-19:31:21 feed ok   Hindustan Times (world): 40 recent items
-19:31:21 feed ok   BBC News (world): 2 recent items
-19:31:21 feed ok   Gadgets 360 (tech): 25 recent items
-19:31:21 feed ok   The Hindu (tech): 12 recent items
-19:31:21 feed ok   Hindustan Times (tech): 2 recent items
-19:31:22 feed ok   Mint (tech): 12 recent items
-19:31:22 feed ok   BBC News (tech): 2 recent items
-19:31:22 feed ok   Mint (business): 35 recent items
-19:31:22 feed ok   Economic Times (business): 30 recent items
-19:31:23 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:23 feed ok   BBC News (business): 5 recent items
-19:31:24 feed ok   ESPNcricinfo (sports): 11 recent items
-19:31:25 feed ok   The Hindu (sports): 13 recent items
-19:31:25 feed ok   Times of India (sports): 19 recent items
-19:31:25 feed ok   Hindustan Times (sports): 6 recent items
-19:31:26 feed ok   The Hindu (entertainment): 10 recent items
-19:31:26 feed ok   Hindustan Times (entertainment): 38 recent items
-19:31:27 feed ok   NDTV (entertainment): 30 recent items
-19:31:27 feed ok   Times of India (entertainment): 20 recent items
-19:31:28 feed ok   News18 (entertainment): 25 recent items
-19:31:28 feed ok   ET Auto (auto): 4 recent items
-19:31:29 feed ok   Rushlane (auto): 8 recent items
-19:31:29 feed ok   CarToq (auto): 11 recent items
-19:31:30 feed ok   Gaadiwaadi (auto): 7 recent items
-19:31:30 feed ok   Hindustan Times (viral): 15 recent items
-19:31:30 feed ok   NDTV (viral): 10 recent items
-19:31:31 feed ok   News18 (viral): 27 recent items
-19:31:31 feed ok   The Better India (viral): 5 recent items
-19:31:31 collected 695 items from 36 feeds
-19:31:32 category queue (longest waiting first): business, world, sports, entertainment, india, tech, viral, auto
-19:31:32 candidate (2 sources: Economic Times, Mint): SC gives Baba Kalyani more time to decide on arbitration to resolve family feud
-19:32:45   image: no matching Unsplash photo for 'courtroom gavel scales'
-19:32:45   image: no matching Unsplash photo for 'courtroom gavel'
-19:32:45   image: no photo clearly matches — headline card will be used
-19:32:46   image: Unsplash photo for 'business finance office' by Jakub Żerdzicki
-19:32:46   PUBLISHED news: Kalyani Family Dispute: SC Ne Baba Kalyani Ko Diya Arbitration Par Faisle Ka Waqt  -> 2026-12-14-1932-kalyani-family-dispute-sc-arbitration-decision.json (products: 0, sensitive: True)
-19:32:46 done: 1 published, 1 tried
+22:01:08 feed ok   The Hindu (india): 40 recent items
+22:01:08 feed ok   Times of India (india): 35 recent items
+22:01:08 feed ok   Hindustan Times (india): 40 recent items
+22:01:08 feed ok   NDTV (india): 20 recent items
+22:01:08 feed ok   India Today (india): 38 recent items
+22:01:09 feed ok   BBC News (world): 13 recent items
+22:01:09 feed ok   The Hindu (world): 21 recent items
+22:01:09 feed ok   Al Jazeera (world): 25 recent items
+22:01:09 feed ok   Hindustan Times (world): 40 recent items
+22:01:09 feed ok   BBC News (world): 2 recent items
+22:01:09 feed ok   Gadgets 360 (tech): 28 recent items
+22:01:10 feed ok   The Hindu (tech): 13 recent items
+22:01:10 feed ok   Hindustan Times (tech): 1 recent items
+22:01:10 feed ok   Mint (tech): 13 recent items
+22:01:10 feed ok   BBC News (tech): 3 recent items
+22:01:10 feed ok   Mint (business): 23 recent items
+22:01:10 feed ok   Economic Times (business): 31 recent items
+22:01:10 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:01:11 feed ok   BBC News (business): 6 recent items
+22:01:11 feed ok   ESPNcricinfo (sports): 13 recent items
+22:01:12 feed ok   The Hindu (sports): 16 recent items
+22:01:12 feed ok   Times of India (sports): 19 recent items
+22:01:12 feed ok   Hindustan Times (sports): 7 recent items
+22:01:12 feed ok   The Hindu (entertainment): 9 recent items
+22:01:12 feed ok   Hindustan Times (entertainment): 37 recent items
+22:01:12 feed ok   NDTV (entertainment): 27 recent items
+22:01:12 feed ok   Times of India (entertainment): 20 recent items
+22:01:13 feed ok   News18 (entertainment): 19 recent items
+22:01:13 feed ok   ET Auto (auto): 4 recent items
+22:01:14 feed ok   Rushlane (auto): 8 recent items
+22:01:14 feed ok   CarToq (auto): 10 recent items
+22:01:14 feed ok   Gaadiwaadi (auto): 6 recent items
+22:01:14 feed ok   Hindustan Times (viral): 15 recent items
+22:01:15 feed ok   NDTV (viral): 9 recent items
+22:01:15 feed ok   News18 (viral): 24 recent items
+22:01:16 feed ok   The Better India (viral): 5 recent items
+22:01:16 collected 680 items from 36 feeds
+22:01:16 category queue (longest waiting first): world, sports, entertainment, india, tech, viral, auto, business
+22:01:16 candidate (7 sources: BBC News, Economic Times, Gadgets 360, Hindustan Times, Mint, The Hindu, The Hindu BusinessLine): Tech snags cause upheaval as IndiGo grounds nearly 300 flights amid Microsoft Azure outage, Meta apps suffer glitch
+22:01:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:01:18 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:01:23   draft too short (384 words) - asking for a fuller version
+22:01:28 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:01:30 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:01:37   amazon: card for 'travel adapter': Portronics Juicemate Go Universal Travel Adapter with 6A AC 
+22:01:38   amazon: card for 'power bank': Portronics Luxcell B 10K 10000 mAh 22.5W Fast Charging Power
+22:01:38   amazon: card for 'neck pillow': Billebon Premium Neck Pillow for Travelling Airplane Travel 
+22:01:40   image: Unsplash photo for 'airport check in counter queue' by Edwin Petrus
+22:01:40   PUBLISHED news: Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Apps Also Face Glitch  -> 2026-12-14-2201-microsoft-azure-outage-indigo-flights-meta-glitch.json (products: 3, sensitive: False)
+22:01:40 done: 1 published, 1 tried

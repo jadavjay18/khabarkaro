@@ -1,0 +1,111 @@
+{
+  "type": "news",
+  "slug": "microsoft-azure-outage-indigo-flights-meta-glitch",
+  "title": "Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Apps Also Face Glitch",
+  "summary": "Microsoft Azure ke tech outage se IndiGo ki nearly 300 flights cancel hui aur 51,000 se zyada passengers affect hue. Saath hi Meta ke apps mein bhi global glitch dekhne mila.",
+  "category": "tech",
+  "date": "2026-12-14T22:01:38+05:30",
+  "key_points": [
+    "Microsoft Azure storage mein memory corruption ki wajah se server down hue.",
+    "IndiGo ki check-in aur reservation system par asar padne se 280+ flights cancel karni padi.",
+    "Delhi aur Hyderabad airports sabse zyada affect hue, jahan kai flights radd karni padi.",
+    "Meta ke WhatsApp, Instagram aur Facebook bhi kuch der ke liye global outage ka shikaar hue."
+  ],
+  "sections": [
+    {
+      "heading": "Kya hua Microsoft Azure outage aur IndiGo ke sath?",
+      "paragraphs": [
+        "Monday ki subah ek bade technology disruption ki wajah se desh bhar mein flight operations buri tarah prabhavit hue. Microsoft Azure ke servers midnight ke baad down ho gaye, jisse IndiGo ke check-in aur reservation systems kaam nahi kar rahe the. Yeh airline Navitaire platform ka istemal karti hai jo Microsoft infrastructure par hosted hai.",
+        "Microsoft ne baad mein bataya ki software component mein memory corruption ki wajah se yeh samasya aayi thi, jiske chaley midnight se subah tak servers mein failures hue. Company ne saaf kiya ki yeh koi cyberattack nahi tha aur subah 6 baje tak systems restore kar diye gaye the.",
+        "IndiGo ne achanak aayi is dikkat ke baad airports par lambi bheed aur chaos se bachne ke liye proactively lagbhag 287 flights cancel kar di. Yeh us din ke scheduled operations ka lagbhag 12 percent tha, jisse airport management aur authorities ko bhi emergency steps lene pade."
+      ]
+    },
+    {
+      "heading": "Kitne passengers hue pareshan aur kya mili rahat?",
+      "paragraphs": [
+        "Is technical glitch ki wajah se 51,000 se zyada passengers affect hue aur desh ke kai airports par lamba intezaar karna pada. Delhi airport sabse zyada prabhavit raha jahan kareeb 90 flights cancel hui, jabki Hyderabad station par bhi 50 ke kareeb flights radd karni padi jisse schedule gadbad ho gaya.",
+        "Civil Aviation Minister Ram Mohan Naidu Kinjarapu ne bataya ki airline ne lagbhag 35,000 passengers ko doosri flights mein adjust kar diya hai, jabki 5,000 passengers ne refund chun liya hai. Baki bache passengers ko bhi contact karke assistance di ja rahi hai.",
+        "Achanak flights cancel hone aur limited seats bachne ki wajah se Delhi-Bengaluru aur Mumbai-Bengaluru jaise busy routes par last-minute one-way economy airfares ₹30,000 se ₹50,000 tak pahuch gaye. Airports par lambe wait ke chaley ministry ne airports ko passengers ke liye khana, paani aur refreshments provide karne ke nirdesh diye."
+      ]
+    },
+    {
+      "heading": "Meta platforms par bhi aaya global glitch",
+      "paragraphs": [
+        "Microsoft ke alawa Monday ki subah hi Meta ke popular social media platforms jaise WhatsApp, Instagram aur Facebook par bhi ek alag global outage report kiya gaya. Subah 9:30 baje ke kareeb shuru hue is glitch mein users ko alag-alag tarah ki pareshaniyon ka samna karna pada.",
+        "WhatsApp par text messages toh ja rahe the lekin users photos, videos aur documents nahi bhej pa rahe the. Wahi Instagram par 'Something went wrong' ka error message aa raha tha aur Downdetector par 41 percent shikayatein app access ko lekar thi.",
+        "Meta ke vice president of communications Andy Stone ne X par post karke confirm kiya ki yeh ek internal system ka technical issue tha aur koi cyberattack nahi. Company ne jaldi hi services ko restore kar liya aur users se inconvenience ke liye maafi maangi."
+      ]
+    },
+    {
+      "heading": "Aage kya action le raha hai DGCA?",
+      "paragraphs": [
+        "Is poori ghatna ke baad Directorate General of Civil Aviation (DGCA) ne IndiGo se ek action-taken report mangi hai. Regulator ne isse sirf chaar din pehle hi airlines ko IT-related outages ke liye strong business continuity plans aur backup procedures rakhne ki salah di thi.",
+        "IndiGo ke executive ne bataya ki airline ke paas backup systems maujud hain jo manual ya alternate platforms par switch kar sakte hain, lekin airline ke itne bade scale aur passenger volume ki wajah se backup operational hone mein thoda samay lagta hai.",
+        "Minister ne yeh bhi bataya ki pichle saal bhi ek similar server disruption hua tha jise control kar liya gaya tha. Ab Microsoft aur IndiGo milkar iska root-cause analysis kar rahe hain taaki aisi pareshani future mein dobara na aaye aur yatriyon ko asuvidha na ho."
+      ]
+    }
+  ],
+  "why_it_matters": "Aam yatriyon aur digital users ke liye yeh ek yaad dilane wala pal hai ki aajkal hum digital systems aur cloud infrastructure par kitni had tak nirbhar hain. Choti si technical kharabi ya memory corruption se hazaron logon ka travel schedule, flights, aur daily communication ek sath thap ho sakta hai.",
+  "faq": [
+    {
+      "q": "IndiGo flights kyu cancel hui?",
+      "a": "Microsoft Azure server mein outage hone ki wajah se IndiGo ke check-in aur reservation systems kaam karna band ho gaye the, jisse airline ko 280 se zyada flights cancel karni padi."
+    },
+    {
+      "q": "Kya Microsoft aur Meta outage koi cyberattack tha?",
+      "a": "Nahi, Microsoft aur Meta dono ne hi saaf kiya hai ki yeh koi cyberattack nahi tha, balki internal systems mein technical issues aur memory corruption ki wajah se hua tha."
+    },
+    {
+      "q": "Affected passengers ke liye kya madad ki gayi?",
+      "a": "Airline aur ministry ke mutabiq, 35,000 passengers ko alternative flights mein re-accommodate kiya gaya hai, 5,000 ne refund liya hai, aur airports par khana-paani ke sath help desks banaye gaye hain."
+    }
+  ],
+  "products": [
+    {
+      "name": "Portronics Juicemate Go Universal Travel Adapter with 6A AC Socket Output,Universal AC Socket, All…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FMYRVQ8Q?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41O7SICXkbL._SL500_.jpg",
+      "asin": "B0FMYRVQ8Q"
+    },
+    {
+      "name": "Portronics Luxcell B 10K 10000 mAh 22.5W Fast Charging Power Bank, Ultra Slim Power Bank with Mach…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CQK537RQ?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41VeyTOBkOL._SL500_.jpg",
+      "asin": "B0CQK537RQ"
+    },
+    {
+      "name": "Billebon Premium Neck Pillow for Travelling Airplane Travel Pillow Comfortable Head Rest Neck…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B082F88NKP?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/414Ojrsh-LL._SL500_.jpg",
+      "asin": "B082F88NKP"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.5-flash-lite",
+  "image_query": "airport check in counter queue",
+  "source": {
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com/india-news/tech-snags-cause-upheaval-as-indigo-grounds-nearly-300-flights-amid-microsoft-azure-outage-meta-apps-suffer-glitch-101797261074249.html"
+  },
+  "also_reported_by": [
+    "BBC News",
+    "Economic Times",
+    "Gadgets 360",
+    "Mint",
+    "The Hindu",
+    "The Hindu BusinessLine"
+  ],
+  "image": "https://images.unsplash.com/photo-1730288278805-42d46b17438d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8YWlycG9ydCUyMGNoZWNrJTIwaW4lMjBjb3VudGVyJTIwcXVldWV8ZW58MXwwfHx8MTc5NzI2NTkwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "image_alt": "A large group of people waiting in line at an airport",
+  "image_credit": {
+    "name": "Edwin Petrus",
+    "url": "https://unsplash.com/@ep_petrus?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
