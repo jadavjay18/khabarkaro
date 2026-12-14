@@ -1,45 +1,42 @@
-14:31:18 feed ok   The Hindu (india): 40 recent items
-14:31:18 feed ok   Times of India (india): 38 recent items
-14:31:18 feed ok   Hindustan Times (india): 40 recent items
-14:31:18 feed ok   NDTV (india): 20 recent items
-14:31:18 feed ok   India Today (india): 31 recent items
-14:31:19 feed ok   BBC News (world): 8 recent items
-14:31:19 feed ok   The Hindu (world): 24 recent items
-14:31:19 feed ok   Al Jazeera (world): 25 recent items
-14:31:19 feed ok   Hindustan Times (world): 40 recent items
-14:31:19 feed ok   BBC News (world): 5 recent items
-14:31:19 feed ok   Gadgets 360 (tech): 11 recent items
-14:31:19 feed ok   The Hindu (tech): 9 recent items
-14:31:19 feed ok   Hindustan Times (tech): 1 recent items
-14:31:19 feed ok   Mint (tech): 7 recent items
-14:31:19 feed ok   BBC News (tech): 2 recent items
-14:31:19 feed ok   Mint (business): 17 recent items
-14:31:19 feed ok   Economic Times (business): 38 recent items
-14:31:20 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:20 feed ok   BBC News (business): 5 recent items
-14:31:20 feed ok   ESPNcricinfo (sports): 5 recent items
-14:31:20 feed ok   The Hindu (sports): 7 recent items
-14:31:20 feed ok   Times of India (sports): 13 recent items
-14:31:20 feed ok   Hindustan Times (sports): 7 recent items
-14:31:20 feed ok   The Hindu (entertainment): 3 recent items
-14:31:21 feed ok   Hindustan Times (entertainment): 23 recent items
-14:31:21 feed ok   NDTV (entertainment): 16 recent items
-14:31:21 feed ok   Times of India (entertainment): 20 recent items
-14:31:22 feed ok   News18 (entertainment): 18 recent items
-14:31:22 feed ok   ET Auto (auto): 3 recent items
-14:31:23 feed ok   Rushlane (auto): 7 recent items
-14:31:23 feed ok   CarToq (auto): 7 recent items
-14:31:23 feed ok   Gaadiwaadi (auto): 3 recent items
-14:31:23 feed ok   Hindustan Times (viral): 10 recent items
-14:31:24 feed ok   NDTV (viral): 6 recent items
-14:31:25 feed ok   News18 (viral): 16 recent items
-14:31:25 feed ok   The Better India (viral): 3 recent items
-14:31:25 collected 568 items from 36 feeds
-14:31:25 category queue (longest waiting first): viral, auto, business, world, sports, entertainment, india, tech
-14:31:25 candidate (4 sources: CarToq, Hindustan Times, Mint, News18): Bihar man wins ₹16-lakh SUV after nine-day ‘Touch the Car Challenge’: Here’s what he did
-14:32:35   amazon: card for 'car cleaning kit': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
-14:32:36   amazon: card for 'car mobile holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
-14:32:37   amazon: card for 'car neck rest cushion': VELVERI Car Neck Rest Pillow
-14:32:37   image: Unsplash photo for 'suv car showroom mall display' by Crosby Hinze
-14:32:37   PUBLISHED news: Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti ₹16 Lakh Ki SUV  -> 2026-12-14-1432-bihar-man-wins-citroen-basalt-suv-in-touch-car-challenge.json (products: 3, sensitive: False)
-14:32:37 done: 1 published, 1 tried
+17:01:03 feed ok   The Hindu (india): 40 recent items
+17:01:04 feed ok   Times of India (india): 36 recent items
+17:01:04 feed ok   Hindustan Times (india): 40 recent items
+17:01:04 feed ok   NDTV (india): 20 recent items
+17:01:05 feed ok   India Today (india): 32 recent items
+17:01:05 feed ok   BBC News (world): 15 recent items
+17:01:05 feed ok   The Hindu (world): 25 recent items
+17:01:05 feed ok   Al Jazeera (world): 25 recent items
+17:01:06 feed ok   Hindustan Times (world): 40 recent items
+17:01:06 feed ok   BBC News (world): 5 recent items
+17:01:06 feed ok   Gadgets 360 (tech): 16 recent items
+17:01:06 feed ok   The Hindu (tech): 11 recent items
+17:01:06 feed ok   Hindustan Times (tech): 1 recent items
+17:01:07 feed ok   Mint (tech): 10 recent items
+17:01:07 feed ok   BBC News (tech): 3 recent items
+17:01:07 feed ok   Mint (business): 35 recent items
+17:01:07 feed ok   Economic Times (business): 39 recent items
+17:01:07 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:01:07 feed ok   BBC News (business): 6 recent items
+17:01:08 feed ok   ESPNcricinfo (sports): 9 recent items
+17:01:08 feed ok   The Hindu (sports): 7 recent items
+17:01:08 feed ok   Times of India (sports): 19 recent items
+17:01:08 feed ok   Hindustan Times (sports): 5 recent items
+17:01:08 feed ok   The Hindu (entertainment): 5 recent items
+17:01:08 feed ok   Hindustan Times (entertainment): 33 recent items
+17:01:08 feed ok   NDTV (entertainment): 21 recent items
+17:01:08 feed ok   Times of India (entertainment): 20 recent items
+17:01:09 feed ok   News18 (entertainment): 22 recent items
+17:01:10 feed ok   ET Auto (auto): 4 recent items
+17:01:11 feed ok   Rushlane (auto): 8 recent items
+17:01:11 feed ok   CarToq (auto): 10 recent items
+17:01:11 feed ok   Gaadiwaadi (auto): 6 recent items
+17:01:12 feed ok   Hindustan Times (viral): 14 recent items
+17:01:12 feed ok   NDTV (viral): 6 recent items
+17:01:13 feed ok   News18 (viral): 22 recent items
+17:01:13 feed ok   The Better India (viral): 4 recent items
+17:01:13 collected 654 items from 36 feeds
+17:01:13 category queue (longest waiting first): auto, business, world, sports, entertainment, india, tech, viral
+17:01:13 candidate (5 sources: CarToq, ET Auto, Hindustan Times, Rushlane, The Hindu BusinessLine): Bombay High Court Dismisses Volkswagen Rs 12,000 Crore Customs Duty Plea
+17:02:47   image: Unsplash photo for 'car assembly line' by Michael Satterfield
+17:02:47   PUBLISHED news: Bombay HC Se Volkswagen Ko Jhatka: Rs 12,000 Crore Customs Case Mein Yachika Kharij  -> 2026-12-14-1702-bombay-high-court-rejects-volkswagen-customs-plea.json (products: 0, sensitive: True)
+17:02:47 done: 1 published, 1 tried
