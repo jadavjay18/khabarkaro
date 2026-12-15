@@ -1,46 +1,53 @@
-14:30:55 feed ok   The Hindu (india): 40 recent items
-14:30:55 feed ok   Times of India (india): 37 recent items
-14:30:55 feed ok   Hindustan Times (india): 40 recent items
-14:30:55 feed ok   NDTV (india): 20 recent items
-14:30:56 feed ok   India Today (india): 33 recent items
-14:30:56 feed ok   BBC News (world): 14 recent items
-14:30:56 feed ok   The Hindu (world): 20 recent items
-14:30:56 feed ok   Al Jazeera (world): 25 recent items
-14:30:56 feed ok   Hindustan Times (world): 40 recent items
-14:30:56 feed ok   BBC News (world): 3 recent items
-14:30:56 feed ok   Gadgets 360 (tech): 9 recent items
-14:30:56 feed ok   The Hindu (tech): 11 recent items
-14:30:56 feed ok   Hindustan Times (tech): 4 recent items
-14:30:57 feed ok   Mint (tech): 4 recent items
-14:30:57 feed ok   BBC News (tech): 2 recent items
-14:30:57 feed ok   Mint (business): 18 recent items
-14:30:57 feed ok   Economic Times (business): 38 recent items
-14:30:57 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:30:57 feed ok   BBC News (business): 7 recent items
-14:30:58 feed ok   ESPNcricinfo (sports): 4 recent items
-14:30:58 feed ok   The Hindu (sports): 7 recent items
-14:30:58 feed ok   Times of India (sports): 14 recent items
-14:30:58 feed ok   Hindustan Times (sports): 2 recent items
-14:30:58 feed ok   The Hindu (entertainment): 11 recent items
-14:30:58 feed ok   Hindustan Times (entertainment): 24 recent items
-14:30:58 feed ok   NDTV (entertainment): 12 recent items
-14:30:58 feed ok   Times of India (entertainment): 20 recent items
-14:30:59 feed ok   News18 (entertainment): 18 recent items
-14:31:00 feed ok   ET Auto (auto): 2 recent items
-14:31:01 feed ok   Rushlane (auto): 4 recent items
-14:31:02 feed ok   CarToq (auto): 10 recent items
-14:31:02 feed ok   Gaadiwaadi (auto): 5 recent items
-14:31:02 feed ok   Hindustan Times (viral): 10 recent items
-14:31:02 feed ok   NDTV (viral): 1 recent items
-14:31:03 feed ok   News18 (viral): 15 recent items
-14:31:03 feed ok   The Better India (viral): 3 recent items
-14:31:03 collected 567 items from 36 feeds
-14:31:03 category queue (longest waiting first): entertainment, viral, auto, business, tech, india, world, sports
-14:31:03 candidate (4 sources: Hindustan Times, NDTV, News18, Times of India): Saif Ali Khan Hits Back After Netizen Calls Him An 'Absent Father' To Sara-Ibrahim: ‘Always Only A Call Away’
-14:33:04 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-14:33:55   image: no matching Unsplash photo for 'talk show studio'
-14:33:55   image: no matching Unsplash photo for 'talk show'
-14:33:55   image: no photo clearly matches — headline card will be used
-14:33:55   image: Unsplash photo for 'cinema theater' by Marius GIRE
-14:33:55   PUBLISHED news: Saif Ali Khan Ne 'Absent Father' Bolne Walon Ko Diya Jawab, Bole- Always A Call Away  -> 2026-12-15-1433-saif-ali-khan-responds-absent-father-trolls-ibrahim-sara.json (products: 0, sensitive: True)
-14:33:55 done: 1 published, 1 tried
+17:00:50 feed ok   The Hindu (india): 40 recent items
+17:00:50 feed ok   Times of India (india): 39 recent items
+17:00:50 feed ok   Hindustan Times (india): 40 recent items
+17:00:50 feed ok   NDTV (india): 20 recent items
+17:00:51 feed ok   India Today (india): 35 recent items
+17:00:51 feed ok   BBC News (world): 15 recent items
+17:00:51 feed ok   The Hindu (world): 21 recent items
+17:00:51 feed ok   Al Jazeera (world): 25 recent items
+17:00:51 feed ok   Hindustan Times (world): 40 recent items
+17:00:51 feed ok   BBC News (world): 6 recent items
+17:00:51 feed ok   Gadgets 360 (tech): 13 recent items
+17:00:51 feed ok   The Hindu (tech): 12 recent items
+17:00:51 feed ok   Hindustan Times (tech): 4 recent items
+17:00:52 feed ok   Mint (tech): 5 recent items
+17:00:52 feed ok   BBC News (tech): 3 recent items
+17:00:52 feed ok   Mint (business): 20 recent items
+17:00:52 feed ok   Economic Times (business): 37 recent items
+17:00:52 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:00:52 feed ok   BBC News (business): 6 recent items
+17:00:52 feed ok   ESPNcricinfo (sports): 6 recent items
+17:00:52 feed ok   The Hindu (sports): 7 recent items
+17:00:52 feed ok   Times of India (sports): 17 recent items
+17:00:53 feed ok   Hindustan Times (sports): 2 recent items
+17:00:53 feed ok   The Hindu (entertainment): 16 recent items
+17:00:53 feed ok   Hindustan Times (entertainment): 32 recent items
+17:00:53 feed ok   NDTV (entertainment): 19 recent items
+17:00:53 feed ok   Times of India (entertainment): 20 recent items
+17:00:54 feed ok   News18 (entertainment): 24 recent items
+17:00:54 feed ok   ET Auto (auto): 2 recent items
+17:00:56 feed ok   Rushlane (auto): 7 recent items
+17:00:57 feed ok   CarToq (auto): 12 recent items
+17:00:59 feed ok   Gaadiwaadi (auto): 6 recent items
+17:00:59 feed ok   Hindustan Times (viral): 15 recent items
+17:00:59 feed ok   NDTV (viral): 2 recent items
+17:01:00 feed ok   News18 (viral): 20 recent items
+17:01:00 feed ok   The Better India (viral): 4 recent items
+17:01:00 collected 632 items from 36 feeds
+17:01:00 guide: Best bluetooth speaker India mein (December 2026)
+17:01:01   amazon: 5 guide products for 'portable bluetooth speaker' (reviews not available)
+17:03:01 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:05:02 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:05:02 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:07:02 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:07:02   guide error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+17:07:02 category queue (longest waiting first): viral, auto, business, india, world, sports, entertainment
+17:07:02 candidate (1 sources: News18): Would You Pay ₹270 For A Bottle Of Water? G20 Summit's Pricey Media Café Menu For Journalists Sparks Debate
+17:07:03 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:09:03 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:09:04 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:11:04 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:11:04   writer error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+17:11:04   Gemini unavailable — stopping this run; the story will be retried next run
+17:11:04 done: 0 published, 1 tried
