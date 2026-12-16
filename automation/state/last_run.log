@@ -1,46 +1,45 @@
-20:21:38 feed ok   The Hindu (india): 40 recent items
-20:21:38 feed ok   Times of India (india): 39 recent items
-20:21:38 feed ok   Hindustan Times (india): 40 recent items
-20:21:38 feed ok   NDTV (india): 20 recent items
-20:21:39 feed ok   India Today (india): 37 recent items
-20:21:39 feed ok   BBC News (world): 10 recent items
-20:21:39 feed ok   The Hindu (world): 18 recent items
-20:21:40 feed ok   Al Jazeera (world): 25 recent items
-20:21:40 feed ok   Hindustan Times (world): 40 recent items
-20:21:40 feed ok   BBC News (world): 1 recent items
-20:21:40 feed ok   Gadgets 360 (tech): 31 recent items
-20:21:40 feed ok   The Hindu (tech): 5 recent items
-20:21:40 feed ok   Hindustan Times (tech): 3 recent items
-20:21:40 feed ok   Mint (tech): 6 recent items
-20:21:40 feed ok   BBC News (tech): 5 recent items
-20:21:40 feed ok   Mint (business): 14 recent items
-20:21:41 feed ok   Economic Times (business): 39 recent items
-20:21:41 feed ok   The Hindu BusinessLine (business): 40 recent items
-20:21:41 feed ok   BBC News (business): 10 recent items
-20:21:41 feed ok   ESPNcricinfo (sports): 19 recent items
-20:21:41 feed ok   The Hindu (sports): 30 recent items
-20:21:42 feed ok   Times of India (sports): 19 recent items
-20:21:42 feed ok   Hindustan Times (sports): 5 recent items
-20:21:42 feed ok   The Hindu (entertainment): 19 recent items
-20:21:42 feed ok   Hindustan Times (entertainment): 32 recent items
-20:21:42 feed ok   NDTV (entertainment): 37 recent items
-20:21:42 feed ok   Times of India (entertainment): 20 recent items
-20:21:43 feed ok   News18 (entertainment): 39 recent items
-20:21:44 feed ok   ET Auto (auto): 3 recent items
-20:21:45 feed ok   Rushlane (auto): 5 recent items
-20:21:45 feed ok   CarToq (auto): 15 recent items
-20:21:45 feed ok   Gaadiwaadi (auto): 6 recent items
-20:21:45 feed ok   Hindustan Times (viral): 17 recent items
-20:21:45 feed ok   NDTV (viral): 13 recent items
-20:21:46 feed ok   News18 (viral): 31 recent items
-20:21:46 feed ok   The Better India (viral): 4 recent items
-20:21:46 collected 737 items from 36 feeds
-20:21:47 category queue (longest waiting first): tech, viral, auto, business, india, world, sports, entertainment
-20:21:47 candidate (2 sources: BBC News, Hindustan Times): US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
-20:21:54 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:22:02 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:22:15 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:24:15 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-20:24:15   writer error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-20:24:15   Gemini unavailable — stopping this run; the story will be retried next run
-20:24:15 done: 0 published, 1 tried
+20:30:58 feed ok   The Hindu (india): 40 recent items
+20:30:58 feed ok   Times of India (india): 39 recent items
+20:30:58 feed ok   Hindustan Times (india): 40 recent items
+20:30:58 feed ok   NDTV (india): 20 recent items
+20:30:59 feed ok   India Today (india): 37 recent items
+20:31:02 feed ok   BBC News (world): 10 recent items
+20:31:02 feed ok   The Hindu (world): 18 recent items
+20:31:02 feed ok   Al Jazeera (world): 25 recent items
+20:31:02 feed ok   Hindustan Times (world): 40 recent items
+20:31:03 feed ok   BBC News (world): 1 recent items
+20:31:03 feed ok   Gadgets 360 (tech): 34 recent items
+20:31:03 feed ok   The Hindu (tech): 5 recent items
+20:31:03 feed ok   Hindustan Times (tech): 3 recent items
+20:31:03 feed ok   Mint (tech): 6 recent items
+20:31:03 feed ok   BBC News (tech): 5 recent items
+20:31:03 feed ok   Mint (business): 14 recent items
+20:31:03 feed ok   Economic Times (business): 39 recent items
+20:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
+20:31:03 feed ok   BBC News (business): 9 recent items
+20:31:04 feed ok   ESPNcricinfo (sports): 20 recent items
+20:31:04 feed ok   The Hindu (sports): 31 recent items
+20:31:04 feed ok   Times of India (sports): 19 recent items
+20:31:04 feed ok   Hindustan Times (sports): 5 recent items
+20:31:04 feed ok   The Hindu (entertainment): 19 recent items
+20:31:05 feed ok   Hindustan Times (entertainment): 32 recent items
+20:31:05 feed ok   NDTV (entertainment): 37 recent items
+20:31:05 feed ok   Times of India (entertainment): 20 recent items
+20:31:06 feed ok   News18 (entertainment): 39 recent items
+20:31:06 feed ok   ET Auto (auto): 2 recent items
+20:31:08 feed ok   Rushlane (auto): 5 recent items
+20:31:08 feed ok   CarToq (auto): 15 recent items
+20:31:08 feed ok   Gaadiwaadi (auto): 6 recent items
+20:31:08 feed ok   Hindustan Times (viral): 17 recent items
+20:31:09 feed ok   NDTV (viral): 13 recent items
+20:31:09 feed ok   News18 (viral): 31 recent items
+20:31:10 feed ok   The Better India (viral): 4 recent items
+20:31:10 collected 740 items from 36 feeds
+20:31:10 category queue (longest waiting first): tech, viral, auto, business, india, world, sports, entertainment
+20:31:10 candidate (2 sources: Gadgets 360, News18): O.M: Operation Mole OTT Release Date: When and Where to Watch Dhanush, Mammootty's Spy Action Thriller Online
+20:31:11   skip: not enough source material (259 chars)
+20:31:11 candidate (3 sources: Hindustan Times, NDTV, News18): Singapore Train Delayed After 63-Year-Old Objects To Two Women's Outfits; Internet Reacts
+20:31:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:32:19   image: Unsplash photo for 'train passenger subway platform' by Fons Heijnsbroek
+20:32:19   PUBLISHED news: Singapore MRT Train Delayed: 63-Year-Old Woman Objects To Outfits  -> 2026-12-16-2032-singapore-mrt-train-delayed-woman-objects-outfits.json (products: 0, sensitive: True)
+20:32:19 done: 1 published, 2 tried
