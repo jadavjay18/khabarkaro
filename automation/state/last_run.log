@@ -1,48 +1,57 @@
-19:30:58 feed ok   The Hindu (india): 40 recent items
-19:30:58 feed ok   Times of India (india): 39 recent items
-19:30:58 feed ok   Hindustan Times (india): 40 recent items
-19:30:59 feed ok   NDTV (india): 20 recent items
-19:30:59 feed ok   India Today (india): 37 recent items
-19:30:59 feed ok   BBC News (world): 9 recent items
-19:30:59 feed ok   The Hindu (world): 18 recent items
-19:30:59 feed ok   Al Jazeera (world): 25 recent items
-19:30:59 feed ok   Hindustan Times (world): 40 recent items
-19:31:00 feed ok   BBC News (world): 1 recent items
-19:31:00 feed ok   Gadgets 360 (tech): 31 recent items
-19:31:00 feed ok   The Hindu (tech): 6 recent items
-19:31:00 feed ok   Hindustan Times (tech): 3 recent items
-19:31:00 feed ok   Mint (tech): 6 recent items
-19:31:00 feed ok   BBC News (tech): 4 recent items
-19:31:01 feed ok   Mint (business): 13 recent items
-19:31:01 feed ok   Economic Times (business): 38 recent items
-19:31:01 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:01 feed ok   BBC News (business): 10 recent items
-19:31:02 feed ok   ESPNcricinfo (sports): 18 recent items
-19:31:02 feed ok   The Hindu (sports): 25 recent items
-19:31:02 feed ok   Times of India (sports): 19 recent items
-19:31:02 feed ok   Hindustan Times (sports): 6 recent items
-19:31:03 feed ok   The Hindu (entertainment): 19 recent items
-19:31:03 feed ok   Hindustan Times (entertainment): 33 recent items
-19:31:03 feed ok   NDTV (entertainment): 35 recent items
-19:31:03 feed ok   Times of India (entertainment): 20 recent items
-19:31:04 feed ok   News18 (entertainment): 36 recent items
-19:31:05 feed ok   ET Auto (auto): 3 recent items
-19:31:06 feed ok   Rushlane (auto): 5 recent items
-19:31:06 feed ok   CarToq (auto): 14 recent items
-19:31:06 feed ok   Gaadiwaadi (auto): 7 recent items
-19:31:06 feed ok   Hindustan Times (viral): 18 recent items
-19:31:07 feed ok   NDTV (viral): 14 recent items
-19:31:08 feed ok   News18 (viral): 29 recent items
-19:31:08 feed ok   The Better India (viral): 5 recent items
-19:31:08 collected 726 items from 36 feeds
-19:31:08 category queue (longest waiting first): tech, viral, auto, india, world, sports, entertainment
-19:31:08 candidate (2 sources: Gadgets 360, News18): O.M: Operation Mole OTT Release Date: When and Where to Watch Dhanush, Mammootty's Spy Action Thriller Online
-19:31:08   skip: not enough source material (259 chars)
-19:31:08 candidate (2 sources: Gadgets 360, Mint): Apple iPhone 18, 18e and Air 2 launch timeline leaked: Mass production tipped for March 2027
-19:33:09 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-19:33:33 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:34 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:39 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:39   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:39   Gemini unavailable — stopping this run; the story will be retried next run
-19:33:39 done: 0 published, 2 tried
+20:00:47 feed ok   The Hindu (india): 40 recent items
+20:00:47 feed ok   Times of India (india): 39 recent items
+20:00:47 feed ok   Hindustan Times (india): 40 recent items
+20:00:48 feed ok   NDTV (india): 20 recent items
+20:00:48 feed ok   India Today (india): 37 recent items
+20:00:48 feed ok   BBC News (world): 10 recent items
+20:00:48 feed ok   The Hindu (world): 17 recent items
+20:00:49 feed ok   Al Jazeera (world): 25 recent items
+20:00:49 feed ok   Hindustan Times (world): 40 recent items
+20:00:49 feed ok   BBC News (world): 1 recent items
+20:00:49 feed ok   Gadgets 360 (tech): 31 recent items
+20:00:49 feed ok   The Hindu (tech): 5 recent items
+20:00:49 feed ok   Hindustan Times (tech): 3 recent items
+20:00:49 feed ok   Mint (tech): 6 recent items
+20:00:50 feed ok   BBC News (tech): 4 recent items
+20:00:50 feed ok   Mint (business): 12 recent items
+20:00:50 feed ok   Economic Times (business): 39 recent items
+20:00:50 feed ok   The Hindu BusinessLine (business): 40 recent items
+20:00:51 feed ok   BBC News (business): 10 recent items
+20:00:51 feed ok   ESPNcricinfo (sports): 18 recent items
+20:00:52 feed ok   The Hindu (sports): 31 recent items
+20:00:52 feed ok   Times of India (sports): 19 recent items
+20:00:52 feed ok   Hindustan Times (sports): 5 recent items
+20:00:53 feed ok   The Hindu (entertainment): 19 recent items
+20:00:53 feed ok   Hindustan Times (entertainment): 32 recent items
+20:00:53 feed ok   NDTV (entertainment): 35 recent items
+20:00:54 feed ok   Times of India (entertainment): 20 recent items
+20:00:54 feed ok   News18 (entertainment): 36 recent items
+20:00:55 feed ok   ET Auto (auto): 3 recent items
+20:00:56 feed ok   Rushlane (auto): 5 recent items
+20:00:56 feed ok   CarToq (auto): 15 recent items
+20:00:56 feed ok   Gaadiwaadi (auto): 6 recent items
+20:00:57 feed ok   Hindustan Times (viral): 17 recent items
+20:00:57 feed ok   NDTV (viral): 13 recent items
+20:00:58 feed ok   News18 (viral): 30 recent items
+20:00:58 feed ok   The Better India (viral): 4 recent items
+20:00:58 collected 727 items from 36 feeds
+20:00:58 category queue (longest waiting first): tech, viral, auto, business, india, world, sports, entertainment
+20:00:58 candidate (2 sources: Gadgets 360, News18): O.M: Operation Mole OTT Release Date: When and Where to Watch Dhanush, Mammootty's Spy Action Thriller Online
+20:00:59   skip: not enough source material (259 chars)
+20:00:59 candidate (2 sources: Gadgets 360, Mint): Apple iPhone 18, 18e and Air 2 launch timeline leaked: Mass production tipped for March 2027
+20:01:01 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:09 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:22   draft too short (274 words) - asking for a fuller version
+20:02:30 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:04:30 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+20:04:40 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:06:40 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+20:06:40   rejected (news): writer error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+20:06:40 candidate (3 sources: Hindustan Times, NDTV, News18): Singapore Train Delayed After 63-Year-Old Objects To Two Women's Outfits; Internet Reacts
+20:08:41 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+20:10:41 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+20:11:27 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:13:28 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+20:13:28   writer error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+20:13:28   Gemini unavailable — stopping this run; the story will be retried next run
+20:13:28 done: 0 published, 3 tried
