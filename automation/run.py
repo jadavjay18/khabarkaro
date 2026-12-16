@@ -576,6 +576,15 @@ def main():
         slug = out["slug"] = unique_slug(out["slug"])
         if kind == "explainer":
             explainer_due = False
+        if not sensitive and not safety.is_tragedy(post_text(out)):
+            embeds = []
+            for it in c["items"][:3]:
+                for e in collect.EMBEDS.get(it["link"], []):
+                    if e["url"] not in [x["url"] for x in embeds]:
+                        embeds.append(e)
+            if embeds:
+                out["embeds"] = embeds[:2]
+                log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
         if not safety.is_tragedy(post_text(out)):
             photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive) \
                 or images.category_photo(out["category"], log)

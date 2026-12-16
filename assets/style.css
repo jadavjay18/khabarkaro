@@ -185,3 +185,7 @@ aside.sidebar{display:flex;flex-direction:column;gap:20px}
 .toc ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px}
 .toc a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .body h2[id],.faq,.products{scroll-margin-top:16px}
+
+/* Instagram / X embeds */
+.embeds{margin:24px 0}
+.embeds .twitter-tweet{margin:0 auto 16px!important}

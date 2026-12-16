@@ -1,6 +1,6 @@
 # KhabarKaro — Master Handoff (updated 17 Dec 2026)
 
-> Is file ko har update ke baad update karna hai. Copies: Google Drive "My Drive/KhabarKaro Blogs", Claude Project folder `khabarkaro/`, repo root `HANDOFF.md`.
+> Is file ko har update ke baad update karna hai. Copies: Google Drive "My Drive/02_Ecommerce_and_Blogs/KhabarKaro Blogs", Claude Project folder `khabarkaro/`, repo root `HANDOFF.md`.
 
 ## Basics
 - Live: https://khabarkaro.superdealsind.com (GitHub Pages, custom subdomain on Hostinger domain superdealsind.com)
@@ -53,7 +53,7 @@
 - 12 Dec (2): 6 evergreen guides; TOC "Is article mein" (3+ sections); category pagination 24/page (/page/N/, canonical, sitemap); follow-up dedupe (48h, 3+ shared words, 45% overlap); posting till 11 PM; evergreen hero photo backfill; partial-photo save on rate limit
 - Search Console: sitemap resubmitted; 5 guides Request-Indexed (9–10 Dec); Breadcrumbs 4 valid/0 invalid
 - 13 Dec: master handoff in 3 places (Drive, Project, repo)
-- 17 Dec: GA4 `sdi_join` marked as key event (amazon_click not seen yet); images: no repeats (used-photo check), lighter images (Unsplash 960px auto WebP, 480px thumbs, card thumbs WebP, width/height + lazy/async), Openverse added as free CC source (people + topics); auction news: auction/nilami/IPL-auction stories go first after breaking news (collect.is_auction); Google News RSS NOT used (its terms: personal non-commercial only); 2 auction guides (bank e-auction property, IPL auction basics)
+- 17 Dec: GA4 `sdi_join` marked as key event (amazon_click not seen yet); images: no repeats (used-photo check), lighter images (Unsplash 960px auto WebP, 480px thumbs, card thumbs WebP, width/height + lazy/async), Openverse added as free CC source (people + topics); auction news: auction/nilami/IPL-auction stories go first after breaking news (collect.is_auction); Google News RSS NOT used (its terms: personal non-commercial only); 2 auction guides (bank e-auction property, IPL auction basics); first auction news post (Siddharth Joon, LSG ₹19.75 cr); Instagram/X embeds: posts embedded in source news articles (usually official team/player posts) are shown as official embeds ("Social media par" section), not for sensitive/tragedy posts; privacy page mentions Instagram/X cookies
 
 ## Status (latest check 17 Dec, GA4 last 7 days)
 - 12 active users (+300%), 218 views (+199%), 462 events; sessions: 19 direct, 14 organic; Guides category page 38 views, fake-discount guide 14 views
@@ -64,7 +64,8 @@
 Images:
 - DONE 17 Dec: faster loading, no repeats, Openverse source
 - Jay: Pexels API key -> secret PEXELS_API_KEY; optional Openverse app key -> secrets OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET (also add both to workflow env of "Write new posts" step)
-- Later: AI-generated images for generic/guide topics; Instagram/X embeds for celebrity posts; PIB/govt press photos
+- Later: AI-generated images for generic/guide topics; PIB/govt press photos
+- Image rule: credit alone is not enough — only free licences (Commons/Openverse CC, Unsplash, Pexels, PIB) or official embeds; never news-site/BCCI/agency photos or Instagram screenshots
 Other:
 - GA4: star amazon_click as key event once it appears in Recent events
 - Jay: create Pexels API key -> GitHub secret PEXELS_API_KEY

@@ -81,6 +81,17 @@
   </div>
 
   {% if p.faq %}
+  {% if p.embeds and not p.sensitive %}
+  <section class="embeds" aria-label="Social media par">
+    <h2 class="hl">Social media par</h2>
+    {% for e in p.embeds %}
+      {% if e.type == "x" %}<blockquote class="twitter-tweet" data-dnt="true" data-lang="hi"><a href="{{ e.url }}">Post on X by @{{ e.user }}</a></blockquote>
+      {% elif e.type == "instagram" %}<blockquote class="instagram-media" data-instgrm-permalink="{{ e.url }}" data-instgrm-version="14" style="max-width:540px;width:100%;margin:0 auto 16px"><a href="{{ e.url }}" target="_blank" rel="noopener">Instagram par dekhein</a></blockquote>{% endif %}
+    {% endfor %}
+  </section>
+  {% if p.embeds | selectattr("type", "equalto", "x") | list %}<script async src="https://platform.twitter.com/widgets.js"></script>{% endif %}
+  {% if p.embeds | selectattr("type", "equalto", "instagram") | list %}<script async src="https://www.instagram.com/embed.js"></script>{% endif %}
+  {% endif %}
   <section class="faq" id="faq">
     <h2 class="hl">Aksar pooche jaane wale sawaal</h2>
     {% for f in p.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}

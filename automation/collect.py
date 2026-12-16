@@ -114,6 +114,31 @@ def collect(feeds, max_age_hours, log):
     return cluster(items)
 
 
+EMBEDS = {}  # article url -> social posts that article embedded
+_X_POST = re.compile(r"https?://(?:www\.|mobile\.)?(?:twitter|x)\.com/([A-Za-z0-9_]{1,15})/status(?:es)?/(\d{8,20})")
+_IG_POST = re.compile(r"https?://(?:www\.)?instagram\.com/(?:[A-Za-z0-9_.]+/)?(p|reel)/([A-Za-z0-9_-]{5,20})")
+
+
+def find_embeds(page_html):
+    """Instagram / X posts that a news article embedded (usually the player's,
+    team's or star's own post). We show them as official embeds: the picture
+    stays on Instagram/X with its owner's name, so no copyright is copied."""
+    out, seen = [], set()
+    for m in _X_POST.finditer(page_html or ""):
+        user, pid = m.group(1), m.group(2)
+        if user.lower() in ("intent", "share", "i", "home") or pid in seen:
+            continue
+        seen.add(pid)
+        out.append({"type": "x", "url": f"https://twitter.com/{user}/status/{pid}", "user": user})
+    for m in _IG_POST.finditer(page_html or ""):
+        kind, code = m.group(1), m.group(2)
+        if code in seen:
+            continue
+        seen.add(code)
+        out.append({"type": "instagram", "url": f"https://www.instagram.com/{kind}/{code}/"})
+    return out[:4]
+
+
 def fetch_article_text(url, log, max_chars=6000):
     """Best-effort full-text fetch. Returns '' when blocked or unreadable."""
     try:
@@ -121,6 +146,7 @@ def fetch_article_text(url, log, max_chars=6000):
         r = requests.get(url, headers={"User-Agent": UA}, timeout=20)
         if r.status_code != 200:
             return ""
+        EMBEDS[url] = find_embeds(r.text)
         text = trafilatura.extract(r.text, include_comments=False, include_tables=False) or ""
         return text[:max_chars]
     except Exception as e:
