@@ -1,43 +1,47 @@
-09:30:58 feed ok   The Hindu (india): 40 recent items
-09:30:58 feed ok   Times of India (india): 37 recent items
-09:30:58 feed ok   Hindustan Times (india): 39 recent items
-09:30:58 feed ok   NDTV (india): 20 recent items
-09:30:59 feed ok   India Today (india): 28 recent items
-09:30:59 feed ok   BBC News (world): 13 recent items
-09:30:59 feed ok   The Hindu (world): 19 recent items
-09:30:59 feed ok   Al Jazeera (world): 25 recent items
-09:31:00 feed ok   Hindustan Times (world): 40 recent items
-09:31:00 feed ok   BBC News (world): 3 recent items
-09:31:00 feed ok   Gadgets 360 (tech): 0 recent items
-09:31:00 feed ok   The Hindu (tech): 4 recent items
-09:31:00 feed ok   Hindustan Times (tech): 0 recent items
-09:31:00 feed ok   Mint (tech): 2 recent items
-09:31:01 feed ok   BBC News (tech): 3 recent items
-09:31:01 feed ok   Mint (business): 18 recent items
-09:31:01 feed ok   Economic Times (business): 35 recent items
-09:31:01 feed ok   The Hindu BusinessLine (business): 40 recent items
-09:31:01 feed ok   BBC News (business): 4 recent items
-09:31:02 feed ok   ESPNcricinfo (sports): 9 recent items
-09:31:02 feed ok   The Hindu (sports): 11 recent items
-09:31:03 feed ok   Times of India (sports): 11 recent items
-09:31:03 feed ok   Hindustan Times (sports): 6 recent items
-09:31:03 feed ok   The Hindu (entertainment): 5 recent items
-09:31:03 feed ok   Hindustan Times (entertainment): 10 recent items
-09:31:03 feed ok   NDTV (entertainment): 2 recent items
-09:31:03 feed ok   Times of India (entertainment): 20 recent items
-09:31:04 feed ok   News18 (entertainment): 13 recent items
-09:31:04 feed ok   ET Auto (auto): 2 recent items
-09:31:05 feed ok   Rushlane (auto): 0 recent items
-09:31:06 feed ok   CarToq (auto): 7 recent items
-09:31:06 feed ok   Gaadiwaadi (auto): 1 recent items
-09:31:06 feed ok   Hindustan Times (viral): 3 recent items
-09:31:06 feed ok   NDTV (viral): 2 recent items
-09:31:07 feed ok   News18 (viral): 3 recent items
-09:31:08 feed ok   The Better India (viral): 1 recent items
-09:31:08 collected 476 items from 36 feeds
-09:31:08 category queue (longest waiting first): india, world, sports, entertainment, viral, auto, business
-09:31:08 candidate (6 sources: Economic Times, India Today, NDTV, The Hindu, The Hindu BusinessLine, Times of India): West Bengal coal mine explosion: Death toll rises to 18, Army and Australian experts join rescue
-09:33:09 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-09:34:09   image: tragedy-related story — headline card only
-09:34:09   PUBLISHED news: West Bengal Coal Mine Explosion: Asansol Colliery Mein Rescue Operation Tez, Army Aur Experts Shamil  -> 2026-12-16-0934-west-bengal-asansol-coal-mine-explosion-rescue-operation.json (products: 0, sensitive: True)
-09:34:09 done: 1 published, 1 tried
+12:00:45 feed ok   The Hindu (india): 40 recent items
+12:00:45 feed ok   Times of India (india): 37 recent items
+12:00:45 feed ok   Hindustan Times (india): 40 recent items
+12:00:46 feed ok   NDTV (india): 20 recent items
+12:00:46 feed ok   India Today (india): 34 recent items
+12:00:46 feed ok   BBC News (world): 7 recent items
+12:00:46 feed ok   The Hindu (world): 17 recent items
+12:00:47 feed ok   Al Jazeera (world): 25 recent items
+12:00:47 feed ok   Hindustan Times (world): 40 recent items
+12:00:47 feed ok   BBC News (world): 1 recent items
+12:00:47 feed ok   Gadgets 360 (tech): 3 recent items
+12:00:47 feed ok   The Hindu (tech): 6 recent items
+12:00:47 feed ok   Hindustan Times (tech): 1 recent items
+12:00:47 feed ok   Mint (tech): 2 recent items
+12:00:48 feed ok   BBC News (tech): 4 recent items
+12:00:48 feed ok   Mint (business): 16 recent items
+12:00:48 feed ok   Economic Times (business): 38 recent items
+12:00:48 feed ok   The Hindu BusinessLine (business): 40 recent items
+12:00:48 feed ok   BBC News (business): 5 recent items
+12:00:49 feed ok   ESPNcricinfo (sports): 11 recent items
+12:00:49 feed ok   The Hindu (sports): 10 recent items
+12:00:49 feed ok   Times of India (sports): 16 recent items
+12:00:49 feed ok   Hindustan Times (sports): 4 recent items
+12:00:49 feed ok   The Hindu (entertainment): 6 recent items
+12:00:49 feed ok   Hindustan Times (entertainment): 12 recent items
+12:00:49 feed ok   NDTV (entertainment): 6 recent items
+12:00:50 feed ok   Times of India (entertainment): 20 recent items
+12:00:50 feed ok   News18 (entertainment): 13 recent items
+12:00:50 feed ok   ET Auto (auto): 2 recent items
+12:00:51 feed ok   Rushlane (auto): 3 recent items
+12:00:52 feed ok   CarToq (auto): 9 recent items
+12:00:52 feed ok   Gaadiwaadi (auto): 3 recent items
+12:00:52 feed ok   Hindustan Times (viral): 7 recent items
+12:00:52 feed ok   NDTV (viral): 4 recent items
+12:00:53 feed ok   News18 (viral): 10 recent items
+12:00:53 feed ok   The Better India (viral): 2 recent items
+12:00:53 collected 514 items from 36 feeds
+12:00:53 category queue (longest waiting first): world, sports, entertainment, tech, viral, auto, business, india
+12:00:53 candidate (2 sources: Economic Times, Hindustan Times): As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart
+12:02:54 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+12:03:34   image: no matching Unsplash photo for 'diplomatic dinner press summit'
+12:03:35   image: no matching Unsplash photo for 'diplomatic dinner'
+12:03:35   image: no photo clearly matches — headline card will be used
+12:03:35   image: Unsplash photo for 'world globe map' by Kyle Glenn
+12:03:35   PUBLISHED news: Trump-Xi Dinner Meeting: Personal Rapport Ke Bawajood U.S. Aur China Tensions Badhe  -> 2026-12-16-1203-trump-xi-miami-dinner-us-china-tensions.json (products: 0, sensitive: True)
+12:03:35 held back 3 death/violence stories (need 5+ sources, max 1 a day)
+12:03:35 done: 1 published, 1 tried
