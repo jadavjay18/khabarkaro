@@ -116,6 +116,22 @@ def jsonld(p, cfg):
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 
+def sized(url, w):
+    """Lighter image URL: Unsplash -> w px, auto WebP/AVIF, q70; Commons thumbs -> w px."""
+    if not url:
+        return url
+    if "images.unsplash.com" in url:
+        base, _, qs = url.partition("?")
+        keep = [kv for kv in qs.split("&") if kv and kv.split("=")[0] not in ("w", "q", "fm", "auto", "fit", "crop")]
+        return base + "?" + "&".join(keep + [f"w={w}", "q=70", "auto=format", "fit=crop"])
+    if "upload.wikimedia.org" in url and "/thumb/" in url:
+        return re.sub(r"/(\d+)px-", f"/{w}px-", url)
+    if "images.pexels.com" in url:
+        base, _, _ = url.partition("?")
+        return f"{base}?auto=compress&cs=tinysrgb&fit=crop&w={w}&h={int(w * 9 / 16)}"
+    return url
+
+
 def site_jsonld(cfg):
     """WebSite (with search box) + Organization for the homepage."""
     org = {"@type": "Organization", "@id": cfg["base_url"] + "/#org", "name": cfg["site_name"],
@@ -160,11 +176,21 @@ def build():
             (OUT / "cards").mkdir(exist_ok=True)
             shutil.copy(ROOT / ".card-cache" / f"{p['slug']}.png", OUT / "cards" / f"{p['slug']}.png")
             card = f"{base}/cards/{p['slug']}.png"
+            thumb_file = OUT / "cards" / f"{p['slug']}-t.webp"
+            from PIL import Image
+            with Image.open(ROOT / ".card-cache" / f"{p['slug']}.png") as im:
+                im.convert("RGB").resize((480, 252)).save(thumb_file, "WEBP", quality=75)
+            card_thumb = f"{base}/cards/{p['slug']}-t.webp"
         except Exception as e:
             print(f"card failed for {p['slug']}: {e}")
-            card = None
+            card = card_thumb = None
         p["card"] = card
-        p["thumb"] = p.get("image") or card
+        if p.get("image"):
+            p["image"] = sized(p["image"], 960)
+        for sec in p.get("sections", []):
+            if sec.get("image"):
+                sec["image"] = sized(sec["image"], 800)
+        p["thumb"] = sized(p.get("image"), 480) if p.get("image") else (card_thumb or card)
         p["share_image"] = p.get("image") or (cfg["base_url"] + f"/cards/{p['slug']}.png" if card else None)
 
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))

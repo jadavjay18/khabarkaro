@@ -1,6 +1,6 @@
-# KhabarKaro — Master Handoff (updated 13 Dec 2026)
+# KhabarKaro — Master Handoff (updated 17 Dec 2026)
 
-> Is file ko har update ke baad update karna hai. Copy: Claude Project folder `khabarkaro/` + repo root `HANDOFF.md`.
+> Is file ko har update ke baad update karna hai. Copies: Google Drive "My Drive/KhabarKaro Blogs", Claude Project folder `khabarkaro/`, repo root `HANDOFF.md`.
 
 ## Basics
 - Live: https://khabarkaro.superdealsind.com (GitHub Pages, custom subdomain on Hostinger domain superdealsind.com)
@@ -22,7 +22,7 @@
 ## Folder map (repo)
 - `automation/run.py` — main flow: due-check, collect, cluster, dedupe, write (Gemini), products, images, backfills, Telegram notify state
 - `automation/collect.py` — RSS fetch + clustering; `automation/feeds.json` — feed list
-- `automation/images.py` — Wikimedia Commons (people) -> Unsplash -> Pexels -> category fallback; strict match; RATE_LIMITED flag
+- `automation/images.py` — person: Commons -> Openverse; topic: Unsplash -> Pexels -> Openverse -> category fallback; strict match; never reuses a photo already on the site; RATE_LIMITED flag
 - `automation/products.py` — Amazon cards (clean_title, no price); `writer.py` Gemini; `safety.py`
 - `site_builder/build.py` — static build, sitemap, news-sitemap, JSON-LD, pagination; `cards.py` headline cards + brand PNGs
 - `site_builder/templates/` — base, index, post, category, search, page, _macros
@@ -52,19 +52,21 @@
 - 12 Dec: GA4 click tracking (amazon_click, sdi_join[whatsapp/telegram/website], article_share[whatsapp/copy_link]) with post_slug/category/placement; homepage shows all categories (Guides first); Popular Guides sidebar box; WebSite+Organization schema, publisher.logo; logo.svg/favicon.svg + logo.png/og-default.png/apple-touch-icon.png; default og:image; copy-link button; fetchpriority on lead image; search page thumbs+summary; mobile header fix; Amazon title clean cut; stricter photo match (description first, 2-word match); RSS fixes (CarToq, Gaadiwaadi, The Better India in; HT Auto, News18 Auto, India Today Viral, Good News Network out); workflow cache + action updates
 - 12 Dec (2): 6 evergreen guides; TOC "Is article mein" (3+ sections); category pagination 24/page (/page/N/, canonical, sitemap); follow-up dedupe (48h, 3+ shared words, 45% overlap); posting till 11 PM; evergreen hero photo backfill; partial-photo save on rate limit
 - Search Console: sitemap resubmitted; 5 guides Request-Indexed (9–10 Dec); Breadcrumbs 4 valid/0 invalid
+- 13 Dec: master handoff in 3 places (Drive, Project, repo)
+- 17 Dec: GA4 `sdi_join` marked as key event (amazon_click not seen yet); images: no repeats (used-photo check), lighter images (Unsplash 960px auto WebP, 480px thumbs, card thumbs WebP, width/height + lazy/async), Openverse added as free CC source (people + topics); auction news: auction/nilami/IPL-auction stories go first after breaking news (collect.is_auction); Google News RSS NOT used (its terms: personal non-commercial only); 2 auction guides (bank e-auction property, IPL auction basics)
 
-## Status (latest check 11–12 Dec)
-- Search Console: 49 indexed / 8 "Crawled – currently not indexed"; 7 days: 4 clicks, 13 impressions, avg pos 9.6
-- GA4 (7 days): ~3–6 users, 9 organic sessions, 0 key events
+## Status (latest check 17 Dec, GA4 last 7 days)
+- 12 active users (+300%), 218 views (+199%), 462 events; sessions: 19 direct, 14 organic; Guides category page 38 views, fake-discount guide 14 views
+- New users: India 7, France 2, Poland 2; key events 0 so far (sdi_join now a key event)
+- Search Console (11–12 Dec): 49 indexed / 8 "Crawled – currently not indexed"
 
 ## Pending tasks
-Images (Jay noted 13 Dec, not started):
-1. Speed up image loading (smaller Unsplash size/srcset, WebP, lazy-load, width/height)
-2. Stop repeated photos across posts (track used photo IDs)
-3. More sources: Pexels key, Pixabay, Commons, PIB; AI-generated images for generic/guide topics
-4. Real celebrity/politician photos only from legal sources / Instagram-X embeds
+Images:
+- DONE 17 Dec: faster loading, no repeats, Openverse source
+- Jay: Pexels API key -> secret PEXELS_API_KEY; optional Openverse app key -> secrets OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET (also add both to workflow env of "Write new posts" step)
+- Later: AI-generated images for generic/guide topics; Instagram/X embeds for celebrity posts; PIB/govt press photos
 Other:
-- GA4: star amazon_click + sdi_join as key events (after events appear, ~14 Dec)
+- GA4: star amazon_click as key event once it appears in Recent events
 - Jay: create Pexels API key -> GitHub secret PEXELS_API_KEY
 - Jay: link Search Console to GA4; add site + t.me/Khabar_Karo to Amazon Associates; separate Amazon tracking ID; promote @Khabar_Karo
 - Request indexing for 6 new guides; re-check Pages report

@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "ipl-auction-kaise-hota-hai-purse-base-price-rtm",
+  "title": "IPL auction kaise hota hai? Purse, base price, RTM aur unsold players — aasaan bhasha mein",
+  "summary": "IPL auction mein teams paisa kaise kharch karti hain, base price aur purse kya hai, RTM card kaise kaam karta hai aur mega aur mini auction mein kya fark hai.",
+  "category": "guides",
+  "date": "2026-12-17T00:15:00+05:30",
+  "sensitive": false,
+  "image_query": "cricket stadium",
+  "key_points": [
+    "Har team ke paas auction ke liye ek tay purse (budget) hota hai",
+    "Players apni base price tay karte hain; bidding wahin se shuru hoti hai",
+    "Mega auction mein squads naye bante hain, mini auction mein kami poori hoti hai",
+    "Niyam (purse, retention, RTM) har season BCCI badal sakta hai"
+  ],
+  "sections": [
+    {
+      "heading": "IPL auction kya hai?",
+      "image_query": "cricket match crowd",
+      "paragraphs": [
+        "IPL auction woh event hai jahan 10 franchises khiladiyon par boli lagakar apni team banati hain. Auctioneer ek-ek player ka naam leta hai aur teams paddle utha kar keemat badhati hain; sabse oonchi boli wali team ko player mil jaata hai.",
+        "Auction se pehle teams kuch players ko retain karti hain, yaani bina auction ke apne paas rakhti hain. Retain kiye players ki keemat team ke purse se kat jaati hai."
+      ]
+    },
+    {
+      "heading": "Purse aur base price",
+      "image_query": "cricket bat ball",
+      "paragraphs": [
+        "Purse woh kul budget hai jo ek team auction mein kharch kar sakti hai. Retention ke baad bacha hua purse hi auction mein kaam aata hai, isliye jis team ke paas zyada purse bachta hai woh bade naamon par aage tak boli laga sakti hai.",
+        "Har player apni base price chunta hai — boli wahin se shuru hoti hai. Kisi team ne boli na lagayi to player 'unsold' rehta hai. Base price kam rakhne se bikne ki sambhavna badhti hai."
+      ]
+    },
+    {
+      "heading": "RTM card kya hai?",
+      "image_query": "cricket team huddle",
+      "paragraphs": [
+        "RTM yaani Right to Match: kuch auctions mein team apne purane player ke liye sabse oonchi boli ko match karke use wapas le sakti hai. RTM milega ya nahi aur kitne milenge, yeh us season ke niyam par nirbhar karta hai.",
+        "Mini auctions mein aksar RTM nahi hota. Isliye har season ke niyam BCCI ki taraf se aane wali jaankari se hi confirm karein."
+      ]
+    },
+    {
+      "heading": "Mega auction vs mini auction",
+      "image_query": "cricket stadium lights",
+      "paragraphs": [
+        "Mega auction kuch saal mein ek baar hota hai, jab teams sirf kuch players retain karti hain aur baaki squad naye siray se banti hai. Isme bade badlaav aur record boliyan dekhne ko milti hain.",
+        "Mini auction beech ke saalon mein hota hai, jahan teams release kiye players ki jagah bharti hain aur kamzor jagah mazboot karti hain. Squad mein kul players aur overseas players ki seema bhi tay hoti hai."
+      ]
+    },
+    {
+      "heading": "Unsold players aur accelerated round",
+      "image_query": "sports scoreboard",
+      "paragraphs": [
+        "Jo players pehle round mein nahi bikte, unhe baad mein 'accelerated' round mein dobara laaya ja sakta hai, jahan teams apni pasand ke naam chun kar tez boli lagati hain. Kai baar yahan achhe players kam keemat par mil jaate hain.",
+        "Auction ke baad bhi chot ya naam wapas lene par teams replacement player le sakti hain, jiske apne niyam hote hain."
+      ]
+    }
+  ],
+  "why_it_matters": "IPL auction sirf boli ka khel nahi, strategy ka khel hai — purse ka sahi istemaal, retention aur sahi time par boli se hi team banti hai. Yeh basics samajh kar auction dekhna aur bhi mazedaar ho jaata hai.",
+  "faq": [
+    {
+      "q": "IPL auction mein purse kya hota hai?",
+      "a": "Har team ka tay budget jisse woh players kharidti hai. Retain kiye players ki keemat isi purse se kat jaati hai."
+    },
+    {
+      "q": "Base price kaun tay karta hai?",
+      "a": "Player khud tay base price slabs mein se apni base price chunta hai; boli wahin se shuru hoti hai."
+    },
+    {
+      "q": "Kya har auction mein RTM hota hai?",
+      "a": "Nahi. RTM ka niyam season ke hisaab se badalta hai; aksar mega auction mein hota hai."
+    },
+    {
+      "q": "Unsold player ka kya hota hai?",
+      "a": "Use accelerated round mein dobara laaya ja sakta hai ya baad mein replacement ke roop mein chuna ja sakta hai."
+    }
+  ]
+}

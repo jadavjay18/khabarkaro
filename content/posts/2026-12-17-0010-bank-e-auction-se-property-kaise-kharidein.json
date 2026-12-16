@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "bank-e-auction-se-property-kaise-kharidein",
+  "title": "Bank e-auction se property kaise kharidein? Sasti property ka poora process, EMD aur risk",
+  "summary": "Banks loan default wali property ko e-auction mein bechte hain. Registration, EMD, bidding, payment aur in auctions ke risk — sab aasaan Hinglish mein.",
+  "category": "guides",
+  "date": "2026-12-17T00:10:00+05:30",
+  "sensitive": false,
+  "image_query": "house keys property",
+  "key_points": [
+    "Bank property SARFAESI Act ke tahat e-auction mein bechte hain",
+    "Bidding se pehle EMD (aksar reserve price ka lagbhag 10%) jama hota hai",
+    "Property 'as is where is' basis par bikti hai — khud jaanch zaroori",
+    "Jeetne par baaki payment tay samay mein na bharne par EMD doob sakta hai"
+  ],
+  "sections": [
+    {
+      "heading": "Bank property ki nilami kyun karta hai?",
+      "image_query": "bank building",
+      "paragraphs": [
+        "Jab koi home loan ya business loan nahi chuka pata, to bank SARFAESI Act ke tahat girvi rakhi property ko kabze mein le kar uski nilami (auction) karta hai. Yeh nilami ab zyadatar online, yani e-auction, ke zariye hoti hai.",
+        "Aisi properties kai baar bazaar bhaav se kuch kam reserve price par aati hain, isliye ghar ya dukaan dhoondhne walon ke liye yeh ek achha mauka ho sakta hai — bas process aur risk samajh kar."
+      ]
+    },
+    {
+      "heading": "Auction ki jaankari kahan milti hai?",
+      "image_query": "newspaper reading",
+      "paragraphs": [
+        "Banks auction notice apni website, akhbaar aur sarkari e-auction portal par daalte hain. Public sector banks ki properties ek hi jagah dekhne ke liye BAANKNET portal (pehle IBAPI/eBkray) banaya gaya hai, jahan shehar, property type aur budget se search kar sakte hain.",
+        "Notice mein reserve price, EMD amount, inspection ki taarikh, auction ki taarikh-samay aur bank ke contact officer ki details hoti hain. In sab ko dhyan se padhein."
+      ]
+    },
+    {
+      "heading": "Registration, KYC aur EMD",
+      "image_query": "laptop online registration",
+      "paragraphs": [
+        "Bid lagane ke liye auction portal par registration, KYC (PAN, Aadhaar, address proof) aur kai baar digital signature ki zaroorat hoti hai. Iske baad EMD — Earnest Money Deposit — jama karna hota hai, jo aam taur par reserve price ka lagbhag 10% hota hai.",
+        "Auction haarne par EMD wapas mil jaata hai. Sab kuch auction ki taarikh se pehle poora karein, kyunki aakhri din portal par bheed aur technical dikkat ho sakti hai."
+      ]
+    },
+    {
+      "heading": "Bidding kaise hoti hai?",
+      "image_query": "auction bidding",
+      "paragraphs": [
+        "E-auction ek tay samay ke liye online khulta hai. Bid reserve price se shuru hoti hai aur har baar ek tay 'increment' se badhai jaati hai. Aakhri minute mein bid aane par samay kuch minute badh bhi sakta hai.",
+        "Pehle se apni maximum bid tay kar lein aur usse aage na jaayein. Auction ka josh aksar log property ki asli keemat se zyada bid karwa deta hai."
+      ]
+    },
+    {
+      "heading": "Jeetne ke baad payment aur bade risk",
+      "image_query": "signing documents",
+      "paragraphs": [
+        "Jeetne par aksar turant ek hissa (EMD milakar lagbhag 25%) aur baaki raqam tay dino mein bharni hoti hai; samay par na bharne par EMD zabt ho sakta hai. Poori payment ke baad bank 'sale certificate' deta hai, jiske aadhaar par registration hota hai.",
+        "Property 'as is where is, as is what is' basis par bikti hai — yaani bakaya bijli-paani bill, society dues, kanooni vivaad ya kabze ki dikkat aapki zimmedari ban sakti hai. Isliye inspection karein, papers kisi vakil se jaanchwayein aur property par kaun reh raha hai, yeh zaroor dekhein."
+      ]
+    }
+  ],
+  "why_it_matters": "Bank e-auction se achhi property kam daam mein mil sakti hai, par yahan 'sasta' tabhi sach mein sasta hai jab papers saaf hon aur kabza aasaani se mile. Notice padhna, inspection karna aur kanooni jaanch — yeh teen kadam aapka paisa bachate hain.",
+  "faq": [
+    {
+      "q": "Bank auction property kahan dekhein?",
+      "a": "Bank ki website, akhbaar ke auction notice aur public sector banks ke liye BAANKNET portal par property list milti hai."
+    },
+    {
+      "q": "EMD kitna hota hai aur wapas milta hai?",
+      "a": "Aksar reserve price ka lagbhag 10%. Auction haarne par EMD wapas milta hai; jeet kar payment na karne par zabt ho sakta hai."
+    },
+    {
+      "q": "Kya bank auction property par home loan milta hai?",
+      "a": "Kai banks aisi property par bhi loan dete hain, par approval pehle se le lena behtar hai kyunki payment ka samay kam hota hai."
+    },
+    {
+      "q": "'As is where is' ka matlab kya hai?",
+      "a": "Property jis haalat mein hai waise hi bikti hai. Bakaya dues, repair ya kanooni dikkat kharidne wale ki zimmedari ho sakti hai."
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 """Free stock photos for posts.
 
-Provider order: Unsplash (UNSPLASH_ACCESS_KEY), then Pexels (PEXELS_API_KEY).
+Provider order: Unsplash (UNSPLASH_ACCESS_KEY), Pexels (PEXELS_API_KEY), then
+Openverse (free CC-licensed photos; no key needed, optional OPENVERSE_CLIENT_ID/
+OPENVERSE_CLIENT_SECRET for a higher limit). A photo already used on any post
+is never picked again.
 Both are free for commercial use. We show a credit on every photo, and for
 Unsplash we follow their API guidelines: hotlink the image URL they return,
 credit the photographer + Unsplash with UTM links, and ping the download
@@ -10,7 +13,9 @@ Posts about a named person also try Wikimedia Commons first (only CC BY,
 CC BY-SA, CC0 or public-domain photos, credited with photographer and licence).
 """
 import html
+import json
 import os
+from pathlib import Path
 import re
 
 import requests
@@ -114,11 +119,47 @@ def _queries(query):
         yield short
 
 
+POSTS_DIR = Path(__file__).resolve().parent.parent / "content" / "posts"
+_USED = None
+
+
+def _photo_key(url):
+    """Same photo = same file, whatever size/format params are on the URL."""
+    return (url or "").split("?")[0].rstrip("/")
+
+
+def used_photos():
+    """Every photo already shown on the site (hero + section images), so no
+    two posts get the same picture."""
+    global _USED
+    if _USED is None:
+        _USED = set()
+        for f in POSTS_DIR.glob("*.json"):
+            try:
+                p = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            for u in [p.get("image")] + [sec.get("image") for sec in p.get("sections", [])]:
+                if u:
+                    _USED.add(_photo_key(u))
+    return _USED
+
+
+def _fresh(url):
+    return bool(url) and _photo_key(url) not in used_photos()
+
+
+def _take(photo):
+    if photo:
+        used_photos().add(_photo_key(photo["image"]))
+    return photo
+
+
 def _unsplash(query, key, log):
     try:
         r = requests.get("https://api.unsplash.com/search/photos",
                          headers={"Authorization": f"Client-ID {key}", "Accept-Version": "v1"},
-                         params={"query": query, "orientation": "landscape", "per_page": 10,
+                         params={"query": query, "orientation": "landscape", "per_page": 20,
                                  "content_filter": "high"},
                          timeout=20)
         if r.status_code != 200:
@@ -132,8 +173,10 @@ def _unsplash(query, key, log):
         log(f"  image: Unsplash error {e}")
         return None
     for p in results:
-        url = (p.get("urls") or {}).get("regular")
-        if not url:
+        raw = (p.get("urls") or {}).get("raw")
+        # 960px, auto WebP/AVIF, q70: ~3x lighter than the 1080px JPEG "regular" size
+        url = f"{raw}&w=960&q=70&auto=format&fit=crop" if raw else (p.get("urls") or {}).get("regular")
+        if not _fresh(url):
             continue
         about = " ".join(filter(None, [p.get("alt_description"), p.get("description")]))
         tags = " ".join(t.get("title", "") for t in (p.get("tags") or []))
@@ -165,7 +208,7 @@ def _unsplash(query, key, log):
 def _pexels(query, key, log):
     try:
         r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
-                         params={"query": query, "orientation": "landscape", "per_page": 10, "size": "medium"},
+                         params={"query": query, "orientation": "landscape", "per_page": 20, "size": "medium"},
                          timeout=20)
         if r.status_code != 200:
             log(f"  image: Pexels HTTP {r.status_code} {r.text[:200]}")
@@ -177,7 +220,7 @@ def _pexels(query, key, log):
     for p in photos:
         src = p.get("src", {})
         url = src.get("landscape") or src.get("large")
-        if url and _shows_subject(query, p.get("alt") or ""):
+        if _fresh(url) and _shows_subject(query, p.get("alt") or ""):
             log(f"  image: Pexels photo for '{query}' by {p.get('photographer')}")
             return {
                 "image": url,
@@ -194,7 +237,7 @@ def _pexels(query, key, log):
 
 
 def has_provider():
-    return bool(os.environ.get("UNSPLASH_ACCESS_KEY", "").strip() or os.environ.get("PEXELS_API_KEY", "").strip())
+    return True  # Openverse needs no key; Unsplash/Pexels keys add more choice
 
 
 # --- Wikimedia Commons: real photos of named people, only freely licensed ---
@@ -221,7 +264,7 @@ def _commons(name, log):
     try:
         r = requests.get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "generator": "search", "gsrsearch": f'"{name}"', "gsrnamespace": 6,
-            "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1200,
+            "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960,
             "format": "json"}, headers={"User-Agent": "KhabarKaro/1.0 (support@superdealsind.com)"}, timeout=20)
         pages = list((r.json().get("query") or {}).get("pages", {}).values())
     except Exception as e:
@@ -235,7 +278,7 @@ def _commons(name, log):
         lic = (meta.get("LicenseShortName") or {}).get("value", "")
         if info.get("mime") != "image/jpeg" or not all(t in title for t in tokens):
             continue
-        if not _LICENSE_OK.search(lic) or (info.get("width") or 0) < 800 or not info.get("thumburl"):
+        if not _LICENSE_OK.search(lic) or (info.get("width") or 0) < 800 or not _fresh(info.get("thumburl")):
             continue
         year = re.search(r"(20\d\d|19\d\d)", (meta.get("DateTimeOriginal") or {}).get("value", ""))
         if year and int(year.group(1)) < 2012:
@@ -247,6 +290,84 @@ def _commons(name, log):
             "image_alt": name,
             "image_credit": {"name": artist, "url": info.get("descriptionurl") or "https://commons.wikimedia.org",
                              "site": f"Wikimedia Commons, {lic}", "site_url": "https://commons.wikimedia.org"},
+        }
+    return None
+
+
+_OV_LICENSES = "by,by-sa,cc0,pdm"  # commercial use allowed, changes allowed
+_OV_NAMES = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Public Domain"}
+_OV_OFF = False  # set when Openverse throttles us, so one run does not keep asking
+
+
+_OV_TOKEN = None
+
+
+def _openverse_token(log):
+    """Optional free Openverse app key (OPENVERSE_CLIENT_ID / _SECRET secrets)
+    gives a much higher request limit than anonymous use."""
+    global _OV_TOKEN
+    if _OV_TOKEN is not None:
+        return _OV_TOKEN
+    _OV_TOKEN = ""
+    cid, sec = os.environ.get("OPENVERSE_CLIENT_ID", "").strip(), os.environ.get("OPENVERSE_CLIENT_SECRET", "").strip()
+    if cid and sec:
+        try:
+            r = requests.post("https://api.openverse.org/v1/auth_tokens/token/", data={
+                "grant_type": "client_credentials", "client_id": cid, "client_secret": sec}, timeout=20)
+            _OV_TOKEN = r.json().get("access_token", "") if r.status_code == 200 else ""
+        except Exception as e:
+            log(f"  image: Openverse token error {e}")
+    return _OV_TOKEN
+
+
+def _openverse(query, log, need_all=None):
+    """Openverse (openverse.org) searches ~800M freely licensed images. Good for
+    real event/place photos (auctions, stadiums, cities) that stock sites lack.
+    need_all: words that must all appear in the photo title (for people)."""
+    global _OV_OFF
+    if _OV_OFF:
+        return None
+    headers = {"User-Agent": "KhabarKaro/1.0 (support@superdealsind.com)"}
+    tok = _openverse_token(log)
+    if tok:
+        headers["Authorization"] = f"Bearer {tok}"
+    try:
+        r = requests.get("https://api.openverse.org/v1/images/", headers=headers, params={
+            "q": query, "license": _OV_LICENSES, "page_size": 20, "mature": "false",
+            "extension": "jpg", "aspect_ratio": "wide"}, timeout=20)
+        if r.status_code == 429:
+            log("  image: Openverse busy (429) — skipping it this run")
+            _OV_OFF = True
+            return None
+        if r.status_code != 200:
+            log(f"  image: Openverse HTTP {r.status_code}")
+            return None
+        results = r.json().get("results", [])
+    except Exception as e:
+        log(f"  image: Openverse error {e}")
+        return None
+    for p in results:
+        url = p.get("url")
+        if not _fresh(url) or (p.get("width") or 0) < 800:
+            continue
+        title = p.get("title") or ""
+        tags = " ".join(t.get("name", "") for t in (p.get("tags") or []))
+        if need_all:
+            if not all(w.lower() in title.lower() for w in need_all):
+                continue
+        elif not _shows_subject(query, title, tags):
+            continue
+        lic = _OV_NAMES.get(p.get("license"), (p.get("license") or "").upper())
+        if p.get("license_version") and lic.startswith("CC BY"):
+            lic = f"{lic} {p['license_version']}"
+        who = (p.get("creator") or p.get("source") or "Openverse")[:60]
+        log(f"  image: Openverse photo for '{query}' ({lic}) by {who}")
+        return {
+            "image": url,
+            "image_alt": (title or query)[:150],
+            "image_credit": {"name": who, "url": p.get("foreign_landing_url") or p.get("creator_url") or "https://openverse.org",
+                             "site": f"{(p.get('source') or 'Openverse').title()}, {lic}",
+                             "site_url": p.get("foreign_landing_url") or "https://openverse.org"},
         }
     return None
 
@@ -270,27 +391,30 @@ def category_photo(category, log):
 
 
 def find_photo(query, log, title=None, sensitive=False):
+    """Order: real photo of the named person (Commons, then Openverse) ->
+    Unsplash -> Pexels -> Openverse for the topic. Never a photo already used
+    on another post."""
     if title and not sensitive:
         for name in person_names(title):
-            photo = _commons(name, log)
+            photo = _commons(name, log) or _openverse(name, log, need_all=name.split())
             if photo:
-                return photo
+                return _take(photo)
     query = (query or "").strip()
     if not query:
         return None
     unsplash = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
     pexels = os.environ.get("PEXELS_API_KEY", "").strip()
-    if not unsplash and not pexels:
-        log("  image: no photo API key set — headline card will be used")
-        return None
     for q in _queries(query):
-        if unsplash:
+        if unsplash and not RATE_LIMITED:
             photo = _unsplash(q, unsplash, log)
             if photo:
-                return photo
+                return _take(photo)
         if pexels:
             photo = _pexels(q, pexels, log)
             if photo:
-                return photo
+                return _take(photo)
+        photo = _openverse(q, log)
+        if photo:
+            return _take(photo)
     log("  image: no photo clearly matches — headline card will be used")
     return None

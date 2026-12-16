@@ -213,11 +213,14 @@ def order_for_rotation(clusters, auto, log):
     last = last_post_by_category()
     epoch = datetime(2000, 1, 1, tzinfo=IST)
     breaking = [c for c in eligible if len(c["sources"]) >= big]
-    rest = [c for c in eligible if len(c["sources"]) < big]
+    auctions = [c for c in eligible if c not in breaking and collect.is_auction(c)]
+    if auctions:
+        log(f"auction stories first: {len(auctions)}")
+    rest = [c for c in eligible if len(c["sources"]) < big and c not in auctions]
     rest.sort(key=lambda c: last.get(c["cat_hint"], epoch))  # stable: keeps best-first order inside a category
     waiting = sorted({c["cat_hint"] for c in rest}, key=lambda k: last.get(k, epoch))
     log(f"category queue (longest waiting first): {', '.join(waiting)}")
-    return breaking + rest
+    return breaking + auctions + rest
 
 
 def tragedy_posted_today():

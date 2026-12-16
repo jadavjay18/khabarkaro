@@ -45,10 +45,17 @@ def fetch_feed(feed, max_age_hours, log):
             continue
         title = clean(e.get("title"))
         link = e.get("link", "")
+        source = feed["source"]
+        if feed.get("aggregator"):  # Google News: each item names its real publisher
+            pub = clean((e.get("source") or {}).get("title", ""))
+            if pub:
+                source = pub
+                if title.endswith(" - " + pub):
+                    title = title[: -len(pub) - 3].strip()
         if not title or not link.startswith("http"):
             continue
         items.append({
-            "source": feed["source"],
+            "source": source,
             "cat_hint": feed["category"],
             "title": title,
             "link": link,
@@ -58,6 +65,14 @@ def fetch_feed(feed, max_age_hours, log):
         })
     log(f"feed ok   {feed['source']} ({feed['category']}): {len(items)} recent items")
     return items
+
+
+AUCTION = re.compile(r"\b(auction|auctions|auctioned|e-auction|nilami|neelami|bid|bids|bidding|bidder|bidders|sold for|base price|rtm)\b", re.I)
+
+
+def is_auction(cluster):
+    """Jay wants auction / nilami news (IPL auction, bank & govt e-auctions, art, cars, spectrum...)."""
+    return any(AUCTION.search(i["title"]) for i in cluster["items"])
 
 
 def similar(a, b):
