@@ -163,8 +163,9 @@ def build():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / ".nojekyll").write_text("")
-    try:  # logo.png (schema publisher logo), og-default.png, apple-touch-icon.png
-        make_brand_images(cfg, OUT / "assets")
+    try:  # logo.png, og-default.png, apple-touch-icon.png — only if the designed ones are missing
+        if not all((ROOT / "assets" / n).exists() for n in ("logo.png", "og-default.png", "apple-touch-icon.png")):
+            make_brand_images(cfg, OUT / "assets")
     except Exception as e:
         print(f"brand images failed: {e}")
 

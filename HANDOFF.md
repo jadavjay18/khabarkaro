@@ -26,7 +26,7 @@
 - `automation/products.py` — Amazon cards (clean_title, no price); `writer.py` Gemini; `safety.py`
 - `site_builder/build.py` — static build, sitemap, news-sitemap, JSON-LD, pagination; `cards.py` headline cards + brand PNGs
 - `site_builder/templates/` — base, index, post, category, search, page, _macros
-- `assets/` — style.css, logo.svg, favicon.svg
+- `assets/` — style.css, logo.svg (light), logo-dark.svg, favicon.svg (bubble icon), logo.png 600x60, og-default.png, apple-touch-icon.png (designed from Jay's logo, 18 Dec)
 - `content/posts/*.json` — posts; `content/pages/` — about, contact, disclaimer, privacy-policy
 - `config.json` — site config, 9 categories (india, world, tech, business, sports, entertainment, auto, viral, guides), posting_hours_ist [7, 23]
 - `.github/workflows/publish.yml` — cron 41 * * * *, workflow_dispatch (force), push; jobs build -> deploy -> notify; cache for .card-cache/.font-cache; checkout@v5, setup-python@v6, upload-pages-artifact@v4
@@ -66,6 +66,7 @@ Images:
 - DONE 17 Dec: Openverse API app registered (email jadavjay321@gmail.com, verified); secrets OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET added; workflow env updated
 - Pexels not active (skip for now)
 - 17 Dec night: Request Indexing done for 6 guides (No Cost EMI, bank offer, fraud, price history, bank e-auction, IPL auction); return/refund + earbuds already indexed. Search Console: 113 indexed / 27 not indexed
+- 18 Dec: new brand logo (Jay's speech-bubble + newspaper design, orange #FD6A0C) — header/footer icon, favicon, share image, schema logo; SVGs in Drive folder
 - 17 Dec: 8 more evergreen guides (coupon code, big sale checklist, smartwatch, power bank, exchange offer, UPI galtiyan, shopping membership, sarkari e-auction MSTC) — total 21 evergreen guides
 - Later: AI-generated images for generic/guide topics; PIB/govt press photos
 - Image rule: credit alone is not enough — only free licences (Commons/Openverse CC, Unsplash, Pexels, PIB) or official embeds; never news-site/BCCI/agency photos or Instagram screenshots

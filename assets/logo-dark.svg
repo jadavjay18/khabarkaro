@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" width="640" height="140">
+<rect width="640" height="140" fill="#111827"/><g id="icon" transform="translate(4 6) scale(1.05)">
+  <path fill="#FD6A0C" d="M30 8h60a24 24 0 0 1 24 24v40a24 24 0 0 1-24 24H62L30 118l6-22h-6A24 24 0 0 1 6 72V32A24 24 0 0 1 30 8z"/>
+  <rect x="16" y="18" width="88" height="68" rx="15" fill="#FFFFFF"/>
+  <rect x="28" y="30" width="26" height="19" rx="3" fill="#FD6A0C"/>
+  <g stroke="#4B4850" stroke-width="5.5" stroke-linecap="round" fill="none">
+    <path d="M62 33.5h28M62 45.5h28M28 60h62M28 72h50"/>
+  </g>
+</g>
+<text x="140" y="86" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="72" letter-spacing="-1"><tspan fill="#FFFFFF">Khabar</tspan><tspan fill="#FD6A0C">Karo</tspan></text>
+<text x="143" y="122" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#E5E7EB">Trending khabar, seedhi bhasha mein.</text>
+</svg>

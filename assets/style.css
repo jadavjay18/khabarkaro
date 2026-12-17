@@ -24,7 +24,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .site-header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:20}
 .head-row{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
 .logo{font:700 26px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
-.logo .k2{color:var(--accent)}
+.logo{display:inline-flex;align-items:center;gap:8px}.logo-ic{width:34px;height:auto;flex:none}.logo .k2{color:#F26A0C}
 .search{order:3;flex:1 1 100%;display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:999px;padding:0 14px;min-height:44px}
 .search input{border:0;background:transparent;font:400 15px var(--sans);width:100%;outline:none;min-height:44px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;font:600 14px var(--sans);white-space:nowrap}
@@ -134,7 +134,7 @@ aside.sidebar{display:flex;flex-direction:column;gap:20px}
 /* Footer */
 .site-footer{background:var(--ink);color:#D1D5DB}
 .site-footer .wrap{padding-top:32px;padding-bottom:24px;display:flex;flex-direction:column;gap:20px;font-size:14px}
-.site-footer .logo{color:#fff}.site-footer .logo .k2{color:#FB923C}
+.site-footer .logo{color:#fff}.site-footer .logo .k2{color:#FD6A0C}
 .site-footer nav{display:flex;gap:4px 18px;flex-wrap:wrap}
 .site-footer nav a{color:#D1D5DB;min-height:44px;display:inline-flex;align-items:center}
 .site-footer .disc{border-top:1px solid #374151;padding:14px 16px;text-align:center;font-size:12px;color:#9CA3AF}
