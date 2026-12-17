@@ -171,8 +171,9 @@ def build():
     (OUT / ".nojekyll").write_text("")
     if cfg.get("indexnow_key"):  # IndexNow (Bing, Yandex...) proves site ownership with this file
         (OUT / f"{cfg['indexnow_key']}.txt").write_text(cfg["indexnow_key"])
-    if (ROOT / "assets" / "favicon.ico").exists():  # Google search looks for /favicon.ico at the site root
-        shutil.copy(ROOT / "assets" / "favicon.ico", OUT / "favicon.ico")
+    for name in ("favicon.ico", "site.webmanifest"):  # Google search looks for /favicon.ico at the site root
+        if (ROOT / "assets" / name).exists():
+            shutil.copy(ROOT / "assets" / name, OUT / name)
     try:  # logo.png, og-default.png, apple-touch-icon.png — only if the designed ones are missing
         if not all((ROOT / "assets" / n).exists() for n in ("logo.png", "og-default.png", "apple-touch-icon.png")):
             make_brand_images(cfg, OUT / "assets")
