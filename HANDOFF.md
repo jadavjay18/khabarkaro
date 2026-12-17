@@ -66,6 +66,7 @@ Images:
 - DONE 17 Dec: Openverse API app registered (email jadavjay321@gmail.com, verified); secrets OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET added; workflow env updated
 - Pexels not active (skip for now)
 - 17 Dec night: Request Indexing done for 6 guides (No Cost EMI, bank offer, fraud, price history, bank e-auction, IPL auction); return/refund + earbuds already indexed. Search Console: 113 indexed / 27 not indexed
+- 18 Dec: favicon.ico (16/32/48) at site root + icon-192/512 PNG (Google results icon, Safari tab); WebSite/Org alternateName "Khabar Karo"; homepage re-index requested. Search Console 3 months: 6 clicks, 51 impressions, avg pos 12.9, 33 pages with impressions
 - 18 Dec: new brand logo (Jay's speech-bubble + newspaper design, orange #FD6A0C) — header/footer icon, favicon, share image, schema logo; SVGs in Drive folder
 - 17 Dec: 8 more evergreen guides (coupon code, big sale checklist, smartwatch, power bank, exchange offer, UPI galtiyan, shopping membership, sarkari e-auction MSTC) — total 21 evergreen guides
 - Later: AI-generated images for generic/guide topics; PIB/govt press photos
