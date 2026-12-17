@@ -1,43 +1,45 @@
-11:30:55 feed ok   The Hindu (india): 40 recent items
-11:30:56 feed ok   Times of India (india): 33 recent items
-11:30:56 feed ok   Hindustan Times (india): 40 recent items
-11:30:56 feed ok   NDTV (india): 20 recent items
-11:30:56 feed ok   India Today (india): 33 recent items
-11:30:56 feed ok   BBC News (world): 14 recent items
-11:30:57 feed ok   The Hindu (world): 14 recent items
-11:30:57 feed ok   Al Jazeera (world): 25 recent items
-11:30:57 feed ok   Hindustan Times (world): 40 recent items
-11:30:57 feed ok   BBC News (world): 2 recent items
-11:30:57 feed ok   Gadgets 360 (tech): 4 recent items
-11:30:57 feed ok   The Hindu (tech): 4 recent items
-11:30:57 feed ok   Hindustan Times (tech): 3 recent items
-11:30:57 feed ok   Mint (tech): 1 recent items
-11:30:58 feed ok   BBC News (tech): 5 recent items
-11:30:58 feed ok   Mint (business): 11 recent items
-11:30:58 feed ok   Economic Times (business): 31 recent items
-11:30:58 feed ok   The Hindu BusinessLine (business): 40 recent items
-11:30:58 feed ok   BBC News (business): 9 recent items
-11:30:59 feed ok   ESPNcricinfo (sports): 9 recent items
-11:30:59 feed ok   The Hindu (sports): 6 recent items
-11:30:59 feed ok   Times of India (sports): 6 recent items
-11:30:59 feed ok   Hindustan Times (sports): 3 recent items
-11:30:59 feed ok   The Hindu (entertainment): 4 recent items
-11:30:59 feed ok   Hindustan Times (entertainment): 15 recent items
-11:30:59 feed ok   NDTV (entertainment): 6 recent items
-11:30:59 feed ok   Times of India (entertainment): 20 recent items
-11:31:00 feed ok   News18 (entertainment): 16 recent items
-11:31:00 feed ok   ET Auto (auto): 1 recent items
-11:31:01 feed ok   Rushlane (auto): 0 recent items
-11:31:02 feed ok   CarToq (auto): 7 recent items
-11:31:02 feed ok   Gaadiwaadi (auto): 1 recent items
-11:31:02 feed ok   Hindustan Times (viral): 5 recent items
-11:31:02 feed ok   NDTV (viral): 7 recent items
-11:31:03 feed ok   News18 (viral): 3 recent items
-11:31:03 feed ok   The Better India (viral): 1 recent items
-11:31:03 collected 479 items from 36 feeds
-11:31:03 category queue (longest waiting first): business, india, world, entertainment, viral, sports, auto
-11:31:03 candidate (3 sources: Economic Times, Hindustan Times, The Hindu BusinessLine): India, Belgium elevate relations to strategic partnership; ink pacts on counter-terrorism, mobility
-11:33:04 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-11:34:20   image: tragedy-related story — headline card only
-11:34:20   PUBLISHED news: India Aur Belgium Ke Beech Strategic Partnership: Migration Aur Trade Par Sign Hue 8 Samjhote  -> 2026-12-17-1134-india-belgium-strategic-partnership-mou-trade.json (products: 0, sensitive: True)
-11:34:20 done: 1 published, 1 tried
+14:00:52 feed ok   The Hindu (india): 40 recent items
+14:00:52 feed ok   Times of India (india): 37 recent items
+14:00:52 feed ok   Hindustan Times (india): 40 recent items
+14:00:52 feed ok   NDTV (india): 20 recent items
+14:00:52 feed ok   India Today (india): 32 recent items
+14:00:53 feed ok   BBC News (world): 17 recent items
+14:00:53 feed ok   The Hindu (world): 19 recent items
+14:00:53 feed ok   Al Jazeera (world): 25 recent items
+14:00:53 feed ok   Hindustan Times (world): 40 recent items
+14:00:53 feed ok   BBC News (world): 3 recent items
+14:00:53 feed ok   Gadgets 360 (tech): 13 recent items
+14:00:53 feed ok   The Hindu (tech): 4 recent items
+14:00:53 feed ok   Hindustan Times (tech): 2 recent items
+14:00:53 feed ok   Mint (tech): 3 recent items
+14:00:53 feed ok   BBC News (tech): 5 recent items
+14:00:53 feed ok   Mint (business): 14 recent items
+14:00:53 feed ok   Economic Times (business): 36 recent items
+14:00:53 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:00:53 feed ok   BBC News (business): 12 recent items
+14:00:54 feed ok   ESPNcricinfo (sports): 8 recent items
+14:00:54 feed ok   The Hindu (sports): 8 recent items
+14:00:54 feed ok   Times of India (sports): 13 recent items
+14:00:54 feed ok   Hindustan Times (sports): 1 recent items
+14:00:54 feed ok   The Hindu (entertainment): 7 recent items
+14:00:54 feed ok   Hindustan Times (entertainment): 18 recent items
+14:00:54 feed ok   NDTV (entertainment): 19 recent items
+14:00:54 feed ok   Times of India (entertainment): 20 recent items
+14:00:55 feed ok   News18 (entertainment): 21 recent items
+14:00:55 feed ok   ET Auto (auto): 0 recent items
+14:00:56 feed ok   Rushlane (auto): 0 recent items
+14:00:56 feed ok   CarToq (auto): 11 recent items
+14:00:57 feed ok   Gaadiwaadi (auto): 5 recent items
+14:00:57 feed ok   Hindustan Times (viral): 9 recent items
+14:00:57 feed ok   NDTV (viral): 9 recent items
+14:00:57 feed ok   News18 (viral): 7 recent items
+14:00:57 feed ok   The Better India (viral): 3 recent items
+14:00:57 collected 561 items from 36 feeds
+14:00:58 category queue (longest waiting first): india, world, entertainment, viral, auto
+14:00:58 candidate (4 sources: Economic Times, Hindustan Times, NDTV, Times of India): 2 Indians Among 4 Missing After Chinese Bulk Carrier Sinks In Gulf Of Aden
+14:01:37   draft too short (395 words) - asking for a fuller version
+14:03:37 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+14:04:25   image: tragedy-related story — headline card only
+14:04:25   PUBLISHED news: Gulf of Aden Mein Chinese Ship Dubi, Do Bhartiya Samet Chaar Crew Members Lapata  -> 2026-12-17-1404-chinese-bulk-carrier-sinks-gulf-of-aden-indians-missing.json (products: 0, sensitive: True)
+14:04:25 held back 2 death/violence stories (need 5+ sources, max 1 a day)
+14:04:25 done: 1 published, 1 tried
