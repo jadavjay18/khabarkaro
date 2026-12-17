@@ -24,7 +24,16 @@
       "paragraphs": [
         "AMOLED display ke rang gehre aur saaf hote hain, dhoop mein achha dikhta hai aur always-on display mein battery kam khaata hai. LCD sasti hoti hai par dhoop mein thodi fiki lag sakti hai.",
         "Screen size apni kalai ke hisaab se chunein — badi screen padhne mein aasaan, par patli kalai par bhaari lag sakti hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c21hcnR3YXRjaCUyMGRpc3BsYXl8ZW58MXwwfHx8MTc5NzUyODM4NXww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "A smartwatch with a dark textured band and a colorful app icon display",
+      "image_credit": {
+        "name": "Simon Daoudi",
+        "url": "https://unsplash.com/@sdaoudi?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Battery backup ka sach",
@@ -32,7 +41,16 @@
       "paragraphs": [
         "Box par likha backup aam taur par normal use ka hota hai. Bluetooth calling, always-on display aur GPS chalu rakhne par battery jaldi khatam hoti hai.",
         "Reviews mein 'real battery life' dekhein. Magnetic charger aur fast charging bhi roz ke use mein suvidha deti hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1771174705221-9a7a4bf1a798?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y2hhcmdpbmclMjBjYWJsZSUyMHNtYXJ0d2F0Y2h8ZW58MXwwfHx8MTc5NzUyODM4NXww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Smartwatch charging with a phone and cable",
+      "image_credit": {
+        "name": "Amin Zabardast",
+        "url": "https://unsplash.com/@aminzabardast?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Bluetooth calling aur notifications",
@@ -40,7 +58,8 @@
       "paragraphs": [
         "Calling wali watch mein mic aur speaker hota hai, jisse phone jeb mein rehte hue baat ho sakti hai. Awaaz ki quality brand ke hisaab se kaafi alag hoti hai, isliye reviews padhein.",
         "Notifications ke liye dekhein ki watch WhatsApp jaise apps ke message dikhati hai aur reply option hai ya nahi."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Fitness aur health features",
@@ -48,7 +67,16 @@
       "paragraphs": [
         "Steps, heart rate, SpO2 aur sleep tracking zyadatar watches mein milte hain. Ye roz ki aadaton ka andaaza dene ke liye achhe hain, par inhe doctor ki jaanch ki jagah na samjhein.",
         "Running ya cycling karte hain to built-in GPS wali watch behtar rehti hai; bina GPS wali watch phone ke GPS par chalti hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1561212942-0d77ee345b35?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTh8fHJ1bm5pbmclMjBmaXRuZXNzJTIwdHJhY2tlcnxlbnwxfDB8fHwxNzk3NTI4Mzg4fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "man looking at black fitness tracker",
+      "image_credit": {
+        "name": "FitNish Media",
+        "url": "https://unsplash.com/@fitnish?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "App, updates aur warranty",
@@ -56,7 +84,16 @@
       "paragraphs": [
         "Watch ki companion app aapka saara data dikhati hai, isliye app ki rating aur updates zaroor dekhein. Achha brand software updates se bugs theek karta rehta hai.",
         "Warranty aur service center ki uplabdhi bhi dekhein, kyunki strap aur charger jaisi cheezein baad mein chahiye hoti hain."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1576628203809-2990697396bb?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMGFwcCUyMGZpdG5lc3N8ZW58MXwwfHx8MTc5NzUyODM4OHww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "woman holding iPhone",
+      "image_credit": {
+        "name": "Declutter The Mind",
+        "url": "https://unsplash.com/@declutterthemind?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     }
   ],
   "why_it_matters": "Smartwatch mein features ki list lambi hoti hai, par roz kaam aane wali cheezein kuch hi hain — achha display, asli battery backup, saaf calling aur bharosemand app. Inhe dekh kar chunenge to paisa sahi jagah lagega.",
@@ -76,6 +113,32 @@
     {
       "q": "Smartwatch ki battery kitne din chalti hai?",
       "a": "Use ke hisaab se badalti hai; calling aur always-on display se kam ho jaati hai."
+    }
+  ],
+  "image": "https://images.unsplash.com/photo-1659366100463-9e29a63adcc2?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTN8fHNtYXJ0d2F0Y2glMjB3cmlzdHxlbnwxfDB8fHwxNzk3NTI4Mzg0fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "A person checking a heart rate monitor on a smartwatch on their wrist",
+  "image_credit": {
+    "name": "Nik",
+    "url": "https://unsplash.com/@helloimnik?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true,
+  "products": [
+    {
+      "name": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FLF44GTQ?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41tVP8e87rL._SL500_.jpg",
+      "asin": "B0FLF44GTQ"
+    },
+    {
+      "name": "boAt Ultima Ember 2 Smartwatch, 1.96” AMOLED Display, Ultra Bright 1000 nits Brightness, AOD…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H2HGLNQP?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41bcn5sk90L._SL500_.jpg",
+      "asin": "B0H2HGLNQP"
     }
   ]
 }

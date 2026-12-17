@@ -20,7 +20,16 @@
       "paragraphs": [
         "Coupon ek extra discount hai jo product ke sale price ke upar milta hai. Kuch coupon seller dete hain, kuch platform khud, aur kuch sirf naye users ya app users ke liye hote hain.",
         "Coupon aur bank offer alag cheezein hain. Coupon har payment method par chal sakta hai, jabki bank offer sirf chune hue card par milta hai."
-      ]
+      ],
+      "image": "https://live.staticflickr.com/65535/48087867208_2c0e96222b_b.jpg",
+      "image_alt": "Sale sign in the shopping mall. Discount tag. Bangkok.",
+      "image_credit": {
+        "name": "Artem Beliaikin",
+        "url": "https://www.flickr.com/photos/157635012@N07/48087867208",
+        "site": "Flickr, CC BY 2.0",
+        "site_url": "https://www.flickr.com/photos/157635012@N07/48087867208"
+      },
+      "image_checked": true
     },
     {
       "heading": "Amazon par coupon kaise lagayein",
@@ -28,7 +37,16 @@
       "paragraphs": [
         "Amazon par kai products ke page par 'Apply coupon' ya 'Clip coupon' ka chhota box hota hai. Use tick karne ke baad coupon checkout par apne aap lag jaata hai.",
         "Amazon ke Coupons page par bhi saare clip karne layak coupon ek jagah milte hain. Checkout page par 'coupon savings' wali line dikh jaaye to samjhein coupon lag gaya."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1758520387659-9956c4516891?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Nnx8c21hcnRwaG9uZSUyMHNob3BwaW5nJTIwYXBwfGVufDF8MHx8fDE3OTc1MjgzNzV8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Woman with headphones and shopping bags in mall",
+      "image_credit": {
+        "name": "Vitaly Gariev",
+        "url": "https://unsplash.com/@silverkblack?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Flipkart aur Myntra par coupon",
@@ -36,7 +54,16 @@
       "paragraphs": [
         "Flipkart par kuch coupon product page par 'special price' mein pehle se jude hote hain, aur kuch cart ya payment page par 'Apply coupon' se lagte hain. Myntra par bag page par 'Apply coupon' mein available coupons ki list dikhti hai.",
         "List mein har coupon ke neeche uski shart likhi hoti hai — minimum order, kaunse brands, aur kab tak valid. Sabse zyada bachat wala coupon chunein."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8b25saW5lJTIwc2hvcHBpbmclMjBjYXJ0fGVufDF8MHx8fDE3OTc1MjgzNzZ8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "grey shopping cart",
+      "image_credit": {
+        "name": "Bruno Kelzer",
+        "url": "https://unsplash.com/@bruno_kelzer?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Coupon kaam kyun nahi karta?",
@@ -44,7 +71,16 @@
       "paragraphs": [
         "Aksar wajah hoti hai: minimum order value poori nahi, coupon expire ho gaya, product us coupon mein shaamil nahi, ya coupon sirf pehli order ke liye tha. Kuch coupon ek account par ek hi baar chalte hain.",
         "Social media par ghoomte 'secret coupon codes' aksar purane ya nakli hote hain. Hamesha app ke andar dikhne wale coupons par hi bharosa karein."
-      ]
+      ],
+      "image": "https://live.staticflickr.com/7329/27871107611_9eab869d18_b.jpg",
+      "image_alt": "Confused with the smartphone",
+      "image_credit": {
+        "name": "mohamed.hayibor",
+        "url": "https://www.flickr.com/photos/134784223@N04/27871107611",
+        "site": "Flickr, CC0",
+        "site_url": "https://www.flickr.com/photos/134784223@N04/27871107611"
+      },
+      "image_checked": true
     },
     {
       "heading": "Coupon + bank offer = asli bachat",
@@ -52,7 +88,8 @@
       "paragraphs": [
         "Pehle coupon lagta hai, phir bacha hua amount bank offer ke liye gina jaata hai. Isliye dono ke baad checkout ka final amount hi asli keemat hai.",
         "Price history bhi ek baar dekh lein, taaki pata chale ki coupon lagne ke baad price sach mein kam hai ya nahi."
-      ]
+      ],
+      "image_checked": true
     }
   ],
   "why_it_matters": "Coupon chhote dikhte hain par har order par thodi-thodi bachat milakar badi ho jaati hai. Sahi jagah se coupon lena aur sharten padhna — bas itna kaafi hai.",
@@ -73,5 +110,15 @@
       "q": "Kya social media ke coupon codes asli hote hain?",
       "a": "Kai baar purane ya fake hote hain. App ke andar dikhne wale coupon hi bharosemand hain."
     }
-  ]
+  ],
+  "image": "https://images.unsplash.com/photo-1706759755964-b0aa57a58c5a?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTN8fGRpc2NvdW50JTIwY291cG9ufGVufDF8MHx8fDE3OTc1MjgzNzR8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "a person using a cell phone and a laptop on a table",
+  "image_credit": {
+    "name": "Marielle Ursua",
+    "url": "https://unsplash.com/@heyimmarielle_03?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

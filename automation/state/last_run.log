@@ -1,43 +1,93 @@
-22:01:00 feed ok   The Hindu (india): 40 recent items
-22:01:00 feed ok   Times of India (india): 36 recent items
-22:01:00 feed ok   Hindustan Times (india): 40 recent items
-22:01:00 feed ok   NDTV (india): 20 recent items
-22:01:01 feed ok   India Today (india): 37 recent items
-22:01:01 feed ok   BBC News (world): 15 recent items
-22:01:01 feed ok   The Hindu (world): 21 recent items
-22:01:01 feed ok   Al Jazeera (world): 25 recent items
-22:01:01 feed ok   Hindustan Times (world): 40 recent items
-22:01:01 feed ok   BBC News (world): 3 recent items
-22:01:02 feed ok   Gadgets 360 (tech): 26 recent items
-22:01:02 feed ok   The Hindu (tech): 8 recent items
-22:01:02 feed ok   Hindustan Times (tech): 2 recent items
-22:01:02 feed ok   Mint (tech): 11 recent items
-22:01:02 feed ok   BBC News (tech): 3 recent items
-22:01:03 feed ok   Mint (business): 25 recent items
-22:01:03 feed ok   Economic Times (business): 34 recent items
-22:01:03 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:01:03 feed ok   BBC News (business): 9 recent items
-22:01:03 feed ok   ESPNcricinfo (sports): 10 recent items
-22:01:03 feed ok   The Hindu (sports): 20 recent items
-22:01:04 feed ok   Times of India (sports): 19 recent items
-22:01:04 feed ok   Hindustan Times (sports): 5 recent items
-22:01:04 feed ok   The Hindu (entertainment): 23 recent items
-22:01:04 feed ok   Hindustan Times (entertainment): 37 recent items
-22:01:04 feed ok   NDTV (entertainment): 39 recent items
-22:01:04 feed ok   Times of India (entertainment): 19 recent items
-22:01:05 feed ok   News18 (entertainment): 27 recent items
-22:01:06 feed ok   ET Auto (auto): 2 recent items
-22:01:07 feed ok   Rushlane (auto): 0 recent items
-22:01:07 feed ok   CarToq (auto): 14 recent items
-22:01:07 feed ok   Gaadiwaadi (auto): 5 recent items
-22:01:07 feed ok   Hindustan Times (viral): 13 recent items
-22:01:07 feed ok   NDTV (viral): 10 recent items
-22:01:08 feed ok   News18 (viral): 23 recent items
-22:01:09 feed ok   The Better India (viral): 5 recent items
-22:01:09 collected 706 items from 36 feeds
-22:01:09 auction stories first: 1
-22:01:09 category queue (longest waiting first): entertainment, sports, tech, auto, business, india, world, viral
-22:01:09 candidate (3 sources: Hindustan Times, News18, Times of India): Jasleen recalls panic attack before Coldplay's India concert, took medication after backlash
-22:01:54   image: Unsplash photo for 'concert stage lights' by A J.
-22:01:54   PUBLISHED news: Coldplay Concert Backlash: Jasleen Royal Ne Khola Panic Attack Aur Trolling Ka Sach  -> 2026-12-17-2201-jasleen-royal-coldplay-concert-panic-attack.json (products: 0, sensitive: True)
-22:01:54 done: 1 published, 1 tried
+22:56:01 feed ok   The Hindu (india): 40 recent items
+22:56:02 feed ok   Times of India (india): 36 recent items
+22:56:02 feed ok   Hindustan Times (india): 40 recent items
+22:56:02 feed ok   NDTV (india): 20 recent items
+22:56:02 feed ok   India Today (india): 38 recent items
+22:56:03 feed ok   BBC News (world): 16 recent items
+22:56:03 feed ok   The Hindu (world): 21 recent items
+22:56:03 feed ok   Al Jazeera (world): 25 recent items
+22:56:03 feed ok   Hindustan Times (world): 40 recent items
+22:56:03 feed ok   BBC News (world): 6 recent items
+22:56:04 feed ok   Gadgets 360 (tech): 24 recent items
+22:56:04 feed ok   The Hindu (tech): 6 recent items
+22:56:04 feed ok   Hindustan Times (tech): 2 recent items
+22:56:04 feed ok   Mint (tech): 11 recent items
+22:56:04 feed ok   BBC News (tech): 3 recent items
+22:56:04 feed ok   Mint (business): 29 recent items
+22:56:04 feed ok   Economic Times (business): 34 recent items
+22:56:04 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:56:04 feed ok   BBC News (business): 10 recent items
+22:56:05 feed ok   ESPNcricinfo (sports): 12 recent items
+22:56:05 feed ok   The Hindu (sports): 19 recent items
+22:56:05 feed ok   Times of India (sports): 20 recent items
+22:56:05 feed ok   Hindustan Times (sports): 8 recent items
+22:56:05 feed ok   The Hindu (entertainment): 22 recent items
+22:56:05 feed ok   Hindustan Times (entertainment): 34 recent items
+22:56:05 feed ok   NDTV (entertainment): 35 recent items
+22:56:05 feed ok   Times of India (entertainment): 18 recent items
+22:56:06 feed ok   News18 (entertainment): 26 recent items
+22:56:06 feed ok   ET Auto (auto): 2 recent items
+22:56:07 feed ok   Rushlane (auto): 0 recent items
+22:56:07 feed ok   CarToq (auto): 12 recent items
+22:56:09 feed ok   Gaadiwaadi (auto): 0 recent items
+22:56:09 feed ok   Hindustan Times (viral): 13 recent items
+22:56:09 feed ok   NDTV (viral): 9 recent items
+22:56:10 feed ok   News18 (viral): 21 recent items
+22:56:10 feed ok   The Better India (viral): 5 recent items
+22:56:10 collected 697 items from 36 feeds
+22:56:11   image: no matching Unsplash photo for 'discount coupon shopping'
+22:56:14   image: Unsplash photo for 'discount coupon' by Marielle Ursua
+22:56:14   image: no matching Unsplash photo for 'discount tag sale'
+22:56:15   image: Openverse photo for 'discount tag sale' (CC BY 2.0) by Artem Beliaikin
+22:56:16   image: Unsplash photo for 'smartphone shopping app' by Vitaly Gariev
+22:56:16   image: Unsplash photo for 'online shopping cart' by Bruno Kelzer
+22:56:17   image: no matching Unsplash photo for 'person confused smartphone'
+22:56:18   image: no matching Unsplash photo for 'confused smartphone'
+22:56:18   image: Openverse photo for 'confused smartphone' (CC0) by mohamed.hayibor
+22:56:19   image: no matching Unsplash photo for 'calculator shopping'
+22:56:19   image: no photo clearly matches — headline card will be used
+22:56:19   evergreen: updated 2026-12-17-2205-coupon-code-kaise-use-karein-amazon-flipkart-myntra.json
+22:56:20   image: Unsplash photo for 'shopping bags sale' by Iuliia Pilipeichenko
+22:56:20   image: Unsplash photo for 'person writing list notebook' by Glenn Carstens-Peters
+22:56:21   image: Unsplash photo for 'credit card wallet' by Aleksandrs Karevs
+22:56:21   image: Unsplash photo for 'smartphone app notification' by Brett Jordan
+22:56:22   image: Unsplash photo for 'price chart graph' by Markus Spiske
+22:56:23   image: Unsplash photo for 'delivery package boxes' by Georgi Kalaydzhiev
+22:56:23   evergreen: updated 2026-12-17-2211-big-sale-ki-taiyari-checklist-smart-shopping.json
+22:56:24   image: Unsplash photo for 'smartwatch wrist' by Nik
+22:56:25   image: Unsplash photo for 'smartwatch display' by Simon Daoudi
+22:56:25   image: Unsplash photo for 'charging cable smartwatch' by Amin Zabardast
+22:56:26   image: no matching Unsplash photo for 'person talking smartwatch'
+22:56:27   image: no matching Unsplash photo for 'talking smartwatch'
+22:56:27   image: no photo clearly matches — headline card will be used
+22:56:28   image: Unsplash photo for 'running fitness tracker' by FitNish Media
+22:56:29   image: Unsplash photo for 'smartphone app fitness' by Declutter The Mind
+22:56:30   amazon: card for 'smartwatch bluetooth calling': boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated W
+22:56:30   amazon: card for 'amoled smartwatch': boAt Ultima Ember 2 Smartwatch, 1.96” AMOLED Display, Ultra 
+22:56:30   evergreen: updated 2026-12-17-2217-smartwatch-kharidne-se-pehle-zaroori-baatein.json
+22:56:31   image: Unsplash photo for 'power bank charging phone' by VD Photography
+22:56:32   image: Unsplash photo for 'power bank' by Andrey Matveev
+22:56:32   image: Unsplash photo for 'usb c cable' by Lucian Alexe
+22:56:33   image: no matching Unsplash photo for 'charging multiple devices'
+22:56:34   image: no matching Unsplash photo for 'charging multiple'
+22:56:35   image: no photo clearly matches — headline card will be used
+22:56:35   image: no matching Unsplash photo for 'electronics safety'
+22:56:36   image: no matching Unsplash photo for 'electronic safety'
+22:56:37   image: no photo clearly matches — headline card will be used
+22:56:37   image: Unsplash photo for 'airport travel bag' by MChe Lee
+22:56:38   amazon: card for 'power bank 20000mah fast charging': Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Sm
+22:56:39   amazon: card for 'power bank 10000mah': Portronics Luxcell B 10K 10000 mAh 22.5W Fast Charging Power
+22:56:39   evergreen: updated 2026-12-17-2223-power-bank-kaise-chunein-mah-fast-charging-safety.json
+22:56:40   image: Unsplash photo for 'old smartphone' by Tasha Kostyuk
+22:56:40   image: Unsplash photo for 'smartphone box' by Nicholas Santoianni
+22:56:40   image: Unsplash HTTP 403 Rate Limit Exceeded
+22:56:41   image: no photo clearly matches — headline card will be used
+22:56:41 auction stories first: 1
+22:56:41 category queue (longest waiting first): sports, tech, auto, business, india, world, viral, entertainment
+22:56:41 candidate (2 sources: ESPNcricinfo, India Today): Anrich Nortje breathes fire as South Africa fight back on Day 1 of Jo'burg Test
+22:57:06 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:58:21   rejected (news): contains Devanagari (should be Roman Hinglish)
+22:58:21 candidate (2 sources: Hindustan Times, Times of India): India beat Switzerland, into semis of World Squash Team Championships
+22:59:59   image: tragedy-related story — headline card only
+22:59:59   PUBLISHED news: World Squash Championships: India Ne Switzerland Ko Harakar Pehli Baar Pakka Kiya Medal  -> 2026-12-17-2259-india-beats-switzerland-world-squash-championships-semis.json (products: 0, sensitive: True)
+22:59:59 done: 1 published, 2 tried
