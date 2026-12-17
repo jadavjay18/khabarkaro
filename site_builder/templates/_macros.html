@@ -1,6 +1,6 @@
 {% macro thumb(p, base) -%}
 <div class="thumb" style="background:{{ p.cat.color }}">
-  {% if p.thumb %}<img src="{{ p.thumb }}" alt="" width="480" height="270" loading="lazy" decoding="async">{% endif %}
+  {% if p.thumb %}<img src="{{ p.thumb }}" alt="{{ p.image_alt or p.title }}" width="480" height="270" loading="lazy" decoding="async">{% endif %}
   {% if p.image or not p.thumb %}<span class="chip">{{ p.cat.name }}</span>{% endif %}
 </div>
 {%- endmacro %}

@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, promo %}
+{% block title %}{{ cfg.site_name }} — Trending Hinglish News aur Shopping Guides{% endblock %}
 {% block head_extra %}<script type="application/ld+json">{{ site_ld | safe }}</script>{% endblock %}
 {% block ticker %}
 {% if trending %}
@@ -10,6 +11,7 @@
 {% endif %}
 {% endblock %}
 {% block content %}
+<h1 class="sr-only">{{ cfg.site_name }} — Trending Hinglish News aur Shopping Guides</h1>
 {% if not featured %}
 <p class="empty">Pehli khabar jald aa rahi hai…</p>
 {% else %}

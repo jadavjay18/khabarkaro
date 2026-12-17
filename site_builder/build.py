@@ -5,6 +5,7 @@ and writes the full website into _site/.
 
 Run:  python -m site_builder.build
 """
+import html as html_lib
 import json
 import math
 import re
@@ -58,6 +59,9 @@ def load_posts(cfg):
         body = p.get("body", [])
         sec_text = [par for sec in p.get("sections", []) for par in sec.get("paragraphs", [])]
         words = sum(len(x.split()) for x in body + sec_text) + len(" ".join(p.get("key_points", [])).split())
+        for k in ("title", "summary"):  # some feeds/Gemini outputs carry &#x27; style entities
+            if p.get(k):
+                p[k] = html_lib.unescape(html_lib.unescape(p[k]))
         for pr in p.get("products", []):  # older posts stored names cut mid-word at 120 chars
             n = pr.get("name") or ""
             if len(n) >= 110 and not n.endswith("…"):
@@ -137,8 +141,8 @@ def site_jsonld(cfg):
     org = {"@type": "Organization", "@id": cfg["base_url"] + "/#org", "name": cfg["site_name"],
            "url": cfg["base_url"] + "/",
            "logo": {"@type": "ImageObject", "url": cfg["base_url"] + "/assets/logo.png", "width": 600, "height": 60},
-           "sameAs": [u for u in ["https://t.me/" + cfg["telegram_channel"].lstrip("@") if cfg.get("telegram_channel") else None,
-                                  cfg["super_deals_india"].get("website")] if u]}
+           "sameAs": list(dict.fromkeys(u for u in ["https://t.me/" + cfg["telegram_channel"].lstrip("@") if cfg.get("telegram_channel") else None,
+                                  cfg["super_deals_india"].get("website")] + list((cfg.get("social") or {}).values()) if u))}
     alt = [f"{cfg['name_first']} {cfg['name_second']}", f"{cfg['site_name']} Hinglish News"]
     org["alternateName"] = alt
     site = {"@type": "WebSite", "@id": cfg["base_url"] + "/#website", "name": cfg["site_name"], "alternateName": alt,

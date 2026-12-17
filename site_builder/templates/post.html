@@ -39,7 +39,7 @@
     {% if p.image_credit %}<figcaption class="meta">Photo: <a href="{{ p.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ p.image_credit.name }}</a> on <a href="{{ p.image_credit.site_url or p.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ p.image_credit.site }}</a> (representational image)</figcaption>{% endif %}
   </figure>
   {% elif p.card %}
-  <figure class="post-fig"><div class="post-img"><img src="{{ p.card }}" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div></figure>
+  <figure class="post-fig"><div class="post-img"><img src="{{ p.card }}" alt="{{ p.title }}" width="1200" height="630" fetchpriority="high" decoding="async"></div></figure>
   {% endif %}
 
   {% if p.key_points %}
@@ -68,7 +68,7 @@
     {% for para in sec.paragraphs %}<p>{{ para }}</p>{% endfor %}
     {% if sec.product and not p.sensitive %}
     <div class="inline-prod">
-      <div class="pimg">{% if sec.product.image %}<img src="{{ sec.product.image }}" alt="" loading="lazy">{% endif %}</div>
+      <div class="pimg">{% if sec.product.image %}<img src="{{ sec.product.image }}" alt="{{ sec.product.name }}" loading="lazy">{% endif %}</div>
       <div class="ip-txt"><span class="pname">{{ sec.product.name }}</span>
       <a class="btn btn-accent" href="{{ sec.product.url }}" target="_blank" rel="sponsored noopener">Amazon par dekho</a></div>
     </div>
@@ -105,7 +105,7 @@
     <div class="prod-grid">
       {% for pr in p.products if pr.asin not in p.inline_asins %}
       <div class="prod">
-        <div class="pimg">{% if pr.image %}<img src="{{ pr.image }}" alt="" loading="lazy">{% else %}<span class="meta">{{ pr.store }}</span>{% endif %}</div>
+        <div class="pimg">{% if pr.image %}<img src="{{ pr.image }}" alt="{{ pr.name }}" loading="lazy">{% else %}<span class="meta">{{ pr.store }}</span>{% endif %}</div>
         <span class="pname">{{ pr.name }}</span>
         <a class="btn btn-accent" href="{{ pr.url }}" target="_blank" rel="sponsored noopener">{{ pr.store }} par dekho</a>
       </div>
