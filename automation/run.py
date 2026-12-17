@@ -104,7 +104,7 @@ def backfill_images():
         if p.get("image_checked"):
             # earlier try found nothing: one more go with a generic photo for its section
             photo = images.category_photo(p.get("category"), log)
-            if photo is None and (images.RATE_LIMITED or not images.has_provider()):
+            if photo is None and (images.out_of_photos()):
                 return  # hourly photo limit used up / no key: try again next run
             if photo:
                 p.update(photo)
@@ -115,7 +115,7 @@ def backfill_images():
         if not p.get("image_query"):
             continue
         photo = images.find_photo(p["image_query"], log, title=p.get("title"))
-        if photo is None and (images.RATE_LIMITED or not images.has_provider()):
+        if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:
             p.update(photo)
@@ -137,7 +137,7 @@ def backfill_evergreen(auto):
         changed = False
         if p.get("image_query") and not p.get("image") and not p.get("image_checked"):
             photo = images.find_photo(p["image_query"], log)
-            if photo is None and (images.RATE_LIMITED or not images.has_provider()):
+            if photo is None and (images.out_of_photos()):
                 return
             if photo:
                 p.update(photo)
@@ -148,7 +148,7 @@ def backfill_evergreen(auto):
             if not q or sec.get("image") or sec.get("image_checked"):
                 continue
             photo = images.find_photo(q, log)
-            if photo is None and (images.RATE_LIMITED or not images.has_provider()):
+            if photo is None and (images.out_of_photos()):
                 if changed:  # keep the photos already found for this post
                     path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 return  # no photo key / hourly limit used up; try again next run

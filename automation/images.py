@@ -236,6 +236,12 @@ def _pexels(query, key, log):
     return None
 
 
+def out_of_photos():
+    """True only when every source is used up for this run (Unsplash hourly
+    limit hit AND Openverse throttled) — then backfills stop and retry later."""
+    return RATE_LIMITED and _OV_OFF
+
+
 def has_provider():
     return True  # Openverse needs no key; Unsplash/Pexels keys add more choice
 
