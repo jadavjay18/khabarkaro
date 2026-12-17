@@ -139,7 +139,9 @@ def site_jsonld(cfg):
            "logo": {"@type": "ImageObject", "url": cfg["base_url"] + "/assets/logo.png", "width": 600, "height": 60},
            "sameAs": [u for u in ["https://t.me/" + cfg["telegram_channel"].lstrip("@") if cfg.get("telegram_channel") else None,
                                   cfg["super_deals_india"].get("website")] if u]}
-    site = {"@type": "WebSite", "@id": cfg["base_url"] + "/#website", "name": cfg["site_name"],
+    alt = [f"{cfg['name_first']} {cfg['name_second']}", f"{cfg['site_name']} Hinglish News"]
+    org["alternateName"] = alt
+    site = {"@type": "WebSite", "@id": cfg["base_url"] + "/#website", "name": cfg["site_name"], "alternateName": alt,
             "url": cfg["base_url"] + "/", "inLanguage": cfg["language"], "publisher": {"@id": cfg["base_url"] + "/#org"},
             "potentialAction": {"@type": "SearchAction",
                                 "target": cfg["base_url"] + "/search/?q={search_term_string}",
@@ -163,6 +165,8 @@ def build():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / ".nojekyll").write_text("")
+    if (ROOT / "assets" / "favicon.ico").exists():  # Google search looks for /favicon.ico at the site root
+        shutil.copy(ROOT / "assets" / "favicon.ico", OUT / "favicon.ico")
     try:  # logo.png, og-default.png, apple-touch-icon.png — only if the designed ones are missing
         if not all((ROOT / "assets" / n).exists() for n in ("logo.png", "og-default.png", "apple-touch-icon.png")):
             make_brand_images(cfg, OUT / "assets")

@@ -14,7 +14,9 @@
 <meta property="og:type" content="{% block og_type %}website{% endblock %}">
 <meta property="og:url" content="{{ cfg.base_url }}{{ self.canonical() }}">
 {% block og_image %}<meta property="og:image" content="{{ cfg.base_url }}/assets/og-default.png"><meta name="twitter:image" content="{{ cfg.base_url }}/assets/og-default.png">{% endblock %}
+<link rel="icon" href="{{ base }}/favicon.ico" sizes="48x48">
 <link rel="icon" href="{{ base }}/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ base }}/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{{ base }}/assets/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{{ cfg.site_name }}" href="{{ base }}/feed.xml">
