@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "sarkari-e-auction-mstc-se-saman-kaise-kharidein",
+  "title": "Sarkari e-auction (MSTC) se gaadi, scrap aur saman kaise kharidein? Process aur sawdhaniyan",
+  "summary": "Sarkari vibhag purani gaadiyan, machinery aur scrap online nilami mein bechte hain. Registration, EMD, bidding aur delivery ka poora process aur risk.",
+  "category": "guides",
+  "date": "2026-12-17T22:47:00+05:30",
+  "sensitive": false,
+  "image_query": "auction bidding",
+  "key_points": [
+    "Sarkari vibhag aur PSU purana saman MSTC jaise e-auction portals par bechte hain",
+    "Bidding se pehle buyer registration aur EMD jama karna hota hai",
+    "Saman 'as is where is' basis par bikta hai — inspection zaroori",
+    "Jeetne ke baad payment aur lifting tay samay mein karni hoti hai"
+  ],
+  "sections": [
+    {
+      "heading": "Sarkari e-auction kya hai?",
+      "image_query": "government building",
+      "paragraphs": [
+        "Sarkari vibhag, railways aur PSU apni purani gaadiyan, machinery, furniture aur scrap ko open nilami mein bechte hain. Ye nilami ab zyadatar online hoti hai, jisme MSTC Limited jaisi sarkari company ka e-auction platform bahut use hota hai.",
+        "Yahan aam log, dealers aur kabaadi sab boli laga sakte hain, isliye kabhi-kabhi achha saman bazaar se kam keemat mein mil jaata hai."
+      ]
+    },
+    {
+      "heading": "Registration aur EMD",
+      "image_query": "laptop online registration",
+      "paragraphs": [
+        "Boli lagane ke liye portal par buyer ke roop mein registration, KYC (PAN, address proof) aur kuch portals par registration fee hoti hai. Har auction ke liye EMD (Earnest Money Deposit) jama karna padta hai.",
+        "Auction catalogue mein EMD ki rakam, inspection ki taarikh aur sharten likhi hoti hain — inhe dhyan se padhein."
+      ]
+    },
+    {
+      "heading": "Inspection: sabse zaroori kadam",
+      "image_query": "old cars parking lot",
+      "paragraphs": [
+        "Saman 'as is where is' basis par bikta hai — yaani jaisa hai, jahan hai. Gaadi chalti hai ya nahi, papers kya milenge, scrap ka asli wazan kitna hai — yeh sab inspection mein khud dekhein.",
+        "Gaadi ke liye RC, transfer aur bakaya challan/tax ki jaankari pehle se puchh lein, kyunki baad ki zimmedari kharidne wale ki hoti hai."
+      ]
+    },
+    {
+      "heading": "Bidding kaise hoti hai",
+      "image_query": "auction hammer",
+      "paragraphs": [
+        "E-auction ek tay samay ke liye chalti hai aur har boli ek tay increment se badhti hai. Aakhri minute mein boli aane par samay kuch minute badh sakta hai.",
+        "Apni maximum boli pehle se tay karein, jisme GST, lifting/transport aur repair ka kharch bhi jodein."
+      ]
+    },
+    {
+      "heading": "Jeetne ke baad: payment aur lifting",
+      "image_query": "truck loading",
+      "paragraphs": [
+        "Jeetne par 'sale order' milta hai aur tay dino mein baaki payment karni hoti hai. Payment ke baad tay samay mein saman uthana (lifting) hota hai; der hone par penalty ya EMD zabt ho sakta hai.",
+        "Transport ka intezaam pehle se sochein, khaas kar bhaari machinery ya scrap ke liye."
+      ]
+    }
+  ],
+  "why_it_matters": "Sarkari e-auction mein achhi deal mil sakti hai, par yahan khareedari 'jaisa hai waisa' hoti hai. Inspection, papers ki jaanch aur poore kharch ka hisaab — yeh teen kadam aapko ghaate se bachate hain.",
+  "faq": [
+    {
+      "q": "Sarkari auction mein koi bhi boli laga sakta hai?",
+      "a": "Haan, portal par registration aur KYC ke baad aam log bhi boli laga sakte hain."
+    },
+    {
+      "q": "EMD kya hai?",
+      "a": "Boli lagane se pehle jama ki jaane wali rakam; haarne par wapas, jeet kar payment na karne par zabt ho sakti hai."
+    },
+    {
+      "q": "Auction ki gaadi ke papers milte hain?",
+      "a": "Catalogue aur vibhag se pehle confirm karein; transfer aur bakaya dues ki zimmedari aksar kharidne wale ki hoti hai."
+    },
+    {
+      "q": "'As is where is' ka matlab?",
+      "a": "Saman jis haalat aur jagah par hai, waise hi bikta hai; repair aur transport aapka kharch."
+    }
+  ]
+}

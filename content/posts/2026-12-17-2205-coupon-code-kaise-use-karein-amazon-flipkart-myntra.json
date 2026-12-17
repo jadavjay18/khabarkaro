@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "coupon-code-kaise-use-karein-amazon-flipkart-myntra",
+  "title": "Coupon code kaise use karein? Amazon, Flipkart aur Myntra par extra discount paane ka sahi tareeka",
+  "summary": "Coupon kahan milte hain, checkout par kaise lagte hain, kyun kaam nahi karte aur bank offer ke saath kaise jodein — aasaan Hinglish guide.",
+  "category": "guides",
+  "date": "2026-12-17T22:05:00+05:30",
+  "sensitive": false,
+  "image_query": "discount coupon shopping",
+  "key_points": [
+    "Amazon par 'Clip coupon' product page par hi milta hai",
+    "Flipkart/Myntra par coupon checkout ya cart page par lagta hai",
+    "Har coupon ki minimum order value aur expiry hoti hai",
+    "Coupon ke baad bank offer bhi lag sakta hai — final price checkout par dekhein"
+  ],
+  "sections": [
+    {
+      "heading": "Coupon kya hota hai?",
+      "image_query": "discount tag sale",
+      "paragraphs": [
+        "Coupon ek extra discount hai jo product ke sale price ke upar milta hai. Kuch coupon seller dete hain, kuch platform khud, aur kuch sirf naye users ya app users ke liye hote hain.",
+        "Coupon aur bank offer alag cheezein hain. Coupon har payment method par chal sakta hai, jabki bank offer sirf chune hue card par milta hai."
+      ]
+    },
+    {
+      "heading": "Amazon par coupon kaise lagayein",
+      "image_query": "smartphone shopping app",
+      "paragraphs": [
+        "Amazon par kai products ke page par 'Apply coupon' ya 'Clip coupon' ka chhota box hota hai. Use tick karne ke baad coupon checkout par apne aap lag jaata hai.",
+        "Amazon ke Coupons page par bhi saare clip karne layak coupon ek jagah milte hain. Checkout page par 'coupon savings' wali line dikh jaaye to samjhein coupon lag gaya."
+      ]
+    },
+    {
+      "heading": "Flipkart aur Myntra par coupon",
+      "image_query": "online shopping cart",
+      "paragraphs": [
+        "Flipkart par kuch coupon product page par 'special price' mein pehle se jude hote hain, aur kuch cart ya payment page par 'Apply coupon' se lagte hain. Myntra par bag page par 'Apply coupon' mein available coupons ki list dikhti hai.",
+        "List mein har coupon ke neeche uski shart likhi hoti hai — minimum order, kaunse brands, aur kab tak valid. Sabse zyada bachat wala coupon chunein."
+      ]
+    },
+    {
+      "heading": "Coupon kaam kyun nahi karta?",
+      "image_query": "person confused smartphone",
+      "paragraphs": [
+        "Aksar wajah hoti hai: minimum order value poori nahi, coupon expire ho gaya, product us coupon mein shaamil nahi, ya coupon sirf pehli order ke liye tha. Kuch coupon ek account par ek hi baar chalte hain.",
+        "Social media par ghoomte 'secret coupon codes' aksar purane ya nakli hote hain. Hamesha app ke andar dikhne wale coupons par hi bharosa karein."
+      ]
+    },
+    {
+      "heading": "Coupon + bank offer = asli bachat",
+      "image_query": "calculator shopping",
+      "paragraphs": [
+        "Pehle coupon lagta hai, phir bacha hua amount bank offer ke liye gina jaata hai. Isliye dono ke baad checkout ka final amount hi asli keemat hai.",
+        "Price history bhi ek baar dekh lein, taaki pata chale ki coupon lagne ke baad price sach mein kam hai ya nahi."
+      ]
+    }
+  ],
+  "why_it_matters": "Coupon chhote dikhte hain par har order par thodi-thodi bachat milakar badi ho jaati hai. Sahi jagah se coupon lena aur sharten padhna — bas itna kaafi hai.",
+  "faq": [
+    {
+      "q": "Amazon coupon kahan milte hain?",
+      "a": "Product page par 'Clip coupon' box mein aur Amazon ke Coupons page par."
+    },
+    {
+      "q": "Coupon aur bank offer saath mein lag sakte hain?",
+      "a": "Aksar haan. Pehle coupon lagta hai, phir bank offer. Final amount checkout par dekhein."
+    },
+    {
+      "q": "Coupon code kaam nahi kar raha to kya karein?",
+      "a": "Minimum order, expiry aur product eligibility check karein. Kai coupon ek account par ek hi baar chalte hain."
+    },
+    {
+      "q": "Kya social media ke coupon codes asli hote hain?",
+      "a": "Kai baar purane ya fake hote hain. App ke andar dikhne wale coupon hi bharosemand hain."
+    }
+  ]
+}

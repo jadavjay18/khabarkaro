@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "big-sale-ki-taiyari-checklist-smart-shopping",
+  "title": "Amazon/Flipkart big sale ki taiyari kaise karein? Smart shopping checklist",
+  "summary": "Sale se pehle wishlist, price note, card offers, address aur payment setup — ye checklist follow karein to sale mein jaldi aur sahi deal milegi.",
+  "category": "guides",
+  "date": "2026-12-17T22:11:00+05:30",
+  "sensitive": false,
+  "image_query": "shopping bags sale",
+  "key_points": [
+    "Sale se pehle wishlist banakar aaj ki keemat note karein",
+    "Kaunse card par bank offer hai, pehle dekh lein",
+    "Address aur payment method pehle se save rakhein",
+    "Lightning deals mein bhi price history ek baar check karein"
+  ],
+  "sections": [
+    {
+      "heading": "Wishlist aur budget pehle",
+      "image_query": "person writing list notebook",
+      "paragraphs": [
+        "Sale ke din sab kuch sasta lagta hai, isliye pehle se tay karein ki kya chahiye aur kitna kharch karna hai. App ki wishlist mein products daal dein.",
+        "Har product ki aaj ki keemat note kar lein. Sale ke din tulna karne mein yahi sabse zyada kaam aata hai."
+      ]
+    },
+    {
+      "heading": "Bank offer wale card check karein",
+      "image_query": "credit card wallet",
+      "paragraphs": [
+        "Sale ke announcement page par bank partners pehle hi bata diye jaate hain. Dekh lein ki aapke paas us bank ka card hai ya nahi, aur offer credit par hai ya debit par.",
+        "Offer ki maximum limit aur per-card limit bhi padh lein, taaki ek bada order sahi card se ho."
+      ]
+    },
+    {
+      "heading": "Address, payment aur app ready rakhein",
+      "image_query": "smartphone app notification",
+      "paragraphs": [
+        "Delivery address, UPI ya card pehle se save rakhein aur app update kar lein. Sale ke pehle ghante mein har second keemti hota hai.",
+        "Notifications on kar dein taaki lightning deals aur price drop ki khabar turant mile."
+      ]
+    },
+    {
+      "heading": "Deal asli hai ya nahi — 30 second check",
+      "image_query": "price chart graph",
+      "paragraphs": [
+        "Order se pehle price history dekhein. Agar keemat pichhle mahino ki lowest ke kareeb hai to deal achhi hai, warna sirf 'sale' ka label hai.",
+        "Seller rating aur return policy bhi ek nazar dekh lein, khaas kar electronics mein."
+      ]
+    },
+    {
+      "heading": "Sale ke baad bhi dhyan rakhein",
+      "image_query": "delivery package boxes",
+      "paragraphs": [
+        "Kai baar sale ke baad bhi wahi keemat ya usse kam mil jaati hai. Jaldbaazi mein ghalat cheez lene se achha hai thoda ruk jaana.",
+        "Delivery aate hi unboxing video banayein aur product check karein, taaki koi dikkat ho to return window mein hi theek ho jaaye."
+      ]
+    }
+  ],
+  "why_it_matters": "Sale mein jeet usi ki hoti hai jo taiyari ke saath aata hai. Wishlist, sahi card aur price history — teen cheezein aapko impulse shopping se bachakar asli bachat dilati hain.",
+  "faq": [
+    {
+      "q": "Sale mein sabse achhi deal kab milti hai?",
+      "a": "Aksar shuru ke ghanton aur lightning deals mein, par price history se confirm karein."
+    },
+    {
+      "q": "Kya sale ke pehle price badha diya jaata hai?",
+      "a": "Kabhi-kabhi aisa dikhta hai. Isliye sale se pehle keemat note karna aur price history dekhna zaroori hai."
+    },
+    {
+      "q": "Bank offer ke liye kaunsa card use karein?",
+      "a": "Sale page par diye bank partner ka card; offer ki limit aur card type padh lein."
+    },
+    {
+      "q": "Sale mein kharida product return ho sakta hai?",
+      "a": "Haan, product ki normal return policy hi lagti hai; product page par check karein."
+    }
+  ]
+}

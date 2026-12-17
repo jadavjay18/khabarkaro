@@ -1,0 +1,81 @@
+{
+  "type": "evergreen",
+  "slug": "smartwatch-kharidne-se-pehle-zaroori-baatein",
+  "title": "Smartwatch kharidne se pehle ye zaroori baatein jaanein — display, battery, calling aur fitness",
+  "summary": "AMOLED ya LCD, battery backup, Bluetooth calling, fitness sensors aur app support — smartwatch chunte waqt kya dekhein.",
+  "category": "guides",
+  "date": "2026-12-17T22:17:00+05:30",
+  "sensitive": false,
+  "image_query": "smartwatch wrist",
+  "product_keywords": [
+    "smartwatch bluetooth calling",
+    "amoled smartwatch"
+  ],
+  "key_points": [
+    "AMOLED display dhoop mein behtar dikhta hai aur battery bhi bachata hai",
+    "Bluetooth calling ke liye mic aur speaker quality reviews mein dekhein",
+    "Fitness sensors andaaza dete hain, medical device nahi",
+    "App aur software updates achhe brand ki pehchaan hain"
+  ],
+  "sections": [
+    {
+      "heading": "Display: AMOLED ya LCD?",
+      "image_query": "smartwatch display",
+      "paragraphs": [
+        "AMOLED display ke rang gehre aur saaf hote hain, dhoop mein achha dikhta hai aur always-on display mein battery kam khaata hai. LCD sasti hoti hai par dhoop mein thodi fiki lag sakti hai.",
+        "Screen size apni kalai ke hisaab se chunein — badi screen padhne mein aasaan, par patli kalai par bhaari lag sakti hai."
+      ]
+    },
+    {
+      "heading": "Battery backup ka sach",
+      "image_query": "charging cable smartwatch",
+      "paragraphs": [
+        "Box par likha backup aam taur par normal use ka hota hai. Bluetooth calling, always-on display aur GPS chalu rakhne par battery jaldi khatam hoti hai.",
+        "Reviews mein 'real battery life' dekhein. Magnetic charger aur fast charging bhi roz ke use mein suvidha deti hai."
+      ]
+    },
+    {
+      "heading": "Bluetooth calling aur notifications",
+      "image_query": "person talking smartwatch",
+      "paragraphs": [
+        "Calling wali watch mein mic aur speaker hota hai, jisse phone jeb mein rehte hue baat ho sakti hai. Awaaz ki quality brand ke hisaab se kaafi alag hoti hai, isliye reviews padhein.",
+        "Notifications ke liye dekhein ki watch WhatsApp jaise apps ke message dikhati hai aur reply option hai ya nahi."
+      ]
+    },
+    {
+      "heading": "Fitness aur health features",
+      "image_query": "running fitness tracker",
+      "paragraphs": [
+        "Steps, heart rate, SpO2 aur sleep tracking zyadatar watches mein milte hain. Ye roz ki aadaton ka andaaza dene ke liye achhe hain, par inhe doctor ki jaanch ki jagah na samjhein.",
+        "Running ya cycling karte hain to built-in GPS wali watch behtar rehti hai; bina GPS wali watch phone ke GPS par chalti hai."
+      ]
+    },
+    {
+      "heading": "App, updates aur warranty",
+      "image_query": "smartphone app fitness",
+      "paragraphs": [
+        "Watch ki companion app aapka saara data dikhati hai, isliye app ki rating aur updates zaroor dekhein. Achha brand software updates se bugs theek karta rehta hai.",
+        "Warranty aur service center ki uplabdhi bhi dekhein, kyunki strap aur charger jaisi cheezein baad mein chahiye hoti hain."
+      ]
+    }
+  ],
+  "why_it_matters": "Smartwatch mein features ki list lambi hoti hai, par roz kaam aane wali cheezein kuch hi hain — achha display, asli battery backup, saaf calling aur bharosemand app. Inhe dekh kar chunenge to paisa sahi jagah lagega.",
+  "faq": [
+    {
+      "q": "AMOLED aur LCD mein kaunsa behtar hai?",
+      "a": "AMOLED zyada saaf aur dhoop mein behtar dikhta hai; LCD sasta hota hai."
+    },
+    {
+      "q": "Kya smartwatch ki SpO2 reading sahi hoti hai?",
+      "a": "Andaaza deti hai, medical device nahi. Health chinta ho to doctor se jaanch karayein."
+    },
+    {
+      "q": "Bluetooth calling ke liye phone paas hona chahiye?",
+      "a": "Haan, watch phone se Bluetooth par judi rehti hai; phone kuch meter ke daayre mein chahiye."
+    },
+    {
+      "q": "Smartwatch ki battery kitne din chalti hai?",
+      "a": "Use ke hisaab se badalti hai; calling aur always-on display se kam ho jaati hai."
+    }
+  ]
+}

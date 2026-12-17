@@ -65,6 +65,8 @@ Images:
 - DONE 17 Dec: faster loading, no repeats, Openverse source
 - DONE 17 Dec: Openverse API app registered (email jadavjay321@gmail.com, verified); secrets OPENVERSE_CLIENT_ID/OPENVERSE_CLIENT_SECRET added; workflow env updated
 - Pexels not active (skip for now)
+- 17 Dec night: Request Indexing done for 6 guides (No Cost EMI, bank offer, fraud, price history, bank e-auction, IPL auction); return/refund + earbuds already indexed. Search Console: 113 indexed / 27 not indexed
+- 17 Dec: 8 more evergreen guides (coupon code, big sale checklist, smartwatch, power bank, exchange offer, UPI galtiyan, shopping membership, sarkari e-auction MSTC) — total 21 evergreen guides
 - Later: AI-generated images for generic/guide topics; PIB/govt press photos
 - Image rule: credit alone is not enough — only free licences (Commons/Openverse CC, Unsplash, Pexels, PIB) or official embeds; never news-site/BCCI/agency photos or Instagram screenshots
 Other:

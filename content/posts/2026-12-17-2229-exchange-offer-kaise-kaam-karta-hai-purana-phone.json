@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "exchange-offer-kaise-kaam-karta-hai-purana-phone",
+  "title": "Exchange offer kaise kaam karta hai? Purana phone dekar naya lene se pehle ye jaanein",
+  "summary": "Exchange value kaise tay hoti hai, pickup par kya check hota hai, exchange cancel kab hota hai aur purana phone bechna behtar hai ya exchange karna.",
+  "category": "guides",
+  "date": "2026-12-17T22:29:00+05:30",
+  "sensitive": false,
+  "image_query": "old smartphone",
+  "key_points": [
+    "Exchange value phone ke model aur condition par tay hoti hai",
+    "Pickup par phone ki jaanch hoti hai; condition alag mili to exchange cancel ho sakta hai",
+    "Exchange se pehle data backup aur factory reset zaroor karein",
+    "Kabhi-kabhi purana phone khud bechna exchange se zyada paisa deta hai"
+  ],
+  "sections": [
+    {
+      "heading": "Exchange offer kya hai?",
+      "image_query": "smartphone box",
+      "paragraphs": [
+        "Naya phone ya appliance lete waqt purana device dekar uski keemat naye ke price se kam karwana exchange offer hai. Order ke waqt purane device ka model aur condition batana hota hai, jisse ek andaze ki exchange value dikhti hai.",
+        "Kuch sales mein exchange par extra 'exchange bonus' bhi milta hai, jo kul bachat badha deta hai."
+      ]
+    },
+    {
+      "heading": "Exchange value kaise tay hoti hai?",
+      "image_query": "phone screen crack",
+      "paragraphs": [
+        "Value purane phone ke model, umar aur condition par nirbhar karti hai — screen, body, battery aur kaam karne ki sthiti. Jitna sahi haal, utni zyada value.",
+        "Order ke waqt condition sach-sach batayein. Galat jaankari dene par pickup ke waqt value kam ho sakti hai ya exchange cancel ho sakta hai."
+      ]
+    },
+    {
+      "heading": "Delivery ke waqt kya hota hai",
+      "image_query": "delivery package boxes",
+      "paragraphs": [
+        "Naya device dete waqt delivery agent purane device ki jaanch karta hai — IMEI, screen, buttons aur on hona. Sab theek hai to purana device le liya jaata hai.",
+        "Agar condition match nahi hui to aapko exchange ki rakam ka baaki hissa bharna pad sakta hai ya order ka exchange hissa cancel ho sakta hai; iske niyam platform par likhe hote hain."
+      ]
+    },
+    {
+      "heading": "Exchange se pehle zaroori kaam",
+      "image_query": "phone settings backup",
+      "paragraphs": [
+        "Photos aur contacts ka backup lein, Google/Apple account se sign out karein, SIM aur memory card nikaalein aur factory reset kar dein.",
+        "Phone mein koi UPI ya bank app logged-in na chhodein. Ye aapke data ki suraksha ke liye zaroori hai."
+      ]
+    },
+    {
+      "heading": "Exchange ya khud bechna — kya behtar?",
+      "image_query": "calculator money",
+      "paragraphs": [
+        "Exchange aasaan hai — ek hi delivery mein kaam ho jaata hai. Par kai baar purana phone resale apps ya jaan-pehchaan mein bechne par zyada paisa milta hai.",
+        "Dono ka hisaab lagaakar dekhein: exchange value + bonus vs. bechne par milne wali rakam. Jahan zyada bachat aur kam jhanjhat ho, wahi chunein."
+      ]
+    }
+  ],
+  "why_it_matters": "Exchange offer suvidha deta hai, par value condition par tikti hai. Condition sach batana, data saaf karna aur bechne ke option se tulna karna — isse aapko purane phone ki sahi keemat milegi.",
+  "faq": [
+    {
+      "q": "Exchange value kam kyun ho jaati hai?",
+      "a": "Pickup par phone ki condition batayi gayi condition se alag mile to value kam ho sakti hai."
+    },
+    {
+      "q": "Kya toota phone exchange ho sakta hai?",
+      "a": "Kuch offers mein ho jaata hai, par value kaafi kam milti hai; order ke waqt condition sahi chunein."
+    },
+    {
+      "q": "Exchange se pehle kya karna chahiye?",
+      "a": "Backup, account sign-out, SIM/card nikaalna aur factory reset."
+    },
+    {
+      "q": "Exchange cancel hone par kya hota hai?",
+      "a": "Platform ke niyam ke hisaab se baaki rakam bharni padti hai ya exchange hissa hata diya jaata hai."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "type": "evergreen",
+  "slug": "upi-payment-karte-waqt-ye-galtiyan-na-karein",
+  "title": "UPI payment karte waqt ye 7 galtiyan na karein — paise surakshit rakhne ke aasaan niyam",
+  "summary": "Galat UPI ID par paisa, collect request scam, QR code dhokha aur screen-sharing apps — UPI use karte waqt kin galtiyon se bachein aur galti ho jaaye to kya karein.",
+  "category": "guides",
+  "date": "2026-12-17T22:35:00+05:30",
+  "sensitive": false,
+  "image_query": "upi payment qr code",
+  "key_points": [
+    "Paisa lene ke liye UPI PIN kabhi nahi daalna padta",
+    "QR code scan karna sirf paisa bhejne ke liye hota hai",
+    "Bhejne se pehle naam (verified name) zaroor check karein",
+    "Galat transaction par turant bank aur NPCI/app support se sampark karein"
+  ],
+  "sections": [
+    {
+      "heading": "Galti 1: Naam check kiye bina paisa bhejna",
+      "image_query": "person using smartphone payment",
+      "paragraphs": [
+        "UPI ID ya number daalne ke baad screen par payee ka naam dikhta hai. Ise bina dekhe paisa bhejna sabse aam galti hai — ek akshar ki galti se paisa kisi aur ke paas chala jaata hai.",
+        "Bade payment se pehle ₹1 bhejkar confirm karna bhi achhi aadat hai."
+      ]
+    },
+    {
+      "heading": "Galti 2 aur 3: Collect request aur QR code",
+      "image_query": "qr code scanning phone",
+      "paragraphs": [
+        "'Aapko paise bhej rahe hain, request accept karein' — yeh scam hai. Collect request accept karke PIN daalne se paisa aapke account se jaata hai, aata nahi.",
+        "Isi tarah QR code scan karke PIN daalna hamesha paisa bhejne ke liye hota hai. Koi QR bhejkar kahe ki 'scan karo, paisa milega', to samajh jaayein ki dhokha hai."
+      ]
+    },
+    {
+      "heading": "Galti 4: Screen-sharing app download karna",
+      "image_query": "phone security warning",
+      "paragraphs": [
+        "Customer care ban kar koi screen-sharing ya remote app download karwaye to woh aapki screen aur OTP dekh sakta hai. Asli bank ya app aisa kabhi nahi karte.",
+        "Customer care number sirf official app ya website se lein, Google search ke anjaan numbers se nahi."
+      ]
+    },
+    {
+      "heading": "Galti 5 aur 6: PIN share karna aur limit na rakhna",
+      "image_query": "lock security phone",
+      "paragraphs": [
+        "UPI PIN kisi ko na batayein — bank karmchari ko bhi nahi. Phone par screen lock aur app lock zaroor rakhein.",
+        "Zarurat se zyada daily limit na rakhein; kai apps aur banks limit kam karne ka option dete hain. Chhote payments ke liye UPI Lite jaisa option bhi kaam ka ho sakta hai."
+      ]
+    },
+    {
+      "heading": "Galti 7: Galat payment ke baad der karna",
+      "image_query": "customer support call",
+      "paragraphs": [
+        "Galat UPI ID par paisa chala jaaye ya fraud ho to turant app mein 'Raise dispute' ya help section use karein aur bank ko batayein. Fraud par 1930 par call ya cybercrime.gov.in par shikayat karein.",
+        "Transaction ID, screenshot aur samay note karke rakhein. Jitni jaldi report karenge, paisa wapas milne ki sambhavna utni zyada hogi."
+      ]
+    }
+  ],
+  "why_it_matters": "UPI tez aur aasaan hai, isliye ek chhoti galti bhi turant nuksaan kar sakti hai. Naam check karna, PIN sirf bhejne ke liye samajhna aur anjaan request/QR se bachna — inhi teen aadaton se zyadatar dhokhe ruk jaate hain.",
+  "faq": [
+    {
+      "q": "Kya paisa receive karne ke liye UPI PIN lagta hai?",
+      "a": "Nahi. PIN sirf paisa bhejne ke liye lagta hai."
+    },
+    {
+      "q": "Galat UPI ID par paisa chala gaya to kya karein?",
+      "a": "App mein dispute raise karein, bank ko batayein aur payee se sampark ki koshish karein."
+    },
+    {
+      "q": "UPI fraud ki shikayat kahan karein?",
+      "a": "1930 par call karein ya cybercrime.gov.in par shikayat darj karein, saath hi bank ko turant batayein."
+    },
+    {
+      "q": "Collect request kya hoti hai?",
+      "a": "Kisi ka aapse paisa maangna. Accept karke PIN daalne par paisa aapke account se jaata hai."
+    }
+  ]
+}
