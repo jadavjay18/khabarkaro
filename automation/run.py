@@ -321,6 +321,63 @@ def publish_guide(cfg, auto, models):
     return out["slug"]
 
 
+HOWTO_TOPICS = ROOT / "automation" / "howto_topics.json"
+HOWTO_DONE = ROOT / "automation" / "state" / "howto_done.json"
+
+
+def publish_howto(cfg, auto, models):
+    """One evergreen 'kaise karein / kaunsa lein' guide a day from the topic list.
+    Section photos and Amazon cards are added by backfill_evergreen on the next run."""
+    try:
+        topics = json.loads(HOWTO_TOPICS.read_text(encoding="utf-8"))["topics"]
+    except Exception:
+        return None
+    try:
+        done = json.loads(HOWTO_DONE.read_text(encoding="utf-8")).get("done", [])
+    except Exception:
+        done = []
+    todo = [t for t in topics if t["title"] not in done]
+    if not todo:
+        log("howto: all topics written — add more to automation/howto_topics.json")
+        return None
+    topic = todo[0]
+    log(f"howto: {topic['title']}")
+    HOWTO_DONE.write_text(json.dumps({"done": done + [topic["title"]]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    prompt = writer.build_howto_prompt(topic)
+    post, model = writer.call_gemini(prompt, models, log, system=writer.HOWTO_SYSTEM)
+    post["category"] = "guides"
+    categories = {c["slug"] for c in cfg["categories"]}
+    err = writer.validate(post, categories, min_words=550)
+    if not err and len(post.get("sections") or []) < 4:
+        err = "too few sections"
+    if err:
+        log(f"  howto rejected: {err}")
+        return None
+    now = datetime.now(IST)
+    slug = unique_slug(writer.slugify(post.get("slug_en") or post["title"]))
+    out = {
+        "type": "evergreen", "slug": slug, "title": post["title"], "summary": post["summary"],
+        "category": "guides", "date": now.isoformat(timespec="seconds"), "sensitive": False,
+        "image_query": post.get("image_query") or topic["title"],
+        "key_points": post["key_points"][:5],
+        "sections": [{"heading": x["heading"], "image_query": x.get("image_query", ""), "paragraphs": x["paragraphs"]}
+                     for x in post["sections"] if x.get("heading") and x.get("paragraphs")],
+        "why_it_matters": post["why_it_matters"], "faq": post.get("faq", [])[:6],
+        "generated_by": model,
+    }
+    if topic.get("product_keywords"):
+        out["product_keywords"] = topic["product_keywords"]
+    photo = images.find_photo(out["image_query"], log) or images.category_photo("guides", log)
+    if photo:
+        out.update(photo)
+        out["image_verified"] = True
+    out["image_checked"] = True
+    path = POSTS / f"{now:%Y-%m-%d-%H%M}-{slug}.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    log(f"  PUBLISHED howto: {out['title']} -> {path.name}")
+    return slug
+
+
 DRAFTS = ROOT / "automation" / "state" / "drafts"
 
 
@@ -505,6 +562,25 @@ def main():
         if slug:
             published += 1
             new_slugs.append(slug)
+    if auto.get("howto_every_hours", 24) and 8 <= now_h < 21:
+        last = None
+        for f in POSTS.glob("*.json"):
+            try:
+                p = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            if p.get("type") == "evergreen" and p.get("generated_by"):
+                t = datetime.fromisoformat(p["date"])
+                last = t if last is None or t > last else last
+        if last is None or (datetime.now(IST) - last).total_seconds() / 3600 >= auto.get("howto_every_hours", 24):
+            try:
+                slug = publish_howto(cfg, auto, models)
+            except Exception as e:
+                log(f"  howto error: {e}")
+                slug = None
+            if slug:
+                published += 1
+                new_slugs.append(slug)
     since_explainer = hours_since_type("explainer")
     explainer_due = since_explainer is None or since_explainer >= auto.get("explainer_every_hours", 20)
     tragedy_min = auto.get("tragedy_min_sources", 5)

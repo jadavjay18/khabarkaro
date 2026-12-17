@@ -165,6 +165,8 @@ def build():
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / ".nojekyll").write_text("")
+    if cfg.get("indexnow_key"):  # IndexNow (Bing, Yandex...) proves site ownership with this file
+        (OUT / f"{cfg['indexnow_key']}.txt").write_text(cfg["indexnow_key"])
     if (ROOT / "assets" / "favicon.ico").exists():  # Google search looks for /favicon.ico at the site root
         shutil.copy(ROOT / "assets" / "favicon.ico", OUT / "favicon.ico")
     try:  # logo.png, og-default.png, apple-touch-icon.png — only if the designed ones are missing

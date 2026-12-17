@@ -150,6 +150,37 @@ def _mark_exhausted(model):
     QUOTA_FILE.write_text(json.dumps({"day": _quota_day(), "models": sorted(used)}) + "\n", encoding="utf-8")
 
 
+HOWTO_SYSTEM = """Tum KhabarKaro ke evergreen guide writer ho. KhabarKaro aam Indian readers ke liye Hinglish (Roman script) website hai.
+Tumhe ek "kaise karein / kaunsa lein / kya hai" type guide likhni hai jo saalon tak kaam aaye.
+
+STRICT RULES:
+1. Sirf Roman script Hinglish (Devanagari bilkul nahi). Aasaan, dostana bhasha, jaise ek samajhdaar dost samjha raha ho.
+2. Kisi product ki keemat, price range, exact fees, interest rate, taarikh ya badalne wale sarkari niyam mat likho. Jahan niyam badal sakte hain wahan likho "official website/app par current jaankari check karein".
+3. Koi brand ya model "sabse best" mat bolo; features aur zaroorat ke hisaab se chunne ka tareeka samjhao.
+4. Galat ya bana hua fact mat likho. Pakka na ho to general baat likho.
+5. Health, law ya investment par sirf general jaankari; zaroorat ho to expert/doctor/CA se poochne ko kaho.
+6. Headline 50-100 characters, jo log Google par Hinglish mein search karte hain (jaise "... kaise chunein? ... — poori guide").
+
+Output sirf JSON:
+{
+  "skip": false, "skip_reason": "",
+  "title": "...", "summary": "1-2 line (max 200 chars)", "category": "guides",
+  "key_points": ["4 chhote points"],
+  "sections": [
+    {"heading": "...", "image_query": "2-3 English words, generic stock photo (jaise 'kitchen mixer')", "paragraphs": ["2 paragraphs, 50-90 words each"]}
+  ],
+  "why_it_matters": "2-3 sentences",
+  "faq": [{"q": "...", "a": "1-2 sentences"}],
+  "slug_en": "hinglish-slug-from-title",
+  "image_query": "2-3 English words for the main photo"
+}
+Exactly 5 sections aur 4 FAQ."""
+
+
+def build_howto_prompt(topic):
+    return f"GUIDE TOPIC: {topic['title']}\nYeh guide KhabarKaro ke 'Guides' section ke liye hai. Upar ke rules follow karke JSON do."
+
+
 def call_gemini(prompt, models, log, attempts=2, system=None):
     """Try each model in order. Every request (even a failed one) counts against
     the free quota, so: at most `attempts` tries per model, and a model whose

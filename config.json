@@ -44,6 +44,7 @@
     "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"],
     "amazon_tag": "jadavjay0f-21",
     "posting_hours_ist": [7, 23],
+    "howto_every_hours": 24,
     "min_hours_between_posts": 2,
     "explainer_every_hours": 20,
     "explainer_categories": ["business", "tech", "india", "auto", "sports", "world"],
@@ -66,5 +67,6 @@
       {"name": "cricket bat", "keyword": "kashmir willow cricket bat", "category": "sports"}
     ]
   },
-  "telegram_channel": "@Khabar_Karo"
+  "telegram_channel": "@Khabar_Karo",
+  "indexnow_key": "10d416bf502e13d5fb02d01d8edc62dc"
 }

@@ -35,6 +35,21 @@ def caption_for(p, cfg, url):
     return text
 
 
+def indexnow(cfg, urls):
+    """Tell Bing (and other IndexNow engines) about new pages right away."""
+    key = cfg.get("indexnow_key")
+    if not key or not urls:
+        return
+    host = cfg["base_url"].split("//", 1)[1].strip("/")
+    try:
+        r = requests.post("https://api.indexnow.org/indexnow", json={
+            "host": host, "key": key, "keyLocation": f"{cfg['base_url']}/{key}.txt",
+            "urlList": urls}, timeout=30)
+        print(f"IndexNow: {r.status_code} for {len(urls)} url(s)")
+    except Exception as e:
+        print(f"IndexNow error: {e}")
+
+
 def send(token, method, payload):
     r = requests.post(API.format(token=token, method=method), json=payload, timeout=30)
     data = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
@@ -49,6 +64,7 @@ def main():
     if not slugs:
         print("no new posts to share")
         return 0
+    indexnow(cfg, [f"{cfg['base_url']}/post/{s}/" for s in slugs] + [cfg["base_url"] + "/"])
     if not token or not channel:
         print("Telegram not configured (TELEGRAM_BOT_TOKEN secret / telegram_channel in config.json) — skipping")
         return 0
