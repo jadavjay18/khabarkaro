@@ -1,42 +1,43 @@
-09:02:42 feed ok   The Hindu (india): 40 recent items
-09:02:42 feed ok   Times of India (india): 36 recent items
-09:02:42 feed ok   Hindustan Times (india): 40 recent items
-09:02:42 feed ok   NDTV (india): 20 recent items
-09:02:43 feed ok   India Today (india): 29 recent items
-09:02:43 feed ok   BBC News (world): 16 recent items
-09:02:43 feed ok   The Hindu (world): 18 recent items
-09:02:43 feed ok   Al Jazeera (world): 25 recent items
-09:02:43 feed ok   Hindustan Times (world): 40 recent items
-09:02:43 feed ok   BBC News (world): 5 recent items
-09:02:44 feed ok   Gadgets 360 (tech): 0 recent items
-09:02:44 feed ok   The Hindu (tech): 0 recent items
-09:02:44 feed ok   Hindustan Times (tech): 2 recent items
-09:02:44 feed ok   Mint (tech): 1 recent items
-09:02:44 feed ok   BBC News (tech): 5 recent items
-09:02:44 feed ok   Mint (business): 18 recent items
-09:02:44 feed ok   Economic Times (business): 27 recent items
-09:02:44 feed ok   The Hindu BusinessLine (business): 40 recent items
-09:02:44 feed ok   BBC News (business): 10 recent items
-09:02:45 feed ok   ESPNcricinfo (sports): 12 recent items
-09:02:45 feed ok   The Hindu (sports): 12 recent items
-09:02:45 feed ok   Times of India (sports): 9 recent items
-09:02:45 feed ok   Hindustan Times (sports): 3 recent items
-09:02:45 feed ok   The Hindu (entertainment): 5 recent items
-09:02:45 feed ok   Hindustan Times (entertainment): 12 recent items
-09:02:46 feed ok   NDTV (entertainment): 3 recent items
-09:02:46 feed ok   Times of India (entertainment): 20 recent items
-09:02:46 feed ok   News18 (entertainment): 12 recent items
-09:02:46 feed ok   ET Auto (auto): 1 recent items
-09:02:47 feed ok   Rushlane (auto): 0 recent items
-09:02:48 feed ok   CarToq (auto): 6 recent items
-09:02:50 feed ok   Gaadiwaadi (auto): 1 recent items
-09:02:50 feed ok   Hindustan Times (viral): 6 recent items
-09:02:50 feed ok   NDTV (viral): 1 recent items
-09:02:51 feed ok   News18 (viral): 0 recent items
-09:02:51 feed ok   The Better India (viral): 1 recent items
-09:02:51 collected 476 items from 36 feeds
-09:02:51 category queue (longest waiting first): auto, business, india, world, entertainment, viral, sports
-09:02:51 candidate (2 sources: CarToq, The Hindu BusinessLine): All you need to know about Hotel Polo Towers IPO
-09:04:25   image: Unsplash photo for 'electric hatchback car' by Nik
-09:04:25   PUBLISHED news: JSW Chery Q Electric Hatchback India Mein 2027 Tak Hogi Launch, Check Karein Details  -> 2026-12-17-0904-jsw-chery-q-electric-hatchback-india-launch-2027.json (products: 0, sensitive: True)
-09:04:25 done: 1 published, 1 tried
+11:30:55 feed ok   The Hindu (india): 40 recent items
+11:30:56 feed ok   Times of India (india): 33 recent items
+11:30:56 feed ok   Hindustan Times (india): 40 recent items
+11:30:56 feed ok   NDTV (india): 20 recent items
+11:30:56 feed ok   India Today (india): 33 recent items
+11:30:56 feed ok   BBC News (world): 14 recent items
+11:30:57 feed ok   The Hindu (world): 14 recent items
+11:30:57 feed ok   Al Jazeera (world): 25 recent items
+11:30:57 feed ok   Hindustan Times (world): 40 recent items
+11:30:57 feed ok   BBC News (world): 2 recent items
+11:30:57 feed ok   Gadgets 360 (tech): 4 recent items
+11:30:57 feed ok   The Hindu (tech): 4 recent items
+11:30:57 feed ok   Hindustan Times (tech): 3 recent items
+11:30:57 feed ok   Mint (tech): 1 recent items
+11:30:58 feed ok   BBC News (tech): 5 recent items
+11:30:58 feed ok   Mint (business): 11 recent items
+11:30:58 feed ok   Economic Times (business): 31 recent items
+11:30:58 feed ok   The Hindu BusinessLine (business): 40 recent items
+11:30:58 feed ok   BBC News (business): 9 recent items
+11:30:59 feed ok   ESPNcricinfo (sports): 9 recent items
+11:30:59 feed ok   The Hindu (sports): 6 recent items
+11:30:59 feed ok   Times of India (sports): 6 recent items
+11:30:59 feed ok   Hindustan Times (sports): 3 recent items
+11:30:59 feed ok   The Hindu (entertainment): 4 recent items
+11:30:59 feed ok   Hindustan Times (entertainment): 15 recent items
+11:30:59 feed ok   NDTV (entertainment): 6 recent items
+11:30:59 feed ok   Times of India (entertainment): 20 recent items
+11:31:00 feed ok   News18 (entertainment): 16 recent items
+11:31:00 feed ok   ET Auto (auto): 1 recent items
+11:31:01 feed ok   Rushlane (auto): 0 recent items
+11:31:02 feed ok   CarToq (auto): 7 recent items
+11:31:02 feed ok   Gaadiwaadi (auto): 1 recent items
+11:31:02 feed ok   Hindustan Times (viral): 5 recent items
+11:31:02 feed ok   NDTV (viral): 7 recent items
+11:31:03 feed ok   News18 (viral): 3 recent items
+11:31:03 feed ok   The Better India (viral): 1 recent items
+11:31:03 collected 479 items from 36 feeds
+11:31:03 category queue (longest waiting first): business, india, world, entertainment, viral, sports, auto
+11:31:03 candidate (3 sources: Economic Times, Hindustan Times, The Hindu BusinessLine): India, Belgium elevate relations to strategic partnership; ink pacts on counter-terrorism, mobility
+11:33:04 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+11:34:20   image: tragedy-related story — headline card only
+11:34:20   PUBLISHED news: India Aur Belgium Ke Beech Strategic Partnership: Migration Aur Trade Par Sign Hue 8 Samjhote  -> 2026-12-17-1134-india-belgium-strategic-partnership-mou-trade.json (products: 0, sensitive: True)
+11:34:20 done: 1 published, 1 tried
