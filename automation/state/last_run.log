@@ -1,73 +1,45 @@
-00:34:32 feed ok   The Hindu (india): 40 recent items
-00:34:32 feed ok   Times of India (india): 37 recent items
-00:34:33 feed ok   Hindustan Times (india): 40 recent items
-00:34:33 feed ok   NDTV (india): 20 recent items
-00:34:33 feed ok   India Today (india): 38 recent items
-00:34:33 feed ok   BBC News (world): 14 recent items
-00:34:33 feed ok   The Hindu (world): 25 recent items
-00:34:34 feed ok   Al Jazeera (world): 25 recent items
-00:34:34 feed ok   Hindustan Times (world): 40 recent items
-00:34:34 feed ok   BBC News (world): 3 recent items
-00:34:34 feed ok   Gadgets 360 (tech): 27 recent items
-00:34:35 feed ok   The Hindu (tech): 1 recent items
-00:34:35 feed ok   Hindustan Times (tech): 3 recent items
-00:34:35 feed ok   Mint (tech): 4 recent items
-00:34:35 feed ok   BBC News (tech): 4 recent items
-00:34:36 feed ok   Mint (business): 22 recent items
-00:34:36 feed ok   Economic Times (business): 33 recent items
-00:34:36 feed ok   The Hindu BusinessLine (business): 40 recent items
-00:34:36 feed ok   BBC News (business): 11 recent items
-00:34:37 feed ok   ESPNcricinfo (sports): 21 recent items
-00:34:37 feed ok   The Hindu (sports): 34 recent items
-00:34:37 feed ok   Times of India (sports): 20 recent items
-00:34:37 feed ok   Hindustan Times (sports): 4 recent items
-00:34:38 feed ok   The Hindu (entertainment): 16 recent items
-00:34:38 feed ok   Hindustan Times (entertainment): 27 recent items
-00:34:38 feed ok   NDTV (entertainment): 30 recent items
-00:34:38 feed ok   Times of India (entertainment): 20 recent items
-00:34:39 feed ok   News18 (entertainment): 30 recent items
-00:34:40 feed ok   ET Auto (auto): 1 recent items
-00:34:41 feed ok   Rushlane (auto): 4 recent items
-00:34:42 feed ok   CarToq (auto): 11 recent items
-00:34:42 feed ok   Gaadiwaadi (auto): 3 recent items
-00:34:42 feed ok   Hindustan Times (viral): 15 recent items
-00:34:42 feed ok   NDTV (viral): 10 recent items
-00:34:43 feed ok   News18 (viral): 22 recent items
-00:34:44 feed ok   The Better India (viral): 4 recent items
-00:34:44 collected 699 items from 36 feeds
-00:34:44   image: Unsplash photo for 'house keys property' by Jakub Żerdzicki
-00:34:45   image: Unsplash photo for 'bank building' by POURIA 🦋
-00:34:45   image: Unsplash photo for 'newspaper reading' by Roman Kraft
-00:34:46   image: Unsplash photo for 'laptop online registration' by Samantha Borges
-00:34:46   image: no matching Unsplash photo for 'auction bidding'
-00:34:47   image: Openverse photo for 'auction bidding' (CC BY 2.0) by Al Peabody
-00:34:48   image: Unsplash photo for 'signing documents' by Annika Wischnewsky
-00:34:48   evergreen: updated 2026-12-17-0010-bank-e-auction-se-property-kaise-kharidein.json
-00:34:48   image: Unsplash photo for 'cricket stadium' by Aditya Chandegara
-00:34:49   image: Unsplash photo for 'cricket match crowd' by Srinivas Silwer
-00:34:49   image: Unsplash photo for 'cricket bat ball' by Alessandro Bogliari
-00:34:50   image: Unsplash photo for 'cricket team huddle' by Julia Taubitz
-00:34:50   image: Unsplash photo for 'cricket stadium lights' by Khurshid Dustmurodov
-00:34:51   image: no matching Unsplash photo for 'sports scoreboard'
-00:34:52   image: no matching Unsplash photo for 'sport scoreboard'
-00:34:52   image: no photo clearly matches — headline card will be used
-00:34:52   evergreen: updated 2026-12-17-0015-ipl-auction-kaise-hota-hai-purse-base-price-rtm.json
-00:34:52 auction stories first: 3
-00:34:52 category queue (longest waiting first): tech, auto, business, india, world, sports, entertainment, viral
-00:34:52 candidate (5 sources: ESPNcricinfo, Economic Times, Hindustan Times, The Hindu, Times of India): The big bucks list: From Pathirana to Stokes - 10 most expensive IPL Auction 2027 buys
-00:34:59 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:35:00 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:35:08   draft too short (316 words) - asking for a fuller version
-00:35:34 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:37:34 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-00:37:36 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:37:40 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:37:40   rejected (news): writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:37:40 candidate (3 sources: ESPNcricinfo, The Hindu, Times of India): IPL 2027 auction: Uncapped Siddharth Joon lands record ₹19.75 crore signing with LSG
-00:37:44 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-00:39:35   amazon: card for 'cricket kit bag': ARNOQ Cricket Kit Bag, Sports Gear Carry Bag for Bat, Pads, 
-00:39:36   amazon: card for 'wicket keeping gloves': STC SPORTS Cricket Wicket Keeping & Inner Gloves for Mens/Ad
-00:39:37   amazon: card for 'cricket bat English willow': SAINISTARS Cricket Bat, Blue, Size 06
-00:39:38   image: Unsplash photo for 'cricket stadium lighting match' by Zoshua Colah
-00:39:38   PUBLISHED news: IPL 2027 Auction: Uncapped Siddharth Joon Ko LSG Ne ₹19.75 Crore Mein Kharida  -> 2026-12-17-0039-siddharth-joon-lsg-ipl-auction-record-uncapped-player.json (products: 3, sensitive: False)
-00:39:38 done: 1 published, 2 tried
+07:00:42 feed ok   The Hindu (india): 40 recent items
+07:00:42 feed ok   Times of India (india): 33 recent items
+07:00:43 feed ok   Hindustan Times (india): 34 recent items
+07:00:43 feed ok   NDTV (india): 20 recent items
+07:00:43 feed ok   India Today (india): 27 recent items
+07:00:43 feed ok   BBC News (world): 14 recent items
+07:00:44 feed ok   The Hindu (world): 17 recent items
+07:00:44 feed ok   Al Jazeera (world): 25 recent items
+07:00:44 feed ok   Hindustan Times (world): 32 recent items
+07:00:44 feed ok   BBC News (world): 5 recent items
+07:00:44 feed ok   Gadgets 360 (tech): 3 recent items
+07:00:44 feed ok   The Hindu (tech): 0 recent items
+07:00:45 feed ok   Hindustan Times (tech): 1 recent items
+07:00:45 feed ok   Mint (tech): 1 recent items
+07:00:45 feed ok   BBC News (tech): 5 recent items
+07:00:45 feed ok   Mint (business): 21 recent items
+07:00:45 feed ok   Economic Times (business): 20 recent items
+07:00:45 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:00:45 feed ok   BBC News (business): 10 recent items
+07:00:46 feed ok   ESPNcricinfo (sports): 13 recent items
+07:00:46 feed ok   The Hindu (sports): 24 recent items
+07:00:46 feed ok   Times of India (sports): 12 recent items
+07:00:46 feed ok   Hindustan Times (sports): 2 recent items
+07:00:46 feed ok   The Hindu (entertainment): 7 recent items
+07:00:46 feed ok   Hindustan Times (entertainment): 11 recent items
+07:00:46 feed ok   NDTV (entertainment): 4 recent items
+07:00:46 feed ok   Times of India (entertainment): 20 recent items
+07:00:50 feed ok   News18 (entertainment): 10 recent items
+07:00:50 feed ok   ET Auto (auto): 0 recent items
+07:00:52 feed ok   Rushlane (auto): 2 recent items
+07:00:52 feed ok   CarToq (auto): 6 recent items
+07:00:53 feed ok   Gaadiwaadi (auto): 0 recent items
+07:00:54 feed ok   Hindustan Times (viral): 4 recent items
+07:00:54 feed ok   NDTV (viral): 1 recent items
+07:00:58 feed ok   News18 (viral): 6 recent items
+07:00:58 feed ok   The Better India (viral): 2 recent items
+07:00:58 collected 472 items from 36 feeds
+07:00:58 auction stories first: 3
+07:00:58 category queue (longest waiting first): tech, auto, business, india, world, entertainment, viral, sports
+07:00:58 candidate (2 sources: BBC News, Hindustan Times): US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
+07:01:00 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:52   draft too short (405 words) - asking for a fuller version
+07:02:30   image: Unsplash photo for 'server data center technology' by imgix
+07:02:30   PUBLISHED explainer: US States Ka AI Companies Par Mukadma: 'Ultrahazardous' AI Ka Poora Mamla Samjhiye  -> 2026-12-17-0702-us-states-sue-openai-google-anthropic-ultrahazardous-ai-explainer.json (products: 0, sensitive: False)
+07:02:30 done: 1 published, 1 tried
