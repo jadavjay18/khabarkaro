@@ -84,14 +84,6 @@
   "also_reported_by": [
     "Gadgets 360"
   ],
-  "image": "https://images.unsplash.com/photo-1658753145551-8f44e5811d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8c21hcnQlMjBob21lJTIwZGlzcGxheSUyMHRhYmxlfGVufDF8MHx8fDE3OTY5MDIyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "graphical user interface, website",
-  "image_credit": {
-    "name": "Siân Wynn-Jones",
-    "url": "https://unsplash.com/@thinkwynn?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "image_removed": "mismatch"
 }

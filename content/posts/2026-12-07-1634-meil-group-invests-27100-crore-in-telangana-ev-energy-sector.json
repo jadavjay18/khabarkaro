@@ -42,14 +42,6 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "electric bus factory",
-  "image": "https://images.unsplash.com/photo-1676667926197-0cc5fb5c0047?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWMlMjBidXxlbnwxfDB8fHwxNzk2NjQxNDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a close up of a neon sign that reads electric",
-  "image_credit": {
-    "name": "Samuel Regan-Asante",
-    "url": "https://unsplash.com/@reganography?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "image_removed": "mismatch"
 }

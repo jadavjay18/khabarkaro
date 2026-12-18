@@ -102,16 +102,7 @@ def backfill_images():
         if safety.is_tragedy(post_text(p)) or p.get("sensitive"):
             continue
         if p.get("image_checked"):
-            # earlier try found nothing: one more go with a generic photo for its section
-            photo = images.category_photo(p.get("category"), log)
-            if photo is None and (images.out_of_photos()):
-                return  # hourly photo limit used up / no key: try again next run
-            if photo:
-                p.update(photo)
-                p["image_verified"] = True
-            p["fallback_checked"] = True
-            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            continue
+            continue  # no matching photo: the headline card stays (a generic photo misleads readers)
         if not p.get("image_query"):
             continue
         photo = images.find_photo(p["image_query"], log, title=p.get("title"))
@@ -308,7 +299,7 @@ def publish_guide(cfg, auto, models):
     prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
     out = _record(post, "guide", model, prods, False)
     out["slug"] = unique_slug(out["slug"])
-    photo = images.find_photo(out["image_query"], log) or images.category_photo(out["category"], log)
+    photo = images.find_photo(out["image_query"], log)
     if photo:
         out.update(photo)
         out["image_verified"] = True
@@ -662,8 +653,7 @@ def main():
                 out["embeds"] = embeds[:2]
                 log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
         if not safety.is_tragedy(post_text(out)):
-            photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive) \
-                or images.category_photo(out["category"], log)
+            photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive)
             if photo:
                 out.update(photo)
                 out["image_verified"] = True

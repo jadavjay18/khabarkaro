@@ -67,14 +67,6 @@
   "also_reported_by": [
     "Economic Times"
   ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/%27RACECOURSE_BETTING_RING%27_where_lakhs_or_crores_of_rupees_are_won_and_lost_on_a_race..JPG",
-  "image_alt": "'RACECOURSE BETTING RING' where lakhs or crores of rupees are won and lost on a race.",
-  "image_credit": {
-    "name": "Rudolph.A.furtado",
-    "url": "https://commons.wikimedia.org/w/index.php?curid=35837978",
-    "site": "Wikimedia, CC0",
-    "site_url": "https://commons.wikimedia.org/w/index.php?curid=35837978"
-  },
-  "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "image_removed": "mismatch"
 }
