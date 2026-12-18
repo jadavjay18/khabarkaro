@@ -86,13 +86,14 @@
     "NDTV",
     "Times of India"
   ],
-  "image": "https://images.unsplash.com/photo-1771574203200-0ec88f162fe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8bW92aWUlMjB0aGVhdGVyJTIwY3Jvd2R8ZW58MXwwfHx8MTc5NzQyMDg3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "Empty cinema hall with red seats and large screen",
+  "vision_checked": true,
+  "image": "https://live.staticflickr.com/65535/55214029700_4cdefd1327_b.jpg",
+  "image_alt": "Avengers Doomsday Cinemacon",
   "image_credit": {
-    "name": "Adhitya Sibikumar",
-    "url": "https://unsplash.com/@adhitya_2505?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "n20.ramses",
+    "url": "https://www.flickr.com/photos/204485397@N04/55214029700",
+    "site": "Flickr, Public Domain",
+    "site_url": "https://www.flickr.com/photos/204485397@N04/55214029700"
   },
   "image_verified": true,
   "image_checked": true

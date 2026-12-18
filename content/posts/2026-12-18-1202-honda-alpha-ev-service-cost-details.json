@@ -90,11 +90,12 @@
     "url": "https://www.cartoq.com/car-news/honda-alpha-ev-service-cost-activa-comparison/"
   },
   "also_reported_by": [],
-  "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8ZWxlY3RyaWMlMjBjYXIlMjBpbnNwZWN0aW9ufGVufDF8MHx8fDE3OTc1NzU1NzR8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-  "image_alt": "electric vehicle charger plugged into car",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1704475336842-0ab3798abf0e?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8ZWxlY3RyaWMlMjBjYXIlMjBpbnNwZWN0aW9ufGVufDF8MHx8fDE3OTc2MTI3NzJ8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "A hand plugging a charging cable into a white electric vehicle",
   "image_credit": {
-    "name": "CHUTTERSNAP",
-    "url": "https://unsplash.com/@chuttersnap?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Zaptec",
+    "url": "https://unsplash.com/@zaptec?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },

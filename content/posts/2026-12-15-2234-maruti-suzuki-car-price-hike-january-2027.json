@@ -90,11 +90,12 @@
   "also_reported_by": [
     "ET Auto"
   ],
-  "image": "https://images.unsplash.com/photo-1643142314913-0cf633d9bbb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y2FyJTIwc2hvd3Jvb20lMjB2ZWhpY2xlfGVufDF8MHx8fDE3OTczNTQyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a red car is parked in a showroom",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1777175013302-eaf4b3ef785a?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8Y2FyJTIwc2hvd3Jvb20lMjB2ZWhpY2xlfGVufDF8MHx8fDE3OTc2MTI5MzN8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "Several new cars parked in a showroom",
   "image_credit": {
-    "name": "Crosby Hinze",
-    "url": "https://unsplash.com/@crosbyhinze?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Portafolio fotográfico automotriz",
+    "url": "https://unsplash.com/@portafoliofotograficoautomotriz?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },

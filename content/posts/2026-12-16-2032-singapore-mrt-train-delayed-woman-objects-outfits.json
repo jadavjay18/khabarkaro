@@ -68,14 +68,5 @@
     "Hindustan Times",
     "NDTV"
   ],
-  "image": "https://images.unsplash.com/photo-1693410218147-67bcc4653e51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8dHJhaW4lMjBwYXNzZW5nZXIlMjBzdWJ3YXklMjBwbGF0Zm9ybXxlbnwxfDB8fHwxNzk3NDMzMzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a group of people standing next to a train",
-  "image_credit": {
-    "name": "Fons Heijnsbroek",
-    "url": "https://unsplash.com/@fonsheijnsbroek_amsterdam_photos?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
-  "image_checked": true
+  "vision_checked": true
 }

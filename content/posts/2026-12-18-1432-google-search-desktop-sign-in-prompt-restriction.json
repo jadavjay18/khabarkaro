@@ -83,13 +83,14 @@
   "also_reported_by": [
     "The Hindu"
   ],
-  "image": "https://live.staticflickr.com/3304/4585215118_6a47424353_b.jpg",
-  "image_alt": "google search results",
+  "vision_checked": true,
+  "image": "https://live.staticflickr.com/7047/6970224347_13c1d405ca_b.jpg",
+  "image_alt": "Google search test",
   "image_credit": {
-    "name": "Sean MacEntee",
-    "url": "https://www.flickr.com/photos/18090920@N07/4585215118",
+    "name": "Mike Babcock",
+    "url": "https://www.flickr.com/photos/13613374@N00/6970224347",
     "site": "Flickr, CC BY 2.0",
-    "site_url": "https://www.flickr.com/photos/18090920@N07/4585215118"
+    "site_url": "https://www.flickr.com/photos/13613374@N00/6970224347"
   },
   "image_verified": true,
   "image_checked": true
