@@ -409,7 +409,7 @@ def find_photo(query, log, title=None, sensitive=False, subject=None):
     Unsplash -> Pexels -> Openverse for the topic. Never a photo already used
     on another post."""
     subject = (subject or "").strip()
-    if subject and not sensitive:  # the story's real subject: a place, building, organisation, animal or person
+    if subject:  # the story's real subject (allowed for sensitive stories too; tragedies never call this): a place, building, organisation, animal or person
         photo = _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
         if photo:
             return _take(photo)

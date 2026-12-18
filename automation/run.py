@@ -99,13 +99,16 @@ def backfill_images():
             path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("image") or p.get("fallback_checked") or p.get("type") == "evergreen":
             continue
-        if safety.is_tragedy(post_text(p)) or p.get("sensitive"):
+        if safety.is_tragedy(post_text(p)):
             continue
+        if p.get("sensitive") and not p.get("photo_subject"):
+            continue  # sensitive story: only a photo of its named subject, never a guessed stock photo
         if p.get("image_checked"):
             continue  # no matching photo: the headline card stays (a generic photo misleads readers)
         if not p.get("image_query") and not p.get("photo_subject"):
             continue
-        photo = images.find_photo(p.get("image_query", ""), log, title=p.get("title"), subject=p.get("photo_subject"))
+        photo = images.find_photo("" if p.get("sensitive") else p.get("image_query", ""), log, title=p.get("title"),
+                                  subject=p.get("photo_subject"), sensitive=bool(p.get("sensitive")))
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:
