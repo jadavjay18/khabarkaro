@@ -67,5 +67,15 @@
   "also_reported_by": [
     "Al Jazeera"
   ],
-  "photo_subject": "James Comey"
+  "photo_subject": "James Comey",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/James_Comey_official_portrait.jpg/960px-James_Comey_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "James Comey",
+  "image_credit": {
+    "name": "Federal Bureau of Investigation",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Comey_official_portrait.jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

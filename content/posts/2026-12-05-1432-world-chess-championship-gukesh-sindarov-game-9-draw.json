@@ -50,13 +50,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.8-flash",
   "image_query": "chess board pieces game",
-  "image": "https://images.unsplash.com/photo-1586165368502-1bad197a6461?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y2hlc3MlMjBib2FyZCUyMHBpZWNlcyUyMGdhbWV8ZW58MXwwfHx8MTc5NjQ2MTM0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "A black and a white chess knight facing each other on a board",
+  "vision_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/World_Chess_Championship_2023%2C_game_01%2C_start.jpg",
+  "image_alt": "World Chess Championship 2023, game 01, start",
   "image_credit": {
-    "name": "Hassan Pasha",
-    "url": "https://unsplash.com/@hpzworkz?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "Vladimir Barsky (Владимир Барский), ruchess.ru",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=130683417",
+    "site": "Wikimedia, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=130683417"
   },
   "image_verified": true,
   "image_checked": true

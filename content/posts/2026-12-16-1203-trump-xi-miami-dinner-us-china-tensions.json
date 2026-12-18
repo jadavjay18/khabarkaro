@@ -67,5 +67,15 @@
   "also_reported_by": [
     "Economic Times"
   ],
-  "photo_subject": "Xi Jinping"
+  "photo_subject": "Xi Jinping",
+  "image": "https://live.staticflickr.com/4814/46058810042_e38d2f7aef_b.jpg",
+  "image_alt": "Llegada de Xi Jinping, presidente de China",
+  "image_credit": {
+    "name": "G20 Argentina",
+    "url": "https://www.flickr.com/photos/153742361@N05/46058810042",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/153742361@N05/46058810042"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

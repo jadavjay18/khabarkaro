@@ -50,13 +50,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "smartphone messaging app",
-  "image": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMG1lc3NhZ2luZyUyMGFwcHxlbnwxfDB8fHwxNzk2MzkzMTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "selective focus photography of person using smartphone",
+  "vision_checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kunal_Shah_in_FreeCharge_T-Shirt.jpg/960px-Kunal_Shah_in_FreeCharge_T-Shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Kunal Shah",
   "image_credit": {
-    "name": "freestocks",
-    "url": "https://unsplash.com/@freestocks?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "Kaustubha Dahibhate",
+    "url": "https://commons.wikimedia.org/wiki/File:Kunal_Shah_in_FreeCharge_T-Shirt.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
   "image_checked": true

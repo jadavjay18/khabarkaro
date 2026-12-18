@@ -48,13 +48,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.8-flash",
   "image_query": "auto rickshaw road",
-  "image": "https://images.unsplash.com/photo-1760818859899-601cbb015261?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8YXV0byUyMHJpY2tzaGF3JTIwcm9hZHxlbnwxfDB8fHwxNzk2NTM4NzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "Green and yellow auto-rickshaw on a wet street",
+  "vision_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Auto_driver.jpg",
+  "image_alt": "Auto driver",
   "image_credit": {
-    "name": "Zoshua Colah",
-    "url": "https://unsplash.com/@zoshuacolah?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "Sundaram Perumal",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=91456722",
+    "site": "Wikimedia, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=91456722"
   },
   "image_verified": true,
   "image_checked": true

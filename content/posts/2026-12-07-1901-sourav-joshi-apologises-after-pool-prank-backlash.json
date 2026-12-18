@@ -44,14 +44,6 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "vlogger smartphone camera",
-  "image": "https://images.unsplash.com/photo-1572660570550-8ee8aa7faec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8dmxvZ2dlciUyMHNtYXJ0cGhvbmUlMjBjYW1lcmF8ZW58MXwwfHx8MTc5NjY1MDMxNXww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "turned-on iPhone",
-  "image_credit": {
-    "name": "Casey Chae",
-    "url": "https://unsplash.com/@chaseycasey?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }

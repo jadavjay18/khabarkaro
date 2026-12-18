@@ -49,14 +49,6 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "soccer stadium floodlights",
-  "image": "https://images.unsplash.com/photo-1629217855633-79a6925d6c47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c29jY2VyJTIwc3RhZGl1bSUyMGZsb29kbGlnaHRzfGVufDF8MHx8fDE3OTY1NTY5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "people watching soccer game in stadium",
-  "image_credit": {
-    "name": "Krzysztof Dubiel",
-    "url": "https://unsplash.com/@kris1902?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }
