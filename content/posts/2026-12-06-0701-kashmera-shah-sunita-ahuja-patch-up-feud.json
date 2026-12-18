@@ -44,5 +44,15 @@
   "generated_by": "gemini-3.8-flash",
   "image_query": "bollywood event",
   "image_removed": "mismatch",
-  "photo_subject": "Kashmera Shah"
+  "photo_subject": "Kashmera Shah",
+  "image": "https://live.staticflickr.com/2279/2446221650_a67c38cf70_b.jpg",
+  "image_alt": "Bollywood Music Videos!!",
+  "image_credit": {
+    "name": "reynolds.james.e",
+    "url": "https://www.flickr.com/photos/22324943@N00/2446221650",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/22324943@N00/2446221650"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

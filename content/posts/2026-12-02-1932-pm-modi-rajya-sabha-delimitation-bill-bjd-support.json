@@ -45,5 +45,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "indian parliament building",
   "image_removed": "mismatch",
-  "photo_subject": "Parliament House New Delhi"
+  "photo_subject": "Parliament House New Delhi",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Akhand_Bharat_mural_displayed_in_the_new_Parliament_House_of_India%2C_New_Delhi.jpg/960px-Akhand_Bharat_mural_displayed_in_the_new_Parliament_House_of_India%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Parliament House New Delhi",
+  "image_credit": {
+    "name": "8shambhu",
+    "url": "https://commons.wikimedia.org/wiki/File:Akhand_Bharat_mural_displayed_in_the_new_Parliament_House_of_India,_New_Delhi.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
