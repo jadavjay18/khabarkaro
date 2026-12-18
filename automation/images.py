@@ -310,6 +310,7 @@ def _commons_search(name, log, topic=False):
 
 _OV_LICENSES = "by,by-sa,cc0,pdm"  # commercial use allowed, changes allowed
 _OV_NAMES = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Public Domain"}
+_OV_BAD = re.compile(r"caricature|cartoon|illustration|drawing|meme|parody|wallpaper|goodfon|donkeyhotey|wrong answers", re.I)
 _OV_OFF = False  # set when Openverse throttles us, so one run does not keep asking
 
 
@@ -366,6 +367,9 @@ def _openverse(query, log, need_all=None):
             continue
         title = p.get("title") or ""
         tags = " ".join(t.get("name", "") for t in (p.get("tags") or []))
+        who_where = " ".join([title, p.get("creator") or "", p.get("foreign_landing_url") or "", p.get("url") or ""])
+        if _OV_BAD.search(who_where):  # cartoons, caricatures, wallpaper re-uploads: wrong look or doubtful licence
+            continue
         if need_all:
             if not all(w.lower() in title.lower() for w in need_all):
                 continue
