@@ -76,7 +76,7 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "smart home display table",
+  "image_query": "smart home device",
   "source": {
     "name": "Mint",
     "url": "https://www.livemint.com/technology/tech-news/apples-robotic-homeview-could-launch-in-2027-with-9-inch-display-ai-features-wwdc-preview-likely-11796876857525.html"
@@ -84,6 +84,6 @@
   "also_reported_by": [
     "Gadgets 360"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Apple Park"
 }

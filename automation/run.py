@@ -105,7 +105,7 @@ def backfill_images():
             continue  # no matching photo: the headline card stays (a generic photo misleads readers)
         if not p.get("image_query"):
             continue
-        photo = images.find_photo(p["image_query"], log, title=p.get("title"))
+        photo = images.find_photo(p["image_query"], log, title=p.get("title"), subject=p.get("photo_subject"))
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:
@@ -389,6 +389,7 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
         "sensitive": sensitive,
         "generated_by": model,
         "image_query": (post.get("image_query") or "").strip()[:60],
+        "photo_subject": (post.get("photo_subject") or "").strip()[:60],
         "words": writer.post_words(post),
     }
     if source:
@@ -653,7 +654,8 @@ def main():
                 out["embeds"] = embeds[:2]
                 log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
         if not safety.is_tragedy(post_text(out)):
-            photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive)
+            photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive,
+                                      subject=out.get("photo_subject"))
             if photo:
                 out.update(photo)
                 out["image_verified"] = True

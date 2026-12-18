@@ -51,7 +51,7 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.5-flash-lite",
-  "image_query": "cheetah in national park forest",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "cheetah",
+  "image_removed": "mismatch",
+  "photo_subject": "Cheetah"
 }

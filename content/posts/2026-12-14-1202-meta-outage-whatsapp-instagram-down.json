@@ -59,7 +59,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "smartphone server screen technology",
+  "image_query": "whatsapp app smartphone",
   "source": {
     "name": "NDTV",
     "url": "https://www.ndtv.com/world-news/meta-outage-whatsapp-instagram-facebook-down-for-many-users-12460167#publisher=newsstand"
@@ -74,6 +74,6 @@
     "The Hindu BusinessLine",
     "Times of India"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": ""
 }

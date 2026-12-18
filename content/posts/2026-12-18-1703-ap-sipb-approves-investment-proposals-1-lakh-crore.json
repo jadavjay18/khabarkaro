@@ -59,7 +59,7 @@
   "products": [],
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "investment meeting office",
+  "image_query": "business meeting",
   "source": {
     "name": "The Hindu BusinessLine",
     "url": "https://www.thehindubusinessline.com/news/national/ap-sipb-clears-investment-proposals-worth-120-lakh-crore/article71830813.ece"
@@ -67,6 +67,6 @@
   "also_reported_by": [
     "Economic Times"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Amaravati"
 }

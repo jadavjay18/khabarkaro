@@ -61,7 +61,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "diplomatic telephone call office",
+  "image_query": "telephone call",
   "source": {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece"
@@ -70,6 +70,6 @@
     "Hindustan Times",
     "Times of India"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Narendra Modi"
 }

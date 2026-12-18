@@ -85,7 +85,7 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "airport terminal departures display",
+  "image_query": "airport departure board",
   "source": {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
@@ -98,6 +98,6 @@
     "The Hindu BusinessLine",
     "Times of India"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": ""
 }

@@ -52,7 +52,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "courtroom gavel scales",
+  "image_query": "court building",
   "source": {
     "name": "Mint",
     "url": "https://www.livemint.com/news/sc-gives-baba-kalyani-more-time-to-decide-on-arbitration-to-resolve-family-feud-11797233177392.html"
@@ -60,6 +60,6 @@
   "also_reported_by": [
     "Economic Times"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Supreme Court of India"
 }

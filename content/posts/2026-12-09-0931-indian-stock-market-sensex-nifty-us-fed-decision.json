@@ -41,7 +41,7 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "stock market trading display",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "stock market screen",
+  "image_removed": "mismatch",
+  "photo_subject": "Bombay Stock Exchange"
 }

@@ -26,7 +26,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "pharmacy medicine counter shelves",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "pharmacy medicines shelf",
+  "image_removed": "mismatch",
+  "photo_subject": ""
 }

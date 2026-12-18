@@ -59,7 +59,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "international trade meeting handshake",
+  "image_query": "shipping containers port",
   "source": {
     "name": "NDTV",
     "url": "https://www.ndtv.com/world-news/trade-deal-energy-defence-india-canada-announce-20-outcomes-during-pm-modi-visit-full-list-12456717#publisher=newsstand"
@@ -69,6 +69,6 @@
     "Mint",
     "The Hindu"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Parliament Hill Ottawa"
 }

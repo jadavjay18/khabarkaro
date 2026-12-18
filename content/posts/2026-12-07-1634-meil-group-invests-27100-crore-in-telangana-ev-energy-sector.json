@@ -41,7 +41,7 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "electric bus factory",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "electric bus",
+  "image_removed": "mismatch",
+  "photo_subject": ""
 }

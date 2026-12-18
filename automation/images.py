@@ -266,7 +266,7 @@ def person_names(title):
     return out[:2]
 
 
-def _commons(name, log):
+def _commons(name, log, topic=False):
     try:
         r = requests.get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "generator": "search", "gsrsearch": f'"{name}"', "gsrnamespace": 6,
@@ -287,7 +287,7 @@ def _commons(name, log):
         if not _LICENSE_OK.search(lic) or (info.get("width") or 0) < 800 or not _fresh(info.get("thumburl")):
             continue
         year = re.search(r"(20\d\d|19\d\d)", (meta.get("DateTimeOriginal") or {}).get("value", ""))
-        if year and int(year.group(1)) < 2012:
+        if not topic and year and int(year.group(1)) < 2012:  # old photos are fine for places, not for people
             continue
         artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"
         log(f"  image: Wikimedia Commons photo of '{name}' ({lic}) by {artist}")
@@ -396,10 +396,15 @@ def category_photo(category, log):
         _RELAXED = False
 
 
-def find_photo(query, log, title=None, sensitive=False):
+def find_photo(query, log, title=None, sensitive=False, subject=None):
     """Order: real photo of the named person (Commons, then Openverse) ->
     Unsplash -> Pexels -> Openverse for the topic. Never a photo already used
     on another post."""
+    subject = (subject or "").strip()
+    if subject and not sensitive:  # the story's real subject: a place, building, organisation, animal or person
+        photo = _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
+        if photo:
+            return _take(photo)
     if title and not sensitive:
         for name in person_names(title):
             photo = _commons(name, log) or _openverse(name, log, need_all=name.split())

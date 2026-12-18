@@ -28,7 +28,7 @@
   "products": [],
   "sensitive": false,
   "generated_by": "gemini-3.5-flash-lite",
-  "image_query": "Indian actor portrait stage event",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "film actor",
+  "image_removed": "mismatch",
+  "photo_subject": "Chiranjeevi"
 }

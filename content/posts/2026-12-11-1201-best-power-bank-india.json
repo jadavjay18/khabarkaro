@@ -124,7 +124,7 @@
   ],
   "sensitive": false,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "power bank",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "power bank charging phone",
+  "image_removed": "mismatch",
+  "photo_subject": ""
 }

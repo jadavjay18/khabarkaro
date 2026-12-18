@@ -62,7 +62,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "diplomatic meeting flags",
+  "image_query": "prague city",
   "source": {
     "name": "The Hindu BusinessLine",
     "url": "https://www.thehindubusinessline.com/multimedia/video/pm-modi-arrives-prague-czech-republic-visit/article71803149.ece"
@@ -72,6 +72,6 @@
     "The Hindu",
     "Times of India"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Prague Castle"
 }

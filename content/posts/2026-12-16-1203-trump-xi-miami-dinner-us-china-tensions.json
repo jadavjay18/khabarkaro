@@ -59,7 +59,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "diplomatic dinner press summit",
+  "image_query": "summit meeting flags",
   "source": {
     "name": "Hindustan Times",
     "url": "https://www.hindustantimes.com/world-news/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-101797391598212.html"
@@ -67,6 +67,6 @@
   "also_reported_by": [
     "Economic Times"
   ],
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_removed": "mismatch",
+  "photo_subject": "Xi Jinping Trump"
 }

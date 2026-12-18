@@ -29,7 +29,7 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "Indian Parliament building New Delhi",
-  "image_checked": true,
-  "image_removed": "mismatch"
+  "image_query": "indian parliament building",
+  "image_removed": "mismatch",
+  "photo_subject": "Parliament House New Delhi"
 }
