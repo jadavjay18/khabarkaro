@@ -82,8 +82,16 @@ def unique_slug(base):
 
 
 def backfill_images():
-    """Give older posts a photo once a Pexels key exists (one try per post)."""
-    for path in sorted(POSTS.glob("*.json")):
+    """Give older posts a photo once a Pexels key exists (one try per post).
+    Posts with no photo yet go first, newest first, so the AI-check budget
+    is spent on filling gaps before re-checking old photos."""
+    def _no_photo_first(path):
+        try:
+            has = bool(json.loads(path.read_text(encoding="utf-8")).get("image"))
+        except Exception:
+            has = True
+        return (has, [-ord(c) for c in path.name])
+    for path in sorted(POSTS.glob("*.json"), key=_no_photo_first):
         try:
             p = json.loads(path.read_text(encoding="utf-8"))
         except Exception:

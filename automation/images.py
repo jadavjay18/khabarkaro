@@ -453,6 +453,9 @@ def _ask_vision(image_url, context, log):
         "A photo of the story's main place, organisation, product, vehicle or setting is fine when it clearly relates "
         "(e.g. a container port for a trade-deal story, the space station for an astronaut story, the company's "
         "scooter for an EV company story). A generic photo is fine only if it clearly shows the topic's main thing. "
+        "A photo of the named person is fine even if other people are also in it. "
+        "The website is Indian: unless the topic names another country, institutions like the Supreme Court, "
+        "Parliament, police or railways mean the INDIAN ones, so a foreign building (e.g. the US Supreme Court) is false. "
         'Reply JSON only: {"match": true or false, "shows": "what the photo shows, max 8 words"}'
     )
     body = {"contents": [{"role": "user", "parts": [{"inline_data": {"mime_type": mime, "data": data}}, {"text": prompt}]}],
