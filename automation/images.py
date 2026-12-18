@@ -267,10 +267,18 @@ def person_names(title):
 
 
 def _commons(name, log, topic=False):
+    photo = _commons_search(name, log, topic)
+    if photo is None:
+        log(f"  image: no free Commons photo for '{name}'")
+    return photo
+
+
+def _commons_search(name, log, topic=False):
     try:
         r = requests.get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "generator": "search", "gsrsearch": f'"{name}" filetype:bitmap', "gsrnamespace": 6,
-            "gsrlimit": 40, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960,
+            "gsrlimit": 25, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960,
+            "iiextmetadatafilter": "LicenseShortName|Artist|DateTimeOriginal",
             "format": "json"}, headers={"User-Agent": "KhabarKaro/1.0 (support@superdealsind.com)"}, timeout=20)
         pages = list((r.json().get("query") or {}).get("pages", {}).values())
     except Exception as e:
