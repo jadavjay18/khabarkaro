@@ -37,7 +37,8 @@
       "paragraphs": [
         "Value purane phone ke model, umar aur condition par nirbhar karti hai — screen, body, battery aur kaam karne ki sthiti. Jitna sahi haal, utni zyada value.",
         "Order ke waqt condition sach-sach batayein. Galat jaankari dene par pickup ke waqt value kam ho sakti hai ya exchange cancel ho sakta hai."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Delivery ke waqt kya hota hai",
@@ -45,7 +46,16 @@
       "paragraphs": [
         "Naya device dete waqt delivery agent purane device ki jaanch karta hai — IMEI, screen, buttons aur on hona. Sab theek hai to purana device le liya jaata hai.",
         "Agar condition match nahi hui to aapko exchange ki rakam ka baaki hissa bharna pad sakta hai ya order ka exchange hissa cancel ho sakta hai; iske niyam platform par likhe hote hain."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1758523670564-d1d6a734dc0b?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTV8fGRlbGl2ZXJ5JTIwcGFja2FnZXxlbnwxfDB8fHwxNzk3NTU3NDYzfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Couple signing for a package delivery at the door",
+      "image_credit": {
+        "name": "Vitaly Gariev",
+        "url": "https://unsplash.com/@silverkblack?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Exchange se pehle zaroori kaam",
@@ -53,7 +63,8 @@
       "paragraphs": [
         "Photos aur contacts ka backup lein, Google/Apple account se sign out karein, SIM aur memory card nikaalein aur factory reset kar dein.",
         "Phone mein koi UPI ya bank app logged-in na chhodein. Ye aapke data ki suraksha ke liye zaroori hai."
-      ]
+      ],
+      "image_checked": true
     },
     {
       "heading": "Exchange ya khud bechna — kya behtar?",
@@ -61,7 +72,16 @@
       "paragraphs": [
         "Exchange aasaan hai — ek hi delivery mein kaam ho jaata hai. Par kai baar purana phone resale apps ya jaan-pehchaan mein bechne par zyada paisa milta hai.",
         "Dono ka hisaab lagaakar dekhein: exchange value + bonus vs. bechne par milne wali rakam. Jahan zyada bachat aur kam jhanjhat ho, wahi chunein."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1631511258193-252ab3da6b8b?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8Y2FsY3VsYXRvciUyMG1vbmV5fGVufDF8MHx8fDE3OTc1NTc0NjV8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "a calculator, pen, and money on a table",
+      "image_credit": {
+        "name": "Sasun Bughdaryan",
+        "url": "https://unsplash.com/@sasun1990?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     }
   ],
   "why_it_matters": "Exchange offer suvidha deta hai, par value condition par tikti hai. Condition sach batana, data saaf karna aur bechne ke option se tulna karna — isse aapko purane phone ki sahi keemat milegi.",

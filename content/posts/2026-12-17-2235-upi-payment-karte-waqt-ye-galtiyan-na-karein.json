@@ -20,7 +20,16 @@
       "paragraphs": [
         "UPI ID ya number daalne ke baad screen par payee ka naam dikhta hai. Ise bina dekhe paisa bhejna sabse aam galti hai — ek akshar ki galti se paisa kisi aur ke paas chala jaata hai.",
         "Bade payment se pehle ₹1 bhejkar confirm karna bhi achhi aadat hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1509017174183-0b7e0278f1ec?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwdXNpbmclMjBzbWFydHBob25lJTIwcGF5bWVudHxlbnwxfDB8fHwxNzk3NTU3NDY2fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "woman holding Android smartphone",
+      "image_credit": {
+        "name": "Jonas Leupe",
+        "url": "https://unsplash.com/@jonasleupe?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Galti 2 aur 3: Collect request aur QR code",
@@ -28,7 +37,16 @@
       "paragraphs": [
         "'Aapko paise bhej rahe hain, request accept karein' — yeh scam hai. Collect request accept karke PIN daalne se paisa aapke account se jaata hai, aata nahi.",
         "Isi tarah QR code scan karke PIN daalna hamesha paisa bhejne ke liye hota hai. Koi QR bhejkar kahe ki 'scan karo, paisa milega', to samajh jaayein ki dhokha hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8cXIlMjBjb2RlJTIwc2Nhbm5pbmclMjBwaG9uZXxlbnwxfDB8fHwxNzk3NTU3NDY3fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "black android smartphone displaying qr code",
+      "image_credit": {
+        "name": "Markus Winkler",
+        "url": "https://unsplash.com/@markuswinkler?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Galti 4: Screen-sharing app download karna",
@@ -36,7 +54,16 @@
       "paragraphs": [
         "Customer care ban kar koi screen-sharing ya remote app download karwaye to woh aapki screen aur OTP dekh sakta hai. Asli bank ya app aisa kabhi nahi karte.",
         "Customer care number sirf official app ya website se lein, Google search ke anjaan numbers se nahi."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1744751249852-77d9078175f7?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8cGhvbmUlMjBzZWN1cml0eSUyMHdhcm5pbmd8ZW58MXwwfHx8MTc5NzU1NzQ2N3ww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Phone shows a system failure warning message",
+      "image_credit": {
+        "name": "حامد طه",
+        "url": "https://unsplash.com/@hamedtaha?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Galti 5 aur 6: PIN share karna aur limit na rakhna",
@@ -44,7 +71,16 @@
       "paragraphs": [
         "UPI PIN kisi ko na batayein — bank karmchari ko bhi nahi. Phone par screen lock aur app lock zaroor rakhein.",
         "Zarurat se zyada daily limit na rakhein; kai apps aur banks limit kam karne ka option dete hain. Chhote payments ke liye UPI Lite jaisa option bhi kaam ka ho sakta hai."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8bG9jayUyMHNlY3VyaXR5JTIwcGhvbmV8ZW58MXwwfHx8MTc5NzU1NzQ2N3ww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "black iphone 5 on yellow textile",
+      "image_credit": {
+        "name": "Franck",
+        "url": "https://unsplash.com/@franckinjapan?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     },
     {
       "heading": "Galti 7: Galat payment ke baad der karna",
@@ -52,7 +88,16 @@
       "paragraphs": [
         "Galat UPI ID par paisa chala jaaye ya fraud ho to turant app mein 'Raise dispute' ya help section use karein aur bank ko batayein. Fraud par 1930 par call ya cybercrime.gov.in par shikayat karein.",
         "Transaction ID, screenshot aur samay note karke rakhein. Jitni jaldi report karenge, paisa wapas milne ki sambhavna utni zyada hogi."
-      ]
+      ],
+      "image": "https://images.unsplash.com/photo-1714079761488-e0c9b9ac4138?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8Y3VzdG9tZXIlMjBzdXBwb3J0JTIwY2FsbHxlbnwxfDB8fHwxNzk3NTU3NDY4fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "a man wearing headphones sitting in front of a laptop computer",
+      "image_credit": {
+        "name": "Vagaro",
+        "url": "https://unsplash.com/@vagaro?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+      },
+      "image_checked": true
     }
   ],
   "why_it_matters": "UPI tez aur aasaan hai, isliye ek chhoti galti bhi turant nuksaan kar sakti hai. Naam check karna, PIN sirf bhejne ke liye samajhna aur anjaan request/QR se bachna — inhi teen aadaton se zyadatar dhokhe ruk jaate hain.",
@@ -73,5 +118,6 @@
       "q": "Collect request kya hoti hai?",
       "a": "Kisi ka aapse paisa maangna. Accept karke PIN daalne par paisa aapke account se jaata hai."
     }
-  ]
+  ],
+  "image_checked": true
 }
