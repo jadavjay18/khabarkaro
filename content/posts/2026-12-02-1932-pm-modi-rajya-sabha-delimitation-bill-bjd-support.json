@@ -45,15 +45,5 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "indian parliament building",
   "image_removed": "mismatch",
-  "photo_subject": "Rajya Sabha",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sj._Rabinarayan_Mohapatra%2C_The_member_of_Rajya_Sabha%2C_The_Parliament_of_India.JPG",
-  "image_alt": "Sj. Rabinarayan Mohapatra, The member of Rajya Sabha, The Parliament of India",
-  "image_credit": {
-    "name": "Taraprasad Jena",
-    "url": "https://commons.wikimedia.org/w/index.php?curid=19997426",
-    "site": "Wikimedia, CC BY-SA 3.0",
-    "site_url": "https://commons.wikimedia.org/w/index.php?curid=19997426"
-  },
-  "image_verified": true,
-  "image_checked": true
+  "photo_subject": "Parliament House New Delhi"
 }

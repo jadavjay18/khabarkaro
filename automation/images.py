@@ -252,7 +252,7 @@ _NAME_SKIP = {"aaj", "kal", "ka", "ki", "ke", "ko", "ne", "par", "mein", "se", "
               "indian", "news", "live", "update", "updates", "sales", "price", "prices", "guide", "explained",
               "nov", "dec", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "bada",
               "badi", "pehli", "pehla", "naya", "nayi", "bharat", "desh", "sarkar", "khabar", "video", "photo"}
-_LICENSE_OK = re.compile(r"^(cc[ -]by(?![ -]n[cd])|cc0|public domain|pd\b)", re.I)
+_LICENSE_OK = re.compile(r"^(cc[ -]by(?![ -]n[cd])|cc0|godl|gfdl|public domain|pd\b)", re.I)
 
 
 def person_names(title):
@@ -269,8 +269,8 @@ def person_names(title):
 def _commons(name, log, topic=False):
     try:
         r = requests.get("https://commons.wikimedia.org/w/api.php", params={
-            "action": "query", "generator": "search", "gsrsearch": f'"{name}"', "gsrnamespace": 6,
-            "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960,
+            "action": "query", "generator": "search", "gsrsearch": f'"{name}" filetype:bitmap', "gsrnamespace": 6,
+            "gsrlimit": 40, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960,
             "format": "json"}, headers={"User-Agent": "KhabarKaro/1.0 (support@superdealsind.com)"}, timeout=20)
         pages = list((r.json().get("query") or {}).get("pages", {}).values())
     except Exception as e:
