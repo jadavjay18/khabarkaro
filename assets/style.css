@@ -192,3 +192,6 @@ aside.sidebar{display:flex;flex-direction:column;gap:20px}
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .site-footer .social{display:flex;flex-wrap:wrap;gap:10px;font-size:14px}.site-footer .social a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* Amazon product photos: show the whole product on white */
+.post-img.prod img,.sec-fig.prod img{object-fit:contain;background:#fff}

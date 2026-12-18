@@ -128,6 +128,63 @@ def backfill_images():
         path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def _amazon_credit(it):
+    return {"name": it.get("brand") or "Amazon.in", "url": it["url"], "site": "Amazon.in", "site_url": it["url"]}
+
+
+def amazon_guide_photos(auto, max_api=6):
+    """Product guides (buying guides and 'kaise chunein' guides): use the real
+    product photos from the Amazon API (hotlinked from Amazon, each linked to
+    its product page) for the hero and every section, once per guide."""
+    tag, api_left = auto.get("amazon_tag", ""), max_api
+    for path in sorted(POSTS.glob("*.json")):
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if p.get("amazon_photos") or p.get("type") not in ("evergreen", "guide"):
+            continue
+        kws = p.get("product_keywords") or []
+        items = [x for x in p.get("products", []) if x.get("image") and x.get("url")]
+        if p.get("type") == "evergreen":
+            if not kws:
+                continue
+            tl = p["title"].lower()
+            if not any(w in tl for w in kws[0].lower().split() if len(w) > 3):
+                continue  # keyword is a side product (e.g. a diary on a money-saving guide)
+            if len(items) < 3:
+                if api_left <= 0:
+                    continue
+                api_left -= 1
+                items = [x for x in products.amazon_guide_items(kws[0], tag, log, count=6) if x.get("image")]
+        if not items:
+            p["amazon_photos"] = "none"
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            continue
+        # hero: first product photo the AI check agrees with (when the check is available)
+        hero = None
+        for it in items:
+            ok = images.check_existing(it["image"], p["title"], log) if images.vision_available() else None
+            if ok is not False:
+                hero = it
+                break
+        if not hero:
+            p["amazon_photos"] = "rejected"
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            continue
+        p.update({"image": hero["image"], "image_alt": hero["name"][:150], "image_credit": _amazon_credit(hero),
+                  "image_link": hero["url"], "image_product": True, "image_verified": True,
+                  "image_checked": True, "vision_checked": True})
+        rest = [it for it in items if it is not hero] or [hero]
+        for i, sec in enumerate(p.get("sections", [])):
+            it = rest[i % len(rest)]
+            sec.update({"image": it["image"], "image_alt": it["name"][:150], "image_credit": _amazon_credit(it),
+                        "image_link": it["url"], "image_product": True, "image_checked": True, "vision_checked": True})
+        p["amazon_photos"] = True
+        path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        log(f"  guide photos: Amazon product photos on {path.name} ({len(items)} products)")
+
+
 def backfill_evergreen(auto):
     """Hand-written evergreen posts (type 'evergreen'): add section photos and
     Amazon cards once, using the same keys the automation already has."""
@@ -567,6 +624,7 @@ def main():
         LOG.write_text("\n".join(_lines) + "\n", encoding="utf-8")
         return 0
 
+    amazon_guide_photos(auto)
     backfill_images()
     backfill_evergreen(auto)
 

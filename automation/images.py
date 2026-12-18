@@ -542,8 +542,76 @@ def find_photo(query, log, title=None, sensitive=False, subject=None, context=No
         _VISION_ACTIVE = False
 
 
+# --- PIB: official Government of India press-release photos (free to reuse with credit) ---
+PIB_RSS = "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+_PIB_ITEMS = None
+_PIB_STOP = {"minister", "ministry", "prime", "india", "indian", "government", "shri", "union", "national",
+             "with", "from", "that", "this", "today", "will", "over", "during", "inaugurates", "launches",
+             "addresses", "says", "said", "meeting", "development", "scheme", "president", "first", "news",
+             "karne", "liye", "kiya", "diya", "hain", "mein", "saath", "baat", "kaha", "bola", "naya", "nayi"}
+
+
+def _pib_words(s):
+    return {w.lower() for w in re.findall(r"[A-Za-z]{4,}", s or "")} - _PIB_STOP
+
+
+def _pib_items(log):
+    global _PIB_ITEMS
+    if _PIB_ITEMS is None:
+        _PIB_ITEMS = []
+        try:
+            r = requests.get(PIB_RSS, timeout=20, headers={"User-Agent": "Mozilla/5.0 (KhabarKaro bot)"})
+            for m in re.finditer(r"<item>(.*?)</item>", r.text, re.S | re.I):
+                t = re.search(r"<title>(.*?)</title>", m.group(1), re.S | re.I)
+                l = re.search(r"<link>(.*?)</link>", m.group(1), re.S | re.I)
+                if t and l:
+                    clean = lambda x: html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", x)).strip()
+                    _PIB_ITEMS.append((clean(t.group(1)), clean(l.group(1))))
+            log(f"  pib: {len(_PIB_ITEMS)} press releases in feed")
+        except Exception as e:
+            log(f"  pib: feed error {e}")
+    return _PIB_ITEMS
+
+
+def pib_photo(title, subject, log):
+    """Photo from the matching PIB press release (same event), AI-checked."""
+    want = _pib_words(title) | _pib_words(subject)
+    best = None
+    for t, link in _pib_items(log):
+        n = len(want & _pib_words(t))
+        if n >= 2 and (best is None or n > best[0]):
+            best = (n, t, link)
+    if not best:
+        return None
+    _, rel_title, link = best
+    try:
+        r = requests.get(link, timeout=25, headers={"User-Agent": "Mozilla/5.0 (KhabarKaro bot)"})
+        page = r.text
+    except Exception as e:
+        log(f"  pib: release error {e}")
+        return None
+    urls = re.findall(r"https?://static\.pib\.gov\.in/WriteReadData/userfiles/image/[^\"'\s>]+?\.(?:jpe?g|png)", page, re.I)
+    urls += ["https://static.pib.gov.in" + u for u in
+             re.findall(r"src=[\"'](/WriteReadData/userfiles/image/[^\"']+?\.(?:jpe?g|png))", page, re.I)]
+    log(f"  pib: release '{rel_title[:70]}' has {len(urls)} photo(s)")
+    for u in list(dict.fromkeys(urls))[:4]:
+        if not _fresh(u):
+            continue
+        ph = {"image": u, "image_alt": rel_title[:150],
+              "image_credit": {"name": "PIB, Government of India", "url": link,
+                               "site": "pib.gov.in", "site_url": "https://pib.gov.in"}}
+        if _vision_ok(ph, log, rel_title):
+            log(f"  image: official PIB photo for '{rel_title[:70]}'")
+            return ph
+    return None
+
+
 def _find_photo(query, log, title=None, sensitive=False, subject=None):
     subject = (subject or "").strip()
+    if title and (subject or not sensitive):  # official government photo of the same event, when PIB has one
+        photo = pib_photo(title, subject, log)
+        if photo:
+            return _take(photo)
     if subject:  # the story's real subject (allowed for sensitive stories too; tragedies never call this): a place, building, organisation, animal or person
         photo = _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
         if photo:
