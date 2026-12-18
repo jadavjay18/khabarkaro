@@ -44,13 +44,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "YouTube app smartphone screen or video streaming concept",
-  "image": "https://images.unsplash.com/photo-1521302200778-33500795e128?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8WW91VHViZSUyMGFwcCUyMHNtYXJ0cGhvbmUlMjBzY3JlZW4lMjBvciUyMHZpZGVvJTIwc3RyZWFtaW5nJTIwY29uY2VwdHxlbnwxfDB8fHwxNzk2MjcwNjA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "Youtube application screengrab",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1541877944-ac82a091518a?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8WW91VHViZSUyMGFwcCUyMHNtYXJ0cGhvbmUlMjBzY3JlZW4lMjBvciUyMHZpZGVvJTIwc3RyZWFtaW5nJTIwY29uY2VwdHxlbnwxfDB8fHwxNzk3NjEwMDIwfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "Youtube in smartphone",
   "image_credit": {
-    "name": "Christian Wiediger",
-    "url": "https://unsplash.com/@christianw?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Szabo Viktor",
+    "url": "https://unsplash.com/@vmxhu?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
-  "image_verified": true
+  "image_verified": true,
+  "image_checked": true
 }

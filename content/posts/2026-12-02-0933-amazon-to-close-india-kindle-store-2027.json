@@ -58,5 +58,6 @@
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
-  "image_verified": true
+  "image_verified": true,
+  "vision_checked": true
 }

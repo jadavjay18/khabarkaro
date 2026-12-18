@@ -50,13 +50,6 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "modern SUV car driving road",
-  "image": "https://images.unsplash.com/photo-1758411898280-2dc7c95e0ba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwU1VWJTIwY2FyJTIwZHJpdmluZyUyMHJvYWR8ZW58MXwwfHx8MTc5NjExNTc1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "White suv parked in front of autumn trees",
-  "image_credit": {
-    "name": "Erik Mclean",
-    "url": "https://unsplash.com/@introspectivedsgn?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true
+  "vision_checked": true,
+  "image_checked": true
 }

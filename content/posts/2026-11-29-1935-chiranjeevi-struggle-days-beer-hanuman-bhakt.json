@@ -31,13 +31,14 @@
   "image_query": "film actor",
   "image_removed": "mismatch",
   "photo_subject": "Chiranjeevi",
-  "image": "https://live.staticflickr.com/94/252212941_c8e459c4a2_b.jpg",
-  "image_alt": "Naveen - Chiranjeevi",
+  "vision_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chiranjeevi_felicitated_Anil_Kurmachalam.jpg",
+  "image_alt": "Chiranjeevi felicitated Anil Kurmachalam",
   "image_credit": {
-    "name": "soham_pablo",
-    "url": "https://www.flickr.com/photos/75879414@N00/252212941",
-    "site": "Flickr, CC BY 2.0",
-    "site_url": "https://www.flickr.com/photos/75879414@N00/252212941"
+    "name": "Bathula Ganesh Goud",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=158226076",
+    "site": "Wikimedia, CC0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=158226076"
   },
   "image_verified": true,
   "image_checked": true

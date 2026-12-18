@@ -50,13 +50,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "cricket stadium floodlights ball pitch",
-  "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y3JpY2tldCUyMHN0YWRpdW0lMjBmbG9vZGxpZ2h0cyUyMGJhbGwlMjBwaXRjaHxlbnwxfDB8fHwxNzk2MjAyMTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "crowd of people sitting on stadium seats",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1585822754398-04873d4e1f50?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Nnx8Y3JpY2tldCUyMHN0YWRpdW0lMjBmbG9vZGxpZ2h0cyUyMGJhbGwlMjBwaXRjaHxlbnwxfDB8fHwxNzk3NjA5OTc0fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "people on green field during daytime",
   "image_credit": {
-    "name": "Aksh yadav",
-    "url": "https://unsplash.com/@aksh1802?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Ste Clayton",
+    "url": "https://unsplash.com/@stclay?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
-  "image_verified": true
+  "image_verified": true,
+  "image_checked": true
 }

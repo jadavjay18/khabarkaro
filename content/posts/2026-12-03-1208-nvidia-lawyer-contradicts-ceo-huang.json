@@ -29,13 +29,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "microchip semiconductor tech background",
-  "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8bWljcm9jaGlwJTIwc2VtaWNvbmR1Y3RvciUyMHRlY2glMjBiYWNrZ3JvdW5kfGVufDF8MHx8fDE3OTYyNzk5MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "blue circuit board",
+  "vision_checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jensen_Huang_at_NVIDIA_GTC_in_Washington%2C_DC._On_2_December_2026_3.jpg/960px-Jensen_Huang_at_NVIDIA_GTC_in_Washington%2C_DC._On_2_December_2026_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Jensen Huang",
   "image_credit": {
-    "name": "Umberto",
-    "url": "https://unsplash.com/@umby?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "Cjantsch",
+    "url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_NVIDIA_GTC_in_Washington,_DC._On_2_December_2026_3.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
   },
-  "image_verified": true
+  "image_verified": true,
+  "image_checked": true
 }

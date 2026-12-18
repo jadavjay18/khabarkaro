@@ -49,13 +49,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "movie theater screen audience generic",
-  "image": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8bW92aWUlMjB0aGVhdGVyJTIwc2NyZWVuJTIwYXVkaWVuY2UlMjBnZW5lcmljfGVufDF8MHx8fDE3OTYxNzUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "person watching movie",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1643553517154-24eb7fd86437?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NXx8bW92aWUlMjB0aGVhdGVyJTIwc2NyZWVuJTIwYXVkaWVuY2UlMjBnZW5lcmljfGVufDF8MHx8fDE3OTc2MDk4NzB8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "an empty theater with red seats and a projector screen",
   "image_credit": {
-    "name": "Krists Luhaers",
-    "url": "https://unsplash.com/@kristsll?utm_source=khabarkaro&utm_medium=referral",
+    "name": "wong zihoo",
+    "url": "https://unsplash.com/@zihoowong?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
-  "image_verified": true
+  "image_verified": true,
+  "image_checked": true
 }

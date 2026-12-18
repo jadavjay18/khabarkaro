@@ -43,13 +43,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "dictionary book page closeup",
-  "image": "https://images.unsplash.com/photo-1725605819239-16640757df29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8ZGljdGlvbmFyeSUyMGJvb2slMjBwYWdlJTIwY2xvc2V1cHxlbnwxfDB8fHwxNzk2MTA2NzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "A close up of an open book with numbers on it",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1693278616332-66d36a40ffef?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8ZGljdGlvbmFyeSUyMGJvb2slMjBwYWdlJTIwY2xvc2V1cHxlbnwxfDB8fHwxNzk3NjA5NzA3fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "a close up of a text in a book",
   "image_credit": {
-    "name": "Brett Jordan",
-    "url": "https://unsplash.com/@brett_jordan?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Mick Haupt",
+    "url": "https://unsplash.com/@rocinante_11?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
-  "image_verified": true
+  "image_verified": true,
+  "image_checked": true
 }

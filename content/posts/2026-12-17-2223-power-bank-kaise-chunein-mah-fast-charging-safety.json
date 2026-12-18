@@ -25,15 +25,18 @@
         "mAh batata hai ki power bank kitni energy rakh sakta hai. Par charging ke dauraan kuch energy garmi aur voltage badalne mein kharch hoti hai, isliye asli usable capacity likhe number se kaafi kam hoti hai.",
         "Roz ek baar phone charge karna ho to 10000 mAh kaafi hai; safar ya do devices ke liye 20000 mAh behtar rehta hai, par wo bhaari bhi hota hai."
       ],
-      "image": "https://images.unsplash.com/photo-1760708825913-65a50b3dc39b?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTB8fHBvd2VyJTIwYmFua3xlbnwxfDB8fHwxNzk3NTI4MzkxfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "White power bank with three charging cables",
+      "image": "https://m.media-amazon.com/images/I/41OIqgOu5UL._SL500_.jpg",
+      "image_alt": "Amazon Basics 20000 mAh Power Bank",
       "image_credit": {
-        "name": "Andrey Matveev",
-        "url": "https://unsplash.com/@zelebb?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+        "name": "amazon basics",
+        "url": "https://www.amazon.in/dp/B0D96HMLYX?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+        "site": "Amazon.in",
+        "site_url": "https://www.amazon.in/dp/B0D96HMLYX?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1"
       },
-      "image_checked": true
+      "image_checked": true,
+      "image_link": "https://www.amazon.in/dp/B0D96HMLYX?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image_product": true,
+      "vision_checked": true
     },
     {
       "heading": "Fast charging: PD aur Quick Charge",
@@ -42,15 +45,18 @@
         "Fast charging tabhi milti hai jab power bank, cable aur phone teeno ek hi standard support karein, jaise USB Power Delivery (PD) ya Quick Charge. Watt (W) jitna zyada, charging utni tez — agar phone utna support kare.",
         "Type-C port wala power bank lein; isse power bank khud bhi jaldi charge hota hai aur naye phones ke saath aasani rehti hai."
       ],
-      "image": "https://images.unsplash.com/photo-1572721546624-05bf65ad7679?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8dXNiJTIwYyUyMGNhYmxlfGVufDF8MHx8fDE3OTc1MjgzOTJ8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "orange USB cables",
+      "image": "https://m.media-amazon.com/images/I/41zR3YoBE4L._SL500_.jpg",
+      "image_alt": "Portronics Power Shutter 20000mAh 15W Magnetic Wireless Fast Charging Powerbank with in-Built Type…",
       "image_credit": {
-        "name": "Lucian Alexe",
-        "url": "https://unsplash.com/@lucian_alexe?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+        "name": "Portronics",
+        "url": "https://www.amazon.in/dp/B0FS7VFR79?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+        "site": "Amazon.in",
+        "site_url": "https://www.amazon.in/dp/B0FS7VFR79?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1"
       },
-      "image_checked": true
+      "image_checked": true,
+      "image_link": "https://www.amazon.in/dp/B0FS7VFR79?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image_product": true,
+      "vision_checked": true
     },
     {
       "heading": "Ports aur do devices",
@@ -59,7 +65,18 @@
         "Do ya teen output ports ho to phone aur earbuds saath charge ho sakte hain, par dono ko ek saath charge karne par speed bant jaati hai.",
         "Laptop charge karna ho to dekhein ki power bank kaafi watt (jaise 45W ya usse zyada PD) deta hai ya nahi."
       ],
-      "image_checked": true
+      "image_checked": true,
+      "image": "https://m.media-amazon.com/images/I/41iCqz1iacL._SL500_.jpg",
+      "image_alt": "boAt (2026 Launch) Energyshroom PB401 20000 mAh 22.5W Fast Charging Power Bank (4X Output Ports…",
+      "image_credit": {
+        "name": "boAt",
+        "url": "https://www.amazon.in/dp/B0H4RBY9JN?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+        "site": "Amazon.in",
+        "site_url": "https://www.amazon.in/dp/B0H4RBY9JN?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1"
+      },
+      "image_link": "https://www.amazon.in/dp/B0H4RBY9JN?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image_product": true,
+      "vision_checked": true
     },
     {
       "heading": "Safety: nakli power bank se bachein",
@@ -68,7 +85,18 @@
         "Bahut sasta, bina brand ka power bank asli capacity se kaafi kam nikalta hai aur garam hokar khatarnak bhi ho sakta hai. BIS registration mark aur jaane-maane brand wala power bank hi lein.",
         "Phoola hua, bahut garam hone wala ya toota power bank use na karein. Ise dhoop mein ya bistar ke neeche charge na karein."
       ],
-      "image_checked": true
+      "image_checked": true,
+      "image": "https://m.media-amazon.com/images/I/31jFQ6P4WgL._SL500_.jpg",
+      "image_alt": "Ambrane 20000mAh Small Pocket Size Powerbank, Hanging InBuilt Type C Cable, 22.5W Fast Charging…",
+      "image_credit": {
+        "name": "Ambrane",
+        "url": "https://www.amazon.in/dp/B0DSC4YJRD?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+        "site": "Amazon.in",
+        "site_url": "https://www.amazon.in/dp/B0DSC4YJRD?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1"
+      },
+      "image_link": "https://www.amazon.in/dp/B0DSC4YJRD?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image_product": true,
+      "vision_checked": true
     },
     {
       "heading": "Flight aur roz ka use",
@@ -77,15 +105,18 @@
         "Flight mein power bank check-in bag mein nahi, sirf cabin bag mein le jaane ki anumati hoti hai, aur badi capacity par seema bhi hoti hai. Airline ke niyam safar se pehle check karein.",
         "Power bank ko bilkul khaali hone se pehle charge karte rehna uski battery ke liye achha hai."
       ],
-      "image": "https://images.unsplash.com/photo-1789441258402-663633a6202d?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8OHx8YWlycG9ydCUyMHRyYXZlbCUyMGJhZ3xlbnwxfDB8fHwxNzk3NTI4Mzk3fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "A green duffel bag with a retractable handle in a busy airport terminal",
+      "image": "https://m.media-amazon.com/images/I/41OIqgOu5UL._SL500_.jpg",
+      "image_alt": "Amazon Basics 20000 mAh Power Bank",
       "image_credit": {
-        "name": "MChe Lee",
-        "url": "https://unsplash.com/@mclee?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+        "name": "amazon basics",
+        "url": "https://www.amazon.in/dp/B0D96HMLYX?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+        "site": "Amazon.in",
+        "site_url": "https://www.amazon.in/dp/B0D96HMLYX?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1"
       },
-      "image_checked": true
+      "image_checked": true,
+      "image_link": "https://www.amazon.in/dp/B0D96HMLYX?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image_product": true,
+      "vision_checked": true
     }
   ],
   "why_it_matters": "Power bank chhoti cheez lagti hai, par galat choice se ya to phone dheere charge hota hai ya safety ka khatra hota hai. Sahi capacity, sahi fast charging standard aur branded, BIS wala power bank — yahi teen baatein yaad rakhein.",
@@ -107,13 +138,13 @@
       "a": "Charging rok dein. Bahut garam ya phoola hua power bank use na karein."
     }
   ],
-  "image": "https://images.unsplash.com/photo-1766639214308-759e9993574d?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTd8fHBvd2VyJTIwYmFuayUyMGNoYXJnaW5nJTIwcGhvbmV8ZW58MXwwfHx8MTc5NzUyODM5MXww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-  "image_alt": "Smartphone and wireless charger on a textured surface",
+  "image": "https://m.media-amazon.com/images/I/31ma3UQESZL._SL500_.jpg",
+  "image_alt": "Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Smart 12 Layer Protection|Type C Input &…",
   "image_credit": {
-    "name": "VD Photography",
-    "url": "https://unsplash.com/@vdphotography?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "Xiaomi",
+    "url": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+    "site": "Amazon.in",
+    "site_url": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1"
   },
   "image_verified": true,
   "image_checked": true,
@@ -132,5 +163,9 @@
       "image": "https://m.media-amazon.com/images/I/31bNcz4kMlL._SL500_.jpg",
       "asin": "B0CQK43DGH"
     }
-  ]
+  ],
+  "image_link": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+  "image_product": true,
+  "vision_checked": true,
+  "amazon_photos": true
 }

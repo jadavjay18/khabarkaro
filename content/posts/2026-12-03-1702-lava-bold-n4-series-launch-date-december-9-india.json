@@ -49,13 +49,6 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "budget smartphone display screen",
-  "image": "https://images.unsplash.com/photo-1621330396167-b3d451b9b83b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8YnVkZ2V0JTIwc21hcnRwaG9uZSUyMGRpc3BsYXklMjBzY3JlZW58ZW58MXwwfHx8MTc5NjI5NzUyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "person holding iphone 6 with blue and red iphone case",
-  "image_credit": {
-    "name": "Đức Trịnh",
-    "url": "https://unsplash.com/@duc154?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true
+  "vision_checked": true,
+  "image_checked": true
 }
