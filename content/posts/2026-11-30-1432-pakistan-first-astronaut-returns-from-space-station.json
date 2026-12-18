@@ -43,8 +43,5 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "space station",
-  "image_removed": "mismatch",
-  "photo_subject": "Tiangong space station",
-  "vision_checked": true,
-  "image_checked": true
+  "photo_subject": "Tiangong space station"
 }

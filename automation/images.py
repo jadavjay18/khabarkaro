@@ -543,8 +543,9 @@ def find_photo(query, log, title=None, sensitive=False, subject=None, context=No
 
 
 # --- PIB: official Government of India press-release photos (free to reuse with credit) ---
-PIB_RSS = "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+PIB_RSS = "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
 _PIB_ITEMS = None
+_PIB_ASKS = 0
 _PIB_STOP = {"minister", "ministry", "prime", "india", "indian", "government", "shri", "union", "national",
              "with", "from", "that", "this", "today", "will", "over", "during", "inaugurates", "launches",
              "addresses", "says", "said", "meeting", "development", "scheme", "president", "first", "news",
@@ -567,22 +568,49 @@ def _pib_items(log):
                 if t and l:
                     clean = lambda x: html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", x)).strip()
                     _PIB_ITEMS.append((clean(t.group(1)), clean(l.group(1))))
-            log(f"  pib: {len(_PIB_ITEMS)} press releases in feed")
+            log(f"  pib: {len(_PIB_ITEMS)} press releases in feed (HTTP {r.status_code}, {len(r.text)} bytes)")
         except Exception as e:
             log(f"  pib: feed error {e}")
     return _PIB_ITEMS
 
 
+def _pib_match(title, subject, items, log):
+    """Ask Gemini which PIB release (Hindi or English) is about the same event."""
+    global _PIB_ASKS
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key or not items or _PIB_ASKS >= 8:
+        return None
+    _PIB_ASKS += 1
+    lst = "\n".join(f"{i + 1}. {t}" for i, (t, _) in enumerate(items))
+    prompt = ("News headline (Hinglish): \"" + title + "\"" + (f" (main subject: {subject})" if subject else "") +
+              "\nGovernment of India press releases (may be in Hindi):\n" + lst +
+              "\nWhich release is about the SAME event as the headline? Reply with only its number, or 0 if none is.")
+    for model in _vision_models():
+        try:
+            rr = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                               headers={"x-goog-api-key": key}, timeout=40,
+                               json={"contents": [{"role": "user", "parts": [{"text": prompt}]}]})
+            if rr.status_code != 200:
+                continue
+            txt = rr.json()["candidates"][0]["content"]["parts"][0]["text"]
+            m = re.search(r"\d+", txt)
+            n = int(m.group()) if m else 0
+            if 1 <= n <= len(items):
+                log(f"  pib: Gemini matched release {n}")
+                return items[n - 1]
+            return None
+        except Exception as e:
+            log(f"  pib: match error {e}")
+    return None
+
+
 def pib_photo(title, subject, log):
     """Photo from the matching PIB press release (same event), AI-checked."""
-    want = _pib_words(title) | _pib_words(subject)
-    best = None
-    for t, link in _pib_items(log):
-        n = len(want & _pib_words(t))
-        if n >= 2 and (best is None or n > best[0]):
-            best = (n, t, link)
-    if not best:
+    items = _pib_items(log)
+    hit = _pib_match(title, subject, items, log)
+    if not hit:
         return None
+    best = (0, hit[0], hit[1])
     _, rel_title, link = best
     try:
         r = requests.get(link, timeout=25, headers={"User-Agent": "Mozilla/5.0 (KhabarKaro bot)"})
