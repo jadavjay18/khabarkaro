@@ -31,5 +31,15 @@
   "generated_by": "gemini-3.8-flash",
   "image_query": "hindu temple gopuram",
   "image_removed": "mismatch",
-  "photo_subject": "Tirumala Venkateswara Temple"
+  "photo_subject": "Tirumala Venkateswara Temple",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/A_View_of_Tirumala_Venkateswara_Temple.JPG/960px-A_View_of_Tirumala_Venkateswara_Temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Tirumala Venkateswara Temple",
+  "image_credit": {
+    "name": "Adityamadhav83",
+    "url": "https://commons.wikimedia.org/wiki/File:A_View_of_Tirumala_Venkateswara_Temple.JPG",
+    "site": "Wikimedia Commons, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -44,5 +44,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "gold jewellery",
   "image_removed": "mismatch",
-  "photo_subject": ""
+  "photo_subject": "",
+  "image": "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8Z29sZCUyMGpld2VsbGVyeXxlbnwxfDB8fHwxNzk3NjA1NjgzfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "woman in black tube top wearing gold necklace",
+  "image_credit": {
+    "name": "Eric Fung",
+    "url": "https://unsplash.com/@eclf?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

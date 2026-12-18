@@ -1,50 +1,70 @@
-19:30:53 feed ok   The Hindu (india): 40 recent items
-19:30:53 feed ok   Times of India (india): 38 recent items
-19:30:54 feed ok   Hindustan Times (india): 40 recent items
-19:30:54 feed ok   NDTV (india): 20 recent items
-19:30:54 feed ok   India Today (india): 31 recent items
-19:30:54 feed ok   BBC News (world): 12 recent items
-19:30:54 feed ok   The Hindu (world): 28 recent items
-19:30:54 feed ok   Al Jazeera (world): 25 recent items
-19:30:54 feed ok   Hindustan Times (world): 40 recent items
-19:30:55 feed ok   BBC News (world): 6 recent items
-19:30:55 feed ok   Gadgets 360 (tech): 23 recent items
-19:30:55 feed ok   The Hindu (tech): 10 recent items
-19:30:55 feed ok   Hindustan Times (tech): 3 recent items
-19:30:55 feed ok   Mint (tech): 7 recent items
-19:30:55 feed ok   BBC News (tech): 4 recent items
-19:30:55 feed ok   Mint (business): 10 recent items
-19:30:55 feed ok   Economic Times (business): 36 recent items
-19:30:55 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:30:55 feed ok   BBC News (business): 9 recent items
-19:30:56 feed ok   ESPNcricinfo (sports): 12 recent items
-19:30:56 feed ok   The Hindu (sports): 18 recent items
-19:30:56 feed ok   Times of India (sports): 18 recent items
-19:30:56 feed ok   Hindustan Times (sports): 9 recent items
-19:30:56 feed ok   The Hindu (entertainment): 16 recent items
-19:30:56 feed ok   Hindustan Times (entertainment): 37 recent items
-19:30:57 feed ok   NDTV (entertainment): 36 recent items
-19:30:57 feed ok   Times of India (entertainment): 20 recent items
-19:30:58 feed ok   News18 (entertainment): 22 recent items
-19:30:58 feed ok   ET Auto (auto): 1 recent items
-19:30:59 feed ok   Rushlane (auto): 5 recent items
-19:30:59 feed ok   CarToq (auto): 9 recent items
-19:30:59 feed ok   Gaadiwaadi (auto): 7 recent items
-19:30:59 feed ok   Hindustan Times (viral): 14 recent items
-19:30:59 feed ok   NDTV (viral): 9 recent items
-19:31:00 feed ok   News18 (viral): 26 recent items
-19:31:00 feed ok   The Better India (viral): 5 recent items
-19:31:00 collected 686 items from 36 feeds
-19:31:01 category queue (longest waiting first): india, viral, entertainment, sports, world, auto, tech, business
-19:31:01 candidate (3 sources: Hindustan Times, The Hindu, Times of India): Modi, new Israel PM talk over phone; both reaffirm further strengthening of ties
-19:31:06 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:06 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-19:33:07 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:06   draft too short (406 words) - asking for a fuller version
-19:37:06 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-19:38:29   image: no matching Unsplash photo for 'diplomatic telephone call office'
-19:38:31   image: no matching Unsplash photo for 'diplomatic telephone'
-19:38:31   image: no photo clearly matches — headline card will be used
-19:38:32   image: Unsplash photo for 'india city street' by Sohan Shingade
-19:38:32   PUBLISHED news: PM Narendra Modi Ne Israel Ke Naye PM Gadi Eisenkot Se Ki Telephonic Baat, Deep Ties Par Diya Zor  -> 2026-12-18-1938-pm-modi-israel-pm-gadi-eisenkot-phone-call.json (products: 0, sensitive: True)
-19:38:32 done: 1 published, 1 tried
+20:24:32 feed ok   The Hindu (india): 40 recent items
+20:24:32 feed ok   Times of India (india): 37 recent items
+20:24:32 feed ok   Hindustan Times (india): 40 recent items
+20:24:33 feed ok   NDTV (india): 20 recent items
+20:24:33 feed ok   India Today (india): 31 recent items
+20:24:33 feed ok   BBC News (world): 12 recent items
+20:24:33 feed ok   The Hindu (world): 29 recent items
+20:24:33 feed ok   Al Jazeera (world): 25 recent items
+20:24:33 feed ok   Hindustan Times (world): 40 recent items
+20:24:33 feed ok   BBC News (world): 6 recent items
+20:24:33 feed ok   Gadgets 360 (tech): 25 recent items
+20:24:33 feed ok   The Hindu (tech): 10 recent items
+20:24:33 feed ok   Hindustan Times (tech): 3 recent items
+20:24:33 feed ok   Mint (tech): 8 recent items
+20:24:33 feed ok   BBC News (tech): 4 recent items
+20:24:33 feed ok   Mint (business): 11 recent items
+20:24:33 feed ok   Economic Times (business): 36 recent items
+20:24:33 feed ok   The Hindu BusinessLine (business): 40 recent items
+20:24:34 feed ok   BBC News (business): 8 recent items
+20:24:34 feed ok   ESPNcricinfo (sports): 11 recent items
+20:24:34 feed ok   The Hindu (sports): 18 recent items
+20:24:34 feed ok   Times of India (sports): 17 recent items
+20:24:34 feed ok   Hindustan Times (sports): 5 recent items
+20:24:34 feed ok   The Hindu (entertainment): 17 recent items
+20:24:34 feed ok   Hindustan Times (entertainment): 35 recent items
+20:24:34 feed ok   NDTV (entertainment): 38 recent items
+20:24:34 feed ok   Times of India (entertainment): 20 recent items
+20:24:35 feed ok   News18 (entertainment): 23 recent items
+20:24:35 feed ok   ET Auto (auto): 0 recent items
+20:24:36 feed ok   Rushlane (auto): 0 recent items
+20:24:36 feed ok   CarToq (auto): 8 recent items
+20:24:36 feed ok   Gaadiwaadi (auto): 7 recent items
+20:24:36 feed ok   Hindustan Times (viral): 12 recent items
+20:24:36 feed ok   NDTV (viral): 10 recent items
+20:24:37 feed ok   News18 (viral): 28 recent items
+20:24:37 feed ok   The Better India (viral): 5 recent items
+20:24:37 collected 679 items from 36 feeds
+20:24:38   image: Wikimedia Commons photo of 'Tirumala Venkateswara Temple' (CC BY-SA 3.0) by Adityamadhav83
+20:24:40   image: no matching Unsplash photo for 'cinema hall audience'
+20:24:41   image: no matching Unsplash photo for 'cinema hall'
+20:24:41   image: Openverse photo for 'cinema hall' (CC BY-SA 4.0) by Ragib Hasan (en:User:Ragib)
+20:24:42   image: Unsplash photo for 'electric scooter india' by Ather Energy
+20:24:43   image: Unsplash photo for 'gold jewellery' by Eric Fung
+20:24:44   image: Openverse photo for 'Chiranjeevi' (CC BY 2.0) by soham_pablo
+20:24:44   image: Openverse photo for 'Tiangong space station' (CC BY-SA 4.0) by Shujianyang
+20:24:45   image: Openverse photo for 'Rajya Sabha' (CC BY-SA 3.0) by Taraprasad Jena
+20:24:46   image: Openverse photo for 'Donald Trump' (CC BY-SA 2.0) by Michael Vadon
+20:24:47   image: no matching Unsplash photo for 'bollywood event'
+20:24:48   image: Openverse photo for 'bollywood event' (CC BY 2.0) by reynolds.james.e
+20:24:48   image: Openverse photo for 'Cheetah' (CC BY-SA 2.0) by CarolineG2011
+20:24:48   image: Openverse photo for 'National Security Agency' (CC BY 2.0) by Ryan Somma
+20:24:49   image: Openverse photo for 'Clean Energy' (CC BY 2.0) by JeepersMedia
+20:24:49   image: Wikimedia Commons photo of 'Sharad Pawar' (Public domain) by Sharad_Pawar,_Minister_of_Agriculture.jpg: U.S. Department o
+20:24:50   image: Openverse photo for 'Bombay Stock Exchange' (CC BY 2.0) by Niyantha
+20:24:51   image: Unsplash photo for 'electric scooter' by Jonas Jacobsson
+20:24:51   image: Wikimedia Commons photo of 'Apple Park' (CC BY-SA 4.0) by Daniel L. Lu (user:dllu)
+20:24:52   image: Unsplash photo for 'power bank charging phone' by Sai Balaji Varma Gadhiraju
+20:24:52   image: Openverse photo for 'Ishan Kishan' (Public Domain) by ForwardDefensive
+20:24:53   image: Unsplash photo for 'airport departure board' by CHUTTERSNAP
+20:24:54   image: Wikimedia Commons photo of 'Amaravati' (CC BY-SA 4.0) by IM3847
+20:24:54 category queue (longest waiting first): viral, entertainment, sports, world, auto, tech, business, india
+20:24:54 candidate (3 sources: Hindustan Times, NDTV, News18): Tesla Gives Its Driving Display A Christmas Makeover, Elon Musk Reacts To The Festive Surprise
+20:24:59 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:25:42   amazon: card for 'car dashboard accessories': Solar Car Dashboard Air Freshener with Rotating Perfume Diff
+20:25:43   amazon: card for 'car mobile holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
+20:25:43   amazon: search 'car interior lights' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+20:25:43   embeds: https://twitter.com/elonmusk/status/2133792828463489118, https://twitter.com/elonmusk/status/2133804453341868472
+20:25:43   image: Wikimedia Commons photo of 'Tesla Model Y' (CC BY-SA 4.0) by Alexander Migl
+20:25:43   PUBLISHED news: Tesla In-Car Display Ko Mila Festive Look: Elon Musk Ne Bataya Winter Wonderland Mode  -> 2026-12-18-2025-tesla-driving-display-christmas-makeover-winter-wonderland-mode.json (products: 3, sensitive: False)
+20:25:43 done: 1 published, 1 tried

@@ -44,5 +44,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "cyber security code",
   "image_removed": "mismatch",
-  "photo_subject": "National Security Agency"
+  "photo_subject": "National Security Agency",
+  "image": "https://live.staticflickr.com/4131/5175342301_1da6cc2d79_b.jpg",
+  "image_alt": "National Security Agency - They Served in Silence",
+  "image_credit": {
+    "name": "Ryan Somma",
+    "url": "https://www.flickr.com/photos/14405058@N08/5175342301",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/14405058@N08/5175342301"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

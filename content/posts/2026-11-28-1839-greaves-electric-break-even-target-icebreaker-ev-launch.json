@@ -48,5 +48,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "electric scooter india",
   "image_removed": "mismatch",
-  "photo_subject": ""
+  "photo_subject": "",
+  "image": "https://images.unsplash.com/photo-1623079478319-945f25f0a97b?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8ZWxlY3RyaWMlMjBzY29vdGVyJTIwaW5kaWF8ZW58MXwwfHx8MTc5NzYwNTY4Mnww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "man in white t-shirt and black shorts riding blue motor scooter",
+  "image_credit": {
+    "name": "Ather Energy",
+    "url": "https://unsplash.com/@atherenergy?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

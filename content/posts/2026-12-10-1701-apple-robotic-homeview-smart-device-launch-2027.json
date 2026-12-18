@@ -85,5 +85,15 @@
     "Gadgets 360"
   ],
   "image_removed": "mismatch",
-  "photo_subject": "Apple Park"
+  "photo_subject": "Apple Park",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/960px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Apple Park",
+  "image_credit": {
+    "name": "Daniel L. Lu (user:dllu)",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

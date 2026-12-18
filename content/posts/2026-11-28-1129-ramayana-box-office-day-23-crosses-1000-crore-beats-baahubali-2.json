@@ -45,5 +45,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "cinema hall audience",
   "image_removed": "mismatch",
-  "photo_subject": ""
+  "photo_subject": "",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Balaka_cinema_hall_near_Dhaka_New_Market_by_Ragib.jpg",
+  "image_alt": "Balaka cinema hall near Dhaka New Market by Ragib",
+  "image_credit": {
+    "name": "Ragib Hasan (en:User:Ragib)",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=5521495",
+    "site": "Wikimedia, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=5521495"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

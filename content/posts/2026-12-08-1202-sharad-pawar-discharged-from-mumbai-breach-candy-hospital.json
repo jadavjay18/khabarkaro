@@ -30,5 +30,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "hospital building",
   "image_removed": "mismatch",
-  "photo_subject": "Sharad Pawar"
+  "photo_subject": "Sharad Pawar",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sharad_Pawar%2C_Minister_of_AgricultureCrop.jpg/960px-Sharad_Pawar%2C_Minister_of_AgricultureCrop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Sharad Pawar",
+  "image_credit": {
+    "name": "Sharad_Pawar,_Minister_of_Agriculture.jpg: U.S. Department o",
+    "url": "https://commons.wikimedia.org/wiki/File:Sharad_Pawar,_Minister_of_AgricultureCrop.jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
