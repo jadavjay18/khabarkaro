@@ -1,45 +1,43 @@
-14:31:00 feed ok   The Hindu (india): 40 recent items
-14:31:00 feed ok   Times of India (india): 40 recent items
-14:31:00 feed ok   Hindustan Times (india): 40 recent items
-14:31:01 feed ok   NDTV (india): 20 recent items
-14:31:01 feed ok   India Today (india): 30 recent items
-14:31:01 feed ok   BBC News (world): 17 recent items
-14:31:01 feed ok   The Hindu (world): 22 recent items
-14:31:01 feed ok   Al Jazeera (world): 25 recent items
-14:31:01 feed ok   Hindustan Times (world): 40 recent items
-14:31:01 feed ok   BBC News (world): 3 recent items
-14:31:01 feed ok   Gadgets 360 (tech): 11 recent items
-14:31:02 feed ok   The Hindu (tech): 10 recent items
-14:31:02 feed ok   Hindustan Times (tech): 1 recent items
-14:31:02 feed ok   Mint (tech): 4 recent items
-14:31:02 feed ok   BBC News (tech): 5 recent items
-14:31:02 feed ok   Mint (business): 7 recent items
-14:31:02 feed ok   Economic Times (business): 35 recent items
-14:31:02 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:02 feed ok   BBC News (business): 8 recent items
-14:31:03 feed ok   ESPNcricinfo (sports): 6 recent items
-14:31:03 feed ok   The Hindu (sports): 5 recent items
-14:31:03 feed ok   Times of India (sports): 14 recent items
-14:31:03 feed ok   Hindustan Times (sports): 9 recent items
-14:31:04 feed ok   The Hindu (entertainment): 12 recent items
-14:31:04 feed ok   Hindustan Times (entertainment): 24 recent items
-14:31:04 feed ok   NDTV (entertainment): 22 recent items
-14:31:04 feed ok   Times of India (entertainment): 20 recent items
-14:31:05 feed ok   News18 (entertainment): 13 recent items
-14:31:05 feed ok   ET Auto (auto): 1 recent items
-14:31:06 feed ok   Rushlane (auto): 4 recent items
-14:31:07 feed ok   CarToq (auto): 7 recent items
-14:31:07 feed ok   Gaadiwaadi (auto): 5 recent items
-14:31:08 feed ok   Hindustan Times (viral): 9 recent items
-14:31:08 feed ok   NDTV (viral): 8 recent items
-14:31:09 feed ok   News18 (viral): 12 recent items
-14:31:09 feed ok   The Better India (viral): 4 recent items
-14:31:09 collected 573 items from 36 feeds
-14:31:09 category queue (longest waiting first): tech, business, india, viral, entertainment, world, auto
-14:31:09 candidate (2 sources: Gadgets 360, The Hindu): Google Search Requires Users to Sign In to Access Results Beyond First Three Pages on Desktop: Report
-14:32:34   draft too short (391 words) - asking for a fuller version
-14:32:55   amazon: card for 'wireless mouse for laptop': ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Batter
-14:32:56   amazon: card for 'laptop stand adjustable': Zebronics-NS1000 Laptop Stand Featuring Foldable Design, Ant
-14:32:58   image: Openverse photo for 'Google Search' (CC BY 2.0) by Sean MacEntee
-14:32:58   PUBLISHED news: Google Search par ab sign in zaroori? Desktop par 3 pages ke baad dikh raha block  -> 2026-12-18-1432-google-search-desktop-sign-in-prompt-restriction.json (products: 2, sensitive: False)
-14:32:58 done: 1 published, 1 tried
+17:00:55 feed ok   The Hindu (india): 40 recent items
+17:00:55 feed ok   Times of India (india): 40 recent items
+17:00:56 feed ok   Hindustan Times (india): 40 recent items
+17:00:56 feed ok   NDTV (india): 20 recent items
+17:00:56 feed ok   India Today (india): 30 recent items
+17:00:56 feed ok   BBC News (world): 15 recent items
+17:00:56 feed ok   The Hindu (world): 24 recent items
+17:00:56 feed ok   Al Jazeera (world): 25 recent items
+17:00:57 feed ok   Hindustan Times (world): 40 recent items
+17:00:57 feed ok   BBC News (world): 5 recent items
+17:00:57 feed ok   Gadgets 360 (tech): 16 recent items
+17:00:57 feed ok   The Hindu (tech): 10 recent items
+17:00:57 feed ok   Hindustan Times (tech): 2 recent items
+17:00:57 feed ok   Mint (tech): 7 recent items
+17:00:58 feed ok   BBC News (tech): 4 recent items
+17:00:58 feed ok   Mint (business): 12 recent items
+17:00:58 feed ok   Economic Times (business): 36 recent items
+17:00:58 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:00:58 feed ok   BBC News (business): 8 recent items
+17:00:59 feed ok   ESPNcricinfo (sports): 7 recent items
+17:00:59 feed ok   The Hindu (sports): 6 recent items
+17:00:59 feed ok   Times of India (sports): 18 recent items
+17:00:59 feed ok   Hindustan Times (sports): 9 recent items
+17:00:59 feed ok   The Hindu (entertainment): 14 recent items
+17:00:59 feed ok   Hindustan Times (entertainment): 32 recent items
+17:00:59 feed ok   NDTV (entertainment): 26 recent items
+17:00:59 feed ok   Times of India (entertainment): 20 recent items
+17:01:00 feed ok   News18 (entertainment): 19 recent items
+17:01:00 feed ok   ET Auto (auto): 1 recent items
+17:01:01 feed ok   Rushlane (auto): 5 recent items
+17:01:02 feed ok   CarToq (auto): 11 recent items
+17:01:02 feed ok   Gaadiwaadi (auto): 6 recent items
+17:01:02 feed ok   Hindustan Times (viral): 13 recent items
+17:01:02 feed ok   NDTV (viral): 10 recent items
+17:01:03 feed ok   News18 (viral): 18 recent items
+17:01:03 feed ok   The Better India (viral): 5 recent items
+17:01:03 collected 634 items from 36 feeds
+17:01:04 category queue (longest waiting first): business, india, viral, entertainment, sports, world, auto, tech
+17:01:04 candidate (2 sources: Economic Times, The Hindu BusinessLine): AP SIPB clears investment proposals worth ₹1.20 lakh crore
+17:02:26 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:03:24   image: Openverse photo for 'Lakh Crore' (CC0) by Rudolph.A.furtado
+17:03:24   PUBLISHED news: AP SIPB Ne 1.20 Lakh Crore Ke Investment Proposals Ko Di Manzuri, Banenge Hazaron Jobs  -> 2026-12-18-1703-ap-sipb-approves-investment-proposals-1-lakh-crore.json (products: 0, sensitive: False)
+17:03:24 done: 1 published, 1 tried
