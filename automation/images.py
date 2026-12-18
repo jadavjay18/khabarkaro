@@ -450,7 +450,9 @@ def _ask_vision(image_url, context, log):
         "the named person (the right person), the named place/building/organisation, or the exact kind of object "
         "(e.g. an Indian mixer grinder, not a coffee maker). Say false for: a different person or object type, an "
         "unrelated scene, a cartoon/caricature/meme, a logo or text-only image, or anything that could mislead readers. "
-        "A generic photo is fine only if it clearly shows the topic's main thing. "
+        "A photo of the story's main place, organisation, product, vehicle or setting is fine when it clearly relates "
+        "(e.g. a container port for a trade-deal story, the space station for an astronaut story, the company's "
+        "scooter for an EV company story). A generic photo is fine only if it clearly shows the topic's main thing. "
         'Reply JSON only: {"match": true or false, "shows": "what the photo shows, max 8 words"}'
     )
     body = {"contents": [{"role": "user", "parts": [{"inline_data": {"mime_type": mime, "data": data}}, {"text": prompt}]}],
