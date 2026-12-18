@@ -45,14 +45,6 @@
   "image_query": "space station",
   "image_removed": "mismatch",
   "photo_subject": "Tiangong space station",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tiangong_Space_Station_Rendering_2022.07.jpg",
-  "image_alt": "Tiangong Space Station Rendering 2022.07",
-  "image_credit": {
-    "name": "Shujianyang",
-    "url": "https://commons.wikimedia.org/w/index.php?curid=121057752",
-    "site": "Wikimedia, CC BY-SA 4.0",
-    "site_url": "https://commons.wikimedia.org/w/index.php?curid=121057752"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }

@@ -44,13 +44,6 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "shipping containers cargo port trade",
-  "image": "https://images.unsplash.com/photo-1678182451047-196f22a4143e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c2hpcHBpbmclMjBjb250YWluZXJzJTIwY2FyZ28lMjBwb3J0JTIwdHJhZGV8ZW58MXwwfHx8MTc5NTc2MzI1MHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a large amount of containers are stacked on top of each other",
-  "image_credit": {
-    "name": "Ali Mkumbwa",
-    "url": "https://unsplash.com/@mkumbwajr?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true
+  "vision_checked": true,
+  "image_checked": true
 }

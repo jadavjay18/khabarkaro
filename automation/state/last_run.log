@@ -1,60 +1,144 @@
-20:50:59 feed ok   The Hindu (india): 40 recent items
-20:50:59 feed ok   Times of India (india): 37 recent items
-20:50:59 feed ok   Hindustan Times (india): 40 recent items
-20:50:59 feed ok   NDTV (india): 20 recent items
-20:50:59 feed ok   India Today (india): 30 recent items
-20:50:59 feed ok   BBC News (world): 12 recent items
-20:50:59 feed ok   The Hindu (world): 30 recent items
-20:51:00 feed ok   Al Jazeera (world): 25 recent items
-20:51:00 feed ok   Hindustan Times (world): 40 recent items
-20:51:00 feed ok   BBC News (world): 6 recent items
-20:51:00 feed ok   Gadgets 360 (tech): 27 recent items
-20:51:00 feed ok   The Hindu (tech): 10 recent items
-20:51:00 feed ok   Hindustan Times (tech): 3 recent items
-20:51:00 feed ok   Mint (tech): 8 recent items
-20:51:01 feed ok   BBC News (tech): 4 recent items
-20:51:01 feed ok   Mint (business): 11 recent items
-20:51:01 feed ok   Economic Times (business): 36 recent items
-20:51:01 feed ok   The Hindu BusinessLine (business): 40 recent items
-20:51:01 feed ok   BBC News (business): 8 recent items
-20:51:02 feed ok   ESPNcricinfo (sports): 12 recent items
-20:51:02 feed ok   The Hindu (sports): 19 recent items
-20:51:02 feed ok   Times of India (sports): 17 recent items
-20:51:02 feed ok   Hindustan Times (sports): 4 recent items
-20:51:02 feed ok   The Hindu (entertainment): 18 recent items
-20:51:02 feed ok   Hindustan Times (entertainment): 32 recent items
-20:51:02 feed ok   NDTV (entertainment): 37 recent items
-20:51:02 feed ok   Times of India (entertainment): 20 recent items
-20:51:03 feed ok   News18 (entertainment): 23 recent items
-20:51:03 feed ok   ET Auto (auto): 0 recent items
-20:51:04 feed ok   Rushlane (auto): 0 recent items
-20:51:04 feed ok   CarToq (auto): 7 recent items
-20:51:05 feed ok   Gaadiwaadi (auto): 7 recent items
-20:51:05 feed ok   Hindustan Times (viral): 13 recent items
-20:51:05 feed ok   NDTV (viral): 10 recent items
-20:51:06 feed ok   News18 (viral): 29 recent items
-20:51:06 feed ok   The Better India (viral): 5 recent items
-20:51:06 collected 680 items from 36 feeds
-20:51:06   image: Wikimedia Commons photo of 'Parliament House New Delhi' (GODL-India) by Vice President's Secretariat
-20:51:07   image: no free Commons photo for 'Kashmera Shah'
-20:51:08   image: no free Commons photo for 'Mike Waltz'
-20:51:09   image: no free Commons photo for 'Ambedkar statue'
-20:51:09   image: Openverse photo for 'Ambedkar statue' (CC BY-SA 4.0) by संदेश हिवाळे
-20:51:09   image: no free Commons photo for 'Prague Castle'
-20:51:09   image: Openverse photo for 'Prague Castle' (CC BY 2.0) by Jim Linwood
-20:51:10   image: Wikimedia Commons photo of 'Parliament Hill Ottawa' (CC BY 4.0) by Acediscovery
-20:51:10   image: no free Commons photo for 'Disha Patani'
-20:51:10   image: Openverse photo for 'Disha Patani' (CC BY 4.0) by https://www.goodfon.com/user/ralph4u2/
-20:51:11   image: no free Commons photo for 'Supreme Court of India'
-20:51:11   image: Openverse photo for 'Supreme Court of India' (CC BY-SA 3.0) by Legaleagle86
-20:51:11   image: no free Commons photo for 'James Comey'
-20:51:12   image: Openverse photo for 'James Comey' (CC BY 2.0) by DonkeyHotey
-20:51:12   image: no free Commons photo for 'Saif Ali Khan'
-20:51:12   image: Openverse photo for 'Saif Ali Khan' (CC BY 2.0) by Reliance Digital Store
-20:51:12   image: no free Commons photo for 'Xi Jinping Trump'
-20:51:13   image: Wikimedia Commons photo of 'Narendra Modi' (GODL-India) by Prime Minister's Office
-20:51:13 category queue (longest waiting first): entertainment, sports, world, tech, business, india, auto, viral
-20:51:13 candidate (3 sources: Gadgets 360, Hindustan Times, NDTV): Adhure Hum Adhure Tum Trailer: Imran Khan, Bhumi Pednekar, Gurfateh Pirzada Serve Love, Divorce And A Messy Triangle
-20:52:47   image: tragedy-related story — headline card only
-20:52:47   PUBLISHED news: Adhure Hum Adhure Tum Trailer: Imran Khan Ka Rom-Com Comeback, Netflix Par Hogi Release  -> 2026-12-18-2052-imran-khan-adhure-hum-adhure-tum-trailer-netflix.json (products: 0, sensitive: True)
-20:52:47 done: 1 published, 1 tried
+21:02:21 feed ok   The Hindu (india): 40 recent items
+21:02:21 feed ok   Times of India (india): 37 recent items
+21:02:21 feed ok   Hindustan Times (india): 40 recent items
+21:02:22 feed ok   NDTV (india): 20 recent items
+21:02:22 feed ok   India Today (india): 30 recent items
+21:02:23 feed ok   BBC News (world): 12 recent items
+21:02:23 feed ok   The Hindu (world): 31 recent items
+21:02:23 feed ok   Al Jazeera (world): 25 recent items
+21:02:23 feed ok   Hindustan Times (world): 38 recent items
+21:02:23 feed ok   BBC News (world): 6 recent items
+21:02:24 feed ok   Gadgets 360 (tech): 27 recent items
+21:02:24 feed ok   The Hindu (tech): 10 recent items
+21:02:24 feed ok   Hindustan Times (tech): 3 recent items
+21:02:24 feed ok   Mint (tech): 7 recent items
+21:02:24 feed ok   BBC News (tech): 4 recent items
+21:02:25 feed ok   Mint (business): 12 recent items
+21:02:25 feed ok   Economic Times (business): 36 recent items
+21:02:25 feed ok   The Hindu BusinessLine (business): 40 recent items
+21:02:25 feed ok   BBC News (business): 8 recent items
+21:02:26 feed ok   ESPNcricinfo (sports): 13 recent items
+21:02:26 feed ok   The Hindu (sports): 19 recent items
+21:02:26 feed ok   Times of India (sports): 17 recent items
+21:02:26 feed ok   Hindustan Times (sports): 4 recent items
+21:02:27 feed ok   The Hindu (entertainment): 18 recent items
+21:02:27 feed ok   Hindustan Times (entertainment): 30 recent items
+21:02:27 feed ok   NDTV (entertainment): 37 recent items
+21:02:27 feed ok   Times of India (entertainment): 20 recent items
+21:02:28 feed ok   News18 (entertainment): 25 recent items
+21:02:28 feed ok   ET Auto (auto): 0 recent items
+21:02:29 feed ok   Rushlane (auto): 6 recent items
+21:02:29 feed ok   CarToq (auto): 7 recent items
+21:02:30 feed ok   Gaadiwaadi (auto): 7 recent items
+21:02:30 feed ok   Hindustan Times (viral): 13 recent items
+21:02:30 feed ok   NDTV (viral): 10 recent items
+21:02:31 feed ok   News18 (viral): 29 recent items
+21:02:31 feed ok   The Better India (viral): 5 recent items
+21:02:31 collected 686 items from 36 feeds
+21:02:41   vision: OK  (Tirumala Tirupati Venkateswara Temple) for 'Chennai Ke Industrialist Ne Tirumala Mandir Ko Diya 121 Kg G'
+21:02:48   vision: NO  (chess pieces on a chessboard) for 'World Chess Championship: Gukesh aur Sindarov ke beech Game '
+21:02:48   image: AI check says wrong photo on 2026-11-27-0059-gukesh-sindarov-game-3-draw.json — finding a better one
+21:02:49   image: no free Commons photo for 'World Chess Championship'
+21:02:51   image: Openverse photo for 'World Chess Championship' (CC BY-SA 2.0) by roberto berna from Tirana, Albania
+21:02:54   vision: NO  (Rashtrapati Bhavan in New Delhi) for 'Tamil Nadu mein male government employees ke liye 15 din ki '
+21:02:54   image: AI check says wrong photo on 2026-11-27-0204-tamil-nadu-paternity-leave-government-employees.json — finding a better one
+21:02:59   vision: NO  (busy commercial container port with shipping cranes) for 'India-US Bilateral Trade Deal Final Stage Par Hai, Piyush Go'
+21:02:59   image: AI check says wrong photo on 2026-11-27-1237-india-us-trade-deal-close-to-culmination-piyush-goyal.json — finding a better one
+21:02:59   image: no free Commons photo for 'Bilateral Trade Deal'
+21:03:00   image: no free Commons photo for 'Final Stage'
+21:03:03   vision: NO  (NGC 6326 planetary nebula in space) for 'India-US Bilateral Trade Deal Final Stage Par Hai, Piyush Go'
+21:03:08   vision: NO  (cyclists racing on a wet street) for 'India-US Bilateral Trade Deal Final Stage Par Hai, Piyush Go'
+21:03:11   vision: NO  (NGC 6326 planetary nebula in space) for 'India-US Bilateral Trade Deal Final Stage Par Hai, Piyush Go'
+21:03:16   vision: NO  (people doing construction work outdoors) for 'India-US Bilateral Trade Deal Final Stage Par Hai, Piyush Go'
+21:03:20   vision: NO  (Military band performing at night event) for 'India-US Bilateral Trade Deal Final Stage Par Hai, Piyush Go'
+21:03:20   image: no matching Unsplash photo for 'shipping containers cargo port trade'
+21:03:21   image: no matching Unsplash photo for 'shipping container'
+21:03:22   image: no photo clearly matches — headline card will be used
+21:03:25   vision: NO  (Indian politicians standing together indoors) for 'Lok Sabha Seats Me 50% Badhotri Aur Women Quota Par Cabinet '
+21:03:25   image: AI check says wrong photo on 2026-11-27-1726-cabinet-clears-delimitation-bill-lok-sabha-seats-women-reservation.json — finding a better one
+21:03:25   image: no free Commons photo for 'Parliament House New Delhi'
+21:03:32   vision: NO  (artificial intelligence brain graphic on circuit board) for 'OpenAI Ne Apple Par Lagaya Trade Secrets Chori Karne Ka Aaro'
+21:03:32   image: AI check says wrong photo on 2026-11-28-1106-openai-countersues-apple-over-trade-secrets-lawsuit.json — finding a better one
+21:03:46   vision: NO  (busy city street in Dhaka with buses) for 'Ramayana Box Office: 23 Din Mein 1,000 Crore Net Kamakar Baa'
+21:03:46   image: AI check says wrong photo on 2026-11-28-1129-ramayana-box-office-day-23-crosses-1000-crore-beats-baahubali-2.json — finding a better one
+21:03:46   image: no free Commons photo for 'Kamakar Baahubali'
+21:03:53   vision: NO  (person sitting in a movie theater) for 'Ramayana Box Office: 23 Din Mein 1,000 Crore Net Kamakar Baa'
+21:03:59   vision: OK  (a cinema theater auditorium with red seats) for 'Ramayana Box Office: 23 Din Mein 1,000 Crore Net Kamakar Baa'
+21:03:59   image: Unsplash photo for 'cinema hall audience' by Toni Pomar
+21:04:04   vision: OK  (bottled water) for 'Bisleri Water Sample Mein Mila Coliform Bacteria, FSSAI Ne P'
+21:04:19   vision: NO  (interior of a train car restaurant) for 'Vande Bharat Vada Mein Mila Metal Bolt: IRCTC Ne Caterer Par'
+21:04:19   image: AI check says wrong photo on 2026-11-28-1605-vande-bharat-meal-metal-bolt-irctc-action.json — finding a better one
+21:04:19   image: no free Commons photo for 'Liya Action'
+21:04:27   vision: NO  (A decorated railway carriage interior with tables) for 'Vande Bharat Vada Mein Mila Metal Bolt: IRCTC Ne Caterer Par'
+21:04:27   image: no matching Unsplash photo for 'Indian passenger train dining seat'
+21:04:35   vision: NO  (A train at a railway station) for 'Vande Bharat Vada Mein Mila Metal Bolt: IRCTC Ne Caterer Par'
+21:04:37   vision: NO  (passengers looking out of train windows) for 'Vande Bharat Vada Mein Mila Metal Bolt: IRCTC Ne Caterer Par'
+21:04:46   vision: NO  (people waiting at an Indian railway station) for 'Vande Bharat Vada Mein Mila Metal Bolt: IRCTC Ne Caterer Par'
+21:04:55   vision: OK  (Indian Railways locomotive side view) for 'Vande Bharat Vada Mein Mila Metal Bolt: IRCTC Ne Caterer Par'
+21:04:55   image: Unsplash photo for 'india passenger train' by Free Walking Tour Salzburg
+21:05:05   vision: NO  (an electric scooter next to a man) for 'Greaves Electric FY28 Target Se Pehle Break-Even Ke Liye Tay'
+21:05:05   image: AI check says wrong photo on 2026-11-28-1839-greaves-electric-break-even-target-icebreaker-ev-launch.json — finding a better one
+21:05:05   image: no free Commons photo for 'Greaves Electric'
+21:05:05   image: no free Commons photo for 'Pehle Break'
+21:05:14   vision: NO  (an Ather electric scooter) for 'Greaves Electric FY28 Target Se Pehle Break-Even Ke Liye Tay'
+21:05:20   vision: OK  (electric scooter handlebars and digital dashboard) for 'Greaves Electric FY28 Target Se Pehle Break-Even Ke Liye Tay'
+21:05:20   image: Unsplash photo for 'electric scooter india' by Ather Energy
+21:05:26   vision: NO  (a satellite dish against a purple sky) for 'Iran ne US forces ke khilaf kiya Starlink ka istemal, enrage'
+21:05:26   image: AI check says wrong photo on 2026-11-29-0936-iran-used-starlink-in-attacks-on-us-forces-elon-musk.json — finding a better one
+21:05:34   vision: NO  (woman wearing gold necklace and ring) for 'Gold And Fuel Prices Today: November 29 Ko Metro Cities Mein'
+21:05:34   image: AI check says wrong photo on 2026-11-29-1431-gold-and-fuel-prices-today-november-29-update.json — finding a better one
+21:05:34   image: no free Commons photo for 'Rates Steady'
+21:05:40   vision: OK  (gold necklace and earrings set) for 'Gold And Fuel Prices Today: November 29 Ko Metro Cities Mein'
+21:05:40   image: Unsplash photo for 'gold jewellery' by Vaibhav Nagare
+21:05:56   vision: NO  (A football referee signaling) for 'La Liga: Alaves Ne Real Madrid Ko 2-1 Se Haraya, Jude Bellin'
+21:05:56   image: AI check says wrong photo on 2026-11-29-1701-alaves-defeat-real-madrid-bellingham-red-card.json — finding a better one
+21:05:56   image: no free Commons photo for 'Real Madrid'
+21:06:09   vision: NO  (Real Madrid celebrating 2014 UEFA Champions League) for 'La Liga: Alaves Ne Real Madrid Ko 2-1 Se Haraya, Jude Bellin'
+21:06:17   vision: OK  (Real Madrid stadium seats) for 'La Liga: Alaves Ne Real Madrid Ko 2-1 Se Haraya, Jude Bellin'
+21:06:17   image: Openverse photo for 'Real Madrid' (CC BY 2.0) by Leshaines123
+21:07:26   vision: NO  (people walking in an airport terminal) for 'Kuala Lumpur Airport Par Window Frame Par Chadha Shirtless S'
+21:07:26   image: AI check says wrong photo on 2026-11-30-0702-kuala-lumpur-airport-man-climbs-window-frame-psychiatric-care.json — finding a better one
+21:07:31   vision: NO  (a motorcycle parked on a roadside) for 'Royal Enfield Himalayan 750 India Launch: Price, Specs Aur R'
+21:07:31   image: AI check says wrong photo on 2026-11-30-0932-re-himalayan-750-launched-price-specs-rivals-comparison.json — finding a better one
+21:07:38   vision: NO  (Royal Enfield Himalayan motorcycle) for 'Royal Enfield Himalayan 750 India Launch: Price, Specs Aur R'
+21:07:44   vision: NO  (Royal Enfield Himalayan motorcycle) for 'Royal Enfield Himalayan 750 India Launch: Price, Specs Aur R'
+21:07:50   vision: OK  (Royal Enfield Himalayan motorcycle) for 'Royal Enfield Himalayan 750 India Launch: Price, Specs Aur R'
+21:07:50   image: Wikimedia Commons photo of 'Royal Enfield Himalayan' (CC BY-SA 4.0) by Cjp24
+21:07:59   vision: NO  (Chinese Tiangong Space Station in orbit) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+21:07:59   image: AI check says wrong photo on 2026-11-30-1432-pakistan-first-astronaut-returns-from-space-station.json — finding a better one
+21:08:07   vision: NO  (Chinese space station in orbit) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+21:08:14   vision: NO  (China space station experiment rack hardware) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+21:08:20   vision: NO  (long-exposure photograph of starry night sky) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+21:08:25   vision: NO  (night sky with stars and trees) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+21:08:26   vision: NO  (International Space Station module in space) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+21:08:26   image: no free Commons photo for 'Tiangong space station'
+21:08:27   image: no matching Unsplash photo for 'space station'
+21:08:28   image: no photo clearly matches — headline card will be used
+21:08:36   vision: NO  (an industrial robotic arm in a warehouse) for 'Samsung Layega Apna Pehla Humanoid Robot, CES 2027 Mein Ho S'
+21:08:36   image: AI check says wrong photo on 2026-11-30-1704-samsung-first-humanoid-robot-ces-2027-debut.json — finding a better one
+21:08:37   image: no free Commons photo for 'Samsung Layega Apna'
+21:08:46   vision: OK  (a humanoid robot in a meditative pose) for 'Samsung Layega Apna Pehla Humanoid Robot, CES 2027 Mein Ho S'
+21:08:46   image: Unsplash photo for 'humanoid robot prototype laboratory' by Aideal Hwa
+21:08:49   vision: OK  (sugar cubes) for 'Govt Ne Badhai Sugar Stockholding Limit, Dealers Ab Rakh Sak'
+21:08:58   vision: NO  (a cricket stadium) for 'IND vs NZ 2nd Test Day 5: Rain Ki Wajah Se Khel Ruka, Rahul '
+21:08:58   image: AI check says wrong photo on 2026-12-01-0703-ind-vs-nz-2nd-test-day-5-rain-delay-rahul-padikkal.json — finding a better one
+21:08:58   image: no free Commons photo for 'Khel Ruka'
+21:08:59   image: no free Commons photo for 'Padikkal Maidaan'
+21:09:08   vision: NO  (HPCA stadium in Dharamshala with mountains) for 'IND vs NZ 2nd Test Day 5: Rain Ki Wajah Se Khel Ruka, Rahul '
+21:09:16   vision: NO  (cricket stadium with empty seats and pitch) for 'IND vs NZ 2nd Test Day 5: Rain Ki Wajah Se Khel Ruka, Rahul '
+21:09:16   image: no matching Unsplash photo for 'cricket stadium rain covers groundstaff'
+21:09:16   image: no matching Unsplash photo for 'cricket stadium'
+21:09:17   image: no photo clearly matches — headline card will be used
+21:09:18 category queue (longest waiting first): sports, world, tech, business, india, auto, viral, entertainment
+21:09:18 candidate (2 sources: Al Jazeera, The Hindu): IPL vs PSL: The battle for cricket’s biggest stars
+21:11:18 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+21:11:19 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:11:27   draft too short (314 words) - asking for a fuller version
+21:13:27 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+21:15:07   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Junior Size Bat (28 in
+21:15:08   amazon: card for 'cricket kit bag': GLS Dragon 2.0 Duffle Cricket Bag with 4 Bat Sleeve, Shoe Co
+21:15:09   amazon: card for 't20 cricket jersey': adidas Men India T20 International Cricket Fan Jersey
+21:15:09   image: no free Commons photo for 'Board of Control for Cricket in India'
+21:15:10   image: Unsplash photo for 'cricket stadium night lights' by Zoshua Colah
+21:15:10   PUBLISHED news: IPL vs PSL: Cricket ke maidaan ke bahar shuru hui cash-fuelled jung  -> 2026-12-18-2115-ipl-vs-psl-cash-fuelled-battle.json (products: 3, sensitive: False)
+21:15:10 done: 1 published, 1 tried

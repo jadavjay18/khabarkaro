@@ -43,11 +43,12 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "Indian passenger train dining seat",
-  "image": "https://images.unsplash.com/photo-1792344453167-052703d46eea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8SW5kaWFuJTIwcGFzc2VuZ2VyJTIwdHJhaW4lMjBkaW5pbmclMjBzZWF0fGVufDF8MHx8fDE3OTYzOTI4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "An empty train carriage converted into a restaurant with wooden tables and warm orange ambient lighting",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1626063240117-dd2de78657fb?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8aW5kaWElMjBwYXNzZW5nZXIlMjB0cmFpbnxlbnwxfDB8fHwxNzk3NjA4MDY4fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "blue and red cargo container van",
   "image_credit": {
-    "name": "Sou Jest",
-    "url": "https://unsplash.com/@soujest?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Free Walking Tour Salzburg",
+    "url": "https://unsplash.com/@freewalkingtoursalzburg?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },

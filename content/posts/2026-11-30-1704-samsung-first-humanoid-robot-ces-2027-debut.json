@@ -49,13 +49,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "humanoid robot prototype laboratory",
-  "image": "https://images.unsplash.com/photo-1655393001768-d946c97d6fd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8aHVtYW5vaWQlMjByb2JvdCUyMHByb3RvdHlwZSUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NjAzODQ5MHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "white robotic arm in display showroom",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1601132359864-c974e79890ac?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8aHVtYW5vaWQlMjByb2JvdCUyMHByb3RvdHlwZSUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NzYwODMxN3ww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "A white humanoid robot in a lotus position against a large circular disc",
   "image_credit": {
-    "name": "ZHENYU LUO",
-    "url": "https://unsplash.com/@mrnuclear?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Aideal Hwa",
+    "url": "https://unsplash.com/@aideal?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
-  "image_verified": true
+  "image_verified": true,
+  "image_checked": true
 }

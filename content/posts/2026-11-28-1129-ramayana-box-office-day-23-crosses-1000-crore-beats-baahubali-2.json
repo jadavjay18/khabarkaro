@@ -46,13 +46,14 @@
   "image_query": "cinema hall audience",
   "image_removed": "mismatch",
   "photo_subject": "",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Balaka_cinema_hall_near_Dhaka_New_Market_by_Ragib.jpg",
-  "image_alt": "Balaka cinema hall near Dhaka New Market by Ragib",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1717915604557-94283edbcc1b?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8Y2luZW1hJTIwaGFsbCUyMGF1ZGllbmNlfGVufDF8MHx8fDE3OTc2MDgwMjd8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "an empty theater with red seats and a projector screen",
   "image_credit": {
-    "name": "Ragib Hasan (en:User:Ragib)",
-    "url": "https://commons.wikimedia.org/w/index.php?curid=5521495",
-    "site": "Wikimedia, CC BY-SA 4.0",
-    "site_url": "https://commons.wikimedia.org/w/index.php?curid=5521495"
+    "name": "Toni Pomar",
+    "url": "https://unsplash.com/@t3k?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
   "image_verified": true,
   "image_checked": true
