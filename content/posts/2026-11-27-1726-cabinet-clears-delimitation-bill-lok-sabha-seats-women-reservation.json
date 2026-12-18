@@ -31,5 +31,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "indian parliament building",
   "image_removed": "mismatch",
-  "photo_subject": "Parliament House New Delhi"
+  "photo_subject": "Parliament House New Delhi",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_Vice_President_and_Chairman%2C_Rajya_Sabha%2C_Shri_M._Venkaiah_Naidu_with_the_newly_elected_Members_of_Rajya_Sabha%2C_Shri_Amit_Shah_and_Smt._Smriti_Irani%2C_at_a_Swearing-in_Ceremony%2C_at_Parliament_House%2C_in_New_Delhi.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Parliament House New Delhi",
+  "image_credit": {
+    "name": "Vice President's Secretariat",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Vice_President_and_Chairman,_Rajya_Sabha,_Shri_M._Venkaiah_Naidu_with_the_newly_elected_Members_of_Rajya_Sabha,_Shri_Amit_Shah_and_Smt._Smriti_Irani,_at_a_Swearing-in_Ceremony,_at_Parliament_House,_in_New_Delhi.jpg",
+    "site": "Wikimedia Commons, GODL-India",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

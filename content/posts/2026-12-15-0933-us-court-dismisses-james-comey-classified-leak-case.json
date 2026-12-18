@@ -68,5 +68,15 @@
     "Al Jazeera"
   ],
   "image_removed": "mismatch",
-  "photo_subject": "James Comey"
+  "photo_subject": "James Comey",
+  "image": "https://live.staticflickr.com/661/22496487856_f3e1454873_b.jpg",
+  "image_alt": "James Comey's Wrong Answers",
+  "image_credit": {
+    "name": "DonkeyHotey",
+    "url": "https://www.flickr.com/photos/47422005@N04/22496487856",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/47422005@N04/22496487856"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -70,5 +70,15 @@
     "The Hindu"
   ],
   "image_removed": "mismatch",
-  "photo_subject": "Parliament Hill Ottawa"
+  "photo_subject": "Parliament Hill Ottawa",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/William-Lyon-Mackenzie-King-statue-Parliament-Hill-Ottawa-May-2024.jpg/960px-William-Lyon-Mackenzie-King-statue-Parliament-Hill-Ottawa-May-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Parliament Hill Ottawa",
+  "image_credit": {
+    "name": "Acediscovery",
+    "url": "https://commons.wikimedia.org/wiki/File:William-Lyon-Mackenzie-King-statue-Parliament-Hill-Ottawa-May-2024.jpg",
+    "site": "Wikimedia Commons, CC BY 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

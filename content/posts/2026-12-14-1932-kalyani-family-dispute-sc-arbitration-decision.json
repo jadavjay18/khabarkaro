@@ -61,5 +61,15 @@
     "Economic Times"
   ],
   "image_removed": "mismatch",
-  "photo_subject": "Supreme Court of India"
+  "photo_subject": "Supreme Court of India",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Supreme_Court_of_India_-_Retouched.jpg",
+  "image_alt": "Supreme Court of India - Retouched",
+  "image_credit": {
+    "name": "Legaleagle86",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=35020991",
+    "site": "Wikimedia, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=35020991"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

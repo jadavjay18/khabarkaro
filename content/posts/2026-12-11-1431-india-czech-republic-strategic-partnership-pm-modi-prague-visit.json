@@ -73,5 +73,15 @@
     "Times of India"
   ],
   "image_removed": "mismatch",
-  "photo_subject": "Prague Castle"
+  "photo_subject": "Prague Castle",
+  "image": "https://live.staticflickr.com/3211/2703589291_6537a377b3_b.jpg",
+  "image_alt": "Prague Castle From The Charles Bridge.",
+  "image_credit": {
+    "name": "Jim Linwood",
+    "url": "https://www.flickr.com/photos/54238124@N00/2703589291",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/54238124@N00/2703589291"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

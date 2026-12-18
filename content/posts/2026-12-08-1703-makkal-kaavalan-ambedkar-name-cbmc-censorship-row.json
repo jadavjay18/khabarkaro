@@ -31,5 +31,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "cinema screen",
   "image_removed": "mismatch",
-  "photo_subject": "Ambedkar statue"
+  "photo_subject": "Ambedkar statue",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gate_of_Vipassana_Buddha_Vihar_and_Aurangabad_caves%2C_and_Ambedkar_statue.jpg",
+  "image_alt": "Gate of Vipassana Buddha Vihar and Aurangabad caves, and Ambedkar statue",
+  "image_credit": {
+    "name": "संदेश हिवाळे",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=74939748",
+    "site": "Wikimedia, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=74939748"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
