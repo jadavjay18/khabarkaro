@@ -1,52 +1,45 @@
-12:00:47 feed ok   The Hindu (india): 40 recent items
-12:00:47 feed ok   Times of India (india): 39 recent items
-12:00:47 feed ok   Hindustan Times (india): 40 recent items
-12:00:47 feed ok   NDTV (india): 20 recent items
-12:00:47 feed ok   India Today (india): 28 recent items
-12:00:47 feed ok   BBC News (world): 10 recent items
-12:00:47 feed ok   The Hindu (world): 15 recent items
-12:00:48 feed ok   Al Jazeera (world): 25 recent items
-12:00:48 feed ok   Hindustan Times (world): 40 recent items
-12:00:48 feed ok   BBC News (world): 5 recent items
-12:00:48 feed ok   Gadgets 360 (tech): 4 recent items
-12:00:48 feed ok   The Hindu (tech): 6 recent items
-12:00:48 feed ok   Hindustan Times (tech): 0 recent items
-12:00:49 feed ok   Mint (tech): 2 recent items
-12:00:49 feed ok   BBC News (tech): 5 recent items
-12:00:49 feed ok   Mint (business): 8 recent items
-12:00:50 feed ok   Economic Times (business): 36 recent items
-12:00:50 feed ok   The Hindu BusinessLine (business): 40 recent items
-12:00:50 feed ok   BBC News (business): 5 recent items
-12:00:50 feed ok   ESPNcricinfo (sports): 4 recent items
-12:00:51 feed ok   The Hindu (sports): 6 recent items
-12:00:51 feed ok   Times of India (sports): 11 recent items
-12:00:51 feed ok   Hindustan Times (sports): 7 recent items
-12:00:51 feed ok   The Hindu (entertainment): 8 recent items
-12:00:51 feed ok   Hindustan Times (entertainment): 16 recent items
-12:00:51 feed ok   NDTV (entertainment): 7 recent items
-12:00:51 feed ok   Times of India (entertainment): 20 recent items
-12:00:52 feed ok   News18 (entertainment): 8 recent items
-12:00:52 feed ok   ET Auto (auto): 1 recent items
-12:00:53 feed ok   Rushlane (auto): 0 recent items
-12:00:53 feed ok   CarToq (auto): 7 recent items
-12:00:54 feed ok   Gaadiwaadi (auto): 3 recent items
-12:00:54 feed ok   Hindustan Times (viral): 5 recent items
-12:00:54 feed ok   NDTV (viral): 4 recent items
-12:00:55 feed ok   News18 (viral): 6 recent items
-12:00:55 feed ok   The Better India (viral): 2 recent items
-12:00:55 collected 483 items from 36 feeds
-12:00:56   image: Unsplash photo for 'mixer grinder kitchen' by Kolby Milton
-12:00:56   image: Unsplash photo for 'electric motor copper' by Mika Baumeister
-12:00:57   image: Unsplash photo for 'stainless steel jars' by Clay Banks
-12:00:57   image: Unsplash photo for 'kitchen appliance safety' by Alex Tyson
-12:00:58   image: Unsplash photo for 'modern kitchen counter' by Zac Gudakov
-12:00:59   amazon: card for 'mixer grinder': Longway Super Pro Juicer Mixer Grinder
-12:00:59   evergreen: updated 2026-12-18-0931-mixer-grinder-kaise-chunein-watt-motor-jar-guide.json
-12:00:59 category queue (longest waiting first): auto, business, india, viral, entertainment, world
-12:00:59 candidate (1 sources: CarToq): Honda Alpha EV Maintenance To Cost Less Than A Honda Activa!
-12:02:48   amazon: card for 'car cabin air filter': Bosch Cabin/AC Filter compatible with Honda Amaze, City 1.5,
-12:02:48   amazon: card for 'car cleaning kit': Car Duster Kit for Car Cleaning, 5 PCS Microfiber Car Cleani
-12:02:49   amazon: card for 'car tyre inflator': UN1QUE Tyre Inflator for Car, 150PSI Car Air Pump, 12V DC Po
-12:02:54   image: Unsplash photo for 'electric car inspection' by CHUTTERSNAP
-12:02:54   PUBLISHED news: Honda ALPHA EV Maintenance Cost: Pehle 10,000 KM Par Activa Se Bhi Sasti Service?  -> 2026-12-18-1202-honda-alpha-ev-service-cost-details.json (products: 3, sensitive: False)
-12:02:54 done: 1 published, 1 tried
+14:31:00 feed ok   The Hindu (india): 40 recent items
+14:31:00 feed ok   Times of India (india): 40 recent items
+14:31:00 feed ok   Hindustan Times (india): 40 recent items
+14:31:01 feed ok   NDTV (india): 20 recent items
+14:31:01 feed ok   India Today (india): 30 recent items
+14:31:01 feed ok   BBC News (world): 17 recent items
+14:31:01 feed ok   The Hindu (world): 22 recent items
+14:31:01 feed ok   Al Jazeera (world): 25 recent items
+14:31:01 feed ok   Hindustan Times (world): 40 recent items
+14:31:01 feed ok   BBC News (world): 3 recent items
+14:31:01 feed ok   Gadgets 360 (tech): 11 recent items
+14:31:02 feed ok   The Hindu (tech): 10 recent items
+14:31:02 feed ok   Hindustan Times (tech): 1 recent items
+14:31:02 feed ok   Mint (tech): 4 recent items
+14:31:02 feed ok   BBC News (tech): 5 recent items
+14:31:02 feed ok   Mint (business): 7 recent items
+14:31:02 feed ok   Economic Times (business): 35 recent items
+14:31:02 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:02 feed ok   BBC News (business): 8 recent items
+14:31:03 feed ok   ESPNcricinfo (sports): 6 recent items
+14:31:03 feed ok   The Hindu (sports): 5 recent items
+14:31:03 feed ok   Times of India (sports): 14 recent items
+14:31:03 feed ok   Hindustan Times (sports): 9 recent items
+14:31:04 feed ok   The Hindu (entertainment): 12 recent items
+14:31:04 feed ok   Hindustan Times (entertainment): 24 recent items
+14:31:04 feed ok   NDTV (entertainment): 22 recent items
+14:31:04 feed ok   Times of India (entertainment): 20 recent items
+14:31:05 feed ok   News18 (entertainment): 13 recent items
+14:31:05 feed ok   ET Auto (auto): 1 recent items
+14:31:06 feed ok   Rushlane (auto): 4 recent items
+14:31:07 feed ok   CarToq (auto): 7 recent items
+14:31:07 feed ok   Gaadiwaadi (auto): 5 recent items
+14:31:08 feed ok   Hindustan Times (viral): 9 recent items
+14:31:08 feed ok   NDTV (viral): 8 recent items
+14:31:09 feed ok   News18 (viral): 12 recent items
+14:31:09 feed ok   The Better India (viral): 4 recent items
+14:31:09 collected 573 items from 36 feeds
+14:31:09 category queue (longest waiting first): tech, business, india, viral, entertainment, world, auto
+14:31:09 candidate (2 sources: Gadgets 360, The Hindu): Google Search Requires Users to Sign In to Access Results Beyond First Three Pages on Desktop: Report
+14:32:34   draft too short (391 words) - asking for a fuller version
+14:32:55   amazon: card for 'wireless mouse for laptop': ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Batter
+14:32:56   amazon: card for 'laptop stand adjustable': Zebronics-NS1000 Laptop Stand Featuring Foldable Design, Ant
+14:32:58   image: Openverse photo for 'Google Search' (CC BY 2.0) by Sean MacEntee
+14:32:58   PUBLISHED news: Google Search par ab sign in zaroori? Desktop par 3 pages ke baad dikh raha block  -> 2026-12-18-1432-google-search-desktop-sign-in-prompt-restriction.json (products: 2, sensitive: False)
+14:32:58 done: 1 published, 1 tried

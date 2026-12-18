@@ -1,0 +1,96 @@
+{
+  "type": "news",
+  "slug": "google-search-desktop-sign-in-prompt-restriction",
+  "title": "Google Search par ab sign in zaroori? Desktop par 3 pages ke baad dikh raha block",
+  "summary": "Google Search desktop par pehle 3 pages ke baad results dekhne ke liye account sign-in maang raha hai, taaki human verification aur account linking ho sake.",
+  "category": "tech",
+  "date": "2026-12-18T14:32:56+05:30",
+  "key_points": [
+    "Desktop browsers par Google Search ke pehle teen pages ke baad sign-in prompt screen ko block kar deta hai.",
+    "Brave aur Microsoft Edge jaise third-party browsers par bhi bina sign-in ke chauthe page par yahi rukawat aati hai.",
+    "Mobile browsers par filhal yeh naya sign-in restriction lagu nahi hua hai.",
+    "Data scraping rokne aur search history ko account se jodhne ke maksad ke roop mein dekha ja raha hai yeh badlav."
+  ],
+  "sections": [
+    {
+      "heading": "Desktop par Search results par nayi sign-in pabandi",
+      "paragraphs": [
+        "Google Search ka istemal karne wale desktop users ko ab ek naye technical badlav ka samna karna pad raha hai. Multiple media outlets ki reports aur individual user tests ke anusar, jab koi user desktop par kisi topic par search karta hai, to pehle teen pages tak search results bilkul normal tarike se load hote hain. Lekin jaise hi user teesre page se aage badhne ki koshish karta hai, screen par achanak ek full-screen notice samne aa jata hai jo bache hue results ko poori tarah block kar deta hai.",
+        "Is notice mein saaf taur par users ko yeh nirdesh diya jata hai ki aage ke results dekhne ke liye unhe pehle apne Google account mein sign-in karna padega. Notice mein 'sign in to continue' likha aata hai aur users se yeh 'verify' karne ko kaha jata hai ki woh ek insaan (human) hain na ki koi automated system. Jab tak user apne Google credentials se login nahi karta, tab tak woh chauthe page ya uske baad ki search listings nahi dekh sakta.",
+        "Yeh pehli baar hai jab aam web search ke normal pages dekhne ke liye users ke samne aisi shart rakhi gayi hai. Pehle desktop par user bina kisi account ke jitne chahe utne pages tak search results scroll ya browse kar sakte the, par ab teen pages ke baad aage badhna bina account login ke namumkin bana diya gaya hai."
+      ]
+    },
+    {
+      "heading": "Brave aur Edge par bhi rukawat, mobile par abhi chhoot",
+      "paragraphs": [
+        "Kayi users ka sochna tha ki shayad yeh badlav sirf Google ke apne browser yaani Chrome par dekhne ko mil raha hai, lekin testing se pata chala hai ki yeh rukawat platform-wide hai. Agar aap desktop computer par Brave ya Microsoft Edge jaise doosre web browsers ka istemal karke bhi Google Search chala rahe hain, tab bhi teen pages poore hone ke baad yahi verification aur sign-in prompt samne aa raha hai. Iska matlab yeh hai ki browser badal lene se bhi is screen block se bacha nahi ja sakta.",
+        "Halaanki, smartphone aur tablet users ke liye filhal yeh pabandi nahi dikhi hai. Tech media outlets ki reports ke mutabik mobile browsers par Google Search abhi bhi pehle ki tarah bina sign-in ke smoothly kaam kar raha hai aur wahan aisi koi human verification screen nahi aa rahi hai. Google ki taraf se abhi tak is baat ki koi aadhikarik pushti nahi ki gayi hai ki kya yeh restriction aane wale waqt mein mobile devices par bhi lagu ki jayegi ya fir ise sirf desktop tak hi seemit rakha jayega."
+      ]
+    },
+    {
+      "heading": "Data scraping aur account linking ki vajah se liya kadam",
+      "paragraphs": [
+        "Screen par aane wale human verification notice ke bhasha se saaf sanket milta hai ki is kadam ka sabse bada maksad web par chalne wale automated bots aur data scraping par rok lagana hai. Automated programs search engine ke darjanon pages se bina ruke data scrape karte hain, jisse rokkne ke liye Google ab users se yeh tasdeek maang raha hai ki query karne wala koi real human hai.",
+        "Iske alawa reports mein yeh bhi bataya gaya hai ki is kadam ke zariye company har search query aur user activity ko seedhe uske verified Google account ke sath accurately jodhna chahti hai. Jab user sign in hokar search karega, to uski browsing aur query history seedhe Google ke database mein uske individual profile se link ho jayegi, jo bina sign-in ke track karna mushkil hota tha."
+      ]
+    },
+    {
+      "heading": "Google par regulatory scrutiny aur bachhon ki privacy ka context",
+      "paragraphs": [
+        "Yeh naya badlav aise samay samne aaya hai jab Google apne search platform aur AI technologies ke integration ko lekar kadi regulatory nigrani ka samna kar raha hai. Company par pichhle dino yeh gambhir shikayatein aayi thi ki usne apne core Search platform ke sath AI-powered Gemini experience ko users aur bachhon ke liye bundle kar diya tha.",
+        "Haal hi mein 16 December ko United States Federal Trade Commission (FTC) ne ek bada elaan kiya tha jismein Google ne 1 billion dollar ka settlement ada karne par sehmati di thi. FTC ne Google par aarop lagaya tha ki company ne bina parents ya guardians ki manzoori ke bachhon ke accounts par Gemini aur search services on kar di thi. FTC ke Bureau of Consumer Protection ke Director Christopher Mufarrige ne kaha tha ki Google ne bina parental consent ke bachhon par apna sensitive AI chatbot push kiya aur search ke andar ise bina opt-out option ke jod diya. Yeh penalty Children's Online Privacy Protection Rule ke ullaanghan ke mamle mein ab tak ki sabse badi penalty thi."
+      ]
+    }
+  ],
+  "why_it_matters": "Desktop par research ya lambi web surfing karne wale log jo apni privacy bachane ke liye bina login kiye Google use karte the, unhe ab 3 pages ke baad account login karna padega. Isse unki search history seedhe unke personal profile se link ho jayegi.",
+  "faq": [
+    {
+      "q": "Kya Google Search par aate hi login karna mandatory ho gaya hai?",
+      "a": "Nahi, reports ke mutabik pehle 3 pages tak search results bina sign-in kiye pehle ki tarah dekhe ja sakte hain, prompt sirf teesre page ke baad aata hai."
+    },
+    {
+      "q": "Kya phone ya mobile browser par bhi 3 pages ke baad sign-in maanga ja raha hai?",
+      "a": "Nahi, reports ke anusar mobile browsers par yeh badlav abhi lagu nahi hua hai aur Google ne isse mobile par lane ka koi plan confirm nahi kiya hai."
+    },
+    {
+      "q": "Kya Brave ya Edge jaise doosre browser par yeh block nahi aayega?",
+      "a": "Nahi, test reports ke mutabik desktop par chahe aap Brave chalayein ya Microsoft Edge, Google Search par teesre page ke baad yeh sign-in screen har desktop browser par aa rahi hai."
+    }
+  ],
+  "products": [
+    {
+      "name": "ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Battery, BT + 2.4GHz, 4 Buttons…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CQRNWJM2?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/31kSpToKi8L._SL500_.jpg",
+      "asin": "B0CQRNWJM2"
+    },
+    {
+      "name": "Zebronics-NS1000 Laptop Stand Featuring Foldable Design, Anti-Slip Silicone Rubber Pads, Supports…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0C376RWQP?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/419YZgB9PeL._SL500_.jpg",
+      "asin": "B0C376RWQP"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "computer monitor internet search",
+  "source": {
+    "name": "Gadgets 360",
+    "url": "https://www.gadgets360.com/internet/news/google-search-sign-in-prompt-after-three-pages-of-results-report-12481935"
+  },
+  "also_reported_by": [
+    "The Hindu"
+  ],
+  "image": "https://live.staticflickr.com/3304/4585215118_6a47424353_b.jpg",
+  "image_alt": "google search results",
+  "image_credit": {
+    "name": "Sean MacEntee",
+    "url": "https://www.flickr.com/photos/18090920@N07/4585215118",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/18090920@N07/4585215118"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
