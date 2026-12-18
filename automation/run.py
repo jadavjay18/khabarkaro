@@ -88,6 +88,15 @@ def backfill_images():
             p = json.loads(path.read_text(encoding="utf-8"))
         except Exception:
             continue
+        if p.get("image") and not p.get("vision_checked") and images.vision_available():
+            ok = images.check_existing(p["image"], p["title"], log)
+            if ok is not None:
+                p["vision_checked"] = True
+                if not ok:
+                    log(f"  image: AI check says wrong photo on {path.name} — finding a better one")
+                    for k in ("image", "image_alt", "image_credit", "image_verified", "image_checked", "fallback_checked"):
+                        p.pop(k, None)
+                path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("image") and not p.get("image_verified"):
             # photos chosen before the relevance check: keep only if they match
             if images.shows_subject(p.get("image_query", ""), p.get("image_alt", "")):
@@ -108,7 +117,8 @@ def backfill_images():
         if not p.get("image_query") and not p.get("photo_subject"):
             continue
         photo = images.find_photo("" if p.get("sensitive") else p.get("image_query", ""), log, title=p.get("title"),
-                                  subject=p.get("photo_subject"), sensitive=bool(p.get("sensitive")))
+                                  subject=p.get("photo_subject"), sensitive=bool(p.get("sensitive")),
+                                  context=p.get("title"))
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:
@@ -129,8 +139,25 @@ def backfill_evergreen(auto):
         if p.get("type") != "evergreen":
             continue
         changed = False
+        # AI check of photos already on the guide (hero + sections), once each
+        if images.vision_available():
+            if p.get("image") and not p.get("vision_checked"):
+                ok = images.check_existing(p["image"], p["title"], log)
+                if ok is not None:
+                    p["vision_checked"] = changed = True
+                    if not ok:
+                        for k in ("image", "image_alt", "image_credit", "image_verified", "image_checked"):
+                            p.pop(k, None)
+            for sec in p.get("sections", []):
+                if sec.get("image") and not sec.get("vision_checked") and images.vision_available():
+                    ok = images.check_existing(sec["image"], f"{sec['heading']} ({p['title']})", log)
+                    if ok is not None:
+                        sec["vision_checked"] = changed = True
+                        if not ok:
+                            for k in ("image", "image_alt", "image_credit", "image_checked"):
+                                sec.pop(k, None)
         if p.get("image_query") and not p.get("image") and not p.get("image_checked"):
-            photo = images.find_photo(p["image_query"], log)
+            photo = images.find_photo(p["image_query"], log, context=p["title"])
             if photo is None and (images.out_of_photos()):
                 return
             if photo:
@@ -141,7 +168,7 @@ def backfill_evergreen(auto):
             q = sec.get("image_query")
             if not q or sec.get("image") or sec.get("image_checked"):
                 continue
-            photo = images.find_photo(q, log)
+            photo = images.find_photo(q, log, context=f"{sec['heading']} ({p['title']})")
             if photo is None and (images.out_of_photos()):
                 if changed:  # keep the photos already found for this post
                     path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -302,7 +329,7 @@ def publish_guide(cfg, auto, models):
     prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
     out = _record(post, "guide", model, prods, False)
     out["slug"] = unique_slug(out["slug"])
-    photo = images.find_photo(out["image_query"], log)
+    photo = images.find_photo(out["image_query"], log, context=out["title"])
     if photo:
         out.update(photo)
         out["image_verified"] = True
@@ -361,7 +388,7 @@ def publish_howto(cfg, auto, models):
     }
     if topic.get("product_keywords"):
         out["product_keywords"] = topic["product_keywords"]
-    photo = images.find_photo(out["image_query"], log) or images.category_photo("guides", log)
+    photo = images.find_photo(out["image_query"], log, context=out["title"])
     if photo:
         out.update(photo)
         out["image_verified"] = True
@@ -658,7 +685,7 @@ def main():
                 log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
         if not safety.is_tragedy(post_text(out)):
             photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive,
-                                      subject=out.get("photo_subject"))
+                                      subject=out.get("photo_subject"), context=out["title"])
             if photo:
                 out.update(photo)
                 out["image_verified"] = True

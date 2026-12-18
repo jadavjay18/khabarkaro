@@ -13,6 +13,7 @@ Posts about a named person also try Wikimedia Commons first (only CC BY,
 CC BY-SA, CC0 or public-domain photos, credited with photographer and licence).
 """
 import html
+import base64
 import json
 import os
 from pathlib import Path
@@ -183,24 +184,23 @@ def _unsplash(query, key, log):
         if not _shows_subject(query, about, tags):
             continue
         user = p.get("user") or {}
+        profile = (user.get("links") or {}).get("html", "https://unsplash.com")
+        ph = {
+            "image": url,
+            "image_alt": (p.get("alt_description") or query)[:150],
+            "image_credit": {"name": user.get("name", "Unsplash"), "url": f"{profile}?{UTM}",
+                             "site": "Unsplash", "site_url": f"https://unsplash.com/?{UTM}"},
+        }
+        if not _vision_ok(ph, log, about, f"{raw}&w=480&q=60&fm=jpg" if raw else None):
+            continue
         try:  # required by Unsplash guidelines when a photo is used
             dl = (p.get("links") or {}).get("download_location")
             if dl:
                 requests.get(dl, headers={"Authorization": f"Client-ID {key}"}, timeout=10)
         except Exception:
             pass
-        profile = (user.get("links") or {}).get("html", "https://unsplash.com")
         log(f"  image: Unsplash photo for '{query}' by {user.get('name')}")
-        return {
-            "image": url,
-            "image_alt": (p.get("alt_description") or query)[:150],
-            "image_credit": {
-                "name": user.get("name", "Unsplash"),
-                "url": f"{profile}?{UTM}",
-                "site": "Unsplash",
-                "site_url": f"https://unsplash.com/?{UTM}",
-            },
-        }
+        return ph
     log(f"  image: no matching Unsplash photo for '{query}'")
     return None
 
@@ -220,7 +220,8 @@ def _pexels(query, key, log):
     for p in photos:
         src = p.get("src", {})
         url = src.get("landscape") or src.get("large")
-        if _fresh(url) and _shows_subject(query, p.get("alt") or ""):
+        ph = {"image": url, "image_alt": (p.get("alt") or query)[:150]}
+        if _fresh(url) and _shows_subject(query, p.get("alt") or "") and _vision_ok(ph, log, p.get("alt") or "", src.get("medium")):
             log(f"  image: Pexels photo for '{query}' by {p.get('photographer')}")
             return {
                 "image": url,
@@ -298,13 +299,16 @@ def _commons_search(name, log, topic=False):
         if not topic and year and int(year.group(1)) < 2012:  # old photos are fine for places, not for people
             continue
         artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"
-        log(f"  image: Wikimedia Commons photo of '{name}' ({lic}) by {artist}")
-        return {
+        ph = {
             "image": info["thumburl"],
             "image_alt": name,
             "image_credit": {"name": artist, "url": info.get("descriptionurl") or "https://commons.wikimedia.org",
                              "site": f"Wikimedia Commons, {lic}", "site_url": "https://commons.wikimedia.org"},
         }
+        if not _vision_ok(ph, log, pg.get("title", "")):
+            continue
+        log(f"  image: Wikimedia Commons photo of '{name}' ({lic}) by {artist}")
+        return ph
     return None
 
 
@@ -379,20 +383,129 @@ def _openverse(query, log, need_all=None):
         if p.get("license_version") and lic.startswith("CC BY"):
             lic = f"{lic} {p['license_version']}"
         who = (p.get("creator") or p.get("source") or "Openverse")[:60]
-        log(f"  image: Openverse photo for '{query}' ({lic}) by {who}")
-        return {
+        ph = {
             "image": url,
             "image_alt": (title or query)[:150],
             "image_credit": {"name": who, "url": p.get("foreign_landing_url") or p.get("creator_url") or "https://openverse.org",
                              "site": f"{(p.get('source') or 'Openverse').title()}, {lic}",
                              "site_url": p.get("foreign_landing_url") or "https://openverse.org"},
         }
+        if not _vision_ok(ph, log, title, p.get("thumbnail")):
+            continue
+        log(f"  image: Openverse photo for '{query}' ({lic}) by {who}")
+        return ph
     return None
 
 
 CATEGORY_QUERY = {"india": "india city street", "world": "world globe map", "tech": "technology gadgets",
                   "business": "business finance office", "sports": "sports stadium", "entertainment": "cinema theater",
                   "auto": "car road", "viral": "smartphone social media", "guides": "online shopping"}
+
+
+# ---------------------------------------------------------------------------
+# AI photo check: before a photo is used, Gemini looks at it together with the
+# headline and says whether it truly shows what the story is about. A wrong
+# photo is worse than no photo, so a "no" means the next candidate is tried.
+_VISION_CTX = None          # headline/section the photo must illustrate
+_VISION_USED = 0            # calls this run
+_VISION_LEFT_THIS_PHOTO = 0  # candidates we may still check for the current find_photo
+_VISION_DOWN = set()        # models out of quota this run
+_VISION_ACTIVE = False      # this find_photo relaxed the text rules because the AI check is on
+VISION_MAX_PER_RUN = 60
+VISION_PER_PHOTO = 5
+
+
+def _vision_models():
+    try:
+        cfg = json.loads((POSTS_DIR.parent.parent / "config.json").read_text(encoding="utf-8")).get("automation", {})
+    except Exception:
+        cfg = {}
+    return cfg.get("vision_models") or ["gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
+def vision_available():
+    return bool(os.environ.get("GEMINI_API_KEY", "").strip()) and _VISION_USED < VISION_MAX_PER_RUN \
+        and len(_VISION_DOWN) < len(_vision_models())
+
+
+def _ask_vision(image_url, context, log):
+    """True / False from Gemini, or None when the check could not run."""
+    global _VISION_USED
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key or _VISION_USED >= VISION_MAX_PER_RUN:
+        return None
+    try:
+        r = requests.get(image_url, timeout=20, headers={"User-Agent": "KhabarKaro/1.0 (support@superdealsind.com)"})
+        if r.status_code != 200 or len(r.content) > 6_000_000:
+            return None
+        mime = r.headers.get("content-type", "image/jpeg").split(";")[0]
+        if not mime.startswith("image/") or "svg" in mime:
+            mime = "image/jpeg"
+        data = base64.b64encode(r.content).decode()
+    except Exception:
+        return None
+    prompt = (
+        "You check photos for a news/guide website. Topic: \"" + context + "\".\n"
+        "Is this photo an accurate, non-misleading picture for this topic? It must clearly show the main subject: "
+        "the named person (the right person), the named place/building/organisation, or the exact kind of object "
+        "(e.g. an Indian mixer grinder, not a coffee maker). Say false for: a different person or object type, an "
+        "unrelated scene, a cartoon/caricature/meme, a logo or text-only image, or anything that could mislead readers. "
+        "A generic photo is fine only if it clearly shows the topic's main thing. "
+        'Reply JSON only: {"match": true or false, "shows": "what the photo shows, max 8 words"}'
+    )
+    body = {"contents": [{"role": "user", "parts": [{"inline_data": {"mime_type": mime, "data": data}}, {"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}
+    for model in _vision_models():
+        if model in _VISION_DOWN:
+            continue
+        try:
+            _VISION_USED += 1
+            rr = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                               headers={"x-goog-api-key": key}, json=body, timeout=60)
+            if rr.status_code in (429, 403, 404):
+                _VISION_DOWN.add(model)
+                continue
+            if rr.status_code != 200:
+                continue
+            txt = rr.json()["candidates"][0]["content"]["parts"][0]["text"]
+            ans = json.loads(txt)
+            ok = bool(ans.get("match"))
+            log(f"  vision: {'OK ' if ok else 'NO '} ({ans.get('shows', '')[:60]}) for '{context[:60]}'")
+            return ok
+        except Exception:
+            continue
+    return None
+
+
+def _vision_ok(photo, log, about="", small_url=None):
+    """Gate for every candidate. Without a context (or when the AI check is
+    unavailable) the old text rules decide alone."""
+    global _VISION_LEFT_THIS_PHOTO
+    if not _VISION_CTX:
+        return True
+    if not vision_available():
+        return not _VISION_ACTIVE  # check stopped mid-way: don't trust a loosely matched photo
+    if _VISION_LEFT_THIS_PHOTO <= 0:
+        return False
+    _VISION_LEFT_THIS_PHOTO -= 1
+    ans = _ask_vision(small_url or photo["image"], _VISION_CTX, log)
+    return True if ans is None else ans
+
+
+def small(url):
+    """Lighter copy of a photo URL for the AI check."""
+    if "images.unsplash.com" in url:
+        return url.split("?")[0] + "?w=480&q=60&fm=jpg"
+    if "upload.wikimedia.org" in url and "/thumb/" in url:
+        return re.sub(r"/(\d+)px-", "/480px-", url)
+    return url
+
+
+def check_existing(image_url, context, log):
+    """AI check of a photo already on a post: True/False, or None if no check ran."""
+    if not vision_available():
+        return None
+    return _ask_vision(small(image_url), context, log)
 
 
 def category_photo(category, log):
@@ -408,10 +521,26 @@ def category_photo(category, log):
         _RELAXED = False
 
 
-def find_photo(query, log, title=None, sensitive=False, subject=None):
-    """Order: real photo of the named person (Commons, then Openverse) ->
-    Unsplash -> Pexels -> Openverse for the topic. Never a photo already used
-    on another post."""
+def find_photo(query, log, title=None, sensitive=False, subject=None, context=None):
+    """Order: the story's named subject (Commons, then Openverse) -> person in the
+    title -> Unsplash -> Pexels -> Openverse for the topic. Every candidate is
+    checked by the AI photo check against `context` (the headline) when it is
+    available. Never a photo already used on another post."""
+    global _VISION_CTX, _VISION_LEFT_THIS_PHOTO, _RELAXED, _VISION_ACTIVE
+    _VISION_CTX = (context or title or "").strip() or None
+    _VISION_LEFT_THIS_PHOTO = VISION_PER_PHOTO
+    _VISION_ACTIVE = bool(_VISION_CTX and vision_available())
+    if _VISION_ACTIVE:
+        _RELAXED = True  # the AI check decides; text match only needs one key word
+    try:
+        return _find_photo(query, log, title, sensitive, subject)
+    finally:
+        _VISION_CTX = None
+        _RELAXED = False
+        _VISION_ACTIVE = False
+
+
+def _find_photo(query, log, title=None, sensitive=False, subject=None):
     subject = (subject or "").strip()
     if subject:  # the story's real subject (allowed for sensitive stories too; tragedies never call this): a place, building, organisation, animal or person
         photo = _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
@@ -439,5 +568,9 @@ def find_photo(query, log, title=None, sensitive=False, subject=None):
         photo = _openverse(q, log)
         if photo:
             return _take(photo)
+        if len(q.split()) >= 2:  # Commons has real photos of everyday Indian things too (mixer grinder, auto rickshaw...)
+            photo = _commons_search(q, log, topic=True)
+            if photo:
+                return _take(photo)
     log("  image: no photo clearly matches — headline card will be used")
     return None
