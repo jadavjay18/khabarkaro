@@ -103,9 +103,9 @@ def backfill_images():
             continue
         if p.get("image_checked"):
             continue  # no matching photo: the headline card stays (a generic photo misleads readers)
-        if not p.get("image_query"):
+        if not p.get("image_query") and not p.get("photo_subject"):
             continue
-        photo = images.find_photo(p["image_query"], log, title=p.get("title"), subject=p.get("photo_subject"))
+        photo = images.find_photo(p.get("image_query", ""), log, title=p.get("title"), subject=p.get("photo_subject"))
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:

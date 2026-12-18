@@ -405,7 +405,7 @@ def find_photo(query, log, title=None, sensitive=False, subject=None):
         photo = _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
         if photo:
             return _take(photo)
-    if title and not sensitive:
+    if title and not sensitive and not subject:  # with a subject set, don't guess other names from the title
         for name in person_names(title):
             photo = _commons(name, log) or _openverse(name, log, need_all=name.split())
             if photo:
