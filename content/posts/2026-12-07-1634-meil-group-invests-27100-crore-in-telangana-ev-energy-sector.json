@@ -43,5 +43,15 @@
   "generated_by": "gemini-3.6-flash",
   "image_query": "electric bus",
   "image_removed": "mismatch",
-  "photo_subject": ""
+  "photo_subject": "",
+  "image": "https://live.staticflickr.com/5486/14637626041_a85666b5e2_b.jpg",
+  "image_alt": "Clean Energy Natural Gas",
+  "image_credit": {
+    "name": "JeepersMedia",
+    "url": "https://www.flickr.com/photos/39160147@N03/14637626041",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/39160147@N03/14637626041"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
