@@ -93,13 +93,14 @@
   ],
   "image_removed": "mismatch",
   "photo_subject": "Ishan Kishan",
-  "image": "https://live.staticflickr.com/65535/54615222983_4347688848_b.jpg",
-  "image_alt": "1 25 Ishan Kishan",
+  "vision_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ishan_Kishan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Ishan Kishan",
   "image_credit": {
-    "name": "ForwardDefensive",
-    "url": "https://www.flickr.com/photos/78091088@N02/54615222983",
-    "site": "Flickr, Public Domain",
-    "site_url": "https://www.flickr.com/photos/78091088@N02/54615222983"
+    "name": "Tata Ipl 2022",
+    "url": "https://commons.wikimedia.org/wiki/File:Ishan_Kishan.jpg",
+    "site": "Wikimedia Commons, CC BY 3.0",
+    "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
   "image_checked": true

@@ -83,14 +83,6 @@
     "India Today",
     "NDTV"
   ],
-  "image": "https://images.unsplash.com/photo-1526726538690-5cbf956ae2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y2FyJTIwc2hvd3Jvb20lMjBjb250ZXN0fGVufDF8MHx8fDE3OTY5OTc3Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "selective focus photography of assorted-color vehicles",
-  "image_credit": {
-    "name": "Alex Suprun",
-    "url": "https://unsplash.com/@sooprun?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }
