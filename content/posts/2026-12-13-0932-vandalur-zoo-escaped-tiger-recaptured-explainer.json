@@ -83,14 +83,5 @@
     "NDTV",
     "Times of India"
   ],
-  "image": "https://images.unsplash.com/photo-1680140979890-101e2798dddf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8dGlnZXIlMjBmb3Jlc3QlMjBlbmNsb3N1cmUlMjB3aWxkbGlmZXxlbnwxfDB8fHwxNzk3MTM0NTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a tiger walking through a forest filled with trees",
-  "image_credit": {
-    "name": "Gaurav Sharma",
-    "url": "https://unsplash.com/@beingtiger24?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
-  "image_checked": true
+  "vision_checked": true
 }

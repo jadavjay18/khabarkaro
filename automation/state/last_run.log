@@ -1,80 +1,85 @@
-07:00:45 feed ok   The Hindu (india): 40 recent items
-07:00:45 feed ok   Times of India (india): 36 recent items
-07:00:46 feed ok   Hindustan Times (india): 24 recent items
-07:00:46 feed ok   NDTV (india): 20 recent items
-07:00:46 feed ok   India Today (india): 28 recent items
-07:00:46 feed ok   BBC News (world): 17 recent items
-07:00:46 feed ok   The Hindu (world): 19 recent items
-07:00:46 feed ok   Al Jazeera (world): 25 recent items
-07:00:47 feed ok   Hindustan Times (world): 39 recent items
-07:00:47 feed ok   BBC News (world): 1 recent items
-07:00:47 feed ok   Gadgets 360 (tech): 3 recent items
-07:00:47 feed ok   The Hindu (tech): 0 recent items
-07:00:48 feed ok   Hindustan Times (tech): 1 recent items
-07:00:48 feed ok   Mint (tech): 3 recent items
-07:00:48 feed ok   BBC News (tech): 4 recent items
-07:00:48 feed ok   Mint (business): 10 recent items
-07:00:48 feed ok   Economic Times (business): 21 recent items
-07:00:48 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:00:48 feed ok   BBC News (business): 4 recent items
-07:00:49 feed ok   ESPNcricinfo (sports): 6 recent items
-07:00:49 feed ok   The Hindu (sports): 9 recent items
-07:00:49 feed ok   Times of India (sports): 9 recent items
-07:00:49 feed ok   Hindustan Times (sports): 3 recent items
-07:00:49 feed ok   The Hindu (entertainment): 2 recent items
-07:00:49 feed ok   Hindustan Times (entertainment): 8 recent items
-07:00:50 feed ok   NDTV (entertainment): 1 recent items
-07:00:50 feed ok   Times of India (entertainment): 17 recent items
-07:00:51 feed ok   News18 (entertainment): 12 recent items
-07:00:51 feed ok   ET Auto (auto): 0 recent items
-07:00:52 feed ok   Rushlane (auto): 2 recent items
-07:00:52 feed ok   CarToq (auto): 3 recent items
-07:00:52 feed ok   Gaadiwaadi (auto): 1 recent items
-07:00:52 feed ok   Hindustan Times (viral): 2 recent items
-07:00:52 feed ok   NDTV (viral): 2 recent items
-07:00:53 feed ok   News18 (viral): 4 recent items
-07:00:53 feed ok   The Better India (viral): 1 recent items
-07:00:53 collected 417 items from 36 feeds
-07:00:55   vision: OK  (James Comey official portrait) for 'Ex-FBI Chief James Comey Par Classified Leak Ka Case Dismiss'
-07:00:57   vision: OK  (a busy container port with cargo ships) for 'India-US Interim Trade Agreement kya hai? Samjhiye is samjha'
-07:00:59   vision: NO  (people waiting in an airport terminal) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-07:00:59   image: AI check says wrong photo on 2026-12-14-2201-microsoft-azure-outage-indigo-flights-meta-glitch.json — finding a better one
-07:00:59   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-07:00:59   image: no free Commons photo for 'Microsoft Azure Outage'
-07:01:01   image: no free Commons photo for 'Meta Apps Also'
-07:01:03   vision: NO  (airport check-in counter queue) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-07:01:04   vision: NO  (empty airport check-in counters with queue barrier) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-07:01:04   image: no matching Unsplash photo for 'airport check in counter queue'
-07:01:06   vision: NO  (people waiting in an airport queue) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-07:01:08   vision: NO  (Vancouver airport terminal interior) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-07:01:10   vision: NO  (crowded airport check-in terminal) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-07:01:10   image: no matching Unsplash photo for 'airport check'
-07:01:11   image: no photo clearly matches — headline card will be used
-07:01:12   vision: OK  (Supreme Court of India building) for 'Kalyani Family Dispute: SC Ne Baba Kalyani Ko Diya Arbitrati'
-07:01:15   vision: OK  (Car assembly line in a manufacturing factory) for 'Bombay HC Se Volkswagen Ko Jhatka: Rs 12,000 Crore Customs C'
-07:01:16   vision: NO  (A red car in a showroom) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
-07:01:16   image: AI check says wrong photo on 2026-12-14-1432-bihar-man-wins-citroen-basalt-suv-in-touch-car-challenge.json — finding a better one
-07:01:19   vision: NO  (Car showroom with several vehicles) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
-07:01:25   vision: NO  (cars displayed at an international auto show) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
-07:01:35   vision: NO  (cars in a glass showroom) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
-07:01:41   vision: OK  (Kia Sportage SUV prize with red ribbon) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
-07:01:42   image: Unsplash photo for 'suv car showroom mall display' by I'M ZION
-07:01:49   vision: NO  (airport departure board showing departed flights) for 'Microsoft Azure Outage Kya Hai? IndiGo Flights Cancel Hone K'
-07:01:49   image: AI check says wrong photo on 2026-12-14-0933-microsoft-azure-outage-indigo-flights-cancelled-explainer.json — finding a better one
-07:01:49   image: no free Commons photo for 'Microsoft Azure Outage'
-07:01:49   image: no free Commons photo for 'Flights Cancel Hone'
-07:01:55   vision: NO  (flight departure board at a European airport) for 'Microsoft Azure Outage Kya Hai? IndiGo Flights Cancel Hone K'
-07:01:56   image: Unsplash photo for 'airport departure board' by motomoto sc
-07:01:56 category queue (longest waiting first): business, india, auto, viral, entertainment, sports, world
-07:01:56 candidate (8 sources: Al Jazeera, BBC News, Hindustan Times, India Today, Mint, NDTV, The Hindu, Times of India): Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
-07:01:57 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-07:02:45   rejected (explainer): model skipped: Yeh story ek sensitive court case ke faisle aur violent murder sentencing se judi hai.
-07:02:45 candidate (2 sources: Hindustan Times, The Hindu BusinessLine): Canada to invest $250 billion in India over 15 years under trade pact, says Piyush Goyal
-07:02:45 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-07:03:53   draft too short (235 words) - asking for a fuller version
-07:03:53 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-07:05:11   amazon: card for 'personal finance books': Personal Finance 101
-07:05:12   amazon: search 'investing books' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-07:05:12   image: Wikimedia Commons photo of 'Piyush Goyal' (GODL-India) by Ministry of New and Renewable Energy, Government of India
-07:05:12   PUBLISHED explainer: India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact Samjhiye Aasaan Bhasha Mein  -> 2026-12-19-0705-india-canada-cepa-trade-deal-investment-explained.json (products: 2, sensitive: False)
-07:05:12 done: 1 published, 2 tried
+09:30:53 feed ok   The Hindu (india): 40 recent items
+09:30:53 feed ok   Times of India (india): 34 recent items
+09:30:53 feed ok   Hindustan Times (india): 26 recent items
+09:30:53 feed ok   NDTV (india): 20 recent items
+09:30:53 feed ok   India Today (india): 31 recent items
+09:30:53 feed ok   BBC News (world): 14 recent items
+09:30:53 feed ok   The Hindu (world): 14 recent items
+09:30:54 feed ok   Al Jazeera (world): 25 recent items
+09:30:54 feed ok   Hindustan Times (world): 40 recent items
+09:30:54 feed ok   BBC News (world): 2 recent items
+09:30:54 feed ok   Gadgets 360 (tech): 1 recent items
+09:30:54 feed ok   The Hindu (tech): 0 recent items
+09:30:54 feed ok   Hindustan Times (tech): 2 recent items
+09:30:54 feed ok   Mint (tech): 3 recent items
+09:30:54 feed ok   BBC News (tech): 3 recent items
+09:30:54 feed ok   Mint (business): 9 recent items
+09:30:54 feed ok   Economic Times (business): 26 recent items
+09:30:54 feed ok   The Hindu BusinessLine (business): 12 recent items
+09:30:55 feed ok   BBC News (business): 3 recent items
+09:30:55 feed ok   ESPNcricinfo (sports): 4 recent items
+09:30:55 feed ok   The Hindu (sports): 3 recent items
+09:30:55 feed ok   Times of India (sports): 9 recent items
+09:30:55 feed ok   Hindustan Times (sports): 5 recent items
+09:30:55 feed ok   The Hindu (entertainment): 0 recent items
+09:30:55 feed ok   Hindustan Times (entertainment): 9 recent items
+09:30:56 feed ok   NDTV (entertainment): 1 recent items
+09:30:56 feed ok   Times of India (entertainment): 20 recent items
+09:30:56 feed ok   News18 (entertainment): 14 recent items
+09:30:56 feed ok   ET Auto (auto): 1 recent items
+09:30:57 feed ok   Rushlane (auto): 2 recent items
+09:30:58 feed ok   CarToq (auto): 6 recent items
+09:30:58 feed ok   Gaadiwaadi (auto): 1 recent items
+09:30:58 feed ok   Hindustan Times (viral): 3 recent items
+09:30:58 feed ok   NDTV (viral): 3 recent items
+09:30:58 feed ok   News18 (viral): 4 recent items
+09:30:59 feed ok   The Better India (viral): 1 recent items
+09:30:59 collected 391 items from 36 feeds
+09:31:00   vision: NO  (Indo-German Energy Programme signing event) for 'India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact'
+09:31:00   image: AI check says wrong photo on 2026-12-19-0705-india-canada-cepa-trade-deal-investment-explained.json — finding a better one
+09:31:01   pib: 0 press releases in feed (HTTP 403, 389 bytes)
+09:31:02   vision: NO  (Indo-German Energy Programme signing event) for 'India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact'
+09:31:05   vision: NO  (Indo-German officials holding signed documents) for 'India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact'
+09:31:06   vision: NO  (Indo-German energy programme agreement signing) for 'India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact'
+09:31:07   vision: OK  (Piyush Goyal speaking at a press conference) for 'India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact'
+09:31:07   image: Wikimedia Commons photo of 'Piyush Goyal' (GODL-India) by Ministry of Commerce and Industry (India)
+09:31:09   vision: OK  (Australian cricketer Mitchell Marsh celebrating) for 'Mitchell Marsh Ne IPL Se Liya Sanyaas, Pat Cummins Ne Diya I'
+09:31:10   vision: OK  (Parliament of Canada in Ottawa) for 'India Aur Canada Ke Beech Historic Trade Deal: 20 Badi Deals'
+09:31:12   vision: NO  (an electric vehicle being charged) for 'Kia Syros Sales: Syros EV Ke Launch Ke Baad Dispatches Mein '
+09:31:12   image: AI check says wrong photo on 2026-12-13-1203-kia-syros-sales-jump-syros-ev-launch.json — finding a better one
+09:31:14   vision: OK  (electric car charging port) for 'Kia Syros Sales: Syros EV Ke Launch Ke Baad Dispatches Mein '
+09:31:14   image: Unsplash photo for 'electric car charging' by CHUTTERSNAP
+09:31:16   vision: NO  (a tiger in the wild) for 'Vandalur Zoo Tiger Recapture: 8 Din Ka Massive Search Operat'
+09:31:16   image: AI check says wrong photo on 2026-12-13-0932-vandalur-zoo-escaped-tiger-recaptured-explainer.json — finding a better one
+09:31:17   vision: NO  (foggy highway from inside a car) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+09:31:17   image: AI check says wrong photo on 2026-12-13-0701-elon-musk-tesla-superhuman-vision-dense-fog.json — finding a better one
+09:31:18   image: no free Commons photo for 'Chali Tesla'
+09:31:20   image: no free Commons photo for 'Elon Musk Bole'
+09:31:22   vision: NO  (A foggy highway with cars) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+09:31:23   vision: NO  (a foggy road with no cars) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+09:31:24   vision: NO  (foggy train station at night) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+09:31:27   vision: NO  (truck on a foggy road at night) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+09:31:29   vision: NO  (blurred highway in fog) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+09:31:29   image: no matching Unsplash photo for 'foggy highway car'
+09:31:30   image: no matching Unsplash photo for 'foggy highway'
+09:31:31   image: no photo clearly matches — headline card will be used
+09:31:33   vision: NO  (a soldier holding an assault rifle) for 'Defence Minister Rajnath Singh Ko Mili 100% Desi AK-203 Rifl'
+09:31:33   image: AI check says wrong photo on 2026-12-12-1903-rajnath-singh-indigenous-ak-203-rifle-sher.json — finding a better one
+09:31:33   image: no free Commons photo for 'Defence Minister Rajnath'
+09:31:35   vision: NO  (A military officer shaking hands with Rajnath Singh) for 'Defence Minister Rajnath Singh Ko Mili 100% Desi AK-203 Rifl'
+09:31:38   image: Openverse photo for 'Defence Minister Rajnath' (Public Domain) by Arlington National Cemetery
+09:31:39 howto: Air fryer kharidne se pehle kya dekhein
+09:31:39 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
+09:31:45 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:46 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:46   howto error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:46 auction stories first: 1
+09:31:46 category queue (longest waiting first): india, auto, viral, entertainment, world
+09:31:46 candidate (2 sources: India Today, Times of India): Dodgy YouTube stream to see Rs 24 Cr jackpot: How Baker followed IPL bidding
+09:31:46 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
+09:31:47 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:47 gemini gemini-3.5-flash-lite attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+09:31:47 gemini gemini-3.5-flash-lite: rate limit hit — switching to next model
+09:31:47   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+09:31:47   Gemini unavailable — stopping this run; the story will be retried next run
+09:31:47 done: 0 published, 1 tried
