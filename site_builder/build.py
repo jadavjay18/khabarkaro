@@ -45,6 +45,9 @@ def parse_date(s):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
+REDIRECTS = []
+
+
 def load_posts(cfg):
     cats = {c["slug"]: c for c in cfg["categories"]}
     posts = []
@@ -55,6 +58,9 @@ def load_posts(cfg):
             print(f"SKIP {path.name}: invalid JSON ({e})")
             continue
         if p.get("draft"):
+            continue
+        if p.get("redirect_to"):  # merged duplicate: only a redirect stub is written
+            REDIRECTS.append((p.get("slug", ""), p["redirect_to"]))
             continue
         slug = p.get("slug", "")
         if not SLUG_RE.match(slug) or p.get("category") not in cats or not p.get("title"):
@@ -213,8 +219,8 @@ def build():
             print(f"card failed for {p['slug']}: {e}")
             card = card_thumb = None
         p["card"] = card
-        if p.get("image"):
-            p["image"] = sized(p["image"], 960)
+        if p.get("image"):  # Discover wants 1200px+ hero photos (Unsplash/Pexels resize on request)
+            p["image"] = sized(p["image"], 1200 if ("unsplash.com" in p["image"] or "pexels.com" in p["image"]) else 960)
         for sec in p.get("sections", []):
             if sec.get("image"):
                 sec["image"] = sized(sec["image"], 800)
@@ -268,6 +274,16 @@ def build():
                 cat_pages.append((f"/{rel}", cp[(n - 1) * per]["dt"].date().isoformat()))
             write(rel + "index.html", tpl.render(**common, active=c["slug"], cat=c, posts=cp[(n - 1) * per:n * per],
                                                  total=len(cp), page_no=n, pages=pages_n))
+
+    # Merged duplicates: static redirect stubs (GitHub Pages has no 301s); not in sitemap/feed/search
+    for old_slug, new_slug in REDIRECTS:
+        if SLUG_RE.match(old_slug) and SLUG_RE.match(new_slug):
+            to = f"{cfg['base_url']}/post/{new_slug}/"
+            write(f"post/{old_slug}/index.html",
+                  f'<!DOCTYPE html><html lang="hi-Latn"><head><meta charset="utf-8"><title>Moved | {cfg["site_name"]}</title>'
+                  f'<meta name="robots" content="noindex, follow"><link rel="canonical" href="{to}">'
+                  f'<meta http-equiv="refresh" content="0; url={to}"><script>location.replace("{to}")</script></head>'
+                  f'<body><p>Ye khabar ab yahan hai: <a href="{to}">{to}</a></p></body></html>')
 
     # Static pages
     tpl = env.get_template("page.html")

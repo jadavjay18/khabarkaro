@@ -81,5 +81,13 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "updates": [
+    {
+      "time": "19 Dec, 06:40 PM IST",
+      "text": "Priyanka Gandhi aur Jairam Ramesh ne is aadesh ko poori tarah political aur 40 saal purana mamla bataya. BJP ne isse 'asli vote chor' kehkar Congress par nishana saadha.",
+      "source": ""
+    }
+  ],
+  "updated": "2026-12-19T18:40:00+05:30"
 }

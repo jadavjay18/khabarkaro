@@ -7,6 +7,7 @@ Run:  python -m automation.run
 Settings live in config.json under "automation".
 """
 import json
+import re
 import time
 import os
 import sys
@@ -71,6 +72,84 @@ def is_followup(cluster, seen, log, hours=48):
             log(f"FOLLOW-UP SKIP (same story as {s.get('slug')}): {', '.join(sorted(shared))}")
             return True
     return False
+
+
+def _gemini_text(prompt, log, json_out=True):
+    """Small cheap Gemini call (flash-lite models) for checks."""
+    import requests
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return None
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0, **({"responseMimeType": "application/json"} if json_out else {})}}
+    for model in images._vision_models():
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": key}, json=body, timeout=60)
+            if r.status_code != 200:
+                continue
+            txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(txt) if json_out else txt
+        except Exception as e:
+            log(f"  same-story check error: {e}")
+    return None
+
+
+def recent_posts(hours=72):
+    """News/explainer posts published in the last `hours`: (path, post)."""
+    out, cut = [], datetime.now(IST) - timedelta(hours=hours)
+    for path in sorted(POSTS.glob("*.json"), reverse=True)[:60]:
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if p.get("type") in ("evergreen", "guide") or p.get("redirect_to"):
+            continue
+        try:
+            dt = datetime.fromisoformat(p["date"])
+        except Exception:
+            continue
+        if dt >= cut:
+            out.append((path, p))
+    return out
+
+
+def same_story_update(cluster, log):
+    """Gemini decides whether this story is one we already covered in the last 3 days.
+    Returns True when it was (the old post gets an 'Update' if there is real news), so no new post is made."""
+    recent = recent_posts()
+    if not recent:
+        return False
+    items = cluster["items"][:4]
+    new_txt = "\n".join(f"- {i['title']}: {i['summary'][:300]}" for i in items)
+    lst = "\n".join(f"{n + 1}. {p['title']} — " + " | ".join(p.get("key_points", [])[:4])[:500]
+                     for n, (_, p) in enumerate(recent))
+    ans = _gemini_text(
+        "You are the editor of a news site. NEW STORY (from news sources):\n" + new_txt +
+        "\n\nOUR POSTS FROM THE LAST 3 DAYS:\n" + lst +
+        "\n\nIs the new story about the SAME event as one of our posts (same people + same event, even if it adds "
+        "reactions or small developments)? A genuinely different event (e.g. a new decision, a new day's result) "
+        "is NOT the same. If same, write in simple Hinglish (Roman Hindi), 1-3 sentences, ONLY the facts that are new "
+        "compared to our post (empty string if nothing new). "
+        'Reply JSON: {"same": <post number or 0>, "update": "..."}', log)
+    if not isinstance(ans, dict):
+        return False
+    try:
+        n = int(ans.get("same") or 0)
+    except (TypeError, ValueError):
+        return False
+    if not 1 <= n <= len(recent):
+        return False
+    path, post = recent[n - 1]
+    upd = (ans.get("update") or "").strip()
+    log(f"SAME STORY as {post['slug']} — no new post" + (" (update added)" if upd else " (nothing new)"))
+    if upd:
+        now = datetime.now(IST)
+        post.setdefault("updates", []).append({"time": now.strftime("%d %b, %I:%M %p IST"), "text": upd[:600],
+                                               "source": items[0]["link"]})
+        post["updated"] = now.isoformat(timespec="seconds")
+        path.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return True
 
 
 def unique_slug(base):
@@ -140,6 +219,18 @@ def _amazon_credit(it):
     return {"name": it.get("brand") or "Amazon.in", "url": it["url"], "site": "Amazon.in", "site_url": it["url"]}
 
 
+def _product_for_heading(heading, items):
+    """The product a roundup section is about (brand + model words in its heading)."""
+    h = heading.lower()
+    best, score = None, 0
+    for it in items:
+        words = [w for w in re.findall(r"[a-z0-9]+", (it.get("name") or "").lower()) if len(w) > 2][:6]
+        n = sum(w in h for w in words) + (2 if (it.get("brand") or "").lower() in h else 0)
+        if n > score:
+            best, score = it, n
+    return best if score >= 3 else None
+
+
 def amazon_guide_photos(auto, max_api=6):
     """Product guides (buying guides and 'kaise chunein' guides): use the real
     product photos from the Amazon API (hotlinked from Amazon, each linked to
@@ -185,7 +276,15 @@ def amazon_guide_photos(auto, max_api=6):
                   "image_checked": True, "vision_checked": True})
         rest = [it for it in items if it is not hero] or [hero]
         for i, sec in enumerate(p.get("sections", [])):
-            it = rest[i % len(rest)]
+            if p.get("type") == "guide":  # roundup: a product section shows ITS OWN product, other sections none
+                it = _product_for_heading(sec.get("heading", ""), items)
+                if not it:
+                    for k in ("image", "image_alt", "image_credit", "image_link", "image_product"):
+                        sec.pop(k, None)
+                    sec["image_checked"] = True
+                    continue
+            else:
+                it = rest[i % len(rest)]
             sec.update({"image": it["image"], "image_alt": it["name"][:150], "image_credit": _amazon_credit(it),
                         "image_link": it["url"], "image_product": True, "image_checked": True, "vision_checked": True})
         p["amazon_photos"] = True
@@ -693,6 +792,10 @@ def main():
                 held_back += 1
                 continue
 
+        if same_story_update(c, log):
+            seen.append({"tok": sorted(c["tok"]), "links": [i["link"] for i in c["items"]],
+                         "ts": int(time.time()), "status": "merged"})
+            continue
         tried += 1
         log(f"candidate ({len(c['sources'])} sources: {', '.join(c['sources'])}): {head}")
         articles = {}

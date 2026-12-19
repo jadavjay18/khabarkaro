@@ -33,13 +33,23 @@
     <a class="btn share" href="https://wa.me/?text={{ (p.title ~ ' ' ~ cfg.base_url ~ p.url) | urlencode }}" target="_blank" rel="noopener">Share on WhatsApp</a>
     <button type="button" class="btn share copy" data-copy="{{ cfg.base_url }}{{ p.url }}" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Link copied ✓'})">Copy link</button>
   </div>
+  {% if p.products or p.image_link %}
+  <p class="disclosure meta">Affiliate disclosure: is post ke kuch links Amazon affiliate links hain — inse kharidne par hume chhota commission mil sakta hai, aapko koi extra kharcha nahi.</p>
+  {% endif %}
   {% if p.image %}
   <figure class="post-fig">
     <div class="post-img{% if p.image_product %} prod{% endif %}">{% if p.image_link %}<a href="{{ p.image_link }}" target="_blank" rel="sponsored nofollow noopener">{% endif %}<img src="{{ p.image }}" alt="{{ p.image_alt or p.title }}" {% if p.image_product %}width="500" height="500"{% else %}width="960" height="540"{% endif %} fetchpriority="high" decoding="async"{% if p.focal %} style="object-position:{{ p.focal }}"{% endif %}>{% if p.image_link %}</a>{% endif %}</div>
-    {% if p.image_credit %}<figcaption class="meta">Photo: <a href="{{ p.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ p.image_credit.name }}</a> on <a href="{{ p.image_credit.site_url or p.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ p.image_credit.site }}</a>{% if not p.image_product %} (representational image){% endif %}</figcaption>{% endif %}
+    {% if p.image_credit %}<figcaption class="meta">Photo: <a href="{{ p.image_credit.url }}" target="_blank" rel="{% if p.image_product %}sponsored {% endif %}noopener nofollow">{{ p.image_credit.name }}</a> on <a href="{{ p.image_credit.site_url or p.image_credit.url }}" target="_blank" rel="{% if p.image_product %}sponsored {% endif %}noopener nofollow">{{ p.image_credit.site }}</a>{% if not p.image_product %} (representational image){% endif %}</figcaption>{% endif %}
   </figure>
   {% elif p.card %}
   <figure class="post-fig"><div class="post-img"><img src="{{ p.card }}" alt="{{ p.title }}" width="1200" height="630" fetchpriority="high" decoding="async"></div></figure>
+  {% endif %}
+
+  {% if p.updates %}
+  <section class="updates" aria-label="Latest updates">
+    <h2 class="chip">Latest Update</h2>
+    {% for u in p.updates | reverse %}<div class="upd"><span class="meta">{{ u.time }}</span><p>{{ u.text }}</p></div>{% endfor %}
+  </section>
   {% endif %}
 
   {% if p.key_points %}
@@ -64,7 +74,7 @@
     {% for para in p.body %}<p>{{ para }}</p>{% endfor %}
     {% for sec in p.sections %}
     <h2 class="hl" id="s{{ loop.index }}">{{ sec.heading }}</h2>
-    {% if sec.image %}<figure class="sec-fig{% if sec.image_product %} prod{% endif %}">{% if sec.image_link %}<a href="{{ sec.image_link }}" target="_blank" rel="sponsored nofollow noopener">{% endif %}<img src="{{ sec.image }}" alt="{{ sec.image_alt or sec.heading }}" {% if sec.image_product %}width="500" height="500"{% else %}width="800" height="450"{% endif %} loading="lazy" decoding="async"{% if sec.focal %} style="object-position:{{ sec.focal }}"{% endif %}>{% if sec.image_link %}</a>{% endif %}{% if sec.image_credit %}<figcaption class="meta">Photo: <a href="{{ sec.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ sec.image_credit.name }}</a> on <a href="{{ sec.image_credit.site_url or sec.image_credit.url }}" target="_blank" rel="noopener nofollow">{{ sec.image_credit.site }}</a></figcaption>{% endif %}</figure>{% endif %}
+    {% if sec.image %}<figure class="sec-fig{% if sec.image_product %} prod{% endif %}">{% if sec.image_link %}<a href="{{ sec.image_link }}" target="_blank" rel="sponsored nofollow noopener">{% endif %}<img src="{{ sec.image }}" alt="{{ sec.image_alt or sec.heading }}" {% if sec.image_product %}width="500" height="500"{% else %}width="800" height="450"{% endif %} loading="lazy" decoding="async"{% if sec.focal %} style="object-position:{{ sec.focal }}"{% endif %}>{% if sec.image_link %}</a>{% endif %}{% if sec.image_credit %}<figcaption class="meta">Photo: <a href="{{ sec.image_credit.url }}" target="_blank" rel="{% if sec.image_product %}sponsored {% endif %}noopener nofollow">{{ sec.image_credit.name }}</a> on <a href="{{ sec.image_credit.site_url or sec.image_credit.url }}" target="_blank" rel="{% if sec.image_product %}sponsored {% endif %}noopener nofollow">{{ sec.image_credit.site }}</a></figcaption>{% endif %}</figure>{% endif %}
     {% for para in sec.paragraphs %}<p>{{ para }}</p>{% endfor %}
     {% if sec.product and not p.sensitive %}
     <div class="inline-prod">
