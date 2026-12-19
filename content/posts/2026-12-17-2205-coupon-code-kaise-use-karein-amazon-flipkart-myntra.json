@@ -21,13 +21,14 @@
         "Coupon ek extra discount hai jo product ke sale price ke upar milta hai. Kuch coupon seller dete hain, kuch platform khud, aur kuch sirf naye users ya app users ke liye hote hain.",
         "Coupon aur bank offer alag cheezein hain. Coupon har payment method par chal sakta hai, jabki bank offer sirf chune hue card par milta hai."
       ],
-      "image": "https://live.staticflickr.com/65535/48087867208_2c0e96222b_b.jpg",
-      "image_alt": "Sale sign in the shopping mall. Discount tag. Bangkok.",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1607083206968-13611e3d76db?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8ZGlzY291bnQlMjB0YWclMjBzYWxlfGVufDF8MHx8fDE3OTc2ODUzNjh8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "text",
       "image_credit": {
-        "name": "Artem Beliaikin",
-        "url": "https://www.flickr.com/photos/157635012@N07/48087867208",
-        "site": "Flickr, CC BY 2.0",
-        "site_url": "https://www.flickr.com/photos/157635012@N07/48087867208"
+        "name": "Tamanna Rumee",
+        "url": "https://unsplash.com/@tamanna_rumee?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
       "image_checked": true
     },
@@ -46,7 +47,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Flipkart aur Myntra par coupon",
@@ -63,7 +65,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Coupon kaam kyun nahi karta?",
@@ -72,13 +75,14 @@
         "Aksar wajah hoti hai: minimum order value poori nahi, coupon expire ho gaya, product us coupon mein shaamil nahi, ya coupon sirf pehli order ke liye tha. Kuch coupon ek account par ek hi baar chalte hain.",
         "Social media par ghoomte 'secret coupon codes' aksar purane ya nakli hote hain. Hamesha app ke andar dikhne wale coupons par hi bharosa karein."
       ],
-      "image": "https://live.staticflickr.com/7329/27871107611_9eab869d18_b.jpg",
-      "image_alt": "Confused with the smartphone",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1423784346385-c1d4dac9893a?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8cGVyc29uJTIwY29uZnVzZWQlMjBzbWFydHBob25lfGVufDF8MHx8fDE3OTc2ODU0Mjl8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "silhouette photo of person holding smartphone",
       "image_credit": {
-        "name": "mohamed.hayibor",
-        "url": "https://www.flickr.com/photos/134784223@N04/27871107611",
-        "site": "Flickr, CC0",
-        "site_url": "https://www.flickr.com/photos/134784223@N04/27871107611"
+        "name": "Gilles Lambert",
+        "url": "https://unsplash.com/@gilleslambert?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
       "image_checked": true
     },
