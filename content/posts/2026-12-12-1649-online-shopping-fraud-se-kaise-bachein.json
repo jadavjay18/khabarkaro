@@ -29,7 +29,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "'Delivery fail' aur KYC wale fake message",
@@ -46,7 +47,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Refund ke naam par call aur screen-sharing app",
@@ -63,7 +65,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Surakshit payment ki aadatein",
@@ -80,7 +83,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Fraud ho jaaye to turant kya karein",
@@ -89,11 +93,12 @@
         "Sabse pehle apne bank ko call karke card ya UPI block karwayein. Phir National Cyber Crime Helpline 1930 par call karein ya cybercrime.gov.in par shikayat darj karein. Jitni jaldi report karenge, paisa rokne ka mauka utna zyada hota hai.",
         "Transaction ID, screenshot, scammer ka number aur website link sambhal kar rakhein. Yeh sab shikayat mein kaam aate hain."
       ],
-      "image": "https://images.unsplash.com/photo-1555965435-f88618f05915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8ZW1lcmdlbmN5JTIwcGhvbmUlMjBjYWxsfGVufDF8MHx8fDE3OTcwODIyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "woman taking phone call",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1698891667770-c611cf57d82c?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8ZW1lcmdlbmN5JTIwcGhvbmUlMjBjYWxsfGVufDF8MHx8fDE3OTc2NzYzODF8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "a woman talking on a cell phone in a park",
       "image_credit": {
-        "name": "Timur Repin",
-        "url": "https://unsplash.com/@timurrrr?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Resume Genius",
+        "url": "https://unsplash.com/@resumegenius?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },

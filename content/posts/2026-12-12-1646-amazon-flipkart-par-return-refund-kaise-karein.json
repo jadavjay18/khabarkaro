@@ -29,7 +29,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Return request kaise daalein",
@@ -46,7 +47,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Unboxing video: sabse bada saboot",
@@ -63,7 +65,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Refund kitne din mein aata hai?",
@@ -72,14 +75,7 @@
         "Pickup ke baad product check hota hai, phir refund shuru hota hai. Wallet ya gift card balance mein refund aksar jaldi aata hai. UPI, debit ya credit card mein bank ke hisaab se kuch working days lagte hain. Cash on Delivery orders mein refund bank account ya wallet mein liya jaata hai.",
         "Refund 'initiated' dikhne ke baad bhi paisa na aaye to app mein refund ka reference number dekhein aur usi ke saath apne bank se poochein. Zyadatar der bank ki processing mein hoti hai."
       ],
-      "image": "https://images.unsplash.com/photo-1681826291722-70bd7e9e6fc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8bW9iaWxlJTIwYmFua2luZyUyMGFwcHxlbnwxfDB8fHwxNzk3MDgyMjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "a woman holding a cell phone in her hand",
-      "image_credit": {
-        "name": "Atlantic Money",
-        "url": "https://unsplash.com/@atlanticmoney?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-      },
+      "vision_checked": true,
       "image_checked": true
     },
     {
@@ -89,14 +85,7 @@
         "Agar return reject ho ya galat refund aaye to app ke help section se customer support se baat karein aur apni photos, video aur order details dein. Shaant aur saaf shabdon mein likhit shikayat rakhna aage kaam aata hai.",
         "Phir bhi baat na bane to National Consumer Helpline (1915) ya consumerhelpline.gov.in par shikayat darj kar sakte hain. Yeh sarkari platform online shopping ki shikayaton ke liye bhi hai."
       ],
-      "image": "https://images.unsplash.com/photo-1719559519240-d6093e4dcac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Nnx8Y3VzdG9tZXIlMjBzdXBwb3J0JTIwaGVhZHNldHxlbnwxfDB8fHwxNzk3MDc0Njc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "A pair of black headphones sitting on top of a table",
-      "image_credit": {
-        "name": "Siwawut Phoophinyo",
-        "url": "https://unsplash.com/@phoophinyo?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-      },
+      "vision_checked": true,
       "image_checked": true
     }
   ],

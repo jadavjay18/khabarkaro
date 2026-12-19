@@ -29,7 +29,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Chhupe kharch: processing fee aur GST",
@@ -55,7 +56,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Credit card limit aur kisht na bharne ka risk",
@@ -64,11 +66,12 @@
         "EMI lene par poora amount aapke credit card ki limit se block ho jaata hai aur har mahine thoda-thoda khulta hai. Agar limit kam hai to doosre kharchon ke liye jagah nahi bachegi.",
         "Sabse bada risk hai kisht miss hona. Late fee aur byaaj dono lag sakte hain aur credit score par bhi asar padta hai. Isliye EMI tabhi lein jab har mahine ki kisht aaram se bhar sakte hon."
       ],
-      "image": "https://images.unsplash.com/photo-1614330316567-11d8e572db16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8Y3JlZGl0JTIwY2FyZCUyMHdhbGxldHxlbnwxfDB8fHwxNzk3MDc0NjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "person holding brown leather card wallet",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1560472355-536de3962603?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y3JlZGl0JTIwY2FyZCUyMHdhbGxldHxlbnwxfDB8fHwxNzk3Njc2MjYzfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "brown wallet",
       "image_credit": {
-        "name": "Emil Kalibradov",
-        "url": "https://unsplash.com/@emkal?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Stephen Phillips - Hostreviews.co.uk",
+        "url": "https://unsplash.com/@hostreviews?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
@@ -81,8 +84,9 @@
         "Jab aapko zaroori cheez abhi chahiye (jaise kaam ke liye laptop ya phone), price full payment ke barabar hai, processing fee kam hai aur kisht aapke budget mein fit hoti hai — tab No Cost EMI ek achha tareeka hai paise ko kuch mahino mein baantne ka.",
         "Sirf isliye mehenga product na lein ki EMI chhoti dikh rahi hai. Kisht chhoti dikhne se cheez sasti nahi ho jaati; kul kharch hamesha dekhein."
       ],
-      "image": "https://images.unsplash.com/photo-1768055105012-4c53791b2877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NXx8cGVyc29uJTIwcGxhbm5pbmclMjBidWRnZXQlMjBub3RlYm9va3xlbnwxfDB8fHwxNzk3MDc0NjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "Hand checking off items on a to-do list",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1707902665498-a202981fb5ac?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8cGVyc29uJTIwcGxhbm5pbmclMjBidWRnZXQlMjBub3RlYm9va3xlbnwxfDB8fHwxNzk3Njc2MjY4fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "a person sitting at a desk with a calculator and a notebook",
       "image_credit": {
         "name": "Jakub Żerdzicki",
         "url": "https://unsplash.com/@jakubzerdzicki?utm_source=khabarkaro&utm_medium=referral",
