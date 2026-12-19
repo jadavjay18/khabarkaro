@@ -125,6 +125,17 @@ def jsonld(p, cfg):
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 
+def seo_title(title, site, limit=60):
+    """<title> within ~60 chars: add the site name only when it fits, else cut at a word."""
+    title = (title or "").strip()
+    if len(title) + len(site) + 3 <= limit:
+        return f"{title} | {site}"
+    if len(title) <= limit:
+        return title
+    cut = title[:limit + 1].rsplit(" ", 1)[0].rstrip(" ,:;—-")
+    return cut
+
+
 def sized(url, w):
     """Lighter image URL: Unsplash -> w px, auto WebP/AVIF, q70; Commons thumbs -> w px."""
     if not url:
@@ -217,6 +228,7 @@ def build():
 
     focal.save()
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
+    env.globals["seo_title"] = seo_title
     guides = [p for p in posts if p.get("type") in ("evergreen", "guide")][:5]
     common = dict(cfg=cfg, base=base, year=datetime.now().year, build_id=int(time.time()), popular_guides=guides)
 
@@ -263,6 +275,9 @@ def build():
     for path in sorted((ROOT / "content" / "pages").glob("*.json")):
         pg = load_json(path)
         pg["html"] = pg["html"].replace("{{contact_email}}", cfg.get("contact_email", ""))
+        if not pg.get("description"):  # unique meta description from the page's own first text
+            txt = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", pg["html"]))).strip()
+            pg["description"] = (txt[:150].rsplit(" ", 1)[0] + "…") if len(txt) > 155 else txt
         pages.append(pg)
         write(f"{pg['slug']}/index.html", tpl.render(**common, active=None, page=pg))
 
