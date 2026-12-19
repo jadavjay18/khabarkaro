@@ -1,6 +1,6 @@
 {% macro thumb(p, base) -%}
-<div class="thumb" style="background:{{ p.cat.color }}">
-  {% if p.thumb %}<img src="{{ p.thumb }}" alt="{{ p.image_alt or p.title }}" width="480" height="270" loading="lazy" decoding="async">{% endif %}
+<div class="thumb{% if p.image_product %} prod-thumb{% endif %}" style="background:{% if p.image_product %}#fff{% else %}{{ p.cat.color }}{% endif %}">
+  {% if p.thumb %}<img src="{{ p.thumb }}" alt="{{ p.image_alt or p.title }}" width="480" height="270" loading="lazy" decoding="async"{% if p.focal %} style="object-position:{{ p.focal }}"{% endif %}>{% endif %}
   {% if p.image or not p.thumb %}<span class="chip">{{ p.cat.name }}</span>{% endif %}
 </div>
 {%- endmacro %}

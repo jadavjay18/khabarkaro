@@ -195,3 +195,6 @@ aside.sidebar{display:flex;flex-direction:column;gap:20px}
 
 /* Amazon product photos: show the whole product on white */
 .post-img.prod img,.sec-fig.prod img{object-fit:contain;background:#fff}
+.thumb.prod-thumb img{object-fit:contain;padding:10px;background:#fff}
+.sec-fig img{aspect-ratio:16/9;object-fit:cover}
+.sec-fig.prod img{aspect-ratio:16/9}

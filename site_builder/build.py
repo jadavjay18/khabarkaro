@@ -16,6 +16,11 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+try:
+    from . import focal
+except ImportError:
+    import focal
+
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from .cards import make_card, make_brand_images
@@ -203,8 +208,14 @@ def build():
             if sec.get("image"):
                 sec["image"] = sized(sec["image"], 800)
         p["thumb"] = sized(p.get("image"), 480) if p.get("image") else (card_thumb or card)
+        if p.get("image") and not p.get("image_product"):
+            p["focal"] = focal.focal(sized(p["image"], 480))
+        for sec in p.get("sections", []):
+            if sec.get("image") and not sec.get("image_product"):
+                sec["focal"] = focal.focal(sized(sec["image"], 480))
         p["share_image"] = p.get("image") or (cfg["base_url"] + f"/cards/{p['slug']}.png" if card else None)
 
+    focal.save()
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     guides = [p for p in posts if p.get("type") in ("evergreen", "guide")][:5]
     common = dict(cfg=cfg, base=base, year=datetime.now().year, build_id=int(time.time()), popular_guides=guides)
