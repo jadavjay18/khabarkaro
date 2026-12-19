@@ -42,13 +42,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "dessert buffet sweets",
-  "image": "https://images.unsplash.com/photo-1591123220262-87ed377f7c08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8ZGVzc2VydCUyMGJ1ZmZldCUyMHN3ZWV0c3xlbnwxfDB8fHwxNzk2NzM4NTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "white and brown doughnut on clear glass plate",
+  "vision_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/DO_EPIC_SHIT_BY_ANKUR_WARIKOO.jpg",
+  "image_alt": "DO EPIC SHIT BY ANKUR WARIKOO",
   "image_credit": {
-    "name": "kaouther djouada",
-    "url": "https://unsplash.com/@__kaouther_?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "M RAHIL 2004",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=126951697",
+    "site": "Wikimedia, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=126951697"
   },
   "image_verified": true,
   "image_checked": true

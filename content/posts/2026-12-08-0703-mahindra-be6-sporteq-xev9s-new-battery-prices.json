@@ -48,11 +48,12 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "electric car charger",
-  "image": "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWMlMjBjYXIlMjBjaGFyZ2VyfGVufDF8MHx8fDE3OTY2OTM2MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "electric vehicle charging cable plugged into car",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1594535182308-8ffefbb661e1?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8N3x8ZWxlY3RyaWMlMjBjYXIlMjBjaGFyZ2VyfGVufDF8MHx8fDE3OTc2NjU0ODh8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "green and white number 2",
   "image_credit": {
-    "name": "CHUTTERSNAP",
-    "url": "https://unsplash.com/@chuttersnap?utm_source=khabarkaro&utm_medium=referral",
+    "name": "Michael Marais",
+    "url": "https://unsplash.com/@michael_marais?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },

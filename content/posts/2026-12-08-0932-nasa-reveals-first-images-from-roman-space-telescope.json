@@ -51,13 +51,14 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "space telescope stars",
-  "image": "https://images.unsplash.com/photo-1570284613060-766c33850e00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c3BhY2UlMjB0ZWxlc2NvcGUlMjBzdGFyc3xlbnwxfDB8fHwxNzk2NzAyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a night sky filled with lots of stars",
+  "vision_checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Nancy_Grace_Roman_with_Eleanor_Pressley_and_Evelyn_Anderson_%2841980313952%29.jpg/960px-Nancy_Grace_Roman_with_Eleanor_Pressley_and_Evelyn_Anderson_%2841980313952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Nancy Grace Roman",
   "image_credit": {
-    "name": "Alex",
-    "url": "https://unsplash.com/@alexlanting?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "NASA Hubble Space Telescope",
+    "url": "https://commons.wikimedia.org/wiki/File:Nancy_Grace_Roman_with_Eleanor_Pressley_and_Evelyn_Anderson_(41980313952).jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
   "image_checked": true

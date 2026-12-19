@@ -1,81 +1,78 @@
-10:31:07 feed ok   The Hindu (india): 40 recent items
-10:31:07 feed ok   Times of India (india): 36 recent items
-10:31:07 feed ok   Hindustan Times (india): 26 recent items
-10:31:07 feed ok   NDTV (india): 20 recent items
-10:31:07 feed ok   India Today (india): 30 recent items
-10:31:07 feed ok   BBC News (world): 15 recent items
-10:31:07 feed ok   The Hindu (world): 12 recent items
-10:31:08 feed ok   Al Jazeera (world): 25 recent items
-10:31:08 feed ok   Hindustan Times (world): 40 recent items
-10:31:08 feed ok   BBC News (world): 2 recent items
-10:31:08 feed ok   Gadgets 360 (tech): 2 recent items
-10:31:08 feed ok   The Hindu (tech): 2 recent items
-10:31:08 feed ok   Hindustan Times (tech): 1 recent items
-10:31:08 feed ok   Mint (tech): 3 recent items
-10:31:09 feed ok   BBC News (tech): 2 recent items
-10:31:09 feed ok   Mint (business): 8 recent items
-10:31:09 feed ok   Economic Times (business): 28 recent items
-10:31:09 feed ok   The Hindu BusinessLine (business): 10 recent items
-10:31:09 feed ok   BBC News (business): 2 recent items
-10:31:10 feed ok   ESPNcricinfo (sports): 4 recent items
-10:31:10 feed ok   The Hindu (sports): 3 recent items
-10:31:10 feed ok   Times of India (sports): 10 recent items
-10:31:10 feed ok   Hindustan Times (sports): 5 recent items
-10:31:10 feed ok   The Hindu (entertainment): 2 recent items
-10:31:10 feed ok   Hindustan Times (entertainment): 9 recent items
-10:31:10 feed ok   NDTV (entertainment): 3 recent items
-10:31:10 feed ok   Times of India (entertainment): 20 recent items
-10:31:12 feed ok   News18 (entertainment): 15 recent items
-10:31:12 feed ok   ET Auto (auto): 1 recent items
-10:31:13 feed ok   Rushlane (auto): 0 recent items
-10:31:13 feed ok   CarToq (auto): 8 recent items
-10:31:13 feed ok   Gaadiwaadi (auto): 2 recent items
-10:31:13 feed ok   Hindustan Times (viral): 2 recent items
-10:31:13 feed ok   NDTV (viral): 2 recent items
-10:31:15 feed ok   News18 (viral): 6 recent items
-10:31:15 feed ok   The Better India (viral): 2 recent items
-10:31:15 collected 398 items from 36 feeds
-10:31:16   vision: OK  (Prague cityscape with Charles Bridge and castle) for 'India-Czech Republic Ties Strategic Partnership Mein Elevate'
-10:31:18   vision: NO  (A chef cooking in a restaurant kitchen) for 'Gauri Khan ke Torii Restaurant ka Licence FDA ne Kiya Suspen'
-10:31:18   image: AI check says wrong photo on 2026-12-11-0702-gauri-khan-torii-restaurant-fda-licence-suspended.json — finding a better one
-10:31:18   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-10:31:18   image: no free Commons photo for 'Gauri Khan'
-10:31:21   image: no free Commons photo for 'Torii Restaurant'
-10:31:21   image: Openverse photo for 'Torii Restaurant' (CC BY 4.0) by Souka Kinmei
-10:31:23   vision: NO  (industrial robot assembly line) for 'JSW Group Ne MG Motor India Mein ₹1,750 Cr Nivesh Se Stake 4'
-10:31:23   image: AI check says wrong photo on 2026-12-10-1931-jsw-group-raises-stake-in-mg-motor-india.json — finding a better one
-10:31:25   vision: OK  (Apple Park headquarters building) for 'Apple Robotic HomeView Smart Device 2027 Mein Ho Sakta Hai L'
-10:31:26   vision: OK  (shipping containers at a busy port) for 'India US Trade Deal Status: Miami G20 Summit Mein Elaan Kyu '
-10:31:28   vision: NO  (circuit board) for 'Nvidia CEO Jensen Huang Ki Salary Bahi $1, Spy Scandal Aur F'
-10:31:28   image: AI check says wrong photo on 2026-12-10-0934-nvidia-cuts-ceo-jensen-huang-salary-1-china-spy-scandal.json — finding a better one
-10:31:30   vision: NO  (person recording video with phone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
-10:31:30   image: AI check says wrong photo on 2026-12-10-0703-bonjour-singh-ai-french-punjabi-lessons.json — finding a better one
-10:31:30   image: no free Commons photo for 'Bonjour Singh'
-10:31:31   image: no free Commons photo for 'Character Desi Andaaz'
-10:31:35   vision: NO  (two men looking at a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
-10:31:36   vision: NO  (a person holding a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
-10:31:38   vision: NO  (person taking photo of mountains with smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
-10:31:39   vision: NO  (person taking photo of night scene) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
-10:31:40   vision: NO  (person holding a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
-10:31:40   image: no matching Unsplash photo for 'smartphone screen video'
-10:31:41   image: no matching Unsplash photo for 'smartphone video'
-10:31:43   image: no photo clearly matches — headline card will be used
-10:31:44   vision: NO  (keyboard with a buy button) for 'Amazon aur Flipkart par fake discount kaise pehchane? 7 aasa'
-10:31:44   image: AI check says wrong photo on 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json — finding a better one
-10:31:46   vision: OK  (person using laptop for online shopping with card) for 'Online shopping mein paise kaise bachayein? 8 tareeke jo sac'
-10:31:47   vision: OK  (stacked shipping containers) for 'India Canada CEPA Trade Deal Kya Hai? $100 Billion Investmen'
-10:31:49   vision: NO  (shopping cart with delivery boxes) for 'Amazon par original product kaise pehchane? Duplicate se bac'
-10:31:49   image: AI check says wrong photo on 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json — finding a better one
-10:34:51   image: no matching Unsplash photo for 'shopping parcel delivery'
-10:34:53   image: no matching Unsplash photo for 'shopping parcel'
-10:34:54   image: no photo clearly matches — headline card will be used
-10:34:54   evergreen: updated 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json
-10:34:54   image: Unsplash photo for 'online shopping discount' by Ze Vieira
-10:34:54   evergreen: updated 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json
-10:34:54 howto: Refrigerator kaise chunein — single door, double door aur star rating
-10:34:54 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:35:02   image: Unsplash photo for 'modern double door refrigerator' by Lotus Design N Print
-10:35:02   PUBLISHED howto: Sahi Refrigerator Kaise Chunein: Single Door, Double Door Aur Star Rating — Poori Guide -> 2026-12-19-1035-sahi-refrigerator-kaise-chunein-guide.json
-10:35:02 auction stories first: 2
-10:35:02 category queue (longest waiting first): tech, india, auto, viral, entertainment, world, business
-10:35:02 done: 1 published, 0 tried
+13:00:47 feed ok   The Hindu (india): 40 recent items
+13:00:47 feed ok   Times of India (india): 35 recent items
+13:00:47 feed ok   Hindustan Times (india): 34 recent items
+13:00:47 feed ok   NDTV (india): 20 recent items
+13:00:47 feed ok   India Today (india): 31 recent items
+13:00:47 feed ok   BBC News (world): 15 recent items
+13:00:47 feed ok   The Hindu (world): 13 recent items
+13:00:47 feed ok   Al Jazeera (world): 25 recent items
+13:00:47 feed ok   Hindustan Times (world): 40 recent items
+13:00:48 feed ok   BBC News (world): 2 recent items
+13:00:48 feed ok   Gadgets 360 (tech): 3 recent items
+13:00:48 feed ok   The Hindu (tech): 7 recent items
+13:00:48 feed ok   Hindustan Times (tech): 2 recent items
+13:00:48 feed ok   Mint (tech): 4 recent items
+13:00:48 feed ok   BBC News (tech): 1 recent items
+13:00:48 feed ok   Mint (business): 6 recent items
+13:00:48 feed ok   Economic Times (business): 34 recent items
+13:00:48 feed ok   The Hindu BusinessLine (business): 38 recent items
+13:00:48 feed ok   BBC News (business): 3 recent items
+13:00:49 feed ok   ESPNcricinfo (sports): 2 recent items
+13:00:49 feed ok   The Hindu (sports): 2 recent items
+13:00:49 feed ok   Times of India (sports): 12 recent items
+13:00:49 feed ok   Hindustan Times (sports): 5 recent items
+13:00:49 feed ok   The Hindu (entertainment): 3 recent items
+13:00:49 feed ok   Hindustan Times (entertainment): 14 recent items
+13:00:50 feed ok   NDTV (entertainment): 9 recent items
+13:00:50 feed ok   Times of India (entertainment): 20 recent items
+13:00:51 feed ok   News18 (entertainment): 21 recent items
+13:00:51 feed ok   ET Auto (auto): 1 recent items
+13:00:52 feed ok   Rushlane (auto): 2 recent items
+13:00:53 feed ok   CarToq (auto): 10 recent items
+13:00:55 feed ok   Gaadiwaadi (auto): 4 recent items
+13:00:55 feed ok   Hindustan Times (viral): 4 recent items
+13:00:55 feed ok   NDTV (viral): 2 recent items
+13:00:56 feed ok   News18 (viral): 11 recent items
+13:00:56 feed ok   The Better India (viral): 3 recent items
+13:00:56 collected 478 items from 36 feeds
+13:00:58   amazon: 6 guide products for 'refrigerator' (reviews not available)
+13:00:59   vision: OK  (single door refrigerator with floral design) for 'Sahi Refrigerator Kaise Chunein: Single Door, Double Door Au'
+13:00:59   guide photos: Amazon product photos on 2026-12-19-1035-sahi-refrigerator-kaise-chunein-guide.json (6 products)
+13:01:01   vision: OK  (a laptop on a table with coffee) for 'Amazon Associates kya hai? Affiliate marketing se kamai kais'
+13:01:02   vision: OK  (person using smartphone with store app) for 'Telegram aur WhatsApp deal channels se asli deals kaise pakd'
+13:01:04   vision: OK  (parked electric scooters on a street) for 'Electric Two-Wheeler Sales Nov 2026: TVS Top Par Bakaar, Baj'
+13:01:06   vision: OK  (Bombay Stock Exchange building in Mumbai) for 'US Fed Decision Se Pehle Indian Stock Market Flat, Sensex Au'
+13:01:07   vision: OK  (chess pieces on a chessboard) for 'World Chess Championship: Game 12 Mein Gukesh Ki Haar, Sinda'
+13:01:09   vision: NO  (various sweet desserts on plates) for 'Ankur Warikoo Ne Bataya ₹199 Unlimited Desserts Startup Idea'
+13:01:09   image: AI check says wrong photo on 2026-12-08-1932-ankur-warikoo-2009-dessert-startup-idea-rejected.json — finding a better one
+13:01:09   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+13:01:10   image: no free Commons photo for 'Ankur Warikoo'
+13:01:13   image: Openverse photo for 'Ankur Warikoo' (CC BY-SA 4.0) by M RAHIL 2004
+13:01:16   vision: NO  (crowd at a buddhist site) for 'Makkal Kaavalan Movie Mein Ambedkar Naam Mute Karne Par Bawa'
+13:01:16   image: AI check says wrong photo on 2026-12-08-1703-makkal-kaavalan-ambedkar-name-cbmc-censorship-row.json — finding a better one
+13:01:16   image: no free Commons photo for 'Ambedkar statue'
+13:01:17   image: Openverse photo for 'Ambedkar statue' (CC BY-SA 4.0) by Prabuddha TV
+13:01:18   vision: OK  (smartphone displaying social media app icons) for 'UK Mein Under-16 Bachhon Par Lagega Social Media Ban, May Se'
+13:01:20   vision: OK  (Sharad Pawar in profile wearing glasses) for 'Sharad Pawar Discharged: Breach Candy Hospital Se 12 Din Ke '
+13:01:22   vision: NO  (generic starry night sky background) for 'NASA Ne Nancy Grace Roman Space Telescope Se Li Gayi Pehli I'
+13:01:22   image: AI check says wrong photo on 2026-12-08-0932-nasa-reveals-first-images-from-roman-space-telescope.json — finding a better one
+13:01:25   vision: OK  (Nancy Grace Roman with colleagues) for 'NASA Ne Nancy Grace Roman Space Telescope Se Li Gayi Pehli I'
+13:01:25   image: Wikimedia Commons photo of 'Nancy Grace Roman' (Public domain) by NASA Hubble Space Telescope
+13:01:27   vision: NO  (electric car charging port) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
+13:01:27   image: AI check says wrong photo on 2026-12-08-0703-mahindra-be6-sporteq-xev9s-new-battery-prices.json — finding a better one
+13:01:27   image: no free Commons photo for 'Mile Naye Battery'
+13:01:30   vision: NO  (Man charging an electric car) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
+13:01:31   vision: NO  (a woman charging a grey EV) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
+13:01:33   vision: NO  (A BMW electric car charging in garage) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
+13:01:34   image: Unsplash photo for 'electric car charger' by Michael Marais
+13:01:35   amazon: card for 'refrigerator': Godrej 183L 2 Star 5 Years Comprehensive Warranty New Launch
+13:01:35   evergreen: updated 2026-12-19-1035-sahi-refrigerator-kaise-chunein-guide.json
+13:01:35 category queue (longest waiting first): tech, india, auto, viral, entertainment, world, business
+13:01:35 candidate (2 sources: Gadgets 360, Hindustan Times): Year-End Special 2026: The 5 Best Audio Products I Reviewed This Year
+13:01:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+13:01:35 gemini gemini-3.5-flash-lite attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+13:01:35 gemini gemini-3.5-flash-lite: rate limit hit — switching to next model
+13:01:35   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+13:01:35   Gemini unavailable — stopping this run; the story will be retried next run
+13:01:35 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+13:01:35 done: 0 published, 1 tried
