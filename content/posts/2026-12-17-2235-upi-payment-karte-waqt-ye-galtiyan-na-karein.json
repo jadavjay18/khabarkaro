@@ -29,7 +29,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Galti 2 aur 3: Collect request aur QR code",
@@ -46,7 +47,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Galti 4: Screen-sharing app download karna",
@@ -55,11 +57,12 @@
         "Customer care ban kar koi screen-sharing ya remote app download karwaye to woh aapki screen aur OTP dekh sakta hai. Asli bank ya app aisa kabhi nahi karte.",
         "Customer care number sirf official app ya website se lein, Google search ke anjaan numbers se nahi."
       ],
-      "image": "https://images.unsplash.com/photo-1744751249852-77d9078175f7?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8cGhvbmUlMjBzZWN1cml0eSUyMHdhcm5pbmd8ZW58MXwwfHx8MTc5NzU1NzQ2N3ww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "Phone shows a system failure warning message",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1587653811048-b0863b477fc9?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NXx8cGhvbmUlMjBzZWN1cml0eSUyMHdhcm5pbmd8ZW58MXwwfHx8MTc5NzY5NDMwNHww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "black and white panda smartphone case",
       "image_credit": {
-        "name": "حامد طه",
-        "url": "https://unsplash.com/@hamedtaha?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Markus Winkler",
+        "url": "https://unsplash.com/@markuswinkler?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
@@ -80,7 +83,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Galti 7: Galat payment ke baad der karna",
@@ -89,14 +93,7 @@
         "Galat UPI ID par paisa chala jaaye ya fraud ho to turant app mein 'Raise dispute' ya help section use karein aur bank ko batayein. Fraud par 1930 par call ya cybercrime.gov.in par shikayat karein.",
         "Transaction ID, screenshot aur samay note karke rakhein. Jitni jaldi report karenge, paisa wapas milne ki sambhavna utni zyada hogi."
       ],
-      "image": "https://images.unsplash.com/photo-1714079761488-e0c9b9ac4138?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8Y3VzdG9tZXIlMjBzdXBwb3J0JTIwY2FsbHxlbnwxfDB8fHwxNzk3NTU3NDY4fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "a man wearing headphones sitting in front of a laptop computer",
-      "image_credit": {
-        "name": "Vagaro",
-        "url": "https://unsplash.com/@vagaro?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-      },
+      "vision_checked": true,
       "image_checked": true
     }
   ],

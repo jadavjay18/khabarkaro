@@ -29,7 +29,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Registration aur EMD",
@@ -46,7 +47,8 @@
         "site": "Flickr, CC BY 2.0",
         "site_url": "https://www.flickr.com/photos/95357132@N02/8698829884"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Inspection: sabse zaroori kadam",
@@ -63,7 +65,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Bidding kaise hoti hai",
@@ -72,13 +75,14 @@
         "E-auction ek tay samay ke liye chalti hai aur har boli ek tay increment se badhti hai. Aakhri minute mein boli aane par samay kuch minute badh sakta hai.",
         "Apni maximum boli pehle se tay karein, jisme GST, lifting/transport aur repair ka kharch bhi jodein."
       ],
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/3D_illustration_image_of_a_gavel_-_auction_hammer_-_free_to_use_in_your_projects_07.jpg",
-      "image_alt": "3D illustration image of a gavel - auction hammer - free to use in your projects 07",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1645570990200-2701a49d45ca?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTZ8fGF1Y3Rpb24lMjBoYW1tZXJ8ZW58MXwwfHx8MTc5NzY5NDQ5MHww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "a 3d image of a judge's hammer on a black background",
       "image_credit": {
-        "name": "Quince Media",
-        "url": "https://commons.wikimedia.org/w/index.php?curid=71639763",
-        "site": "Wikimedia, CC BY-SA 4.0",
-        "site_url": "https://commons.wikimedia.org/w/index.php?curid=71639763"
+        "name": "Conny Schneider",
+        "url": "https://unsplash.com/@choys_?utm_source=khabarkaro&utm_medium=referral",
+        "site": "Unsplash",
+        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
       "image_checked": true
     },
@@ -89,11 +93,12 @@
         "Jeetne par 'sale order' milta hai aur tay dino mein baaki payment karni hoti hai. Payment ke baad tay samay mein saman uthana (lifting) hota hai; der hone par penalty ya EMD zabt ho sakta hai.",
         "Transport ka intezaam pehle se sochein, khaas kar bhaari machinery ya scrap ke liye."
       ],
-      "image": "https://images.unsplash.com/photo-1769477145932-edd5a9d7567c?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Nnx8dHJ1Y2slMjBsb2FkaW5nfGVufDF8MHx8fDE3OTc1NTc0NzV8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "Man loading boxes from a truck onto a dolly",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1760045788252-d8d386ea1d12?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8dHJ1Y2slMjBsb2FkaW5nfGVufDF8MHx8fDE3OTc1NTc0NzV8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Worker in red supervises dump truck unloading sand",
       "image_credit": {
-        "name": "chansu shin",
-        "url": "https://unsplash.com/@xinchan?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Luan Fonseca",
+        "url": "https://unsplash.com/@luanfonsecavisuals?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },

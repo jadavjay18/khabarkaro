@@ -29,7 +29,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Bank offer wale card check karein",
@@ -46,7 +47,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Address, payment aur app ready rakhein",
@@ -63,7 +65,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Deal asli hai ya nahi — 30 second check",
@@ -80,7 +83,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Sale ke baad bhi dhyan rakhein",
@@ -89,11 +93,12 @@
         "Kai baar sale ke baad bhi wahi keemat ya usse kam mil jaati hai. Jaldbaazi mein ghalat cheez lene se achha hai thoda ruk jaana.",
         "Delivery aate hi unboxing video banayein aur product check karein, taaki koi dikkat ho to return window mein hi theek ho jaaye."
       ],
-      "image": "https://images.unsplash.com/photo-1794478026292-0890355aa5c3?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTZ8fGRlbGl2ZXJ5JTIwcGFja2FnZSUyMGJveGVzfGVufDF8MHx8fDE3OTc1MjgzODN8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "A delivery person unloading cardboard boxes from a brown truck onto a cart in New York",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1700165644892-3dd6b67b25bc?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8ZGVsaXZlcnklMjBwYWNrYWdlJTIwYm94ZXN8ZW58MXwwfHx8MTc5NzU1NzQ2Mnww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "a lot of brown boxes that are open",
       "image_credit": {
-        "name": "Georgi Kalaydzhiev",
-        "url": "https://unsplash.com/@jorok?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Luke Heibert",
+        "url": "https://unsplash.com/@lukeheibert?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },

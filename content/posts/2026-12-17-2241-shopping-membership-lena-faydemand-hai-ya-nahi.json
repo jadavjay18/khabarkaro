@@ -29,7 +29,8 @@
         "site": "Flickr, CC BY 2.0",
         "site_url": "https://www.flickr.com/photos/195311218@N08/52176619443"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Hisaab kaise lagayein",
@@ -46,7 +47,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Doosre faayde bhi ginein",
@@ -72,14 +74,7 @@
         "Free trial ke baad aksar membership apne aap paid ho jaati hai. Trial shuru karte hi auto-renew setting dekh lein aur reminder laga lein.",
         "Membership cancel karne ka option account settings mein hota hai; renewal se pehle tay kar lein ki aage rakhni hai ya nahi."
       ],
-      "image": "https://images.unsplash.com/photo-1753973170095-09e6a8515a0f?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8c21hcnRwaG9uZSUyMHNldHRpbmdzfGVufDF8MHx8fDE3OTc1NTc0NzF8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-      "image_alt": "A hand holds a phone with settings displayed",
-      "image_credit": {
-        "name": "Andrey Matveev",
-        "url": "https://unsplash.com/@zelebb?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-      },
+      "vision_checked": true,
       "image_checked": true
     },
     {
@@ -97,7 +92,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     }
   ],
   "why_it_matters": "Membership tabhi sasti hai jab aap uske faayde sach mein use karein. Apne orders aur kharch ka saal bhar ka hisaab lagayein, auto-renew par nazar rakhein — phir faisla aasaan ho jaata hai.",
