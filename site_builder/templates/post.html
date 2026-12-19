@@ -33,9 +33,6 @@
     <a class="btn share" href="https://wa.me/?text={{ (p.title ~ ' ' ~ cfg.base_url ~ p.url) | urlencode }}" target="_blank" rel="noopener">Share on WhatsApp</a>
     <button type="button" class="btn share copy" data-copy="{{ cfg.base_url }}{{ p.url }}" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Link copied ✓'})">Copy link</button>
   </div>
-  {% if p.products or p.image_link %}
-  <p class="disclosure meta">Affiliate disclosure: is post ke kuch links Amazon affiliate links hain — inse kharidne par hume chhota commission mil sakta hai, aapko koi extra kharcha nahi.</p>
-  {% endif %}
   {% if p.image %}
   <figure class="post-fig">
     <div class="post-img{% if p.image_product %} prod{% endif %}">{% if p.image_link %}<a href="{{ p.image_link }}" target="_blank" rel="sponsored nofollow noopener">{% endif %}<img src="{{ p.image }}" alt="{{ p.image_alt or p.title }}" {% if p.image_product %}width="500" height="500"{% else %}width="960" height="540"{% endif %} fetchpriority="high" decoding="async"{% if p.focal %} style="object-position:{{ p.focal }}"{% endif %}>{% if p.image_link %}</a>{% endif %}</div>
