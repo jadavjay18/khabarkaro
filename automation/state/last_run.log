@@ -1,76 +1,81 @@
-10:00:47 feed ok   The Hindu (india): 40 recent items
-10:00:47 feed ok   Times of India (india): 35 recent items
-10:00:47 feed ok   Hindustan Times (india): 25 recent items
-10:00:48 feed ok   NDTV (india): 20 recent items
-10:00:48 feed ok   India Today (india): 30 recent items
-10:00:48 feed ok   BBC News (world): 15 recent items
-10:00:48 feed ok   The Hindu (world): 15 recent items
-10:00:48 feed ok   Al Jazeera (world): 25 recent items
-10:00:48 feed ok   Hindustan Times (world): 40 recent items
-10:00:48 feed ok   BBC News (world): 2 recent items
-10:00:48 feed ok   Gadgets 360 (tech): 1 recent items
-10:00:49 feed ok   The Hindu (tech): 1 recent items
-10:00:49 feed ok   Hindustan Times (tech): 2 recent items
-10:00:49 feed ok   Mint (tech): 3 recent items
-10:00:49 feed ok   BBC News (tech): 2 recent items
-10:00:49 feed ok   Mint (business): 9 recent items
-10:00:49 feed ok   Economic Times (business): 32 recent items
-10:00:49 feed ok   The Hindu BusinessLine (business): 8 recent items
-10:00:49 feed ok   BBC News (business): 2 recent items
-10:00:50 feed ok   ESPNcricinfo (sports): 4 recent items
-10:00:50 feed ok   The Hindu (sports): 3 recent items
-10:00:50 feed ok   Times of India (sports): 10 recent items
-10:00:50 feed ok   Hindustan Times (sports): 5 recent items
-10:00:50 feed ok   The Hindu (entertainment): 0 recent items
-10:00:50 feed ok   Hindustan Times (entertainment): 11 recent items
-10:00:51 feed ok   NDTV (entertainment): 3 recent items
-10:00:51 feed ok   Times of India (entertainment): 20 recent items
-10:00:52 feed ok   News18 (entertainment): 15 recent items
-10:00:52 feed ok   ET Auto (auto): 1 recent items
-10:00:53 feed ok   Rushlane (auto): 2 recent items
-10:00:53 feed ok   CarToq (auto): 7 recent items
-10:00:55 feed ok   Gaadiwaadi (auto): 2 recent items
-10:00:55 feed ok   Hindustan Times (viral): 3 recent items
-10:00:55 feed ok   NDTV (viral): 2 recent items
-10:00:56 feed ok   News18 (viral): 5 recent items
-10:00:56 feed ok   The Better India (viral): 2 recent items
-10:00:56 collected 402 items from 36 feeds
-10:00:59   vision: NO  (cricket batsman and wicketkeeper on field) for 'IND vs SL: Ishan Kishan Bane No. 4 Batter, Shreyas Iyer Play'
-10:00:59   image: AI check says wrong photo on 2026-12-12-1655-ishan-kishan-replaces-shreyas-iyer-odi-number-four.json — finding a better one
-10:00:59   pib: 0 press releases in feed (HTTP 403, 389 bytes)
-10:01:01   vision: OK  (Ishan Kishan) for 'IND vs SL: Ishan Kishan Bane No. 4 Batter, Shreyas Iyer Play'
-10:01:01   image: Wikimedia Commons photo of 'Ishan Kishan' (CC BY 3.0) by Tata Ipl 2022
-10:01:03   vision: OK  (price chart and financial data on screens) for 'Price history kaise check karein? Sale mein discount asli ha'
-10:01:04   vision: OK  (A smartphone with a security lock icon) for 'Online shopping fraud se kaise bachein? Fake website, fake c'
-10:01:06   vision: OK  (delivery truck full of packages) for 'Amazon aur Flipkart par return aur refund kaise karein? Step'
-10:01:07   vision: OK  (person holding credit card using laptop) for 'Bank offer, instant discount aur cashback mein kya fark hai?'
-10:01:08   vision: OK  (person using credit card on laptop) for 'No Cost EMI kya hai? Sach mein free hai ya chhupa kharch hai'
-10:01:10   vision: OK  (a padlock on a computer keyboard) for 'Deloitte Par Cyberattack: US Employees Ke Payroll Aur Person'
-10:01:11   vision: NO  (airport terminal interior with planes outside) for 'Airlines Data Breach Kya Hai? Ryanair Aur Wizz Air Hack Ka A'
-10:01:11   image: AI check says wrong photo on 2026-12-12-0932-airline-data-breach-ryanair-wizz-air-explained.json — finding a better one
-10:01:13   vision: NO  (various US state license plates) for 'West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plat'
-10:01:13   image: AI check says wrong photo on 2026-12-12-0702-west-bengal-vehicle-plate-change-wb-to-pbg.json — finding a better one
-10:01:15   vision: NO  (classic cars in a museum) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-10:01:15   image: AI check says wrong photo on 2026-12-11-1932-bihar-mall-car-endurance-challenge-day-seven.json — finding a better one
-10:01:17   vision: NO  (bmw cars parked in a dealership) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-10:01:20   vision: NO  (a large modern car showroom) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-10:01:21   vision: NO  (nissan cars displayed in a showroom) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-10:01:23   vision: NO  (A car dealership with cars and people) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-10:01:24   vision: NO  (A car showroom with luxury cars) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-10:01:24   image: no matching Unsplash photo for 'car showroom contest'
-10:01:27   image: no matching Unsplash photo for 'car showroom'
-10:01:28   image: no photo clearly matches — headline card will be used
-10:02:30 howto: Washing machine top load ya front load — kaunsi lein
-10:02:30 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-10:02:47 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-10:02:53   howto rejected: too thin (535 words, need 550)
-10:02:53 auction stories first: 2
-10:02:53 category queue (longest waiting first): tech, india, auto, viral, entertainment, world, business
-10:02:53 candidate (2 sources: India Today, Times of India): Dodgy YouTube stream to see Rs 24 Cr jackpot: How Baker followed IPL bidding
-10:02:54 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-10:02:54 gemini gemini-3.6-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-10:02:54 gemini gemini-3.6-flash: daily quota used up — skipping it until the quota resets
-10:02:56 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-10:02:56   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-10:02:56   Gemini unavailable — stopping this run; the story will be retried next run
-10:02:56 done: 0 published, 1 tried
+10:31:07 feed ok   The Hindu (india): 40 recent items
+10:31:07 feed ok   Times of India (india): 36 recent items
+10:31:07 feed ok   Hindustan Times (india): 26 recent items
+10:31:07 feed ok   NDTV (india): 20 recent items
+10:31:07 feed ok   India Today (india): 30 recent items
+10:31:07 feed ok   BBC News (world): 15 recent items
+10:31:07 feed ok   The Hindu (world): 12 recent items
+10:31:08 feed ok   Al Jazeera (world): 25 recent items
+10:31:08 feed ok   Hindustan Times (world): 40 recent items
+10:31:08 feed ok   BBC News (world): 2 recent items
+10:31:08 feed ok   Gadgets 360 (tech): 2 recent items
+10:31:08 feed ok   The Hindu (tech): 2 recent items
+10:31:08 feed ok   Hindustan Times (tech): 1 recent items
+10:31:08 feed ok   Mint (tech): 3 recent items
+10:31:09 feed ok   BBC News (tech): 2 recent items
+10:31:09 feed ok   Mint (business): 8 recent items
+10:31:09 feed ok   Economic Times (business): 28 recent items
+10:31:09 feed ok   The Hindu BusinessLine (business): 10 recent items
+10:31:09 feed ok   BBC News (business): 2 recent items
+10:31:10 feed ok   ESPNcricinfo (sports): 4 recent items
+10:31:10 feed ok   The Hindu (sports): 3 recent items
+10:31:10 feed ok   Times of India (sports): 10 recent items
+10:31:10 feed ok   Hindustan Times (sports): 5 recent items
+10:31:10 feed ok   The Hindu (entertainment): 2 recent items
+10:31:10 feed ok   Hindustan Times (entertainment): 9 recent items
+10:31:10 feed ok   NDTV (entertainment): 3 recent items
+10:31:10 feed ok   Times of India (entertainment): 20 recent items
+10:31:12 feed ok   News18 (entertainment): 15 recent items
+10:31:12 feed ok   ET Auto (auto): 1 recent items
+10:31:13 feed ok   Rushlane (auto): 0 recent items
+10:31:13 feed ok   CarToq (auto): 8 recent items
+10:31:13 feed ok   Gaadiwaadi (auto): 2 recent items
+10:31:13 feed ok   Hindustan Times (viral): 2 recent items
+10:31:13 feed ok   NDTV (viral): 2 recent items
+10:31:15 feed ok   News18 (viral): 6 recent items
+10:31:15 feed ok   The Better India (viral): 2 recent items
+10:31:15 collected 398 items from 36 feeds
+10:31:16   vision: OK  (Prague cityscape with Charles Bridge and castle) for 'India-Czech Republic Ties Strategic Partnership Mein Elevate'
+10:31:18   vision: NO  (A chef cooking in a restaurant kitchen) for 'Gauri Khan ke Torii Restaurant ka Licence FDA ne Kiya Suspen'
+10:31:18   image: AI check says wrong photo on 2026-12-11-0702-gauri-khan-torii-restaurant-fda-licence-suspended.json — finding a better one
+10:31:18   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+10:31:18   image: no free Commons photo for 'Gauri Khan'
+10:31:21   image: no free Commons photo for 'Torii Restaurant'
+10:31:21   image: Openverse photo for 'Torii Restaurant' (CC BY 4.0) by Souka Kinmei
+10:31:23   vision: NO  (industrial robot assembly line) for 'JSW Group Ne MG Motor India Mein ₹1,750 Cr Nivesh Se Stake 4'
+10:31:23   image: AI check says wrong photo on 2026-12-10-1931-jsw-group-raises-stake-in-mg-motor-india.json — finding a better one
+10:31:25   vision: OK  (Apple Park headquarters building) for 'Apple Robotic HomeView Smart Device 2027 Mein Ho Sakta Hai L'
+10:31:26   vision: OK  (shipping containers at a busy port) for 'India US Trade Deal Status: Miami G20 Summit Mein Elaan Kyu '
+10:31:28   vision: NO  (circuit board) for 'Nvidia CEO Jensen Huang Ki Salary Bahi $1, Spy Scandal Aur F'
+10:31:28   image: AI check says wrong photo on 2026-12-10-0934-nvidia-cuts-ceo-jensen-huang-salary-1-china-spy-scandal.json — finding a better one
+10:31:30   vision: NO  (person recording video with phone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+10:31:30   image: AI check says wrong photo on 2026-12-10-0703-bonjour-singh-ai-french-punjabi-lessons.json — finding a better one
+10:31:30   image: no free Commons photo for 'Bonjour Singh'
+10:31:31   image: no free Commons photo for 'Character Desi Andaaz'
+10:31:35   vision: NO  (two men looking at a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+10:31:36   vision: NO  (a person holding a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+10:31:38   vision: NO  (person taking photo of mountains with smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+10:31:39   vision: NO  (person taking photo of night scene) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+10:31:40   vision: NO  (person holding a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+10:31:40   image: no matching Unsplash photo for 'smartphone screen video'
+10:31:41   image: no matching Unsplash photo for 'smartphone video'
+10:31:43   image: no photo clearly matches — headline card will be used
+10:31:44   vision: NO  (keyboard with a buy button) for 'Amazon aur Flipkart par fake discount kaise pehchane? 7 aasa'
+10:31:44   image: AI check says wrong photo on 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json — finding a better one
+10:31:46   vision: OK  (person using laptop for online shopping with card) for 'Online shopping mein paise kaise bachayein? 8 tareeke jo sac'
+10:31:47   vision: OK  (stacked shipping containers) for 'India Canada CEPA Trade Deal Kya Hai? $100 Billion Investmen'
+10:31:49   vision: NO  (shopping cart with delivery boxes) for 'Amazon par original product kaise pehchane? Duplicate se bac'
+10:31:49   image: AI check says wrong photo on 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json — finding a better one
+10:34:51   image: no matching Unsplash photo for 'shopping parcel delivery'
+10:34:53   image: no matching Unsplash photo for 'shopping parcel'
+10:34:54   image: no photo clearly matches — headline card will be used
+10:34:54   evergreen: updated 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json
+10:34:54   image: Unsplash photo for 'online shopping discount' by Ze Vieira
+10:34:54   evergreen: updated 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json
+10:34:54 howto: Refrigerator kaise chunein — single door, double door aur star rating
+10:34:54 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:35:02   image: Unsplash photo for 'modern double door refrigerator' by Lotus Design N Print
+10:35:02   PUBLISHED howto: Sahi Refrigerator Kaise Chunein: Single Door, Double Door Aur Star Rating — Poori Guide -> 2026-12-19-1035-sahi-refrigerator-kaise-chunein-guide.json
+10:35:02 auction stories first: 2
+10:35:02 category queue (longest waiting first): tech, india, auto, viral, entertainment, world, business
+10:35:02 done: 1 published, 0 tried

@@ -157,14 +157,6 @@
       "a": "Platform ki return aur guarantee policy ke hisaab se milta hai. Photo-video proof, order details aur timely complaint se refund milne ki sambhavna badhti hai."
     }
   ],
-  "image": "https://images.unsplash.com/photo-1664455340023-214c33a9d0bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c2hvcHBpbmclMjBwYXJjZWwlMjBkZWxpdmVyeXxlbnwxfDB8fHwxNzk2ODA2MzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a toy shopping cart",
-  "image_credit": {
-    "name": "Shutter Speed",
-    "url": "https://unsplash.com/@shutter_speed_?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }
