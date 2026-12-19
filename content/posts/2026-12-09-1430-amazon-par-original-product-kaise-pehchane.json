@@ -21,11 +21,12 @@
         "Mobile accessories, cosmetics, supplements, branded kapde aur chhote gadgets jaisi categories mein duplicate ya nakli saaman ka risk zyada hota hai, kyunki yahan brand ki value zyada aur pehchaan mushkil hoti hai. Bade electronics mein bhi risk hota hai, khaaskar jab koi unknown seller bahut kam price par bech raha ho.",
         "Achchhi baat yeh hai ki thodi si savdhani se zyadatar duplicate se bacha ja sakta hai. Neeche ke tips kharidne se pehle aur delivery ke baad dono samay kaam aate hain."
       ],
-      "image": "https://images.unsplash.com/photo-1664455340023-214c33a9d0bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c2hvcHBpbmclMjBwYXJjZWwlMjBkZWxpdmVyeXxlbnwxfDB8fHwxNzk2ODA2MzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "a toy shopping cart",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1760565030264-c737b92e887d?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8c2hvcHBpbmclMjBwYXJjZWx8ZW58MXwwfHx8MTc5NzY1NjY5M3ww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Person holding colorful shopping bags in front of face",
       "image_credit": {
-        "name": "Shutter Speed",
-        "url": "https://unsplash.com/@shutter_speed_?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Iuliia Pilipeichenko",
+        "url": "https://unsplash.com/@pilipeichenko?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
@@ -55,11 +56,12 @@
         "Zyadatar bade brands ka platform par apna official store hota hai. Wahan se kharidna sabse surakshit hai. Product page par brand ke naam par click karke dekhiye ki store verified hai ya nahi, aur kya wahi listing brand ke apne store mein bhi maujood hai.",
         "Agar brand ki official website par bhi product dikhta hai to dono jagah ka model number, packaging aur specification milaiye. Koi bhi farak dikhe to listing par bharosa na karein."
       ],
-      "image": "https://images.unsplash.com/photo-1767334010488-83cdb8539273?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8YnJhbmQlMjBzdG9yZSUyMHNob3BwaW5nfGVufDF8MHx8fDE3OTY4MDYzNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "Mannequins display clothing in a dimly lit store",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1769981271695-bb3d766ee419?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8YnJhbmQlMjBzdG9yZSUyMHNob3BwaW5nfGVufDF8MHx8fDE3OTc2Njc1Mjl8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "Prada store entrance with mannequins and clothing displays",
       "image_credit": {
-        "name": "Dark Light2021",
-        "url": "https://unsplash.com/@darklight2021?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Kamilla Isalieva",
+        "url": "https://unsplash.com/@kamillaisalieva?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
@@ -79,7 +81,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Tip 4: Reviews aur photos",
@@ -87,14 +90,7 @@
       "paragraphs": [
         "Customer ke photo aur video wale reviews zyada kaam ke hote hain. Dekhiye ki log kya likh rahe hain: packaging, quality, working. Agar kai log 'original nahi hai' ya 'alag cheez aayi' likh rahe hain to rukiye. Bahut saare ek jaise, chhote aur sirf tareef wale reviews bhi shak paida karte hain."
       ],
-      "image": "https://images.unsplash.com/photo-1794941206629-57a75d890cca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8Y3VzdG9tZXIlMjByZXZpZXd8ZW58MXwwfHx8MTc5NjgwNjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "Three men standing at a counter in a shop with shelves of products",
-      "image_credit": {
-        "name": "Cova Software",
-        "url": "https://unsplash.com/@covasoftware?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-      },
+      "vision_checked": true,
       "image_checked": true
     },
     {
@@ -104,11 +100,12 @@
         "Order aate hi box kholne se pehle uski photo ya video bana lijiye, khaaskar mehnge saaman ke liye. Dekhiye ki seal tooti to nahi, packaging brand ke original jaisi hai ya nahi, spelling aur printing mein galtiyan to nahi, aur manufacturing date, batch number aur MRP label maujood hain ya nahi.",
         "Food aur supplements mein FSSAI licence number aur expiry date dekhiye. Helmet jaise safety products par aam taur par ISI mark hona zaroori hota hai. Electrical saaman mein BIS ya standard mark dekhiye. Yeh marks na ho ya dhundhle chhape ho to saaman sandeh ke ghere mein hai."
       ],
-      "image": "https://images.unsplash.com/photo-1559087316-f8860a97e7ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8N3x8dW5ib3hpbmclMjBwYWNrYWdlfGVufDF8MHx8fDE3OTY4MDYzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "red-labeled amber glass tub on a box",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1633174524778-61a18ee54490?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTZ8fHVuYm94aW5nJTIwcGFja2FnZXxlbnwxfDB8fHwxNzk3NjY3NTQyfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "an amazon box sitting on top of a table",
       "image_credit": {
-        "name": "Daily Nouri",
-        "url": "https://unsplash.com/@dailynouri?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Anirudh",
+        "url": "https://unsplash.com/@lanirudhreddy?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
@@ -128,7 +125,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Duplicate mile to kya karein?",

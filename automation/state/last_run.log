@@ -1,78 +1,125 @@
-13:00:47 feed ok   The Hindu (india): 40 recent items
-13:00:47 feed ok   Times of India (india): 35 recent items
-13:00:47 feed ok   Hindustan Times (india): 34 recent items
-13:00:47 feed ok   NDTV (india): 20 recent items
-13:00:47 feed ok   India Today (india): 31 recent items
-13:00:47 feed ok   BBC News (world): 15 recent items
-13:00:47 feed ok   The Hindu (world): 13 recent items
-13:00:47 feed ok   Al Jazeera (world): 25 recent items
-13:00:47 feed ok   Hindustan Times (world): 40 recent items
-13:00:48 feed ok   BBC News (world): 2 recent items
-13:00:48 feed ok   Gadgets 360 (tech): 3 recent items
-13:00:48 feed ok   The Hindu (tech): 7 recent items
-13:00:48 feed ok   Hindustan Times (tech): 2 recent items
-13:00:48 feed ok   Mint (tech): 4 recent items
-13:00:48 feed ok   BBC News (tech): 1 recent items
-13:00:48 feed ok   Mint (business): 6 recent items
-13:00:48 feed ok   Economic Times (business): 34 recent items
-13:00:48 feed ok   The Hindu BusinessLine (business): 38 recent items
-13:00:48 feed ok   BBC News (business): 3 recent items
-13:00:49 feed ok   ESPNcricinfo (sports): 2 recent items
-13:00:49 feed ok   The Hindu (sports): 2 recent items
-13:00:49 feed ok   Times of India (sports): 12 recent items
-13:00:49 feed ok   Hindustan Times (sports): 5 recent items
-13:00:49 feed ok   The Hindu (entertainment): 3 recent items
-13:00:49 feed ok   Hindustan Times (entertainment): 14 recent items
-13:00:50 feed ok   NDTV (entertainment): 9 recent items
-13:00:50 feed ok   Times of India (entertainment): 20 recent items
-13:00:51 feed ok   News18 (entertainment): 21 recent items
-13:00:51 feed ok   ET Auto (auto): 1 recent items
-13:00:52 feed ok   Rushlane (auto): 2 recent items
-13:00:53 feed ok   CarToq (auto): 10 recent items
-13:00:55 feed ok   Gaadiwaadi (auto): 4 recent items
-13:00:55 feed ok   Hindustan Times (viral): 4 recent items
-13:00:55 feed ok   NDTV (viral): 2 recent items
-13:00:56 feed ok   News18 (viral): 11 recent items
-13:00:56 feed ok   The Better India (viral): 3 recent items
-13:00:56 collected 478 items from 36 feeds
-13:00:58   amazon: 6 guide products for 'refrigerator' (reviews not available)
-13:00:59   vision: OK  (single door refrigerator with floral design) for 'Sahi Refrigerator Kaise Chunein: Single Door, Double Door Au'
-13:00:59   guide photos: Amazon product photos on 2026-12-19-1035-sahi-refrigerator-kaise-chunein-guide.json (6 products)
-13:01:01   vision: OK  (a laptop on a table with coffee) for 'Amazon Associates kya hai? Affiliate marketing se kamai kais'
-13:01:02   vision: OK  (person using smartphone with store app) for 'Telegram aur WhatsApp deal channels se asli deals kaise pakd'
-13:01:04   vision: OK  (parked electric scooters on a street) for 'Electric Two-Wheeler Sales Nov 2026: TVS Top Par Bakaar, Baj'
-13:01:06   vision: OK  (Bombay Stock Exchange building in Mumbai) for 'US Fed Decision Se Pehle Indian Stock Market Flat, Sensex Au'
-13:01:07   vision: OK  (chess pieces on a chessboard) for 'World Chess Championship: Game 12 Mein Gukesh Ki Haar, Sinda'
-13:01:09   vision: NO  (various sweet desserts on plates) for 'Ankur Warikoo Ne Bataya ₹199 Unlimited Desserts Startup Idea'
-13:01:09   image: AI check says wrong photo on 2026-12-08-1932-ankur-warikoo-2009-dessert-startup-idea-rejected.json — finding a better one
-13:01:09   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-13:01:10   image: no free Commons photo for 'Ankur Warikoo'
-13:01:13   image: Openverse photo for 'Ankur Warikoo' (CC BY-SA 4.0) by M RAHIL 2004
-13:01:16   vision: NO  (crowd at a buddhist site) for 'Makkal Kaavalan Movie Mein Ambedkar Naam Mute Karne Par Bawa'
-13:01:16   image: AI check says wrong photo on 2026-12-08-1703-makkal-kaavalan-ambedkar-name-cbmc-censorship-row.json — finding a better one
-13:01:16   image: no free Commons photo for 'Ambedkar statue'
-13:01:17   image: Openverse photo for 'Ambedkar statue' (CC BY-SA 4.0) by Prabuddha TV
-13:01:18   vision: OK  (smartphone displaying social media app icons) for 'UK Mein Under-16 Bachhon Par Lagega Social Media Ban, May Se'
-13:01:20   vision: OK  (Sharad Pawar in profile wearing glasses) for 'Sharad Pawar Discharged: Breach Candy Hospital Se 12 Din Ke '
-13:01:22   vision: NO  (generic starry night sky background) for 'NASA Ne Nancy Grace Roman Space Telescope Se Li Gayi Pehli I'
-13:01:22   image: AI check says wrong photo on 2026-12-08-0932-nasa-reveals-first-images-from-roman-space-telescope.json — finding a better one
-13:01:25   vision: OK  (Nancy Grace Roman with colleagues) for 'NASA Ne Nancy Grace Roman Space Telescope Se Li Gayi Pehli I'
-13:01:25   image: Wikimedia Commons photo of 'Nancy Grace Roman' (Public domain) by NASA Hubble Space Telescope
-13:01:27   vision: NO  (electric car charging port) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
-13:01:27   image: AI check says wrong photo on 2026-12-08-0703-mahindra-be6-sporteq-xev9s-new-battery-prices.json — finding a better one
-13:01:27   image: no free Commons photo for 'Mile Naye Battery'
-13:01:30   vision: NO  (Man charging an electric car) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
-13:01:31   vision: NO  (a woman charging a grey EV) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
-13:01:33   vision: NO  (A BMW electric car charging in garage) for 'Mahindra BE 6 SPORTEQ Aur XEV 9S Ko Mile Naye Battery Option'
-13:01:34   image: Unsplash photo for 'electric car charger' by Michael Marais
-13:01:35   amazon: card for 'refrigerator': Godrej 183L 2 Star 5 Years Comprehensive Warranty New Launch
-13:01:35   evergreen: updated 2026-12-19-1035-sahi-refrigerator-kaise-chunein-guide.json
-13:01:35 category queue (longest waiting first): tech, india, auto, viral, entertainment, world, business
-13:01:35 candidate (2 sources: Gadgets 360, Hindustan Times): Year-End Special 2026: The 5 Best Audio Products I Reviewed This Year
-13:01:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-13:01:35 gemini gemini-3.5-flash-lite attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-13:01:35 gemini gemini-3.5-flash-lite: rate limit hit — switching to next model
-13:01:35   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-13:01:35   Gemini unavailable — stopping this run; the story will be retried next run
-13:01:35 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-13:01:35 done: 0 published, 1 tried
+13:31:07 feed ok   The Hindu (india): 40 recent items
+13:31:07 feed ok   Times of India (india): 35 recent items
+13:31:07 feed ok   Hindustan Times (india): 35 recent items
+13:31:07 feed ok   NDTV (india): 20 recent items
+13:31:07 feed FAIL India Today (india): 403 Client Error: Forbidden for url: https://www.indiatoday.in/rss/home
+13:31:08 feed ok   BBC News (world): 13 recent items
+13:31:08 feed ok   The Hindu (world): 15 recent items
+13:31:08 feed ok   Al Jazeera (world): 25 recent items
+13:31:08 feed ok   Hindustan Times (world): 40 recent items
+13:31:08 feed ok   BBC News (world): 2 recent items
+13:31:08 feed ok   Gadgets 360 (tech): 3 recent items
+13:31:08 feed ok   The Hindu (tech): 7 recent items
+13:31:08 feed ok   Hindustan Times (tech): 2 recent items
+13:31:08 feed ok   Mint (tech): 4 recent items
+13:31:08 feed ok   BBC News (tech): 1 recent items
+13:31:08 feed ok   Mint (business): 7 recent items
+13:31:09 feed ok   Economic Times (business): 35 recent items
+13:31:09 feed ok   The Hindu BusinessLine (business): 40 recent items
+13:31:09 feed ok   BBC News (business): 3 recent items
+13:31:09 feed ok   ESPNcricinfo (sports): 2 recent items
+13:31:09 feed ok   The Hindu (sports): 3 recent items
+13:31:09 feed ok   Times of India (sports): 13 recent items
+13:31:09 feed ok   Hindustan Times (sports): 5 recent items
+13:31:09 feed ok   The Hindu (entertainment): 3 recent items
+13:31:09 feed ok   Hindustan Times (entertainment): 18 recent items
+13:31:10 feed ok   NDTV (entertainment): 9 recent items
+13:31:10 feed ok   Times of India (entertainment): 20 recent items
+13:31:10 feed ok   News18 (entertainment): 23 recent items
+13:31:11 feed ok   ET Auto (auto): 1 recent items
+13:31:12 feed ok   Rushlane (auto): 2 recent items
+13:31:12 feed ok   CarToq (auto): 10 recent items
+13:31:12 feed ok   Gaadiwaadi (auto): 4 recent items
+13:31:12 feed ok   Hindustan Times (viral): 4 recent items
+13:31:12 feed ok   NDTV (viral): 2 recent items
+13:31:13 feed ok   News18 (viral): 12 recent items
+13:31:13 feed ok   The Better India (viral): 3 recent items
+13:31:13 collected 461 items from 36 feeds
+13:31:16   vision: NO  (a crowded football stadium at night) for 'Jeff Bezos Aur Eduardo Saverin Ke Consortium Ko Liverpool St'
+13:31:16   image: AI check says wrong photo on 2026-12-07-2132-jeff-bezos-consortium-gets-approval-for-liverpool-stake.json — finding a better one
+13:31:16   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+13:31:16   image: no free Commons photo for 'Jeff Bezos'
+13:31:20   vision: NO  (Text excerpt about Jeff Bezos communication quote) for 'Jeff Bezos Aur Eduardo Saverin Ke Consortium Ko Liverpool St'
+13:31:23   vision: OK  (Jeff Bezos sitting in an armchair) for 'Jeff Bezos Aur Eduardo Saverin Ke Consortium Ko Liverpool St'
+13:31:23   image: Openverse photo for 'Jeff Bezos' (CC BY 2.0) by jurvetson
+13:31:24   vision: NO  (Mike Waltz and Maria Elvira Salazar) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+13:31:24   image: AI check says wrong photo on 2026-12-06-1432-mike-waltz-white-house-press-secretary-trump.json — finding a better one
+13:31:24   image: no free Commons photo for 'Mike Waltz'
+13:31:27   vision: OK  (Supreme Court building in New Delhi) for 'Supreme Court Ne Vantara Par Nayi Jaanch Se Roka, Diya Conte'
+13:31:29   vision: OK  (China's Tiangong space station in orbit) for 'Pakistan Ke Pehle Astronaut Zeeshan Ali China Ke Space Stati'
+13:31:30   vision: OK  (person typing on a smartphone screen) for 'Deal channels kaise kaam karte hain? (Telegram aur WhatsApp '
+13:32:36   vision: OK  (people using smartphone) for 'Deal ko khud verify karein (Telegram aur WhatsApp deal chann'
+13:32:37   vision: OK  (A smartphone with a security lock symbol) for 'Fake channels aur scams se bachein (Telegram aur WhatsApp de'
+13:32:40   vision: OK  (smartphone screen showing various mobile apps) for 'Notification ko sahi tareeke se manage karein (Telegram aur '
+13:32:40   evergreen: updated 2026-12-09-1420-telegram-whatsapp-deal-channels-se-asli-deals-kaise-pakdein.json
+13:32:40   vision: NO  (laptop on a wooden table) for 'Amazon Associates kya hai? (Amazon Associates kya hai? Affil'
+13:32:43   vision: OK  (person using a laptop on a desk) for 'Yeh kaam kaise karta hai? (Amazon Associates kya hai? Affili'
+13:32:48   vision: OK  (person working on laptop at desk) for 'Shuru karne ke steps (Amazon Associates kya hai? Affiliate m'
+13:32:49   vision: OK  (Workspace with laptop, notebook, coffee, and tablet) for 'Kis tarah ka content achcha chalta hai? (Amazon Associates k'
+13:32:50   vision: NO  (people signing documents on a table) for 'Zaroori rules aur disclosure (Amazon Associates kya hai? Aff'
+13:32:52   vision: NO  (laptop on desk with fairy lights) for 'Amazon Associates kya hai? (Amazon Associates kya hai? Affil'
+13:32:54   vision: OK  (laptop computer with colorful screen) for 'Amazon Associates kya hai? (Amazon Associates kya hai? Affil'
+13:32:54   image: Unsplash photo for 'affiliate marketing laptop' by Joshua Woroniecki
+13:32:56   vision: NO  (people signing a contract in office) for 'Zaroori rules aur disclosure (Amazon Associates kya hai? Aff'
+13:32:58   vision: NO  (person signing a legal document) for 'Zaroori rules aur disclosure (Amazon Associates kya hai? Aff'
+13:32:59   vision: NO  (two businessmen having a meeting) for 'Zaroori rules aur disclosure (Amazon Associates kya hai? Aff'
+13:33:01   vision: OK  (people reviewing financial documents) for 'Zaroori rules aur disclosure (Amazon Associates kya hai? Aff'
+13:33:01   image: Unsplash photo for 'legal document agreement' by Olena Kholina
+13:33:01   evergreen: updated 2026-12-09-1425-amazon-associates-kya-hai-kaise-shuru-karein.json
+13:33:02   vision: NO  (shopping cart with boxes) for 'Duplicate product ka risk kahan zyada hai? (Amazon par origi'
+13:34:06   vision: NO  (clothing store mannequins) for 'Tip 2: Brand ka official store (Amazon par original product '
+13:34:08   vision: OK  (blank price tags hanging on strings) for 'Tip 3: Price bahut kam ho to savdhan (Amazon par original pr'
+13:34:10   vision: NO  (people looking at a store counter) for 'Tip 4: Reviews aur photos (Amazon par original product kaise'
+13:34:11   vision: NO  (person unboxing supplement bottle) for 'Tip 5: Delivery par packaging aur seal check karein (Amazon '
+13:34:14   vision: OK  (iPhone and iPhone box on table) for 'Tip 6: Serial number aur warranty verify karein (Amazon par '
+13:34:16   vision: NO  (A food delivery person handing a bag) for 'Duplicate product ka risk kahan zyada hai? (Amazon par origi'
+13:34:18   vision: NO  (delivery person riding a motorcycle) for 'Duplicate product ka risk kahan zyada hai? (Amazon par origi'
+13:34:18   image: no matching Unsplash photo for 'shopping parcel delivery'
+13:34:19   vision: NO  (drones delivering packages over a city skyline) for 'Duplicate product ka risk kahan zyada hai? (Amazon par origi'
+13:34:27   vision: NO  (Woman holding thank you boxes) for 'Duplicate product ka risk kahan zyada hai? (Amazon par origi'
+13:35:29   image: Unsplash photo for 'shopping parcel' by Iuliia Pilipeichenko
+13:35:31   vision: OK  (Prada brand official retail store storefront) for 'Tip 2: Brand ka official store (Amazon par original product '
+13:35:31   image: Unsplash photo for 'brand store shopping' by Kamilla Isalieva
+13:35:33   vision: NO  (people looking at a car in showroom) for 'Tip 4: Reviews aur photos (Amazon par original product kaise'
+13:35:34   vision: NO  (two men sitting in a car) for 'Tip 4: Reviews aur photos (Amazon par original product kaise'
+13:35:34   image: no matching Unsplash photo for 'customer review'
+13:35:37   vision: NO  (a road bicycle) for 'Tip 4: Reviews aur photos (Amazon par original product kaise'
+13:35:39   vision: NO  (people in an office setting) for 'Tip 4: Reviews aur photos (Amazon par original product kaise'
+13:35:41   vision: NO  (Cartoon illustration of people holding stars) for 'Tip 4: Reviews aur photos (Amazon par original product kaise'
+13:35:41   image: no photo clearly matches — headline card will be used
+13:35:43   vision: OK  (an Amazon delivery box) for 'Tip 5: Delivery par packaging aur seal check karein (Amazon '
+13:35:44   image: Unsplash photo for 'unboxing package' by Anirudh
+13:35:44   evergreen: updated 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json
+13:35:50   vision: OK  (piggy bank and coins) for 'Pehle sawaal: kya yeh cheez sach mein chahiye? (Online shopp'
+13:35:51   vision: OK  (various smartphones on a surface) for 'Price compare karein, sirf ek app par bharosa na karein (Onl'
+13:35:53   vision: OK  (person shopping online with credit card and laptop) for 'Bank offer, card offer aur coupon ko jodein (Online shopping'
+13:35:54   vision: OK  (person holding a smartphone with shopping app) for 'Cashback aur coupon apps: faayda aur savdhani (Online shoppi'
+13:36:58   vision: OK  (delivery truck loaded with packages) for 'Hidden charges aur return ka dhyan rakhein (Online shopping '
+13:37:00   vision: NO  (A person shopping with a shopping cart) for 'Rozmarra ki cheezon mein subscription aur bulk (Online shopp'
+13:37:14   vision: OK  (A basket of fresh vegetables and fruit) for 'Rozmarra ki cheezon mein subscription aur bulk (Online shopp'
+13:37:14   image: Unsplash photo for 'grocery shopping basket' by leonie wise
+13:37:14   evergreen: updated 2026-12-09-1435-online-shopping-mein-paise-kaise-bachayein.json
+13:37:15   vision: NO  (a computer keyboard) for 'Fake discount ka khel kaise chalta hai? (Amazon aur Flipkart'
+13:37:17   vision: NO  (A stock market chart on a newspaper) for 'Tareeka 1: Price history check karein (Amazon aur Flipkart p'
+13:37:22   vision: NO  (Three men in a store) for 'Tareeka 3: Seller, brand aur reviews dekhein (Amazon aur Fli'
+13:37:23   vision: OK  (person using a credit card and laptop) for 'Tareeka 4: Bank offer aur coupon ko alag se jodein (Amazon a'
+13:37:25   vision: NO  (woman holding a smartphone and shopping bags) for 'Fake discount ka khel kaise chalta hai? (Amazon aur Flipkart'
+13:37:25   image: no matching Unsplash photo for 'online shopping discount'
+13:37:26   image: no matching Unsplash photo for 'online shopping'
+13:37:27   image: no photo clearly matches — headline card will be used
+13:37:27   image: Unsplash photo for 'financial chart screen' by Tötös Ádám
+13:37:28   image: no matching Unsplash photo for 'customer review smartphone'
+13:37:28   image: no matching Unsplash photo for 'customer review'
+13:37:28   image: Openverse photo for 'customer review' (CC BY 2.0) by Glory Cycles
+13:37:28   evergreen: updated 2026-12-09-1440-fake-discount-kaise-pehchane-amazon-flipkart.json
+13:37:28 category queue (longest waiting first): tech, india, auto, viral, entertainment, world, business
+13:37:28 candidate (2 sources: Gadgets 360, Hindustan Times): Year-End Special 2026: The 5 Best Audio Products I Reviewed This Year
+13:38:47   rejected (news): model skipped: Source material mein jaankari bohot kam hai aur sources aapas mein jude nahi hain (alag-alag disconnected year-end listicles hain). Rule 1 aur Rule 8 ke mutabiq bina bahar ke facts ya padding ke 550-850 shabdon ki post banana sambhav nahi hai.
+13:38:47 candidate (2 sources: The Hindu, The Hindu BusinessLine): OpenAI says its researchers often can't tell what their AI tools decided, even on key choices
+13:40:20   draft too short (377 words) - asking for a fuller version
+13:42:11   amazon: card for 'artificial intelligence books': Artificial Intelligence: Advantages, Disadvantages, Benefits
+13:42:12   amazon: card for 'python programming book': Study Delight Python Programming for Indian Students - Learn
+13:42:12   image: no free Commons photo for 'OpenAI'
+13:42:13   image: Openverse photo for 'OpenAI' (CC BY 2.0) by Jernej Furman from Slovenia
+13:42:13   PUBLISHED news: OpenAI Ke Researchers Ko Apne Hi AI Tools Ke Faislon Ki Poori Khabar Nahi: Report  -> 2026-12-19-1342-openai-researchers-struggle-tracking-ai-decisions.json (products: 2, sensitive: False)
+13:42:13 done: 1 published, 2 tried

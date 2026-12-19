@@ -32,7 +32,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Price compare karein, sirf ek app par bharosa na karein",
@@ -49,7 +50,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Bank offer, card offer aur coupon ko jodein",
@@ -66,7 +68,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Cashback aur coupon apps: faayda aur savdhani",
@@ -83,7 +86,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Sale ka sahi timing",
@@ -117,7 +121,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Rozmarra ki cheezon mein subscription aur bulk",
@@ -125,11 +130,12 @@
       "paragraphs": [
         "Jo cheezein aap har mahine kharidte hain, jaise ration, personal care ya cleaning ka saaman, unmein kai platforms subscription ya bulk discount dete hain. Aise orders ko ek saath plan karne se per-unit kharch ghat sakta hai. Bas itna dhyan rakhiye ki jo cheez jaldi kharab ho jaati hai woh zyada na khareedein."
       ],
-      "image": "https://images.unsplash.com/photo-1646836390736-ee0af3b6e9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Z3JvY2VyeSUyMHNob3BwaW5nJTIwYmFza2V0fGVufDF8MHx8fDE3OTcwNzQ2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "a woman sitting in a grocery cart with a sandwich in her hand",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1418669112725-fb499fb61127?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8Z3JvY2VyeSUyMHNob3BwaW5nJTIwYmFza2V0fGVufDF8MHx8fDE3OTc2Njc2MjF8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "bunch of assorted produce in brown wicker basket",
       "image_credit": {
-        "name": "Amigo Mobility",
-        "url": "https://unsplash.com/@amigomobility?utm_source=khabarkaro&utm_medium=referral",
+        "name": "leonie wise",
+        "url": "https://unsplash.com/@leoniewise?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },

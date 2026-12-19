@@ -21,14 +21,7 @@
         "Online shopping mein sabse pehle jo cheez nazar aati hai woh hai bada sa '70% off' ya '80% off' ka tag. Is tag ka hisaab MRP (Maximum Retail Price) se lagta hai. Problem tab hoti hai jab kisi listing par MRP bahut zyada likha ho aur product asal mein hamesha usse kaafi kam price par bikta ho. Aisi halat mein discount kaagaz par bada dikhta hai, lekin aapki bachat utni nahi hoti.",
         "Yeh har listing ya har seller ke saath nahi hota, lekin sale ke dinon mein aisi listings zyada milti hain. Isliye 'kitna percent off' se zyada zaroori sawaal hai: 'is product ka asli price kya raha hai aur ab main kitna de raha hoon?' Neeche ke tareeke isi sawaal ka jawab dene mein madad karte hain."
       ],
-      "image": "https://images.unsplash.com/photo-1763872038252-e6c4e0a11067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NHx8b25saW5lJTIwc2hvcHBpbmclMjBkaXNjb3VudHxlbnwxfDB8fHwxNzk2ODA2MzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "Close-up of a keyboard with a prominent 'buy' button",
-      "image_credit": {
-        "name": "Money Knack",
-        "url": "https://unsplash.com/@moneyknack?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-      },
+      "vision_checked": true,
       "image_checked": true
     },
     {
@@ -38,11 +31,12 @@
         "Sabse bharosemand tareeka hai product ki price history dekhna. Keepa jaise price tracker tools aur browser extensions kisi bhi product ka pichhle kuch mahino ka price graph dikha dete hain. Dekhiye ki sabse kam price kab tha, aam taur par kitne mein bikta tha, aur aaj ka price in dono se kitna door hai.",
         "Agar aaj ka price pichhle 3 mahine ke sabse kam price ke aas-paas hai, to deal acchi hai. Agar graph mein price sale se ek-do din pehle badha kar phir 'discount' dikhaya gaya hai, to samajh jaiye ki yeh asli bachat nahi hai. Zaroorat ho to do alag tools se graph milaan kar lein."
       ],
-      "image": "https://images.unsplash.com/photo-1618044733300-9472054094ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8OHx8ZmluYW5jaWFsJTIwY2hhcnR8ZW58MXwwfHx8MTc5NzA3NDY2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "financial newspaper with stock chart",
+      "vision_checked": true,
+      "image": "https://images.unsplash.com/photo-1649003515353-c58a239cf662?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MTh8fGZpbmFuY2lhbCUyMGNoYXJ0JTIwc2NyZWVufGVufDF8MHx8fDE3OTc2Njc2NDd8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+      "image_alt": "A digital financial candlestick chart showing market trends on a dark screen",
       "image_credit": {
-        "name": "Markus Spiske",
-        "url": "https://unsplash.com/@markusspiske?utm_source=khabarkaro&utm_medium=referral",
+        "name": "Tötös Ádám",
+        "url": "https://unsplash.com/@toti1996?utm_source=khabarkaro&utm_medium=referral",
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
@@ -64,13 +58,14 @@
         "Bahut bada discount aksar unknown seller ya unknown brand ki listing par milta hai. Product page par dekhiye ki 'Sold by' mein kaun hai, seller ki rating kitni hai, aur kya brand ka official store maujood hai. Jaani-maani brands aur platform-fulfilled listings mein return aur warranty ka jhanjhat kam hota hai.",
         "Reviews padhte waqt sirf star rating par mat jaiye. Kam star wale reviews mein dekhiye ki log kis cheez se pareshan hain, aur photo ya video wale reviews ko zyada weight dijiye. Agar bahut saare reviews ek hi din mein, ek jaisi bhasha mein aaye hon to sambhal kar chaliye."
       ],
-      "image": "https://images.unsplash.com/photo-1794941206629-57a75d890cca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8Y3VzdG9tZXIlMjByZXZpZXd8ZW58MXwwfHx8MTc5NjgwNjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "image_alt": "Three men standing at a counter in a shop with shelves of products",
+      "vision_checked": true,
+      "image": "https://live.staticflickr.com/5551/14646299067_aa780235ab_b.jpg",
+      "image_alt": "Neil Pryde Zephyr Customer Review",
       "image_credit": {
-        "name": "Cova Software",
-        "url": "https://unsplash.com/@covasoftware?utm_source=khabarkaro&utm_medium=referral",
-        "site": "Unsplash",
-        "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+        "name": "Glory Cycles",
+        "url": "https://www.flickr.com/photos/29558127@N06/14646299067",
+        "site": "Flickr, CC BY 2.0",
+        "site_url": "https://www.flickr.com/photos/29558127@N06/14646299067"
       },
       "image_checked": true
     },
@@ -89,7 +84,8 @@
         "site": "Unsplash",
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
-      "image_checked": true
+      "image_checked": true,
+      "vision_checked": true
     },
     {
       "heading": "Tareeka 5: Sale se pehle price note kar lein",
