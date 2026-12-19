@@ -76,14 +76,14 @@
     {
       "name": "Personal Finance 101",
       "store": "Amazon",
-      "url": "https://www.amazon.in/dp/1507228163?tag=jadavjay0f-21&linkCode=osi&th=1&psc=1",
+      "url": "https://www.amazon.in/dp/1507228163?tag=khabarkaro-21&linkCode=osi&th=1&psc=1",
       "image": "https://m.media-amazon.com/images/I/51uwIFRgPvL._SL500_.jpg",
       "asin": "1507228163"
     },
     {
       "name": "Investing Books",
       "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=investing+books&tag=jadavjay0f-21"
+      "url": "https://www.amazon.in/s?k=investing+books&tag=khabarkaro-21"
     }
   ],
   "sensitive": false,

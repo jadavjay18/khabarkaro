@@ -52,7 +52,7 @@
     "min_source_chars": 700,
     "vision_models": ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"],
     "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"],
-    "amazon_tag": "jadavjay0f-21",
+    "amazon_tag": "khabarkaro-21",
     "posting_hours_ist": [7, 23],
     "howto_every_hours": 24,
     "min_hours_between_posts": 2,
