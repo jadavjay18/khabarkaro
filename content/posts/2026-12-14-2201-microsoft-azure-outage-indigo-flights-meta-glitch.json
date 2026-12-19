@@ -98,14 +98,6 @@
     "The Hindu",
     "The Hindu BusinessLine"
   ],
-  "image": "https://images.unsplash.com/photo-1730288278805-42d46b17438d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8YWlycG9ydCUyMGNoZWNrJTIwaW4lMjBjb3VudGVyJTIwcXVldWV8ZW58MXwwfHx8MTc5NzI2NTkwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "A large group of people waiting in line at an airport",
-  "image_credit": {
-    "name": "Edwin Petrus",
-    "url": "https://unsplash.com/@ep_petrus?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }

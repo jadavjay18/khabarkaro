@@ -1,149 +1,80 @@
-22:20:05 feed ok   The Hindu (india): 40 recent items
-22:20:05 feed ok   Times of India (india): 35 recent items
-22:20:05 feed ok   Hindustan Times (india): 40 recent items
-22:20:05 feed ok   NDTV (india): 20 recent items
-22:20:06 feed ok   India Today (india): 32 recent items
-22:20:06 feed ok   BBC News (world): 12 recent items
-22:20:06 feed ok   The Hindu (world): 31 recent items
-22:20:06 feed ok   Al Jazeera (world): 25 recent items
-22:20:06 feed ok   Hindustan Times (world): 31 recent items
-22:20:07 feed ok   BBC News (world): 6 recent items
-22:20:07 feed ok   Gadgets 360 (tech): 26 recent items
-22:20:07 feed ok   The Hindu (tech): 7 recent items
-22:20:07 feed ok   Hindustan Times (tech): 3 recent items
-22:20:08 feed ok   Mint (tech): 8 recent items
-22:20:08 feed ok   BBC News (tech): 4 recent items
-22:20:08 feed ok   Mint (business): 14 recent items
-22:20:08 feed ok   Economic Times (business): 38 recent items
-22:20:09 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:20:09 feed ok   BBC News (business): 8 recent items
-22:20:10 feed ok   ESPNcricinfo (sports): 12 recent items
-22:20:10 feed ok   The Hindu (sports): 19 recent items
-22:20:10 feed ok   Times of India (sports): 18 recent items
-22:20:10 feed ok   Hindustan Times (sports): 3 recent items
-22:20:11 feed ok   The Hindu (entertainment): 17 recent items
-22:20:11 feed ok   Hindustan Times (entertainment): 30 recent items
-22:20:11 feed ok   NDTV (entertainment): 34 recent items
-22:20:11 feed ok   Times of India (entertainment): 20 recent items
-22:20:12 feed ok   News18 (entertainment): 23 recent items
-22:20:13 feed ok   ET Auto (auto): 0 recent items
-22:20:14 feed ok   Rushlane (auto): 6 recent items
-22:20:14 feed ok   CarToq (auto): 8 recent items
-22:20:16 feed ok   Gaadiwaadi (auto): 6 recent items
-22:20:17 feed ok   Hindustan Times (viral): 12 recent items
-22:20:17 feed ok   NDTV (viral): 8 recent items
-22:20:18 feed ok   News18 (viral): 27 recent items
-22:20:18 feed ok   The Better India (viral): 5 recent items
-22:20:18 collected 668 items from 36 feeds
-22:20:19   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:20:35   vision: OK  (Mike Waltz and Maria Elvira Salazar) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
-22:20:35   image: Wikimedia Commons photo of 'Mike Waltz' (Public domain) by Rep. María Elvira Salazar Press Office
-22:20:44   image: Wikimedia Commons photo of 'Supreme Court of India' (CC BY-SA 4.0) by Subhashish Panigrahi
-22:20:44   image: no free Commons photo for 'Mike Waltz'
-22:20:52   vision: OK  (a cricket stadium filled with spectators) for 'IPL vs PSL: Cricket ke maidaan ke bahar shuru hui cash-fuell'
-22:20:59   vision: NO  (a notebook, pens, and pencils on wood) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
-22:20:59   image: AI check says wrong photo on 2026-12-18-2048-harsh-goenka-shares-five-life-lessons-viral-post.json — finding a better one
-22:20:59   image: no free Commons photo for 'Harsh Goenka'
-22:21:05   vision: NO  (smartphone and pen on notebook) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
-22:21:13   vision: NO  (open notebooks on surface) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
-22:21:19   vision: NO  (an open notebook with lined pages) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
-22:21:26   vision: NO  (laptop with cactus cover) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
-22:21:34   vision: NO  (A notebook with paper clips and glasses) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
-22:21:34   image: no matching Unsplash photo for 'journal notebook desk'
-22:21:35   image: no matching Unsplash photo for 'journal notebook'
-22:21:36   image: no photo clearly matches — headline card will be used
-22:21:42   vision: OK  (white tesla model y electric car) for 'Tesla In-Car Display Ko Mila Festive Look: Elon Musk Ne Bata'
-22:22:06   vision: OK  (PM Narendra Modi smiling) for 'PM Narendra Modi Ne Israel Ke Naye PM Gadi Eisenkot Se Ki Te'
-22:22:11   vision: NO  (construction site of apartment buildings) for 'AP SIPB Ne 1.20 Lakh Crore Ke Investment Proposals Ko Di Man'
-22:22:11   image: AI check says wrong photo on 2026-12-18-1703-ap-sipb-approves-investment-proposals-1-lakh-crore.json — finding a better one
-22:22:19   vision: NO  (construction vehicles and land excavation in field) for 'AP SIPB Ne 1.20 Lakh Crore Ke Investment Proposals Ko Di Man'
-22:22:21   vision: OK  (Road construction site with a steam roller) for 'AP SIPB Ne 1.20 Lakh Crore Ke Investment Proposals Ko Di Man'
-22:22:21   image: Wikimedia Commons photo of 'Amaravati' (CC BY-SA 4.0) by IM3847
-22:22:27   vision: NO  (Old Google search results page for iPhone) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
-22:22:27   image: AI check says wrong photo on 2026-12-18-1432-google-search-desktop-sign-in-prompt-restriction.json — finding a better one
-22:22:27   image: no free Commons photo for 'Google Search'
-22:22:33   vision: NO  (vintage Google search history page) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
-22:22:42   vision: NO  (Old Google search results page) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
-22:22:42   image: Openverse photo for 'Google Search' (CC BY 2.0) by Mike Babcock
-22:22:49   vision: NO  (charging an electric vehicle) for 'Honda ALPHA EV Maintenance Cost: Pehle 10,000 KM Par Activa '
-22:22:49   image: AI check says wrong photo on 2026-12-18-1202-honda-alpha-ev-service-cost-details.json — finding a better one
-22:22:51   image: no free Commons photo for 'Maintenance Cost'
-22:22:51   image: no free Commons photo for 'Sasti Service'
-22:22:59   vision: OK  (person charging an electric vehicle) for 'Honda ALPHA EV Maintenance Cost: Pehle 10,000 KM Par Activa '
-22:22:59   image: Unsplash photo for 'electric car inspection' by Zaptec
-22:23:03   vision: NO  (people carrying basins outdoors) for 'Sarkari e-auction (MSTC) se gaadi, scrap aur saman kaise kha'
-22:23:03   image: AI check says wrong photo on 2026-12-17-2247-sarkari-e-auction-mstc-se-saman-kaise-kharidein.json — finding a better one
-22:23:11   vision: NO  (supermarket produce display) for 'Shopping membership (Prime, Plus jaisi) lena faydemand hai y'
-22:23:11   image: AI check says wrong photo on 2026-12-17-2241-shopping-membership-lena-faydemand-hai-ya-nahi.json — finding a better one
-22:23:17   vision: OK  (collection of old and broken mobile phones) for 'Exchange offer kaise kaam karta hai? Purana phone dekar naya'
-22:23:24   vision: OK  (several shopping bags held by hand) for 'Amazon/Flipkart big sale ki taiyari kaise karein? Smart shop'
-22:23:28   vision: NO  (person scanning a QR code with smartphone) for 'Coupon code kaise use karein? Amazon, Flipkart aur Myntra pa'
-22:23:28   image: AI check says wrong photo on 2026-12-17-2205-coupon-code-kaise-use-karein-amazon-flipkart-myntra.json — finding a better one
-22:23:39   vision: NO  (a crowded music concert with stage lights) for 'Coldplay Concert Backlash: Jasleen Royal Ne Khola Panic Atta'
-22:23:39   image: AI check says wrong photo on 2026-12-17-2201-jasleen-royal-coldplay-concert-panic-attack.json — finding a better one
-22:23:54   vision: NO  (Fiat 500e charging) for 'JSW Chery Q Electric Hatchback India Mein 2027 Tak Hogi Laun'
-22:23:54   image: AI check says wrong photo on 2026-12-17-0904-jsw-chery-q-electric-hatchback-india-launch-2027.json — finding a better one
-22:23:55   vision: NO  (datacenter server racks) for 'US States Ka AI Companies Par Mukadma: 'Ultrahazardous' AI K'
-22:23:55   image: AI check says wrong photo on 2026-12-17-0702-us-states-sue-openai-google-anthropic-ultrahazardous-ai-explainer.json — finding a better one
-22:23:55   image: no free Commons photo for 'Poora Mamla Samjhiye'
-22:24:02   vision: OK  (server racks in a data center) for 'US States Ka AI Companies Par Mukadma: 'Ultrahazardous' AI K'
-22:24:02   image: Unsplash photo for 'server data center technology' by Kevin Ache
-22:24:04   vision: NO  (A cricket stadium at night) for 'IPL 2027 Auction: Uncapped Siddharth Joon Ko LSG Ne ₹19.75 C'
-22:24:04   image: AI check says wrong photo on 2026-12-17-0039-siddharth-joon-lsg-ipl-auction-record-uncapped-player.json — finding a better one
-22:24:04   image: no free Commons photo for 'Uncapped Siddharth Joon'
-22:24:06   vision: NO  (HPCA stadium in Dharamshala with mountains) for 'IPL 2027 Auction: Uncapped Siddharth Joon Ko LSG Ne ₹19.75 C'
-22:24:17   vision: NO  (cricket pitch with wickets and a stadium) for 'IPL 2027 Auction: Uncapped Siddharth Joon Ko LSG Ne ₹19.75 C'
-22:24:23   vision: OK  (Wankhede Stadium during an IPL match) for 'IPL 2027 Auction: Uncapped Siddharth Joon Ko LSG Ne ₹19.75 C'
-22:24:23   image: Unsplash photo for 'cricket stadium lighting match' by Zoshua Colah
-22:24:28   vision: NO  (a cricket stadium at night) for 'IPL auction kaise hota hai? Purse, base price, RTM aur unsol'
-22:24:28   image: AI check says wrong photo on 2026-12-17-0015-ipl-auction-kaise-hota-hai-purse-base-price-rtm.json — finding a better one
-22:24:36   vision: OK  (person holding house keys) for 'Bank e-auction se property kaise kharidein? Sasti property k'
-22:24:43   vision: NO  (metro train in Europe station) for 'Singapore MRT Train Delayed: 63-Year-Old Woman Objects To Ou'
-22:24:43   image: AI check says wrong photo on 2026-12-16-2032-singapore-mrt-train-delayed-woman-objects-outfits.json — finding a better one
-22:24:46   vision: NO  (empty cinema hall with red seats) for 'Avengers Doomsday Box Office: Kharaab Reviews Ke Bawajood Re'
-22:24:46   image: AI check says wrong photo on 2026-12-16-1704-avengers-doomsday-box-office-advance-booking-record-india.json — finding a better one
-22:24:52   vision: NO  (meme collage of faces on avengers poster) for 'Avengers Doomsday Box Office: Kharaab Reviews Ke Bawajood Re'
-22:24:52   image: no free Commons photo for 'Avengers Doomsday'
-22:24:53   vision: OK  (Avengers Doomsday cast reveal presentation on stage) for 'Avengers Doomsday Box Office: Kharaab Reviews Ke Bawajood Re'
-22:24:53   image: Openverse photo for 'Avengers Doomsday' (Public Domain) by n20.ramses
-22:24:54   vision: OK  (Camp Nou stadium in Barcelona during a match) for 'Barcelona Team Bus Par Zaragoza Fans Ka Hamla: Todphod Ke Ba'
-22:24:59   vision: OK  (Xi Jinping and Peng Liyuan stepping off aircraft) for 'Trump-Xi Dinner Meeting: Personal Rapport Ke Bawajood U.S. A'
-22:25:04   vision: OK  (A busy container port with shipping cranes) for 'India US Interim Trade Deal Kya Hai? Samjhiye Aasaan Bhasha '
-22:25:11   vision: NO  (a red Mazda car inside a showroom) for 'Maruti Suzuki Cars 30,000 Rupaye Tak Mahangi Hongi, January '
-22:25:11   image: AI check says wrong photo on 2026-12-15-2234-maruti-suzuki-car-price-hike-january-2027.json — finding a better one
-22:25:11   image: no free Commons photo for 'Maruti Suzuki Cars'
-22:25:32   vision: NO  (a freight train carrying cars) for 'Maruti Suzuki Cars 30,000 Rupaye Tak Mahangi Hongi, January '
-22:25:32   image: no free Commons photo for 'Mahangi Hongi'
-22:25:41   vision: NO  (luxury car showroom with various sports cars) for 'Maruti Suzuki Cars 30,000 Rupaye Tak Mahangi Hongi, January '
-22:25:48   vision: OK  (new cars displayed in a showroom) for 'Maruti Suzuki Cars 30,000 Rupaye Tak Mahangi Hongi, January '
-22:25:48   image: Unsplash photo for 'car showroom vehicle' by Portafolio fotográfico automotriz
-22:25:57   vision: OK  (Saif Ali Khan) for 'Saif Ali Khan Ne 'Absent Father' Bolne Walon Ko Diya Jawab, '
-22:25:59   vision: NO  (a cricket stadium) for 'IPL 2027 Mini Auction Goa Mein: Timing, Venue, Live Telecast'
-22:25:59   image: AI check says wrong photo on 2026-12-15-1201-ipl-2027-mini-auction-goa-details-schedule-purse.json — finding a better one
-22:25:59   image: no free Commons photo for 'Mini Auction'
-22:26:02   vision: NO  (a polka dot painted mini car) for 'IPL 2027 Mini Auction Goa Mein: Timing, Venue, Live Telecast'
-22:26:02   image: no free Commons photo for 'Squad Details'
-22:26:08   vision: NO  (cricket wickets at a stadium) for 'IPL 2027 Mini Auction Goa Mein: Timing, Venue, Live Telecast'
-22:26:08   image: no matching Unsplash photo for 'cricket stadium lights'
-22:26:09   image: no matching Unsplash photo for 'cricket stadium'
-22:26:09   image: no photo clearly matches — headline card will be used
-22:26:09   image: Unsplash photo for 'cricket stadium' by 𓆩𝐀𝕕เℓ𓆪
-22:26:09   evergreen: updated 2026-12-17-0015-ipl-auction-kaise-hota-hai-purse-base-price-rtm.json
-22:26:10   image: no matching Unsplash photo for 'discount coupon shopping'
-22:26:12   image: no matching Unsplash photo for 'discount coupon'
-22:26:12   image: Openverse photo for 'discount coupon' (CC BY-SA 4.0) by Solomon203
-22:26:12   evergreen: updated 2026-12-17-2205-coupon-code-kaise-use-karein-amazon-flipkart-myntra.json
-22:26:13   image: no matching Unsplash photo for 'online shopping delivery'
-22:26:13   image: Openverse photo for 'online shopping delivery' (CC BY 2.0) by Fresh Materials
-22:26:13   evergreen: updated 2026-12-17-2241-shopping-membership-lena-faydemand-hai-ya-nahi.json
-22:26:14   image: no matching Unsplash photo for 'auction bidding'
-22:26:15   image: no photo clearly matches — headline card will be used
-22:26:15   evergreen: updated 2026-12-17-2247-sarkari-e-auction-mstc-se-saman-kaise-kharidein.json
-22:26:15 category queue (longest waiting first): tech, business, india, auto, viral, entertainment, sports, world
-22:26:15 candidate (2 sources: Gadgets 360, Mint): WhatsApp rolls out SIM binding in India, warns users about service deactivation
-22:26:15 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-22:28:15 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:28:15 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:28:15   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:28:15   Gemini unavailable — stopping this run; the story will be retried next run
-22:28:15 done: 0 published, 1 tried
+07:00:45 feed ok   The Hindu (india): 40 recent items
+07:00:45 feed ok   Times of India (india): 36 recent items
+07:00:46 feed ok   Hindustan Times (india): 24 recent items
+07:00:46 feed ok   NDTV (india): 20 recent items
+07:00:46 feed ok   India Today (india): 28 recent items
+07:00:46 feed ok   BBC News (world): 17 recent items
+07:00:46 feed ok   The Hindu (world): 19 recent items
+07:00:46 feed ok   Al Jazeera (world): 25 recent items
+07:00:47 feed ok   Hindustan Times (world): 39 recent items
+07:00:47 feed ok   BBC News (world): 1 recent items
+07:00:47 feed ok   Gadgets 360 (tech): 3 recent items
+07:00:47 feed ok   The Hindu (tech): 0 recent items
+07:00:48 feed ok   Hindustan Times (tech): 1 recent items
+07:00:48 feed ok   Mint (tech): 3 recent items
+07:00:48 feed ok   BBC News (tech): 4 recent items
+07:00:48 feed ok   Mint (business): 10 recent items
+07:00:48 feed ok   Economic Times (business): 21 recent items
+07:00:48 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:00:48 feed ok   BBC News (business): 4 recent items
+07:00:49 feed ok   ESPNcricinfo (sports): 6 recent items
+07:00:49 feed ok   The Hindu (sports): 9 recent items
+07:00:49 feed ok   Times of India (sports): 9 recent items
+07:00:49 feed ok   Hindustan Times (sports): 3 recent items
+07:00:49 feed ok   The Hindu (entertainment): 2 recent items
+07:00:49 feed ok   Hindustan Times (entertainment): 8 recent items
+07:00:50 feed ok   NDTV (entertainment): 1 recent items
+07:00:50 feed ok   Times of India (entertainment): 17 recent items
+07:00:51 feed ok   News18 (entertainment): 12 recent items
+07:00:51 feed ok   ET Auto (auto): 0 recent items
+07:00:52 feed ok   Rushlane (auto): 2 recent items
+07:00:52 feed ok   CarToq (auto): 3 recent items
+07:00:52 feed ok   Gaadiwaadi (auto): 1 recent items
+07:00:52 feed ok   Hindustan Times (viral): 2 recent items
+07:00:52 feed ok   NDTV (viral): 2 recent items
+07:00:53 feed ok   News18 (viral): 4 recent items
+07:00:53 feed ok   The Better India (viral): 1 recent items
+07:00:53 collected 417 items from 36 feeds
+07:00:55   vision: OK  (James Comey official portrait) for 'Ex-FBI Chief James Comey Par Classified Leak Ka Case Dismiss'
+07:00:57   vision: OK  (a busy container port with cargo ships) for 'India-US Interim Trade Agreement kya hai? Samjhiye is samjha'
+07:00:59   vision: NO  (people waiting in an airport terminal) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
+07:00:59   image: AI check says wrong photo on 2026-12-14-2201-microsoft-azure-outage-indigo-flights-meta-glitch.json — finding a better one
+07:00:59   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+07:00:59   image: no free Commons photo for 'Microsoft Azure Outage'
+07:01:01   image: no free Commons photo for 'Meta Apps Also'
+07:01:03   vision: NO  (airport check-in counter queue) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
+07:01:04   vision: NO  (empty airport check-in counters with queue barrier) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
+07:01:04   image: no matching Unsplash photo for 'airport check in counter queue'
+07:01:06   vision: NO  (people waiting in an airport queue) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
+07:01:08   vision: NO  (Vancouver airport terminal interior) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
+07:01:10   vision: NO  (crowded airport check-in terminal) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
+07:01:10   image: no matching Unsplash photo for 'airport check'
+07:01:11   image: no photo clearly matches — headline card will be used
+07:01:12   vision: OK  (Supreme Court of India building) for 'Kalyani Family Dispute: SC Ne Baba Kalyani Ko Diya Arbitrati'
+07:01:15   vision: OK  (Car assembly line in a manufacturing factory) for 'Bombay HC Se Volkswagen Ko Jhatka: Rs 12,000 Crore Customs C'
+07:01:16   vision: NO  (A red car in a showroom) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
+07:01:16   image: AI check says wrong photo on 2026-12-14-1432-bihar-man-wins-citroen-basalt-suv-in-touch-car-challenge.json — finding a better one
+07:01:19   vision: NO  (Car showroom with several vehicles) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
+07:01:25   vision: NO  (cars displayed at an international auto show) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
+07:01:35   vision: NO  (cars in a glass showroom) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
+07:01:41   vision: OK  (Kia Sportage SUV prize with red ribbon) for 'Bihar: 9 Din Tak Car Chhoo Kar Samastipur Ke Shyam Ne Jeeti '
+07:01:42   image: Unsplash photo for 'suv car showroom mall display' by I'M ZION
+07:01:49   vision: NO  (airport departure board showing departed flights) for 'Microsoft Azure Outage Kya Hai? IndiGo Flights Cancel Hone K'
+07:01:49   image: AI check says wrong photo on 2026-12-14-0933-microsoft-azure-outage-indigo-flights-cancelled-explainer.json — finding a better one
+07:01:49   image: no free Commons photo for 'Microsoft Azure Outage'
+07:01:49   image: no free Commons photo for 'Flights Cancel Hone'
+07:01:55   vision: NO  (flight departure board at a European airport) for 'Microsoft Azure Outage Kya Hai? IndiGo Flights Cancel Hone K'
+07:01:56   image: Unsplash photo for 'airport departure board' by motomoto sc
+07:01:56 category queue (longest waiting first): business, india, auto, viral, entertainment, sports, world
+07:01:56 candidate (8 sources: Al Jazeera, BBC News, Hindustan Times, India Today, Mint, NDTV, The Hindu, Times of India): Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
+07:01:57 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
+07:02:45   rejected (explainer): model skipped: Yeh story ek sensitive court case ke faisle aur violent murder sentencing se judi hai.
+07:02:45 candidate (2 sources: Hindustan Times, The Hindu BusinessLine): Canada to invest $250 billion in India over 15 years under trade pact, says Piyush Goyal
+07:02:45 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
+07:03:53   draft too short (235 words) - asking for a fuller version
+07:03:53 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
+07:05:11   amazon: card for 'personal finance books': Personal Finance 101
+07:05:12   amazon: search 'investing books' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+07:05:12   image: Wikimedia Commons photo of 'Piyush Goyal' (GODL-India) by Ministry of New and Renewable Energy, Government of India
+07:05:12   PUBLISHED explainer: India-Canada CEPA Deal Kya Hai? $250 Billion Investment Pact Samjhiye Aasaan Bhasha Mein  -> 2026-12-19-0705-india-canada-cepa-trade-deal-investment-explained.json (products: 2, sensitive: False)
+07:05:12 done: 1 published, 2 tried

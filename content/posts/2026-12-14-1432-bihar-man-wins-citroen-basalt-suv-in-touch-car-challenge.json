@@ -91,11 +91,12 @@
     "Hindustan Times",
     "News18"
   ],
-  "image": "https://images.unsplash.com/photo-1643142314913-0cf633d9bbb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8c3V2JTIwY2FyJTIwc2hvd3Jvb20lMjBtYWxsJTIwZGlzcGxheXxlbnwxfDB8fHwxNzk3MjM4OTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-  "image_alt": "a red car is parked in a showroom",
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1672798748258-f0c70950cca5?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8NXx8c3V2JTIwY2FyJTIwc2hvd3Jvb20lMjBtYWxsJTIwZGlzcGxheXxlbnwxfDB8fHwxNzk3NjQzODc3fDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "a display of cars with red bows on them",
   "image_credit": {
-    "name": "Crosby Hinze",
-    "url": "https://unsplash.com/@crosbyhinze?utm_source=khabarkaro&utm_medium=referral",
+    "name": "I'M ZION",
+    "url": "https://unsplash.com/@ziontech?utm_source=khabarkaro&utm_medium=referral",
     "site": "Unsplash",
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
