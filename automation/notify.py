@@ -51,7 +51,15 @@ def indexnow(cfg, urls):
 
 
 def send(token, method, payload):
-    r = requests.post(API.format(token=token, method=method), json=payload, timeout=30)
+    for attempt in range(4):  # Telegram sometimes resets the connection — retry instead of failing the run
+        try:
+            r = requests.post(API.format(token=token, method=method), json=payload, timeout=30)
+            break
+        except requests.exceptions.RequestException as e:
+            print(f"Telegram network error (try {attempt + 1}/4): {e}")
+            time.sleep(10 * (attempt + 1))
+    else:
+        return False, "network error after 4 tries"
     data = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
     return r.status_code == 200 and data.get("ok"), data.get("description", r.text[:200])
 

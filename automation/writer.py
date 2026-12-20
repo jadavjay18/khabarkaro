@@ -183,7 +183,7 @@ def build_howto_prompt(topic):
     return f"GUIDE TOPIC: {topic['title']}\nYeh guide KhabarKaro ke 'Guides' section ke liye hai. Upar ke rules follow karke JSON do."
 
 
-def call_gemini(prompt, models, log, attempts=2, system=None):
+def call_gemini(prompt, models, log, attempts=2, system=None, _retry=True):
     """Try each model in order. Every request (even a failed one) counts against
     the free quota, so: at most `attempts` tries per model, and a model whose
     daily quota is used up (HTTP 429) is skipped until the quota resets."""
@@ -239,6 +239,10 @@ def call_gemini(prompt, models, log, attempts=2, system=None):
                     time.sleep(20)
                 continue
             break
+    if _retry and ("503" in str(last_err) or "timed out" in str(last_err).lower()):
+        log("gemini: all models busy — waiting 45s and trying once more")
+        time.sleep(45)
+        return call_gemini(prompt, models, log, attempts, system, _retry=False)
     raise RuntimeError(f"All Gemini models failed: {last_err}")
 
 

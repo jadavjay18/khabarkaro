@@ -22,7 +22,7 @@ _VIOLENCE = [
     r"\baccident", r"\b(plane|jet|helicopter|chopper) crash", r"\bcrash(ed|es)? (into|kills?|killing)",
     r"\b(building|bridge|roof|wall|stadium|mine|tunnel|structure) collapse",
     r"\bblast", r"\bexplosion", r"\bblaze", r"\b(massive|major|huge|fierce) fire", r"\bfire (broke|breaks|kills|killed|guts|at)\b", r"\bflood", r"\bearthquake", r"\bcyclone", r"\blandslide", r"\btsunami",
-    r"\bdisaster", r"(?<!trade )(?<!price )(?<!tariff )(?<!talent )(?<!bidding )(?<!console )(?<!streaming )\bwar\b",
+    r"\bdisaster", r"(?<!trade )(?<!price )(?<!tariff )(?<!talent )(?<!bidding )(?<!console )(?<!streaming )(?<!tug-of-)(?<!tug of )(?<!star )(?<!bidding-)(?<!cold )\bwar\b(?![- ]room)",
     r"\b(drone|missile|air|terror|militant|armed|rocket|bomb|gun|knife|grenade) ?(attack|strike)s?\b",
     r"\bairstrikes?\b", r"\bshelling", r"\bbomb(ing|ed|s)?\b", r"\bhostage", r"\bkidnap", r"\bvictim",
     r"\binjur", r"\bfuneral", r"\bmourn", r"\btragedy", r"\bpasse[sd] away",

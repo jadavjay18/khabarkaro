@@ -215,6 +215,17 @@ def backfill_images():
         path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def _fix_script(post, models, system, categories):
+    """The model slipped into Devanagari: ask it to rewrite the same JSON in Roman Hinglish."""
+    prompt = ("Neeche diye JSON mein jo bhi Devanagari (Hindi script) text hai use Roman Hinglish mein likho. "
+              "Baaki sab bilkul same rakho, wahi JSON structure lautao.\n\n" + json.dumps(post, ensure_ascii=False))
+    try:
+        fixed, model = writer.call_gemini(prompt, models, log, system=system)
+    except Exception as e:
+        return post, None, f"script fix failed: {e}"
+    return fixed, model, writer.validate(fixed, categories)
+
+
 def _amazon_credit(it):
     return {"name": it.get("brand") or "Amazon.in", "url": it["url"], "site": "Amazon.in", "site_url": it["url"]}
 
@@ -821,6 +832,10 @@ def main():
             log("  Gemini unavailable — stopping this run; the story will be retried next run")
             break
         err = writer.validate(post, categories, min_words=need)
+        if "Devanagari" in err:
+            log("  draft had Devanagari — asking for a Roman Hinglish rewrite")
+            post, model2, err = _fix_script(post, models, system, categories)
+            model = model2 or model
         if err.startswith("too thin"):
             post, model2, err = _expand(post, prompt, need, models, system, categories)
             model = model2 or model
