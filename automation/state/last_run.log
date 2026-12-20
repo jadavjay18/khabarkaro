@@ -1,104 +1,65 @@
-21:00:49 feed ok   The Hindu (india): 40 recent items
-21:00:49 feed ok   Times of India (india): 35 recent items
-21:00:49 feed ok   Hindustan Times (india): 40 recent items
-21:00:49 feed ok   NDTV (india): 20 recent items
-21:00:49 feed ok   India Today (india): 35 recent items
-21:00:49 feed ok   BBC News (world): 7 recent items
-21:00:49 feed ok   The Hindu (world): 17 recent items
-21:00:50 feed ok   Al Jazeera (world): 25 recent items
-21:00:50 feed ok   Hindustan Times (world): 39 recent items
-21:00:50 feed ok   BBC News (world): 3 recent items
-21:00:50 feed ok   Gadgets 360 (tech): 6 recent items
-21:00:50 feed ok   The Hindu (tech): 7 recent items
-21:00:50 feed ok   Hindustan Times (tech): 2 recent items
-21:00:50 feed ok   Mint (tech): 6 recent items
-21:00:50 feed ok   BBC News (tech): 0 recent items
-21:00:50 feed ok   Mint (business): 17 recent items
-21:00:50 feed ok   Economic Times (business): 33 recent items
-21:00:50 feed ok   The Hindu BusinessLine (business): 40 recent items
-21:00:51 feed ok   BBC News (business): 3 recent items
-21:00:51 feed ok   ESPNcricinfo (sports): 11 recent items
-21:00:51 feed ok   The Hindu (sports): 14 recent items
-21:00:51 feed ok   Times of India (sports): 16 recent items
-21:00:52 feed ok   Hindustan Times (sports): 3 recent items
-21:00:52 feed ok   The Hindu (entertainment): 10 recent items
-21:00:52 feed ok   Hindustan Times (entertainment): 27 recent items
-21:00:52 feed ok   NDTV (entertainment): 26 recent items
-21:00:52 feed ok   Times of India (entertainment): 20 recent items
-21:00:53 feed ok   News18 (entertainment): 38 recent items
-21:00:53 feed ok   ET Auto (auto): 1 recent items
-21:00:55 feed ok   Rushlane (auto): 3 recent items
-21:00:55 feed ok   CarToq (auto): 10 recent items
-21:00:55 feed ok   Gaadiwaadi (auto): 5 recent items
-21:00:55 feed ok   Hindustan Times (viral): 10 recent items
-21:00:55 feed ok   NDTV (viral): 9 recent items
-21:00:56 feed ok   News18 (viral): 21 recent items
-21:00:57 feed ok   The Better India (viral): 2 recent items
-21:00:57 collected 601 items from 36 feeds
-21:01:01   vision: OK  (Sonia Gandhi wearing a pink saree) for 'Sonia Gandhi Voter List Case: Delhi Court Ne Diya FIR Ka Aad'
-21:01:02   vision: OK  (person holding shopping bags) for 'Kaun sa offer sabse achha? (Bank offer, instant discount aur'
-21:01:02   evergreen: updated 2026-12-12-1643-bank-offer-instant-discount-cashback-mein-fark.json
-21:01:03   vision: OK  (person writing a shopping checklist) for 'Wishlist aur budget pehle (Amazon/Flipkart big sale ki taiya'
-21:01:04   vision: OK  (person holding a wallet with a credit card) for 'Bank offer wale card check karein (Amazon/Flipkart big sale '
-21:01:05   vision: OK  (smartphone messaging app icon with notification) for 'Address, payment aur app ready rakhein (Amazon/Flipkart big '
-21:01:08   vision: OK  (Stock price chart on monitor screen) for 'Deal asli hai ya nahi — 30 second check (Amazon/Flipkart big'
-21:01:09   vision: NO  (A UPS delivery truck with packages) for 'Sale ke baad bhi dhyan rakhein (Amazon/Flipkart big sale ki '
-21:01:16   vision: OK  (cardboard boxes arranged in rows) for 'Sale ke baad bhi dhyan rakhein (Amazon/Flipkart big sale ki '
-21:01:16   image: Unsplash photo for 'delivery package boxes' by Luke Heibert
-21:01:16   evergreen: updated 2026-12-17-2211-big-sale-ki-taiyari-checklist-smart-shopping.json
-21:01:18   vision: OK  (iPhone box) for 'Exchange offer kya hai? (Exchange offer kaise kaam karta hai'
-21:01:19   vision: OK  (delivery person giving box to a customer) for 'Delivery ke waqt kya hota hai (Exchange offer kaise kaam kar'
-21:01:20   vision: OK  (calculator, coins, and paper money) for 'Exchange ya khud bechna — kya behtar? (Exchange offer kaise '
-21:01:20   evergreen: updated 2026-12-17-2229-exchange-offer-kaise-kaam-karta-hai-purana-phone.json
-21:01:28   vision: OK  (person making a contact payment with smartphone) for 'Galti 1: Naam check kiye bina paisa bhejna (UPI payment kart'
-21:01:29   vision: OK  (a smartphone displaying a QR code) for 'Galti 2 aur 3: Collect request aur QR code (UPI payment kart'
-21:01:31   vision: NO  (A phone displaying a system destroyed error.) for 'Galti 4: Screen-sharing app download karna (UPI payment kart'
-21:01:39   vision: OK  (smartphone displaying a lock icon) for 'Galti 5 aur 6: PIN share karna aur limit na rakhna (UPI paym'
-21:01:44   vision: NO  (a man on a video call) for 'Galti 7: Galat payment ke baad der karna (UPI payment karte '
-21:01:51   vision: NO  (person scanning fingerprint on mobile phone) for 'Galti 4: Screen-sharing app download karna (UPI payment kart'
-21:01:52   vision: NO  (A UK emergency alert on an iPhone) for 'Galti 4: Screen-sharing app download karna (UPI payment kart'
-21:01:57   vision: OK  (person holding a smartphone) for 'Galti 4: Screen-sharing app download karna (UPI payment kart'
-21:01:57   image: Unsplash photo for 'phone security warning' by Markus Winkler
-21:01:59   vision: NO  (man making a phone call at office) for 'Galti 7: Galat payment ke baad der karna (UPI payment karte '
-21:02:02   vision: NO  (office workers with computers and headset) for 'Galti 7: Galat payment ke baad der karna (UPI payment karte '
-21:02:03   vision: NO  (call center workers with headsets) for 'Galti 7: Galat payment ke baad der karna (UPI payment karte '
-21:02:05   vision: NO  (call center headset on a desk) for 'Galti 7: Galat payment ke baad der karna (UPI payment karte '
-21:02:05   image: no matching Unsplash photo for 'customer support call'
-21:02:59   vision: NO  (customer service agent wearing a headset) for 'Galti 7: Galat payment ke baad der karna (UPI payment karte '
-21:03:00   image: no matching Unsplash photo for 'customer support'
-21:03:00   image: no photo clearly matches — headline card will be used
-21:03:00   evergreen: updated 2026-12-17-2235-upi-payment-karte-waqt-ye-galtiyan-na-karein.json
-21:03:02   vision: OK  (delivery person holding food delivery packages) for 'Membership mein kya milta hai? (Shopping membership (Prime, '
-21:03:04   vision: OK  (a calculator and a pen) for 'Hisaab kaise lagayein (Shopping membership (Prime, Plus jais'
-21:04:08   vision: NO  (A smartphone in hand showing settings menu) for 'Free trial aur auto-renew (Shopping membership (Prime, Plus '
-21:04:12   vision: OK  (person holding multiple shopping bags) for 'Sale season ka khaas faayda (Shopping membership (Prime, Plu'
-21:04:13   vision: NO  (smartphone with apps on screen) for 'Free trial aur auto-renew (Shopping membership (Prime, Plus '
-21:04:15   vision: NO  (A smartphone showing app icons in darkness) for 'Free trial aur auto-renew (Shopping membership (Prime, Plus '
-21:04:18   vision: NO  (A person holding a foldable smartphone) for 'Free trial aur auto-renew (Shopping membership (Prime, Plus '
-21:04:23   vision: NO  (A smartphone in hand) for 'Free trial aur auto-renew (Shopping membership (Prime, Plus '
-21:04:26   vision: NO  (A hand holding a smartphone) for 'Free trial aur auto-renew (Shopping membership (Prime, Plus '
-21:04:26   image: no matching Unsplash photo for 'smartphone settings'
-21:04:26   image: no matching Unsplash photo for 'smartphone setting'
-21:04:27   image: no photo clearly matches — headline card will be used
-21:04:27   evergreen: updated 2026-12-17-2241-shopping-membership-lena-faydemand-hai-ya-nahi.json
-21:04:38   vision: OK  (Rashtrapati Bhavan in New Delhi) for 'Sarkari e-auction kya hai? (Sarkari e-auction (MSTC) se gaad'
-21:04:40   vision: OK  (laptop showing auction website) for 'Registration aur EMD (Sarkari e-auction (MSTC) se gaadi, scr'
-21:04:42   vision: OK  (a parked car) for 'Inspection: sabse zaroori kadam (Sarkari e-auction (MSTC) se'
-21:04:45   vision: NO  (a gavel and sounding block) for 'Bidding kaise hoti hai (Sarkari e-auction (MSTC) se gaadi, s'
-21:04:49   vision: NO  (delivery worker loading packages) for 'Jeetne ke baad: payment aur lifting (Sarkari e-auction (MSTC'
-21:04:51   vision: NO  (a judge's gavel on a table) for 'Bidding kaise hoti hai (Sarkari e-auction (MSTC) se gaadi, s'
-21:04:54   vision: NO  (A close-up of a hammer head) for 'Bidding kaise hoti hai (Sarkari e-auction (MSTC) se gaadi, s'
-21:04:55   vision: OK  (a digital wireframe gavel on a grid) for 'Bidding kaise hoti hai (Sarkari e-auction (MSTC) se gaadi, s'
-21:04:55   image: Unsplash photo for 'auction hammer' by Conny Schneider
-21:05:56   image: Unsplash photo for 'truck loading' by Luan Fonseca
-21:05:56   evergreen: updated 2026-12-17-2247-sarkari-e-auction-mstc-se-saman-kaise-kharidein.json
-21:05:56 auction stories first: 1
-21:05:56 category queue (longest waiting first): auto, viral, entertainment, sports, world, business, tech, india
-21:05:56 candidate (1 sources: CarToq): Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways
-21:06:01 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-21:07:49   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-21:07:49   image: no free Commons photo for 'National Highways Authority of India'
-21:07:49   image: Openverse photo for 'National Highways Authority of India' (CC BY-SA 4.0) by Ure2020
-21:07:49   PUBLISHED news: Kharab Ya Adhoore Highways Par Kat-ta Hai Toll? Supreme Court Ka Bada Faisla  -> 2026-12-19-2107-supreme-court-rules-reduce-toll-for-broken-highways.json (products: 0, sensitive: True)
-21:07:49 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-21:07:49 done: 1 published, 1 tried
+07:00:50 feed ok   The Hindu (india): 40 recent items
+07:00:50 feed ok   Times of India (india): 33 recent items
+07:00:50 feed ok   Hindustan Times (india): 17 recent items
+07:00:50 feed ok   NDTV (india): 20 recent items
+07:00:51 feed ok   India Today (india): 28 recent items
+07:00:51 feed ok   BBC News (world): 8 recent items
+07:00:51 feed ok   The Hindu (world): 14 recent items
+07:00:51 feed ok   Al Jazeera (world): 25 recent items
+07:00:51 feed ok   Hindustan Times (world): 37 recent items
+07:00:52 feed ok   BBC News (world): 5 recent items
+07:00:52 feed ok   Gadgets 360 (tech): 0 recent items
+07:00:52 feed ok   The Hindu (tech): 1 recent items
+07:00:53 feed ok   Hindustan Times (tech): 0 recent items
+07:00:53 feed ok   Mint (tech): 35 recent items
+07:00:53 feed ok   BBC News (tech): 2 recent items
+07:00:53 feed ok   Mint (business): 13 recent items
+07:00:53 feed ok   Economic Times (business): 23 recent items
+07:00:53 feed ok   The Hindu BusinessLine (business): 13 recent items
+07:00:53 feed ok   BBC News (business): 0 recent items
+07:00:54 feed ok   ESPNcricinfo (sports): 12 recent items
+07:00:54 feed ok   The Hindu (sports): 15 recent items
+07:00:54 feed ok   Times of India (sports): 11 recent items
+07:00:54 feed ok   Hindustan Times (sports): 5 recent items
+07:00:54 feed ok   The Hindu (entertainment): 4 recent items
+07:00:55 feed ok   Hindustan Times (entertainment): 3 recent items
+07:00:55 feed ok   NDTV (entertainment): 1 recent items
+07:00:55 feed ok   Times of India (entertainment): 17 recent items
+07:00:56 feed ok   News18 (entertainment): 8 recent items
+07:00:57 feed ok   ET Auto (auto): 0 recent items
+07:00:58 feed ok   Rushlane (auto): 1 recent items
+07:00:58 feed ok   CarToq (auto): 4 recent items
+07:01:00 feed ok   Gaadiwaadi (auto): 0 recent items
+07:01:00 feed ok   Hindustan Times (viral): 2 recent items
+07:01:00 feed ok   NDTV (viral): 1 recent items
+07:01:01 feed ok   News18 (viral): 1 recent items
+07:01:01 feed ok   The Better India (viral): 0 recent items
+07:01:01 collected 399 items from 36 feeds
+07:01:02   pib: 0 press releases in feed (HTTP 403, 389 bytes)
+07:01:04   vision: NO  (Google SafeSearch explicit results filter settings page) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:06   vision: NO  (Screenshot of Google search results on phone) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:06   image: no free Commons photo for 'Google Search'
+07:01:10   vision: NO  (Old Google search results page for iPhone) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:11   vision: NO  (vintage Google Search History webpage screenshot) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:13   vision: NO  (old Google search engine results page) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:14   image: no matching Unsplash photo for 'computer monitor internet search'
+07:01:15   image: no matching Unsplash photo for 'computer monitor'
+07:01:16   image: no photo clearly matches — headline card will be used
+07:01:18   vision: OK  (Nitin Gadkari sitting in a meeting) for 'Kharab Ya Adhoore Highways Par Kat-ta Hai Toll? Supreme Cour'
+07:01:20   vision: OK  (father and son watching television on sofa) for 'Doosre faayde bhi ginein (Shopping membership (Prime, Plus j'
+07:01:20   evergreen: updated 2026-12-17-2241-shopping-membership-lena-faydemand-hai-ya-nahi.json
+07:01:20 category queue (longest waiting first): viral, entertainment, sports, world, business, india, auto
+07:01:20 candidate (1 sources: Hindustan Times): US dentist sets Guinness World Record for stand-up comedy show atop Mount Kilimanjaro
+07:01:21 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:23 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:27   draft too short (327 words) - asking for a fuller version
+07:01:27 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+07:01:27 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+07:03:27 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+07:03:35   amazon: card for 'hiking backpack': Fur Jaden 55 LTR Rucksack Travel Backpack Bag for Trekking, 
+07:03:36   amazon: card for 'trekking poles': Hiking Trekking Poles, Collapsible, Lightweight, Anti Shock,
+07:03:37   amazon: card for 'camping headlamp': GlowBase LED Headlamp with Wave Sensor, 45° Adjustable, Rech
+07:03:39   vision: OK  (Mount Kilimanjaro peak with snow and clouds) for 'US dentist ne Mount Kilimanjaro par comedy karke banaya Guin'
+07:03:39   image: Wikimedia Commons photo of 'Mount Kilimanjaro' (GFDL 1.2) by Muhammad Mahdi Karim
+07:03:39   PUBLISHED news: US dentist ne Mount Kilimanjaro par comedy karke banaya Guinness World Record  -> 2026-12-20-0703-us-dentist-kilimanjaro-comedy-record.json (products: 3, sensitive: False)
+07:03:39 done: 1 published, 1 tried
