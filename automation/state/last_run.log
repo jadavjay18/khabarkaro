@@ -1,46 +1,53 @@
-10:00:49 feed ok   The Hindu (india): 40 recent items
-10:00:49 feed ok   Times of India (india): 36 recent items
-10:00:49 feed ok   Hindustan Times (india): 28 recent items
-10:00:50 feed ok   NDTV (india): 20 recent items
-10:00:50 feed ok   India Today (india): 25 recent items
-10:00:50 feed ok   BBC News (world): 9 recent items
-10:00:50 feed ok   The Hindu (world): 13 recent items
-10:00:50 feed ok   Al Jazeera (world): 25 recent items
-10:00:50 feed ok   Hindustan Times (world): 40 recent items
-10:00:50 feed ok   BBC News (world): 5 recent items
-10:00:51 feed ok   Gadgets 360 (tech): 1 recent items
-10:00:51 feed ok   The Hindu (tech): 1 recent items
-10:00:51 feed ok   Hindustan Times (tech): 1 recent items
-10:00:51 feed ok   Mint (tech): 2 recent items
-10:00:51 feed ok   BBC News (tech): 2 recent items
-10:00:51 feed ok   Mint (business): 6 recent items
-10:00:52 feed ok   Economic Times (business): 17 recent items
-10:00:52 feed ok   The Hindu BusinessLine (business): 7 recent items
-10:00:52 feed ok   BBC News (business): 0 recent items
-10:00:53 feed ok   ESPNcricinfo (sports): 11 recent items
-10:00:53 feed ok   The Hindu (sports): 12 recent items
-10:00:53 feed ok   Times of India (sports): 10 recent items
-10:00:53 feed ok   Hindustan Times (sports): 6 recent items
-10:00:54 feed ok   The Hindu (entertainment): 4 recent items
-10:00:54 feed ok   Hindustan Times (entertainment): 7 recent items
-10:00:54 feed ok   NDTV (entertainment): 0 recent items
-10:00:54 feed ok   Times of India (entertainment): 20 recent items
-10:00:55 feed ok   News18 (entertainment): 10 recent items
-10:00:56 feed ok   ET Auto (auto): 0 recent items
-10:00:56 feed ok   Rushlane (auto): 0 recent items
-10:00:57 feed ok   CarToq (auto): 6 recent items
-10:00:57 feed ok   Gaadiwaadi (auto): 1 recent items
-10:00:57 feed ok   Hindustan Times (viral): 3 recent items
-10:00:57 feed ok   NDTV (viral): 1 recent items
-10:00:58 feed ok   News18 (viral): 4 recent items
-10:00:59 feed ok   The Better India (viral): 1 recent items
-10:00:59 collected 374 items from 36 feeds
-10:00:59 guide: Best beard trimmer India mein (December 2026)
-10:01:01   amazon: 5 guide products for 'beard trimmer men' (reviews not available)
-10:01:01 gemini: skipping models out of quota today: gemini-3.8-flash
-10:01:01 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-10:01:11   vision: OK  (barber clippers, scissors, and grooming products) for 'Best beard trimmer India mein (December 2026): Sahi grooming'
-10:01:11   image: Unsplash photo for 'beard trimmer men grooming' by Andrea Donato
-10:01:11   PUBLISHED guide: Best beard trimmer India mein (December 2026): Sahi grooming partner chuniye -> 2026-12-20-1000-best-beard-trimmer-india.json (products: 5)
-10:01:11 category queue (longest waiting first): entertainment, sports, world, business, india, auto, viral
-10:01:11 done: 1 published, 0 tried
+12:31:14 feed ok   The Hindu (india): 40 recent items
+12:31:14 feed ok   Times of India (india): 34 recent items
+12:31:14 feed ok   Hindustan Times (india): 34 recent items
+12:31:15 feed ok   NDTV (india): 20 recent items
+12:31:15 feed ok   India Today (india): 29 recent items
+12:31:15 feed ok   BBC News (world): 11 recent items
+12:31:15 feed ok   The Hindu (world): 10 recent items
+12:31:15 feed ok   Al Jazeera (world): 25 recent items
+12:31:15 feed ok   Hindustan Times (world): 40 recent items
+12:31:15 feed ok   BBC News (world): 5 recent items
+12:31:16 feed ok   Gadgets 360 (tech): 3 recent items
+12:31:16 feed ok   The Hindu (tech): 0 recent items
+12:31:16 feed ok   Hindustan Times (tech): 2 recent items
+12:31:16 feed ok   Mint (tech): 3 recent items
+12:31:16 feed ok   BBC News (tech): 2 recent items
+12:31:16 feed ok   Mint (business): 2 recent items
+12:31:16 feed ok   Economic Times (business): 21 recent items
+12:31:16 feed ok   The Hindu BusinessLine (business): 23 recent items
+12:31:16 feed ok   BBC News (business): 1 recent items
+12:31:17 feed ok   ESPNcricinfo (sports): 7 recent items
+12:31:17 feed ok   The Hindu (sports): 10 recent items
+12:31:17 feed ok   Times of India (sports): 12 recent items
+12:31:17 feed ok   Hindustan Times (sports): 5 recent items
+12:31:17 feed ok   The Hindu (entertainment): 1 recent items
+12:31:17 feed ok   Hindustan Times (entertainment): 9 recent items
+12:31:18 feed ok   NDTV (entertainment): 7 recent items
+12:31:18 feed ok   Times of India (entertainment): 20 recent items
+12:31:19 feed ok   News18 (entertainment): 13 recent items
+12:31:19 feed ok   ET Auto (auto): 0 recent items
+12:31:20 feed ok   Rushlane (auto): 0 recent items
+12:31:20 feed ok   CarToq (auto): 8 recent items
+12:31:20 feed ok   Gaadiwaadi (auto): 3 recent items
+12:31:20 feed ok   Hindustan Times (viral): 5 recent items
+12:31:21 feed ok   NDTV (viral): 2 recent items
+12:31:22 feed ok   News18 (viral): 9 recent items
+12:31:22 feed ok   The Better India (viral): 2 recent items
+12:31:22 collected 418 items from 36 feeds
+12:31:25   vision: OK  (Havells face and head trimmer with accessories) for 'Best beard trimmer India mein (December 2026): Sahi grooming'
+12:31:25   guide photos: Amazon product photos on 2026-12-20-1000-best-beard-trimmer-india.json (5 products)
+12:31:26 howto: Water purifier RO, UV ya UF — ghar ke liye kaunsa sahi
+12:31:26 gemini: skipping models out of quota today: gemini-3.8-flash
+12:31:26 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:31:36   howto rejected: contains Devanagari (should be Roman Hinglish)
+12:31:36 category queue (longest waiting first): entertainment, sports, world, business, tech, india, auto, viral
+12:31:38 candidate (2 sources: Hindustan Times, News18): Daredevil First Look: Ajith Kumar Lights A Cigarette In Rugged Avatar, Wields Barbed-Wire Bat
+12:31:38 gemini: skipping models out of quota today: gemini-3.8-flash
+12:33:39 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+12:33:46   draft too short (369 words) - asking for a fuller version
+12:33:46 gemini: skipping models out of quota today: gemini-3.8-flash
+12:35:46 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+12:35:51   image: tragedy-related story — headline card only
+12:35:51   PUBLISHED news: Ajith Kumar Ki Film Daredevil Ka First Look Out, Rugged Avatar Mein Naye Andaz Mein Aaye Nazar  -> 2026-12-20-1235-ajith-kumar-daredevil-first-look.json (products: 0, sensitive: True)
+12:35:51 done: 1 published, 1 tried
