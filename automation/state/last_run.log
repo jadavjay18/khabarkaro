@@ -1,51 +1,56 @@
-12:00:53 feed ok   The Hindu (india): 38 recent items
-12:00:53 feed ok   Times of India (india): 38 recent items
-12:00:53 feed ok   Hindustan Times (india): 40 recent items
-12:00:53 feed ok   NDTV (india): 20 recent items
-12:00:53 feed ok   India Today (india): 33 recent items
-12:00:53 feed ok   BBC News (world): 12 recent items
-12:00:53 feed ok   The Hindu (world): 12 recent items
-12:00:54 feed ok   Al Jazeera (world): 25 recent items
-12:00:54 feed ok   Hindustan Times (world): 40 recent items
-12:00:54 feed ok   BBC News (world): 2 recent items
-12:00:54 feed ok   Gadgets 360 (tech): 2 recent items
-12:00:54 feed ok   The Hindu (tech): 3 recent items
-12:00:54 feed ok   Hindustan Times (tech): 1 recent items
-12:00:54 feed ok   Mint (tech): 6 recent items
-12:00:54 feed ok   BBC News (tech): 0 recent items
-12:00:54 feed ok   Mint (business): 14 recent items
-12:00:54 feed ok   Economic Times (business): 31 recent items
-12:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
-12:00:55 feed ok   BBC News (business): 4 recent items
-12:00:55 feed ok   ESPNcricinfo (sports): 6 recent items
-12:00:55 feed ok   The Hindu (sports): 8 recent items
-12:00:55 feed ok   Times of India (sports): 16 recent items
-12:00:55 feed ok   Hindustan Times (sports): 13 recent items
-12:00:55 feed ok   The Hindu (entertainment): 0 recent items
-12:00:56 feed ok   Hindustan Times (entertainment): 12 recent items
-12:00:56 feed ok   NDTV (entertainment): 7 recent items
-12:00:56 feed ok   Times of India (entertainment): 20 recent items
-12:00:57 feed ok   News18 (entertainment): 12 recent items
-12:00:57 feed ok   ET Auto (auto): 3 recent items
-12:00:58 feed ok   Rushlane (auto): 1 recent items
-12:00:58 feed ok   CarToq (auto): 5 recent items
-12:00:58 feed ok   Gaadiwaadi (auto): 2 recent items
-12:00:58 feed ok   Hindustan Times (viral): 6 recent items
-12:00:58 feed ok   NDTV (viral): 1 recent items
-12:00:59 feed ok   News18 (viral): 10 recent items
-12:01:00 feed ok   The Better India (viral): 3 recent items
-12:01:00 collected 486 items from 36 feeds
-12:01:02   vision: NO  (a crowd gathered outdoors in India) for 'Parliament Winter Session: Corporate Laws, GST Bills Aur Hun'
-12:01:02   image: AI check says wrong photo on 2026-12-21-0934-parliament-winter-session-2026-gst-corporate-bills-agenda.json — finding a better one
-12:01:02   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-12:01:03   image: no free Commons photo for 'Parliament of India'
-12:01:04   image: Openverse photo for 'Parliament of India' (CC BY-SA 3.0) by Taraprasad Jena
-12:01:05 category queue (longest waiting first): auto, viral, entertainment, sports, world, business, tech, india
-12:01:06 candidate (1 sources: Rushlane): SUV Sales (4.5m-5m) Nov 2026 – Scorpio, XUV 7XO, XEV 9S, Harrier, Fortuner, Safari, Sorento, Sealion 7
-12:02:58   amazon: card for 'car dash camera': CP PLUS Dash Cam for Car CP-W310
-12:02:58   amazon: card for 'car vacuum cleaner': Khushi fashion trending 3-in-1 Portable Car Vacuum Cleaner w
-12:02:59   amazon: card for 'microfibre car cleaning cloth': SOFTSPUN Microfiber Cloth 40x40cm 340GSM 5pcs Multi-Color! T
-12:02:59   image: no free Commons photo for 'Mahindra Scorpio'
-12:03:00   image: Openverse photo for 'Mahindra Scorpio' (CC BY-SA 4.0) by LuvsMG481
-12:03:00   PUBLISHED news: SUV Sales: 4.5 Se 5 Metre Segment Mein Mahindra Ka Dabdaba, 72% Market Share Par Kabza  -> 2026-12-21-1202-suv-sales-4-5m-segment-mahindra-dominates.json (products: 3, sensitive: False)
-12:03:00 done: 1 published, 1 tried
+14:31:02 feed ok   The Hindu (india): 40 recent items
+14:31:02 feed ok   Times of India (india): 40 recent items
+14:31:02 feed ok   Hindustan Times (india): 40 recent items
+14:31:03 feed ok   NDTV (india): 20 recent items
+14:31:03 feed ok   India Today (india): 33 recent items
+14:31:03 feed ok   BBC News (world): 16 recent items
+14:31:03 feed ok   The Hindu (world): 14 recent items
+14:31:03 feed ok   Al Jazeera (world): 25 recent items
+14:31:03 feed ok   Hindustan Times (world): 40 recent items
+14:31:03 feed ok   BBC News (world): 2 recent items
+14:31:03 feed ok   Gadgets 360 (tech): 13 recent items
+14:31:03 feed ok   The Hindu (tech): 6 recent items
+14:31:03 feed ok   Hindustan Times (tech): 2 recent items
+14:31:03 feed ok   Mint (tech): 8 recent items
+14:31:04 feed ok   BBC News (tech): 0 recent items
+14:31:04 feed ok   Mint (business): 19 recent items
+14:31:04 feed ok   Economic Times (business): 36 recent items
+14:31:04 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:04 feed ok   BBC News (business): 4 recent items
+14:31:04 feed ok   ESPNcricinfo (sports): 7 recent items
+14:31:04 feed ok   The Hindu (sports): 7 recent items
+14:31:04 feed ok   Times of India (sports): 18 recent items
+14:31:04 feed ok   Hindustan Times (sports): 10 recent items
+14:31:05 feed ok   The Hindu (entertainment): 1 recent items
+14:31:05 feed ok   Hindustan Times (entertainment): 21 recent items
+14:31:05 feed ok   NDTV (entertainment): 14 recent items
+14:31:05 feed ok   Times of India (entertainment): 20 recent items
+14:31:06 feed ok   News18 (entertainment): 18 recent items
+14:31:06 feed ok   ET Auto (auto): 4 recent items
+14:31:07 feed ok   Rushlane (auto): 2 recent items
+14:31:08 feed ok   CarToq (auto): 8 recent items
+14:31:08 feed ok   Gaadiwaadi (auto): 5 recent items
+14:31:08 feed ok   Hindustan Times (viral): 10 recent items
+14:31:08 feed ok   NDTV (viral): 3 recent items
+14:31:09 feed ok   News18 (viral): 17 recent items
+14:31:09 feed ok   The Better India (viral): 3 recent items
+14:31:09 collected 566 items from 36 feeds
+14:31:10 category queue (longest waiting first): viral, entertainment, sports, world, business, tech, india, auto
+14:31:14 candidate (3 sources: Hindustan Times, NDTV, News18): 14-Year-Old Indian Boy Finishes 852 Km Camel Trek Across UAE Desert
+14:31:18 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:18 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:26   draft too short (348 words) - asking for a fuller version
+14:31:27 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:28 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:37   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+14:31:37   image: no free Commons photo for 'Zaigham Siyali'
+14:31:39   image: no matching Unsplash photo for 'camel trek desert UAE'
+14:31:47   vision: NO  (silhouette of camels and a man at sunset) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+14:31:52   vision: NO  (silhouettes of people riding camels at sunset) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+14:31:57   vision: NO  (people riding camels in a desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+14:32:00   vision: NO  (camel caravan in the desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+14:32:06   vision: NO  (camels resting in the desert sand) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+14:32:06   image: no matching Unsplash photo for 'camel trek'
+14:32:08   image: no photo clearly matches — headline card will be used
+14:32:08   PUBLISHED news: 14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya 852 km ka camel trek  -> 2026-12-21-1431-indian-teen-completes-uae-camel-trek.json (products: 0, sensitive: False)
+14:32:08 done: 1 published, 1 tried
