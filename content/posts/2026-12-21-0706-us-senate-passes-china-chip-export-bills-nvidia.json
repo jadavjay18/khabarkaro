@@ -84,5 +84,13 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "updates": [
+    {
+      "time": "21 Dec, 09:03 PM IST",
+      "text": "Singapore authorities have appointed a dedicated inspector to investigate Megaspeed over these suspected false declarations related to computer server purchases and chip diversion to China.",
+      "source": "https://www.thehindu.com/news/international/singapore-appoints-inspector-to-investigate-megaspeed-amid-alleged-chip-diversion-to-china/article71840250.ece"
+    }
+  ],
+  "updated": "2026-12-21T21:03:36+05:30"
 }
