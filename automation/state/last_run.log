@@ -1,77 +1,60 @@
-19:31:20 feed ok   The Hindu (india): 40 recent items
-19:31:20 feed ok   Times of India (india): 38 recent items
-19:31:20 feed ok   Hindustan Times (india): 40 recent items
-19:31:20 feed ok   NDTV (india): 20 recent items
-19:31:20 feed ok   India Today (india): 33 recent items
-19:31:21 feed ok   BBC News (world): 20 recent items
-19:31:21 feed ok   The Hindu (world): 14 recent items
-19:31:21 feed ok   Al Jazeera (world): 25 recent items
-19:31:21 feed ok   Hindustan Times (world): 40 recent items
-19:31:21 feed ok   BBC News (world): 4 recent items
-19:31:21 feed ok   Gadgets 360 (tech): 21 recent items
-19:31:22 feed ok   The Hindu (tech): 7 recent items
-19:31:22 feed ok   Hindustan Times (tech): 2 recent items
-19:31:22 feed ok   Mint (tech): 11 recent items
-19:31:22 feed ok   BBC News (tech): 2 recent items
-19:31:22 feed ok   Mint (business): 27 recent items
-19:31:22 feed ok   Economic Times (business): 35 recent items
-19:31:22 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:22 feed ok   BBC News (business): 5 recent items
-19:31:23 feed ok   ESPNcricinfo (sports): 12 recent items
-19:31:23 feed ok   The Hindu (sports): 17 recent items
-19:31:23 feed ok   Times of India (sports): 20 recent items
-19:31:23 feed ok   Hindustan Times (sports): 7 recent items
-19:31:23 feed ok   The Hindu (entertainment): 10 recent items
-19:31:24 feed ok   Hindustan Times (entertainment): 31 recent items
-19:31:24 feed ok   NDTV (entertainment): 26 recent items
-19:31:24 feed ok   Times of India (entertainment): 20 recent items
-19:31:24 feed ok   News18 (entertainment): 36 recent items
-19:31:25 feed ok   ET Auto (auto): 4 recent items
-19:31:26 feed ok   Rushlane (auto): 0 recent items
-19:31:26 feed ok   CarToq (auto): 9 recent items
-19:31:26 feed ok   Gaadiwaadi (auto): 7 recent items
-19:31:26 feed ok   Hindustan Times (viral): 16 recent items
-19:31:26 feed ok   NDTV (viral): 8 recent items
-19:31:27 feed ok   News18 (viral): 28 recent items
-19:31:27 feed ok   The Better India (viral): 6 recent items
-19:31:27 collected 681 items from 36 feeds
-19:31:32   vision: NO  (concert stage with lights and screens) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
-19:31:32   image: AI check says wrong photo on 2026-12-21-1702-yung-dsa-wins-bigg-boss-20.json — finding a better one
-19:31:33   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-19:31:33   image: no free Commons photo for 'Rapper Yung'
-19:31:36   image: no free Commons photo for 'Bane Bigg Boss'
-19:31:48   vision: NO  (stage lights) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
-19:32:10   vision: NO  (stage lights and laser beams at a concert) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
-19:32:11   vision: NO  (a music concert with blue lights) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
-19:32:13   vision: NO  (trophies) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
-19:32:16   vision: NO  (stage with 2027 sign and confetti) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
-19:32:16   image: no matching Unsplash photo for 'trophy celebration stage lights'
-19:32:17   image: no matching Unsplash photo for 'trophy celebration'
-19:32:18   image: no photo clearly matches — headline card will be used
-19:32:19 howto: Laptop kaise chunein students ke liye
-19:32:20 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:15 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:16 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:16 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:16 gemini: all models busy — waiting 45s and trying once more
-19:34:03 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:03 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:04 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:07 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:07   howto error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:07 category queue (longest waiting first): sports, world, business, tech, india, auto, viral, entertainment
-19:34:08 candidate (2 sources: ESPNcricinfo, Times of India): Nicholas Pooran named LSG captain for IPL 2027
-19:34:09   skip: not enough source material (391 chars)
-19:34:09 candidate (2 sources: Hindustan Times, Times of India): ‘I didn’t lose to a boxer, I lost to 6 people’: ’Heartbroken’ Preeti Pawar says loss to Nikhat Zareen was ‘pre-decided’
-19:34:11 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:11 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:12 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:13 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:13 gemini: all models busy — waiting 45s and trying once more
-19:34:58 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:59 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:00 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:02 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:02   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:02   Gemini unavailable — stopping this run; the story will be retried next run
-19:35:02 done: 0 published, 2 tried
+20:00:51 feed ok   The Hindu (india): 40 recent items
+20:00:51 feed ok   Times of India (india): 38 recent items
+20:00:51 feed ok   Hindustan Times (india): 40 recent items
+20:00:51 feed ok   NDTV (india): 20 recent items
+20:00:51 feed ok   India Today (india): 37 recent items
+20:00:52 feed ok   BBC News (world): 20 recent items
+20:00:52 feed ok   The Hindu (world): 13 recent items
+20:00:52 feed ok   Al Jazeera (world): 25 recent items
+20:00:52 feed ok   Hindustan Times (world): 40 recent items
+20:00:52 feed ok   BBC News (world): 4 recent items
+20:00:52 feed ok   Gadgets 360 (tech): 26 recent items
+20:00:53 feed ok   The Hindu (tech): 8 recent items
+20:00:53 feed ok   Hindustan Times (tech): 2 recent items
+20:00:53 feed ok   Mint (tech): 11 recent items
+20:00:53 feed ok   BBC News (tech): 2 recent items
+20:00:53 feed ok   Mint (business): 25 recent items
+20:00:53 feed ok   Economic Times (business): 35 recent items
+20:00:53 feed ok   The Hindu BusinessLine (business): 40 recent items
+20:00:53 feed ok   BBC News (business): 5 recent items
+20:00:54 feed ok   ESPNcricinfo (sports): 15 recent items
+20:00:54 feed ok   The Hindu (sports): 18 recent items
+20:00:54 feed ok   Times of India (sports): 20 recent items
+20:00:54 feed ok   Hindustan Times (sports): 7 recent items
+20:00:54 feed ok   The Hindu (entertainment): 11 recent items
+20:00:54 feed ok   Hindustan Times (entertainment): 30 recent items
+20:00:54 feed ok   NDTV (entertainment): 27 recent items
+20:00:54 feed ok   Times of India (entertainment): 20 recent items
+20:00:55 feed ok   News18 (entertainment): 38 recent items
+20:00:56 feed ok   ET Auto (auto): 3 recent items
+20:00:57 feed ok   Rushlane (auto): 5 recent items
+20:00:57 feed ok   CarToq (auto): 8 recent items
+20:00:57 feed ok   Gaadiwaadi (auto): 7 recent items
+20:00:57 feed ok   Hindustan Times (viral): 16 recent items
+20:00:57 feed ok   NDTV (viral): 10 recent items
+20:00:58 feed ok   News18 (viral): 27 recent items
+20:00:59 feed ok   The Better India (viral): 5 recent items
+20:00:59 collected 698 items from 36 feeds
+20:01:00 howto: Smartphone kharidne se pehle 8 zaroori baatein
+20:01:01 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:07 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:10 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:10 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:10 gemini: all models busy — waiting 45s and trying once more
+20:02:57 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:57 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:03:03   howto rejected: too thin (466 words, need 550)
+20:03:03 category queue (longest waiting first): sports, world, business, tech, india, auto, viral, entertainment
+20:03:04 candidate (2 sources: ESPNcricinfo, Times of India): Nicholas Pooran named LSG captain for IPL 2027
+20:03:04   skip: not enough source material (391 chars)
+20:03:17 candidate (2 sources: Hindustan Times, Times of India): ‘I didn’t lose to a boxer, I lost to 6 people’: ’Heartbroken’ Preeti Pawar says loss to Nikhat Zareen was ‘pre-decided’
+20:03:17 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+20:03:17 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+20:03:18 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:03:20 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:03:20 gemini gemini-flash-latest attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+20:03:20 gemini gemini-flash-latest: daily quota used up — skipping it until the quota resets
+20:03:20   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+20:03:20   Gemini unavailable — stopping this run; the story will be retried next run
+20:03:20 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+20:03:20 done: 0 published, 2 tried
