@@ -49,5 +49,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "budget smartphone display screen",
-  "vision_checked": true
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1598965402089-897ce52e8355?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8YnVkZ2V0JTIwc21hcnRwaG9uZSUyMGRpc3BsYXklMjBzY3JlZW58ZW58MXwwfHx8MTc5NzgxNjg0Nnww&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "person holding black android smartphone",
+  "image_credit": {
+    "name": "Daniel Romero",
+    "url": "https://unsplash.com/@rmrdnl?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

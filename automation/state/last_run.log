@@ -1,59 +1,122 @@
-22:00:57 feed ok   The Hindu (india): 40 recent items
-22:00:57 feed ok   Times of India (india): 36 recent items
-22:00:57 feed ok   Hindustan Times (india): 40 recent items
-22:00:57 feed ok   NDTV (india): 20 recent items
-22:00:57 feed ok   India Today (india): 30 recent items
-22:00:57 feed ok   BBC News (world): 8 recent items
-22:00:57 feed ok   The Hindu (world): 25 recent items
-22:00:57 feed ok   Al Jazeera (world): 25 recent items
-22:00:57 feed ok   Hindustan Times (world): 40 recent items
-22:00:58 feed ok   BBC News (world): 2 recent items
-22:00:58 feed ok   Gadgets 360 (tech): 5 recent items
-22:00:58 feed ok   The Hindu (tech): 3 recent items
-22:00:58 feed ok   Hindustan Times (tech): 3 recent items
-22:00:58 feed ok   Mint (tech): 4 recent items
-22:00:58 feed ok   BBC News (tech): 0 recent items
-22:00:58 feed ok   Mint (business): 16 recent items
-22:00:58 feed ok   Economic Times (business): 35 recent items
-22:00:58 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:00:58 feed ok   BBC News (business): 3 recent items
-22:00:59 feed ok   ESPNcricinfo (sports): 10 recent items
-22:00:59 feed ok   The Hindu (sports): 20 recent items
-22:00:59 feed ok   Times of India (sports): 19 recent items
-22:00:59 feed ok   Hindustan Times (sports): 1 recent items
-22:00:59 feed ok   The Hindu (entertainment): 3 recent items
-22:00:59 feed ok   Hindustan Times (entertainment): 21 recent items
-22:00:59 feed ok   NDTV (entertainment): 21 recent items
-22:00:59 feed ok   Times of India (entertainment): 20 recent items
-22:01:00 feed ok   News18 (entertainment): 16 recent items
-22:01:00 feed ok   ET Auto (auto): 1 recent items
-22:01:01 feed ok   Rushlane (auto): 0 recent items
-22:01:01 feed ok   CarToq (auto): 8 recent items
-22:01:01 feed ok   Gaadiwaadi (auto): 4 recent items
-22:01:01 feed ok   Hindustan Times (viral): 11 recent items
-22:01:01 feed ok   NDTV (viral): 10 recent items
-22:01:02 feed ok   News18 (viral): 20 recent items
-22:01:02 feed ok   The Better India (viral): 2 recent items
-22:01:02 collected 562 items from 36 feeds
-22:01:07   vision: NO  (Commemorative coin of Indian independence) for 'India ne formally China ko saunpi BRICS ki chairship, Jaipur'
-22:01:07   image: AI check says wrong photo on 2026-12-20-1938-india-hands-over-brics-chairship-to-china.json — finding a better one
-22:01:07   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:01:07   image: no free Commons photo for 'Parliament of India'
-22:01:09   image: Openverse photo for 'Parliament of India' (CC BY-SA 4.0) by Billjones94
-22:01:09 category queue (longest waiting first): business, india, auto, viral, entertainment, sports, world
-22:01:11 candidate (2 sources: Hindustan Times, The Hindu BusinessLine): IAF to induct indigenous basic trainer aircraft HTT-40 on December 22
-22:01:12 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:01:25   draft too short (292 words) - asking for a fuller version
-22:01:27 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:01:27 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:01:35   rejected (news): contains Devanagari (should be Roman Hinglish)
-22:01:36 candidate (2 sources: Economic Times, NDTV): Foreigner visits Rajasthan village, learns about India
-22:03:36 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:03:52   rejected (news): model skipped: Source material mein behad kam jankari hai (ek Instagram post par aadharit chhote articles) aur bina naye facts jode ya repetition kiye 550-850 words ki poori news story nahi likhi ja sakti.
-22:03:53 candidate (2 sources: The Hindu BusinessLine, Times of India): Bullion outlook hinges on US inflation data, Fed signals, crude next week
-22:03:54 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:04:55   draft too short (402 words) - asking for a fuller version
-22:04:58 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:05:34   image: tragedy-related story — headline card only
-22:05:34   PUBLISHED explainer: Gold Silver Price Outlook: Sona Chandi Mein Kyun Hai Halchal, Samjhiye Aasaan Bhasha Mein  -> 2026-12-20-2205-gold-silver-price-outlook-us-fed-inflation-data.json (products: 0, sensitive: True)
-22:05:34 done: 1 published, 3 tried
+07:00:49 feed ok   The Hindu (india): 40 recent items
+07:00:49 feed ok   Times of India (india): 33 recent items
+07:00:49 feed ok   Hindustan Times (india): 21 recent items
+07:00:49 feed ok   NDTV (india): 20 recent items
+07:00:49 feed ok   India Today (india): 25 recent items
+07:00:50 feed ok   BBC News (world): 5 recent items
+07:00:50 feed ok   The Hindu (world): 12 recent items
+07:00:50 feed ok   Al Jazeera (world): 25 recent items
+07:00:50 feed ok   Hindustan Times (world): 31 recent items
+07:00:50 feed ok   BBC News (world): 1 recent items
+07:00:50 feed ok   Gadgets 360 (tech): 0 recent items
+07:00:50 feed ok   The Hindu (tech): 0 recent items
+07:00:50 feed ok   Hindustan Times (tech): 1 recent items
+07:00:51 feed ok   Mint (tech): 1 recent items
+07:00:51 feed ok   BBC News (tech): 0 recent items
+07:00:51 feed ok   Mint (business): 12 recent items
+07:00:51 feed ok   Economic Times (business): 13 recent items
+07:00:51 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:00:51 feed ok   BBC News (business): 0 recent items
+07:00:52 feed ok   ESPNcricinfo (sports): 4 recent items
+07:00:52 feed ok   The Hindu (sports): 18 recent items
+07:00:52 feed ok   Times of India (sports): 9 recent items
+07:00:52 feed ok   Hindustan Times (sports): 12 recent items
+07:00:52 feed ok   The Hindu (entertainment): 0 recent items
+07:00:52 feed ok   Hindustan Times (entertainment): 8 recent items
+07:00:52 feed ok   NDTV (entertainment): 3 recent items
+07:00:52 feed ok   Times of India (entertainment): 6 recent items
+07:00:53 feed ok   News18 (entertainment): 14 recent items
+07:00:53 feed ok   ET Auto (auto): 0 recent items
+07:00:54 feed ok   Rushlane (auto): 1 recent items
+07:00:54 feed ok   CarToq (auto): 3 recent items
+07:00:54 feed ok   Gaadiwaadi (auto): 0 recent items
+07:00:54 feed ok   Hindustan Times (viral): 2 recent items
+07:00:55 feed ok   NDTV (viral): 4 recent items
+07:00:56 feed ok   News18 (viral): 2 recent items
+07:00:56 feed ok   The Better India (viral): 0 recent items
+07:00:56 collected 366 items from 36 feeds
+07:00:56   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+07:00:56   image: no free Commons photo for 'Gold bullion'
+07:00:58   image: Openverse photo for 'Gold bullion' (CC0) by Stevebidmead
+07:00:59   image: no free Commons photo for 'Harsh Goenka'
+07:01:01   vision: NO  (notebook, pen, and pencils on a desk) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
+07:01:02   vision: NO  (desk with a phone and a pen) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
+07:01:04   vision: NO  (open notebooks on a surface) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
+07:01:06   vision: NO  (an open lined notebook on surface) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
+07:01:07   vision: NO  (laptop with cactus stickers on desk) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
+07:01:07   image: no matching Unsplash photo for 'journal notebook desk'
+07:01:08   image: no matching Unsplash photo for 'journal notebook'
+07:01:09   image: no photo clearly matches — headline card will be used
+07:01:09   image: no free Commons photo for 'Google Search'
+07:01:10   vision: NO  (Old Google search results page for iPhone) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:12   vision: NO  (vintage Google Search History webpage screenshot) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:13   vision: NO  (an old Google search results page) for 'Google Search par ab sign in zaroori? Desktop par 3 pages ke'
+07:01:13   image: Openverse photo for 'Google Search' (CC BY 2.0) by Mike Babcock
+07:01:13   image: no free Commons photo for 'Mini Auction'
+07:01:17   vision: NO  (a polka dot painted mini car) for 'IPL 2027 Mini Auction Goa Mein: Timing, Venue, Live Telecast'
+07:01:17   image: no free Commons photo for 'Squad Details'
+07:01:20   vision: OK  (cricket wickets on field in stadium) for 'IPL 2027 Mini Auction Goa Mein: Timing, Venue, Live Telecast'
+07:01:20   image: Unsplash photo for 'cricket stadium lights' by Sudhakar Chandra
+07:01:20   image: no free Commons photo for 'Disha Patani'
+07:01:21   image: no free Commons photo for 'Chali Tesla'
+07:01:21   image: no free Commons photo for 'Elon Musk Bole'
+07:01:23   vision: OK  (cars driving on a foggy highway) for 'Ghane Kohre Mein Chali Tesla, Elon Musk Bole Car Ke Paas Hai'
+07:01:23   image: Unsplash photo for 'foggy highway car' by Markus Spiske
+07:01:25   vision: NO  (classic cars in a museum) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+07:01:26   vision: NO  (bmw cars parked in a dealership) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+07:01:27   vision: NO  (a large indoor car showroom display) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+07:01:29   vision: NO  (Nissan showroom with multiple sports cars) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+07:01:30   vision: NO  (a car dealership showroom with vehicles) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+07:01:30   image: no matching Unsplash photo for 'car showroom contest'
+07:01:30   image: no matching Unsplash photo for 'car showroom'
+07:01:31   image: no photo clearly matches — headline card will be used
+07:01:31   image: no free Commons photo for 'Bonjour Singh'
+07:01:31   image: no free Commons photo for 'Character Desi Andaaz'
+07:01:33   vision: NO  (person recording video on smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+07:01:34   vision: NO  (two men looking at a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+07:01:37   vision: NO  (a person holding a smartphone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+07:01:38   vision: NO  (person taking photo of mountains with phone) for 'Bonjour Singh: AI Character Desi Andaaz Mein Sikha Raha Fren'
+07:02:38   image: Unsplash photo for 'smartphone screen video' by Artem Maltsev
+07:02:39   image: no free Commons photo for 'Pool Incident'
+07:02:39   image: no free Commons photo for 'Baad Sourav Joshi'
+07:02:43   image: Unsplash photo for 'vlogger smartphone camera' by Casey Chae
+07:03:14   vision: OK  (cheetah resting in grassy field) for 'Kuno National Park Mein Mother Cheetah Aur 3 Cubs Missing, E'
+07:03:14   image: Wikimedia Commons photo of 'Cheetah' (CC BY-SA 4.0) by Charles J. Sharp
+07:03:14   image: no free Commons photo for 'Championship Title Jeeta'
+07:04:00   vision: NO  (unrelated football stadium with French advertising) for 'Canada Ne Jamaica Ko 3-1 Se Harakar CONCACAF Women's Champio'
+07:04:02   image: Unsplash photo for 'soccer stadium floodlights' by Pascal Müller
+07:04:02   image: no free Commons photo for 'Mike Waltz'
+07:04:02   image: no free Commons photo for 'Kashmera Shah'
+07:04:03   image: no free Commons photo for 'Honda Avancier Hybrid'
+07:04:04   image: Unsplash photo for 'luxury suv highway' by Hyundai Motor Group
+07:04:05   image: no free Commons photo for 'Lava Bold'
+07:04:05   image: no free Commons photo for 'Date Confirm'
+07:05:00   vision: NO  (Xiaomi smartphone held in hand) for 'Lava Bold N4 Series India Launch Date Confirm: 9 December Ko'
+07:05:01   image: Unsplash photo for 'budget smartphone display screen' by Daniel Romero
+07:05:02   image: no free Commons photo for 'Lakh Units'
+07:05:02   image: no free Commons photo for 'Dispatches Rahi Flat'
+07:05:06   image: Unsplash photo for 'modern SUV car driving road' by Erik Mclean
+07:05:06   image: no free Commons photo for 'Khel Ruka'
+07:05:07   image: no free Commons photo for 'Padikkal Maidaan'
+07:05:30   vision: NO  (HPCA Cricket Stadium in Dharamshala) for 'IND vs NZ 2nd Test Day 5: Rain Ki Wajah Se Khel Ruka, Rahul '
+07:05:30   image: Unsplash photo for 'cricket stadium rain covers groundstaff' by Khurshid Dustmurodov
+07:05:30   image: no free Commons photo for 'Parliament House New Delhi'
+07:05:31   image: no free Commons photo for 'Bilateral Trade Deal'
+07:05:32   image: no free Commons photo for 'Final Stage'
+07:05:32   image: Openverse photo for 'Final Stage' (CC BY 2.0) by NASA Goddard Photo and Video
+07:05:33   image: no matching Unsplash photo for 'shopping parcel delivery'
+07:05:34   image: no matching Unsplash photo for 'shopping parcel'
+07:05:34   image: no photo clearly matches — headline card will be used
+07:05:34   evergreen: updated 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json
+07:05:35   image: no matching Unsplash photo for 'upi payment qr code'
+07:05:36   image: no matching Unsplash photo for 'upi payment'
+07:05:36   image: Wikimedia Commons photo of 'upi payment' (CC BY-SA 4.0) by Shaymmm
+07:05:36   evergreen: updated 2026-12-17-2235-upi-payment-karte-waqt-ye-galtiyan-na-karein.json
+07:05:36   image: no matching Unsplash photo for 'auction bidding'
+07:05:37   image: Openverse photo for 'auction bidding' (CC BY 2.0) by Al Peabody
+07:05:37   evergreen: updated 2026-12-17-2247-sarkari-e-auction-mstc-se-saman-kaise-kharidein.json
+07:05:37 category queue (longest waiting first): india, auto, viral, entertainment, sports, world, business
+07:05:37 candidate (5 sources: Hindustan Times, India Today, NDTV, The Hindu, Times of India): US Senate passes sweeping bill to tighten chip exports to China amid Nvidia scrutiny
+07:06:40   image: Wikimedia Commons photo of 'United States Senate' (Public domain) by United States Senate
+07:06:40   PUBLISHED news: US Senate Mein Tight Chip Export Bills Pass: China Aur Nvidia Par Badi Sakhti  -> 2026-12-21-0706-us-senate-passes-china-chip-export-bills-nvidia.json (products: 0, sensitive: True)
+07:06:40 done: 1 published, 1 tried

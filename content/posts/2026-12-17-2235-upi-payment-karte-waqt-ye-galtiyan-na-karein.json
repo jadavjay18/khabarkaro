@@ -115,5 +115,15 @@
       "q": "Collect request kya hoti hai?",
       "a": "Kisi ka aapse paisa maangna. Accept karke PIN daalne par paisa aapke account se jaata hai."
     }
-  ]
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Bmtc_bus_ticket_in_2026_via_UPI_payment.jpg/960px-Bmtc_bus_ticket_in_2026_via_UPI_payment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "upi payment",
+  "image_credit": {
+    "name": "Shaymmm",
+    "url": "https://commons.wikimedia.org/wiki/File:Bmtc_bus_ticket_in_2026_via_UPI_payment.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

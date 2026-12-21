@@ -54,5 +54,15 @@
   "image_query": "cheetah",
   "image_removed": "mismatch",
   "photo_subject": "Cheetah",
-  "vision_checked": true
+  "vision_checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cheetah_%28Acinonyx_jubatus%29_female_2.jpg/960px-Cheetah_%28Acinonyx_jubatus%29_female_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Cheetah",
+  "image_credit": {
+    "name": "Charles J. Sharp",
+    "url": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -83,5 +83,15 @@
   },
   "also_reported_by": [
     "Times of India"
-  ]
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Gold_bullion_bars.jpg",
+  "image_alt": "Gold bullion bars",
+  "image_credit": {
+    "name": "Stevebidmead",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=70003226",
+    "site": "Wikimedia, CC0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=70003226"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

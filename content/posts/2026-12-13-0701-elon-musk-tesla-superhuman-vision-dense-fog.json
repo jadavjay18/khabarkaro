@@ -73,5 +73,15 @@
     "url": "https://www.hindustantimes.com/trending/elon-musk-claims-tesla-has-superhuman-vision-after-driver-shares-video-of-car-navigating-dense-fog-101797123548819.html"
   },
   "also_reported_by": [],
-  "vision_checked": true
+  "vision_checked": true,
+  "image": "https://images.unsplash.com/photo-1479476437642-f85d89e5ad7b?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8Zm9nZ3klMjBoaWdod2F5JTIwY2FyfGVufDF8MHx8fDE3OTc2NTI4ODB8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "road passing by in road while fogging",
+  "image_credit": {
+    "name": "Markus Spiske",
+    "url": "https://unsplash.com/@markusspiske?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

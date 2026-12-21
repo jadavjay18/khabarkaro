@@ -44,5 +44,15 @@
   "sensitive": false,
   "generated_by": "gemini-3.6-flash",
   "image_query": "shipping containers cargo port trade",
-  "vision_checked": true
+  "vision_checked": true,
+  "image": "https://live.staticflickr.com/65535/48649351116_03d007367d_b.jpg",
+  "image_alt": "Hubble Views Final Stages of a Star’s Life",
+  "image_credit": {
+    "name": "NASA Goddard Photo and Video",
+    "url": "https://www.flickr.com/photos/24662369@N07/48649351116",
+    "site": "Nasa, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/24662369@N07/48649351116"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

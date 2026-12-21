@@ -32,5 +32,6 @@
   "image_query": "indian parliament building",
   "image_removed": "mismatch",
   "photo_subject": "Parliament House New Delhi",
-  "vision_checked": true
+  "vision_checked": true,
+  "image_checked": true
 }
