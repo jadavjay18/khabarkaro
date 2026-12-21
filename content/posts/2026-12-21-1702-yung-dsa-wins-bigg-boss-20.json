@@ -74,14 +74,6 @@
     "NDTV",
     "The Hindu"
   ],
-  "image": "https://images.unsplash.com/photo-1542732351-fa2c82b0c746?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8M3x8dHJvcGh5JTIwY2VsZWJyYXRpb24lMjBzdGFnZSUyMGxpZ2h0c3xlbnwxfDB8fHwxNzk3ODUyNzgzfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-  "image_alt": "blue stage light",
-  "image_credit": {
-    "name": "Wai Siew",
-    "url": "https://unsplash.com/@jawis?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }
