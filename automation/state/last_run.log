@@ -1,58 +1,48 @@
-22:00:50 feed ok   The Hindu (india): 40 recent items
-22:00:50 feed ok   Times of India (india): 37 recent items
-22:00:50 feed ok   Hindustan Times (india): 40 recent items
-22:00:50 feed ok   NDTV (india): 20 recent items
-22:00:51 feed ok   India Today (india): 37 recent items
-22:00:51 feed ok   BBC News (world): 19 recent items
-22:00:51 feed ok   The Hindu (world): 13 recent items
-22:00:51 feed ok   Al Jazeera (world): 25 recent items
-22:00:51 feed ok   Hindustan Times (world): 40 recent items
-22:00:51 feed ok   BBC News (world): 5 recent items
-22:00:52 feed ok   Gadgets 360 (tech): 24 recent items
-22:00:52 feed ok   The Hindu (tech): 5 recent items
-22:00:52 feed ok   Hindustan Times (tech): 3 recent items
-22:00:52 feed ok   Mint (tech): 8 recent items
-22:00:52 feed ok   BBC News (tech): 2 recent items
-22:00:53 feed ok   Mint (business): 26 recent items
-22:00:53 feed ok   Economic Times (business): 32 recent items
-22:00:53 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:00:53 feed ok   BBC News (business): 5 recent items
-22:00:54 feed ok   ESPNcricinfo (sports): 16 recent items
-22:00:54 feed ok   The Hindu (sports): 21 recent items
-22:00:55 feed ok   Times of India (sports): 19 recent items
-22:00:55 feed ok   Hindustan Times (sports): 5 recent items
-22:00:55 feed ok   The Hindu (entertainment): 11 recent items
-22:00:55 feed ok   Hindustan Times (entertainment): 27 recent items
-22:00:55 feed ok   NDTV (entertainment): 26 recent items
-22:00:55 feed ok   Times of India (entertainment): 20 recent items
-22:00:56 feed ok   News18 (entertainment): 38 recent items
-22:00:57 feed ok   ET Auto (auto): 3 recent items
-22:00:58 feed ok   Rushlane (auto): 5 recent items
-22:00:58 feed ok   CarToq (auto): 9 recent items
-22:00:58 feed ok   Gaadiwaadi (auto): 6 recent items
-22:00:58 feed ok   Hindustan Times (viral): 14 recent items
-22:00:59 feed ok   NDTV (viral): 9 recent items
-22:01:00 feed ok   News18 (viral): 22 recent items
-22:01:00 feed ok   The Better India (viral): 5 recent items
-22:01:00 collected 677 items from 36 feeds
-22:01:02 category queue (longest waiting first): sports, world, business, tech, india, auto, viral, entertainment
-22:01:04 SAME STORY as openai-researchers-struggle-tracking-ai-decisions — no new post (update added)
-22:01:05 candidate (2 sources: Economic Times, Mint): Raghav Chadha flags OTT subscription traps, seeks one-click cancellation and optional auto-debit
-22:01:05 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-22:01:21   draft too short (392 words) - asking for a fuller version
-22:01:21 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-22:01:22 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:01:22 gemini: all models busy — waiting 45s and trying once more
-22:02:07 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-22:02:08 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:02:08   rejected (explainer): writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:02:10 candidate (3 sources: Gadgets 360, Mint, The Hindu): Lava Shark 3 5G Launched in India With Vayu AI, 6,000mAh Battery: Price, Features
-22:02:10 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-22:02:12 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:02:12 gemini: all models busy — waiting 45s and trying once more
-22:02:57 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-22:02:58 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:02:58   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:02:58   Gemini unavailable — stopping this run; the story will be retried next run
-22:02:58 held back 4 death/violence stories (need 5+ sources, max 1 a day)
-22:02:58 done: 0 published, 2 tried
+22:31:02 feed ok   The Hindu (india): 40 recent items
+22:31:02 feed ok   Times of India (india): 36 recent items
+22:31:02 feed ok   Hindustan Times (india): 40 recent items
+22:31:02 feed ok   NDTV (india): 20 recent items
+22:31:02 feed ok   India Today (india): 37 recent items
+22:31:03 feed ok   BBC News (world): 19 recent items
+22:31:03 feed ok   The Hindu (world): 12 recent items
+22:31:03 feed ok   Al Jazeera (world): 25 recent items
+22:31:03 feed ok   Hindustan Times (world): 40 recent items
+22:31:03 feed ok   BBC News (world): 5 recent items
+22:31:04 feed ok   Gadgets 360 (tech): 24 recent items
+22:31:04 feed ok   The Hindu (tech): 5 recent items
+22:31:05 feed ok   Hindustan Times (tech): 3 recent items
+22:31:05 feed ok   Mint (tech): 7 recent items
+22:31:05 feed ok   BBC News (tech): 2 recent items
+22:31:05 feed ok   Mint (business): 26 recent items
+22:31:05 feed ok   Economic Times (business): 32 recent items
+22:31:06 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:31:06 feed ok   BBC News (business): 5 recent items
+22:31:06 feed ok   ESPNcricinfo (sports): 16 recent items
+22:31:07 feed ok   The Hindu (sports): 21 recent items
+22:31:07 feed ok   Times of India (sports): 19 recent items
+22:31:07 feed ok   Hindustan Times (sports): 6 recent items
+22:31:08 feed ok   The Hindu (entertainment): 11 recent items
+22:31:08 feed ok   Hindustan Times (entertainment): 28 recent items
+22:31:08 feed ok   NDTV (entertainment): 24 recent items
+22:31:08 feed ok   Times of India (entertainment): 20 recent items
+22:31:09 feed ok   News18 (entertainment): 39 recent items
+22:31:10 feed ok   ET Auto (auto): 3 recent items
+22:31:11 feed ok   Rushlane (auto): 5 recent items
+22:31:11 feed ok   CarToq (auto): 9 recent items
+22:31:12 feed ok   Gaadiwaadi (auto): 6 recent items
+22:31:13 feed ok   Hindustan Times (viral): 14 recent items
+22:31:13 feed ok   NDTV (viral): 10 recent items
+22:31:14 feed ok   News18 (viral): 21 recent items
+22:31:15 feed ok   The Better India (viral): 5 recent items
+22:31:15 collected 675 items from 36 feeds
+22:31:16 category queue (longest waiting first): sports, world, business, tech, india, auto, viral, entertainment
+22:31:17 candidate (2 sources: Hindustan Times, The Hindu): Trump administration wants to pay some parents to stay at home with their children
+22:31:18 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+22:31:19 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:31:19 gemini: all models busy — waiting 45s and trying once more
+22:32:04 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+22:32:05 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:32:05   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:32:05   Gemini unavailable — stopping this run; the story will be retried next run
+22:32:05 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+22:32:05 done: 0 published, 1 tried
