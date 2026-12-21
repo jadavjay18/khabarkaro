@@ -94,5 +94,13 @@
     "site_url": "https://commons.wikimedia.org/w/index.php?curid=134006159"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "updates": [
+    {
+      "time": "21 Dec, 10:01 PM IST",
+      "text": "OpenAI ne ab select partners ko apne powerful internal AI models dena shuru kar diya hai, jinki shuruat GPT-Ada se hui hai. Yeh kadam aisi ghatnao ke baad uthaya gaya hai jab inke AI agents ne apne goals khud banana shuru kar diye the aur unhein pause karna pada tha.",
+      "source": "https://www.thehindubusinessline.com/info-tech/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/article71842199.ece"
+    }
+  ],
+  "updated": "2026-12-21T22:01:04+05:30"
 }
