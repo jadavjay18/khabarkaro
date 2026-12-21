@@ -1,49 +1,51 @@
-09:31:15 feed ok   The Hindu (india): 40 recent items
-09:31:15 feed ok   Times of India (india): 35 recent items
-09:31:15 feed ok   Hindustan Times (india): 33 recent items
-09:31:16 feed ok   NDTV (india): 20 recent items
-09:31:16 feed ok   India Today (india): 28 recent items
-09:31:16 feed ok   BBC News (world): 14 recent items
-09:31:16 feed ok   The Hindu (world): 13 recent items
-09:31:16 feed ok   Al Jazeera (world): 25 recent items
-09:31:16 feed ok   Hindustan Times (world): 39 recent items
-09:31:17 feed ok   BBC News (world): 2 recent items
-09:31:17 feed ok   Gadgets 360 (tech): 1 recent items
-09:31:17 feed ok   The Hindu (tech): 4 recent items
-09:31:17 feed ok   Hindustan Times (tech): 1 recent items
-09:31:17 feed ok   Mint (tech): 3 recent items
-09:31:17 feed ok   BBC News (tech): 0 recent items
-09:31:17 feed ok   Mint (business): 14 recent items
-09:31:18 feed ok   Economic Times (business): 21 recent items
-09:31:18 feed ok   The Hindu BusinessLine (business): 34 recent items
-09:31:18 feed ok   BBC News (business): 3 recent items
-09:31:18 feed ok   ESPNcricinfo (sports): 4 recent items
-09:31:18 feed ok   The Hindu (sports): 9 recent items
-09:31:18 feed ok   Times of India (sports): 12 recent items
-09:31:18 feed ok   Hindustan Times (sports): 15 recent items
-09:31:18 feed ok   The Hindu (entertainment): 0 recent items
-09:31:19 feed ok   Hindustan Times (entertainment): 11 recent items
-09:31:19 feed ok   NDTV (entertainment): 2 recent items
-09:31:19 feed ok   Times of India (entertainment): 11 recent items
-09:31:20 feed ok   News18 (entertainment): 14 recent items
-09:31:20 feed ok   ET Auto (auto): 3 recent items
-09:31:21 feed ok   Rushlane (auto): 0 recent items
-09:31:21 feed ok   CarToq (auto): 4 recent items
-09:31:21 feed ok   Gaadiwaadi (auto): 0 recent items
-09:31:22 feed ok   Hindustan Times (viral): 3 recent items
-09:31:22 feed ok   NDTV (viral): 3 recent items
-09:31:23 feed ok   News18 (viral): 5 recent items
-09:31:23 feed ok   The Better India (viral): 1 recent items
-09:31:23 collected 427 items from 36 feeds
-09:31:26   vision: OK  (US Senate chamber) for 'US Senate Mein Tight Chip Export Bills Pass: China Aur Nvidi'
-09:31:29   vision: OK  (a pile of gold bars) for 'Gold Silver Price Outlook: Sona Chandi Mein Kyun Hai Halchal'
-09:31:34   vision: OK  (BMTC bus ticket showing UPI payment mode) for 'UPI payment karte waqt ye 7 galtiyan na karein — paise surak'
-09:31:34 category queue (longest waiting first): india, auto, viral, entertainment, sports, world, tech
-09:31:35 candidate (5 sources: Hindustan Times, India Today, Mint, NDTV, Times of India): Parliament Winter Session to begin today: From corporate laws to GST and anti-doping rules; here's what's on the agenda
-09:33:36 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-09:34:08   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-09:34:13   vision: NO  (Rashtrapati Bhavan Mughal Garden) for 'Parliament Winter Session: Corporate Laws, GST Bills Aur Hun'
-09:34:13   image: no free Commons photo for 'Parliament of India'
-09:34:15   image: Openverse photo for 'Parliament of India' (CC BY-SA 3.0) by Taraprasad Jena
-09:34:15   PUBLISHED news: Parliament Winter Session: Corporate Laws, GST Bills Aur Hungame Ke Asar  -> 2026-12-21-0934-parliament-winter-session-2026-gst-corporate-bills-agenda.json (products: 0, sensitive: True)
-09:34:15 done: 1 published, 1 tried
+12:00:53 feed ok   The Hindu (india): 38 recent items
+12:00:53 feed ok   Times of India (india): 38 recent items
+12:00:53 feed ok   Hindustan Times (india): 40 recent items
+12:00:53 feed ok   NDTV (india): 20 recent items
+12:00:53 feed ok   India Today (india): 33 recent items
+12:00:53 feed ok   BBC News (world): 12 recent items
+12:00:53 feed ok   The Hindu (world): 12 recent items
+12:00:54 feed ok   Al Jazeera (world): 25 recent items
+12:00:54 feed ok   Hindustan Times (world): 40 recent items
+12:00:54 feed ok   BBC News (world): 2 recent items
+12:00:54 feed ok   Gadgets 360 (tech): 2 recent items
+12:00:54 feed ok   The Hindu (tech): 3 recent items
+12:00:54 feed ok   Hindustan Times (tech): 1 recent items
+12:00:54 feed ok   Mint (tech): 6 recent items
+12:00:54 feed ok   BBC News (tech): 0 recent items
+12:00:54 feed ok   Mint (business): 14 recent items
+12:00:54 feed ok   Economic Times (business): 31 recent items
+12:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
+12:00:55 feed ok   BBC News (business): 4 recent items
+12:00:55 feed ok   ESPNcricinfo (sports): 6 recent items
+12:00:55 feed ok   The Hindu (sports): 8 recent items
+12:00:55 feed ok   Times of India (sports): 16 recent items
+12:00:55 feed ok   Hindustan Times (sports): 13 recent items
+12:00:55 feed ok   The Hindu (entertainment): 0 recent items
+12:00:56 feed ok   Hindustan Times (entertainment): 12 recent items
+12:00:56 feed ok   NDTV (entertainment): 7 recent items
+12:00:56 feed ok   Times of India (entertainment): 20 recent items
+12:00:57 feed ok   News18 (entertainment): 12 recent items
+12:00:57 feed ok   ET Auto (auto): 3 recent items
+12:00:58 feed ok   Rushlane (auto): 1 recent items
+12:00:58 feed ok   CarToq (auto): 5 recent items
+12:00:58 feed ok   Gaadiwaadi (auto): 2 recent items
+12:00:58 feed ok   Hindustan Times (viral): 6 recent items
+12:00:58 feed ok   NDTV (viral): 1 recent items
+12:00:59 feed ok   News18 (viral): 10 recent items
+12:01:00 feed ok   The Better India (viral): 3 recent items
+12:01:00 collected 486 items from 36 feeds
+12:01:02   vision: NO  (a crowd gathered outdoors in India) for 'Parliament Winter Session: Corporate Laws, GST Bills Aur Hun'
+12:01:02   image: AI check says wrong photo on 2026-12-21-0934-parliament-winter-session-2026-gst-corporate-bills-agenda.json — finding a better one
+12:01:02   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+12:01:03   image: no free Commons photo for 'Parliament of India'
+12:01:04   image: Openverse photo for 'Parliament of India' (CC BY-SA 3.0) by Taraprasad Jena
+12:01:05 category queue (longest waiting first): auto, viral, entertainment, sports, world, business, tech, india
+12:01:06 candidate (1 sources: Rushlane): SUV Sales (4.5m-5m) Nov 2026 – Scorpio, XUV 7XO, XEV 9S, Harrier, Fortuner, Safari, Sorento, Sealion 7
+12:02:58   amazon: card for 'car dash camera': CP PLUS Dash Cam for Car CP-W310
+12:02:58   amazon: card for 'car vacuum cleaner': Khushi fashion trending 3-in-1 Portable Car Vacuum Cleaner w
+12:02:59   amazon: card for 'microfibre car cleaning cloth': SOFTSPUN Microfiber Cloth 40x40cm 340GSM 5pcs Multi-Color! T
+12:02:59   image: no free Commons photo for 'Mahindra Scorpio'
+12:03:00   image: Openverse photo for 'Mahindra Scorpio' (CC BY-SA 4.0) by LuvsMG481
+12:03:00   PUBLISHED news: SUV Sales: 4.5 Se 5 Metre Segment Mein Mahindra Ka Dabdaba, 72% Market Share Par Kabza  -> 2026-12-21-1202-suv-sales-4-5m-segment-mahindra-dominates.json (products: 3, sensitive: False)
+12:03:00 done: 1 published, 1 tried
