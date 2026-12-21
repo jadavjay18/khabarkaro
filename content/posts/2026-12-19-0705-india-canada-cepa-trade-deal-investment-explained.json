@@ -107,5 +107,13 @@
     "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "updates": [
+    {
+      "time": "21 Dec, 09:32 PM IST",
+      "text": "Commerce Minister Piyush Goyal ne bataya ki India ke US, EU aur Canada ke sath trade pacts se $60 trillion se zyada ka market open hua hai, jisme labour-intensive sectors ke liye $1 trillion se zyada ki deals aur sensitive farm products ki protection shamil hai.",
+      "source": "https://www.thehindubusinessline.com/economy/three-trade-deals-open-up-markets-worth-over-1-trillion-in-labour-intensive-sectors-goyal/article71841873.ece"
+    }
+  ],
+  "updated": "2026-12-21T21:32:59+05:30"
 }
