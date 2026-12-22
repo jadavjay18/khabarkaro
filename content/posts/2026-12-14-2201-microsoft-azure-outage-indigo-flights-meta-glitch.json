@@ -99,6 +99,21 @@
     "The Hindu BusinessLine"
   ],
   "vision_checked": true,
-  "image_checked": true,
-  "redirect_to": "microsoft-azure-outage-indigo-flights-cancelled-explainer"
+  "redirect_to": "microsoft-azure-outage-indigo-flights-cancelled-explainer",
+  "photo_subjects": [
+    "Microsoft Azure",
+    "IndiGo",
+    "Meta"
+  ],
+  "photo_subject": "Microsoft Azure",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg/1280px-IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "IndiGo",
+  "image_credit": {
+    "name": "BriYYZ from Toronto, Canada",
+    "url": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
+    "site": "Wikimedia Commons, CC BY-SA 2.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

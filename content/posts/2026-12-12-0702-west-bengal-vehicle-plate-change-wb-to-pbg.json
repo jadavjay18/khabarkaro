@@ -65,5 +65,21 @@
     "url": "https://www.news18.com/auto/goodbye-wb-hello-pb-g-how-west-bengals-renaming-as-paschimbanga-may-change-vehicle-number-plates-ws-lrt-10463312.html"
   },
   "also_reported_by": [],
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Government of West Bengal",
+    "West Bengal Legislative Assembly",
+    "West Bengal"
+  ],
+  "photo_subject": "Government of West Bengal",
+  "image": "https://live.staticflickr.com/276/19892898610_7db45bd24d_b.jpg",
+  "image_alt": "Chief Minister Government of West Bengal",
+  "image_credit": {
+    "name": "Foreign and Commonwealth Office",
+    "url": "https://www.flickr.com/photos/10246637@N04/19892898610",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/10246637@N04/19892898610"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

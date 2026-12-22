@@ -75,5 +75,11 @@
     "Times of India"
   ],
   "image_removed": "mismatch",
-  "photo_subject": ""
+  "photo_subject": "Meta Platforms",
+  "photo_subjects": [
+    "Meta Platforms",
+    "WhatsApp",
+    "Instagram"
+  ],
+  "image_checked": true
 }

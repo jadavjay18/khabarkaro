@@ -67,5 +67,21 @@
   "also_reported_by": [
     "CarToq"
   ],
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "JSW Group",
+    "Chery",
+    "India"
+  ],
+  "photo_subject": "JSW Group",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/JSW_Group_Mumbai_HQ.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "JSW Group",
+  "image_credit": {
+    "name": "JSW Group",
+    "url": "https://commons.wikimedia.org/wiki/File:JSW_Group_Mumbai_HQ.png",
+    "site": "Wikimedia Commons, CC BY-SA 2.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

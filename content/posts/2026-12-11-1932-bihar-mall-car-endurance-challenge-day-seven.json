@@ -83,5 +83,19 @@
     "India Today",
     "NDTV"
   ],
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Muzaffarpur"
+  ],
+  "photo_subject": "Muzaffarpur",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Icon_Plaza_Mall_Muzaffarpur.jpg/960px-Icon_Plaza_Mall_Muzaffarpur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Muzaffarpur",
+  "image_credit": {
+    "name": "Muzaffarpur1947",
+    "url": "https://commons.wikimedia.org/wiki/File:Icon_Plaza_Mall_Muzaffarpur.jpg",
+    "site": "Wikimedia Commons, CC0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

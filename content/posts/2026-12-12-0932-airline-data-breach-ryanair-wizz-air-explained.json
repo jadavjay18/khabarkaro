@@ -83,5 +83,21 @@
     "Al Jazeera",
     "BBC News"
   ],
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Ryanair",
+    "Wizz Air",
+    "Europe"
+  ],
+  "photo_subject": "Ryanair",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ryanair%2C_EI-DYZ%2C_Boeing_737-8AS_%2849585974527%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Ryanair",
+  "image_credit": {
+    "name": "Anna Zvereva from Tallinn, Estonia",
+    "url": "https://commons.wikimedia.org/wiki/File:Ryanair,_EI-DYZ,_Boeing_737-8AS_(49585974527).jpg",
+    "site": "Wikimedia Commons, CC BY-SA 2.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

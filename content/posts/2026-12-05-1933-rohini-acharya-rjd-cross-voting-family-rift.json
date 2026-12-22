@@ -28,5 +28,12 @@
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
   "image_query": "parliament building pillars",
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Rohini Acharya",
+    "Rashtriya Janata Dal",
+    "Patna"
+  ],
+  "photo_subject": "Rohini Acharya",
+  "image_checked": true
 }

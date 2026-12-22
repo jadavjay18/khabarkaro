@@ -60,7 +60,7 @@
   "sensitive": false,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "camel trek desert UAE",
-  "photo_subject": "",
+  "photo_subject": "Zaigham Siyali",
   "source": {
     "name": "NDTV",
     "url": "https://www.ndtv.com/offbeat/14-year-old-indian-boy-finishes-852-km-camel-trek-across-uae-desert-12492360#publisher=newsstand"
@@ -68,5 +68,10 @@
   "also_reported_by": [
     "Hindustan Times",
     "News18"
-  ]
+  ],
+  "photo_subjects": [
+    "Zaigham Siyali",
+    "United Arab Emirates"
+  ],
+  "image_checked": true
 }
