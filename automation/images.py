@@ -454,6 +454,8 @@ def _ask_vision(image_url, context, log):
         "(e.g. a container port for a trade-deal story, the space station for an astronaut story, the company's "
         "scooter for an EV company story). A generic photo is fine only if it clearly shows the topic's main thing. "
         "A photo of the named person is fine even if other people are also in it. "
+        "The building or institution where the event happens is fine (e.g. the US Capitol for a US Congress/House story, "
+        "Parliament for a bill story), and so is a named player/team or their stadium for a sports story. "
         "The website is Indian: unless the topic names another country, institutions like the Supreme Court, "
         "Parliament, police or railways mean the INDIAN ones, so a foreign building (e.g. the US Supreme Court) is false. "
         'Reply JSON only: {"match": true or false, "shows": "what the photo shows, max 8 words"}'
@@ -548,6 +550,7 @@ def find_photo(query, log, title=None, sensitive=False, subject=None, context=No
 # --- PIB: official Government of India press-release photos (free to reuse with credit) ---
 PIB_RSS = "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
 _PIB_ITEMS = None
+UA = "KhabarKaro/1.0 (https://khabarkaro.superdealsind.com; support@superdealsind.com)"
 _PIB_ASKS = 0
 _PIB_STOP = {"minister", "ministry", "prime", "india", "indian", "government", "shri", "union", "national",
              "with", "from", "that", "this", "today", "will", "over", "during", "inaugurates", "launches",
@@ -637,6 +640,42 @@ def pib_photo(title, subject, log):
     return None
 
 
+def _wiki_lead(name, log):
+    """The main photo of the subject's English Wikipedia article — only when that file lives on
+    Wikimedia Commons with a free licence (non-free posters/logos on Wikipedia itself are skipped)."""
+    try:
+        r = requests.get("https://en.wikipedia.org/w/api.php", timeout=20, headers={"User-Agent": UA}, params={
+            "action": "query", "titles": name, "redirects": 1, "prop": "pageimages", "piprop": "name", "format": "json"})
+        pages = list((r.json().get("query") or {}).get("pages", {}).values())
+        fname = pages[0].get("pageimage") if pages else None
+        if not fname:
+            return None
+        r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=20, headers={"User-Agent": UA}, params={
+            "action": "query", "titles": "File:" + fname, "prop": "imageinfo", "format": "json",
+            "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1200,
+            "iiextmetadatafilter": "LicenseShortName|Artist"})
+        pg = list((r.json().get("query") or {}).get("pages", {}).values())[0]
+    except Exception as e:
+        log(f"  image: Wikipedia error {e}")
+        return None
+    info = (pg.get("imageinfo") or [{}])[0]
+    if not info or int(pg.get("pageid") or 0) <= 0 and "missing" in pg:
+        return None  # file is not on Commons (usually a non-free Wikipedia upload)
+    meta = info.get("extmetadata") or {}
+    lic = (meta.get("LicenseShortName") or {}).get("value", "")
+    if info.get("mime") not in ("image/jpeg", "image/png") or not _LICENSE_OK.search(lic) \
+            or (info.get("width") or 0) < 400 or not _fresh(info.get("thumburl")):
+        return None
+    artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"
+    ph = {"image": info["thumburl"], "image_alt": name,
+          "image_credit": {"name": artist, "url": info.get("descriptionurl") or "https://commons.wikimedia.org",
+                           "site": f"Wikimedia Commons, {lic}", "site_url": "https://commons.wikimedia.org"}}
+    if not _vision_ok(ph, log, name):
+        return None
+    log(f"  image: Wikipedia main photo of '{name}' ({lic}) by {artist}")
+    return ph
+
+
 def _find_photo(query, log, title=None, sensitive=False, subject=None):
     subject = (subject or "").strip()
     if title and (subject or not sensitive):  # official government photo of the same event, when PIB has one
@@ -644,12 +683,14 @@ def _find_photo(query, log, title=None, sensitive=False, subject=None):
         if photo:
             return _take(photo)
     if subject:  # the story's real subject (allowed for sensitive stories too; tragedies never call this): a place, building, organisation, animal or person
-        photo = _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
+        photo = _wiki_lead(subject, log) or _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
         if photo:
             return _take(photo)
-    if title and not sensitive and not subject:  # with a subject set, don't guess other names from the title
-        for name in person_names(title):
-            photo = _commons(name, log) or _openverse(name, log, need_all=name.split())
+    if title and not sensitive:  # people named in the headline (the AI check makes sure it is the right person)
+        for name in person_names(title)[:2]:
+            if subject and name.lower() == subject.lower():
+                continue
+            photo = _wiki_lead(name, log) or _commons(name, log) or _openverse(name, log, need_all=name.split())
             if photo:
                 return _take(photo)
     query = (query or "").strip()

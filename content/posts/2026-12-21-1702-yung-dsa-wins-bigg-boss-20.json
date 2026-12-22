@@ -64,7 +64,7 @@
   "sensitive": false,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "trophy celebration stage lights",
-  "photo_subject": "",
+  "photo_subject": "Bigg Boss",
   "source": {
     "name": "News18",
     "url": "https://www.news18.com/movies/television/what-is-bigg-boss-20-winner-yung-dsas-real-name-rappers-journey-from-working-at-a-bpo-to-winning-salman-khan-show-10476644.html"
@@ -74,6 +74,5 @@
     "NDTV",
     "The Hindu"
   ],
-  "vision_checked": true,
-  "image_checked": true
+  "vision_checked": true
 }
