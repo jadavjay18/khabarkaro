@@ -1,76 +1,57 @@
-20:31:05 feed ok   The Hindu (india): 40 recent items
-20:31:06 feed ok   Times of India (india): 36 recent items
-20:31:06 feed ok   Hindustan Times (india): 40 recent items
-20:31:06 feed ok   NDTV (india): 20 recent items
-20:31:06 feed ok   India Today (india): 39 recent items
-20:31:06 feed ok   BBC News (world): 13 recent items
-20:31:07 feed ok   The Hindu (world): 12 recent items
-20:31:07 feed ok   Al Jazeera (world): 25 recent items
-20:31:07 feed ok   Hindustan Times (world): 40 recent items
-20:31:07 feed ok   BBC News (world): 9 recent items
-20:31:07 feed ok   Gadgets 360 (tech): 29 recent items
-20:31:07 feed ok   The Hindu (tech): 6 recent items
-20:31:08 feed ok   Hindustan Times (tech): 4 recent items
-20:31:08 feed ok   Mint (tech): 9 recent items
-20:31:08 feed ok   BBC News (tech): 2 recent items
-20:31:08 feed ok   Mint (business): 12 recent items
-20:31:08 feed ok   Economic Times (business): 39 recent items
-20:31:09 feed ok   The Hindu BusinessLine (business): 40 recent items
-20:31:09 feed ok   BBC News (business): 7 recent items
-20:31:09 feed ok   ESPNcricinfo (sports): 12 recent items
-20:31:09 feed ok   The Hindu (sports): 17 recent items
-20:31:09 feed ok   Times of India (sports): 18 recent items
-20:31:10 feed ok   Hindustan Times (sports): 1 recent items
-20:31:10 feed ok   The Hindu (entertainment): 8 recent items
-20:31:10 feed ok   Hindustan Times (entertainment): 34 recent items
-20:31:10 feed ok   NDTV (entertainment): 34 recent items
-20:31:10 feed ok   Times of India (entertainment): 20 recent items
-20:31:11 feed ok   News18 (entertainment): 31 recent items
-20:31:11 feed ok   ET Auto (auto): 0 recent items
-20:31:12 feed ok   Rushlane (auto): 8 recent items
-20:31:12 feed ok   CarToq (auto): 11 recent items
-20:31:13 feed ok   Gaadiwaadi (auto): 7 recent items
-20:31:13 feed ok   Hindustan Times (viral): 13 recent items
-20:31:13 feed ok   NDTV (viral): 13 recent items
-20:31:14 feed ok   News18 (viral): 31 recent items
-20:31:14 feed ok   The Better India (viral): 5 recent items
-20:31:14 collected 685 items from 36 feeds
-20:31:21   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-20:31:22   image: no free Commons photo for 'Bhuvan Bam'
-20:31:25   vision: could not check https://api.openverse.org/v1/images/7e089eaa-90ef-4381-8a6c-6cffeb738c4e/thumb/ — skipped
-20:31:26   vision: could not check https://api.openverse.org/v1/images/00e367a7-1319-412d-af35-d4f82174276f/thumb/ — skipped
-20:31:35   vision: OK  (Ambika Soni sitting in a red saree) for 'Bhuvan Bam Ke Khilaf Ambika Soni Ne Darj Karwayi FIR, Lagaye'
-20:31:35   image: Wikipedia main photo of 'Ambika Soni' (CC BY-SA 2.0) by World Economic Forum from Cologny, Switzerland
-20:31:48   vision: OK  (Malad railway station board) for 'Mumbai Chemist Par Rs 55 Ki Dawa Rs 330 Mein Bechne Ka Aarop'
-20:31:56   vision: OK  (Eknath Shinde smiling during a press conference) for 'Delimitation Bill Ke Samarthan Mein Shiv Sena Ne Pass Kiya R'
-20:32:02   vision: OK  (interior of a computer hard disk drive) for 'KhabarKaro par aapka swagat hai — trending khabar, seedhi bh'
-20:32:02 howto: Pressure cooker kaise chunein — aluminium ya steel
-20:32:02 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-20:32:03 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:32:14 gemini gemini-3.5-flash-lite: unreadable reply (Expecting property name enclosed in double quotes: line 76 column 7 (char 5047)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Pressure cooker kaise chunein: Aluminium ya steel — poori guide\",\n  \"summary\": \"Naya pressure cooker lene se pehle confuse ho gaye ho?
-20:32:14   howto error: All Gemini models failed: Expecting property name enclosed in double quotes: line 76 column 7 (char 5047)
-20:32:15 category queue (longest waiting first): auto, viral, entertainment, world, business, tech, sports, india
-20:32:15 candidate (2 sources: Gaadiwaadi, Rushlane): Toyota Innova HyCross Limo Launch Price Rs 19.99 L – For Taxi Segment
-20:32:17 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-20:32:57   draft too short (293 words) - asking for a fuller version
-20:32:57 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-20:32:57 gemini gemini-3.6-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-20:32:57 gemini gemini-3.6-flash: daily quota used up — skipping it until the quota resets
-20:33:09   rejected (news): contains Devanagari (should be Roman Hinglish)
-20:33:11 candidate (1 sources: CarToq): Jaguar's Solution To Prevent I-Pace Fires: Reducing Battery Capacity
-20:33:11 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-20:33:12 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:33:12 gemini: all models busy — waiting 45s and trying once more
-20:33:57 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-20:34:07   draft too short (404 words) - asking for a fuller version
-20:34:07 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-20:34:21   vision: OK  (a white Jaguar I-Pace electric car) for 'Jaguar I-Pace ki battery capacity permanently hui kam, fires'
-20:34:21   image: Wikipedia main photo of 'Jaguar I-Pace' (CC BY-SA 4.0) by Vauxford
-20:34:21   PUBLISHED news: Jaguar I-Pace ki battery capacity permanently hui kam, fires rokne ka faisla  -> 2026-12-22-2034-jaguar-ipace-battery-capacity-reduction-recall.json (products: 0, sensitive: True)
-20:34:21 done: 1 published, 2 tried
+22:44:52 feed ok   The Hindu (india): 40 recent items
+22:44:52 feed ok   Times of India (india): 36 recent items
+22:44:52 feed ok   Hindustan Times (india): 40 recent items
+22:44:52 feed ok   NDTV (india): 20 recent items
+22:44:52 feed ok   India Today (india): 38 recent items
+22:44:53 feed ok   BBC News (world): 15 recent items
+22:44:53 feed ok   The Hindu (world): 19 recent items
+22:44:53 feed ok   Al Jazeera (world): 25 recent items
+22:44:53 feed ok   Hindustan Times (world): 40 recent items
+22:44:53 feed ok   BBC News (world): 9 recent items
+22:44:53 feed ok   Gadgets 360 (tech): 31 recent items
+22:44:53 feed ok   The Hindu (tech): 1 recent items
+22:44:54 feed ok   Hindustan Times (tech): 4 recent items
+22:44:54 feed ok   Mint (tech): 8 recent items
+22:44:54 feed ok   BBC News (tech): 2 recent items
+22:44:54 feed ok   Mint (business): 15 recent items
+22:44:54 feed ok   Economic Times (business): 38 recent items
+22:44:54 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:44:54 feed ok   BBC News (business): 7 recent items
+22:44:55 feed ok   ESPNcricinfo (sports): 13 recent items
+22:44:55 feed ok   The Hindu (sports): 16 recent items
+22:44:55 feed ok   Times of India (sports): 18 recent items
+22:44:55 feed ok   Hindustan Times (sports): 5 recent items
+22:44:55 feed ok   The Hindu (entertainment): 8 recent items
+22:44:55 feed ok   Hindustan Times (entertainment): 31 recent items
+22:44:56 feed ok   NDTV (entertainment): 33 recent items
+22:44:56 feed ok   Times of India (entertainment): 20 recent items
+22:44:56 feed ok   News18 (entertainment): 28 recent items
+22:44:57 feed ok   ET Auto (auto): 0 recent items
+22:44:58 feed ok   Rushlane (auto): 8 recent items
+22:44:58 feed ok   CarToq (auto): 11 recent items
+22:44:58 feed ok   Gaadiwaadi (auto): 6 recent items
+22:44:58 feed ok   Hindustan Times (viral): 13 recent items
+22:44:58 feed ok   NDTV (viral): 13 recent items
+22:44:59 feed ok   News18 (viral): 29 recent items
+22:45:00 feed ok   The Better India (viral): 5 recent items
+22:45:00 collected 685 items from 36 feeds
+22:45:01   vision: OK  (a white Jaguar I-Pace electric car) for 'Jaguar I-Pace ki battery capacity permanently hui kam, fires'
+22:45:02 category queue (longest waiting first): viral, entertainment, world, business, tech, sports, india, auto
+22:45:03 candidate (2 sources: BBC News, Hindustan Times): Singapore jails Indian man for punching co-passenger over seat reclining dispute on Scoot flight
+22:45:03 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+22:45:10   draft too short (421 words) - asking for a fuller version
+22:45:10 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+22:45:13 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:45:13 gemini: all models busy — waiting 45s and trying once more
+22:45:58 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+22:46:10   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+22:46:10   image: no free Commons photo for 'Changi Airport'
+22:46:15   vision: NO  (purple orchids) for 'Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Sin'
+22:46:23   vision: NO  (lion dance performers at a Singapore event) for 'Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Sin'
+22:46:28   vision: NO  (Scoot Boeing 787 event with lion dance) for 'Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Sin'
+22:46:40   vision: NO  (lion dancers performing indoors) for 'Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Sin'
+22:46:43   vision: NO  (lion dancers at an event) for 'Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Sin'
+22:46:44   vision: OK  (Singapore Changi Airport interior with floral display) for 'Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Sin'
+22:46:44   image: Openverse photo for 'Changi Airport' (CC BY 2.0) by travelourplanet.com
+22:46:44   PUBLISHED news: Flight Mein Seat Peeche Karne Par Shakhs Ne Maara Mukka, Singapore Court Ne Sunayi Jail  -> 2026-12-22-2246-singapore-flight-seat-recline-punch-jail.json (products: 0, sensitive: True)
+22:46:44 done: 1 published, 1 tried
