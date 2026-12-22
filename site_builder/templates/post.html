@@ -68,11 +68,12 @@
   {% endif %}
 
   <div class="body">
-    {% for para in p.body %}<p>{{ para }}</p>{% endfor %}
+    {% if p.verdict %}<div class="verdict"><strong>Seedha Faisla:</strong> {{ p.verdict }}</div>{% endif %}
+    {% for para in p.body %}{{ para_html(para) }}{% endfor %}
     {% for sec in p.sections %}
     <h2 class="hl" id="s{{ loop.index }}">{{ sec.heading }}</h2>
     {% if sec.image %}<figure class="sec-fig{% if sec.image_product %} prod{% endif %}">{% if sec.image_link %}<a href="{{ sec.image_link }}" target="_blank" rel="sponsored nofollow noopener">{% endif %}<img src="{{ sec.image }}" alt="{{ sec.image_alt or sec.heading }}" {% if sec.image_product %}width="500" height="500"{% else %}width="800" height="450"{% endif %} loading="lazy" decoding="async"{% if sec.focal %} style="object-position:{{ sec.focal }}"{% endif %}>{% if sec.image_link %}</a>{% endif %}{% if sec.image_credit %}<figcaption class="meta">Photo: <a href="{{ sec.image_credit.url }}" target="_blank" rel="{% if sec.image_product %}sponsored {% endif %}noopener nofollow">{{ sec.image_credit.name }}</a> on <a href="{{ sec.image_credit.site_url or sec.image_credit.url }}" target="_blank" rel="{% if sec.image_product %}sponsored {% endif %}noopener nofollow">{{ sec.image_credit.site }}</a></figcaption>{% endif %}</figure>{% endif %}
-    {% for para in sec.paragraphs %}<p>{{ para }}</p>{% endfor %}
+    {% for para in sec.paragraphs %}{{ para_html(para) }}{% endfor %}
     {% if sec.product and not p.sensitive %}
     <div class="inline-prod">
       <div class="pimg">{% if sec.product.image %}<img src="{{ sec.product.image }}" alt="{{ sec.product.name }}" loading="lazy">{% endif %}</div>
@@ -82,8 +83,8 @@
     {% endif %}
     {% endfor %}
     {% if p.why_it_matters %}
-    <h2 class="hl">Yeh kyun zaroori hai?</h2>
-    <p>{{ p.why_it_matters }}</p>
+    <div class="impact"><h2 class="hl">{% if p.type in ("guide", "evergreen") %}Yeh kyun zaroori hai?{% else %}Aap par kya asar?{% endif %}</h2>
+    {{ para_html(p.why_it_matters) }}</div>
     {% endif %}
   </div>
 

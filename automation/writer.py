@@ -23,6 +23,17 @@ STRICT RULES:
 8. Padding nahi: har paragraph mein reader ke liye kuch naya ho (context, asar, aage kya). Ek hi baat dohrao mat.
 9. FAQ ke sawaal woh ho jo log Google par sach mein poochte hain; jawab sirf source material se, 1-3 sentences.
 
+
+LIKHNE KA ANDAAZ (sabse zaroori — post insaan ki likhi lage, template jaisi nahi):
+A. Pehli 1-2 line mein sabse badi baat + reader ke liye uska matlab. "...ka intezar kiya ja raha hai" jaisi feeki shuruaat NAHI.
+B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
+C. Chhote paragraph: 1-3 sentence. Beech-beech mein ek line ka zor wala paragraph bhi chalega. Har section ek jaisa na dikhe.
+D. Har daave ke saath number, naam ya example (source se). "Kaafi badha" nahi, "12% badha".
+E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
+F. Headline mein EK main baat (3 khabrein ek saath nahi). Clickbait nahi, par seedhi aur dilchasp.
+G. Filler shabd nahi: "bada khulasa", "ahem bhumika", "gaur karna zaroori", "is lekh mein hum jaanenge", "aaiye jaante hain", "nishkarsh".
+H. Aakhri section ek kaam ki baat ya agle kadam par khatam ho, summary dohra kar nahi.
+
 Output sirf JSON, is shape mein:
 {
   "skip": false,
@@ -32,7 +43,7 @@ Output sirf JSON, is shape mein:
   "category": "india|world|tech|business|sports|entertainment|auto|viral",
   "key_points": ["3-4 chhote points"],
   "sections": [{"heading": "chhota Hinglish subheading", "paragraphs": ["2-4 sentences", "..."]}],
-  "why_it_matters": "2-3 sentences: aam reader par asar",
+  "why_it_matters": "'Aap par kya asar' box: 2-3 seedhe bullet ('- ' se shuru, '\\n' se alag) ki aam reader ki jeb, kaam, safar ya rozmarra par kya farq padega; source mein asar na ho to khali string",
   "faq": [{"q": "sawaal?", "a": "jawab"}],
   "slug_en": "short-english-url-words-5-to-8",
   "sensitive": false,
@@ -58,6 +69,18 @@ STRICT RULES:
 2. Aasaan conversational Hinglish, Roman script only. Product names English mein.
 3. Honest raho: har product kis ke liye theek hai aur kis ke liye nahi. Kisi ko "sabse best" tabhi bolo jab data se saaf ho.
 4. Headline: "Best <product> India mein (<Month Year>): ..." jaisi, jo log Google par search karte hain. 60-100 characters.
+5. "verdict" mein Seedha Faisla: 2-3 line mein saaf bolo kaunsa product kis tarah ke kharidaar ke liye (data ke hisaab se), aur kisko inme se koi nahi lena chahiye.
+
+
+LIKHNE KA ANDAAZ (sabse zaroori — post insaan ki likhi lage, template jaisi nahi):
+A. Pehli 1-2 line mein sabse badi baat + reader ke liye uska matlab. "...ka intezar kiya ja raha hai" jaisi feeki shuruaat NAHI.
+B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
+C. Chhote paragraph: 1-3 sentence. Beech-beech mein ek line ka zor wala paragraph bhi chalega. Har section ek jaisa na dikhe.
+D. Har daave ke saath number, naam ya example (source se). "Kaafi badha" nahi, "12% badha".
+E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
+F. Headline mein EK main baat (3 khabrein ek saath nahi). Clickbait nahi, par seedhi aur dilchasp.
+G. Filler shabd nahi: "bada khulasa", "ahem bhumika", "gaur karna zaroori", "is lekh mein hum jaanenge", "aaiye jaante hain", "nishkarsh".
+H. Aakhri section ek kaam ki baat ya agle kadam par khatam ho, summary dohra kar nahi.
 
 Output sirf JSON:
 {
@@ -68,6 +91,7 @@ Output sirf JSON:
     {"heading": "Kharidne se pehle kya dekhein", "paragraphs": ["..."]},
     {"heading": "<product ka chhota naam>: kis ke liye best", "paragraphs": ["2-3 paragraphs: features (data se), kis ke liye theek, kis ke liye nahi"], "asin": "<us product ka ASIN>"}
   ],
+  "verdict": "Seedha Faisla: 2-3 line",
   "why_it_matters": "2-3 sentences: sahi choice kaise karein",
   "faq": [{"q": "...", "a": "..."}],
   "slug_en": "best-...-india", "sensitive": false,
@@ -162,6 +186,18 @@ STRICT RULES:
 4. Galat ya bana hua fact mat likho. Pakka na ho to general baat likho.
 5. Health, law ya investment par sirf general jaankari; zaroorat ho to expert/doctor/CA se poochne ko kaho.
 6. Headline 50-100 characters, jo log Google par Hinglish mein search karte hain (jaise "... kaise chunein? ... — poori guide").
+7. "verdict" mein Seedha Faisla: 2-3 line mein saaf jawab (jaise "2-3 logon ke liye 500-600W kaafi, badi family ya idli-dosa batter ke liye 750W copper motor"). Ek section "Aam galtiyan jo log karte hain" bullet list ke saath ho.
+
+
+LIKHNE KA ANDAAZ (sabse zaroori — post insaan ki likhi lage, template jaisi nahi):
+A. Pehli 1-2 line mein sabse badi baat + reader ke liye uska matlab. "...ka intezar kiya ja raha hai" jaisi feeki shuruaat NAHI.
+B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
+C. Chhote paragraph: 1-3 sentence. Beech-beech mein ek line ka zor wala paragraph bhi chalega. Har section ek jaisa na dikhe.
+D. Har daave ke saath number, naam ya example (source se). "Kaafi badha" nahi, "12% badha".
+E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
+F. Headline mein EK main baat (3 khabrein ek saath nahi). Clickbait nahi, par seedhi aur dilchasp.
+G. Filler shabd nahi: "bada khulasa", "ahem bhumika", "gaur karna zaroori", "is lekh mein hum jaanenge", "aaiye jaante hain", "nishkarsh".
+H. Aakhri section ek kaam ki baat ya agle kadam par khatam ho, summary dohra kar nahi.
 
 Output sirf JSON:
 {
@@ -169,8 +205,9 @@ Output sirf JSON:
   "title": "...", "summary": "1-2 line (max 200 chars)", "category": "guides",
   "key_points": ["4 chhote points"],
   "sections": [
-    {"heading": "...", "image_query": "2-3 English words, generic stock photo (jaise 'kitchen mixer')", "paragraphs": ["2 paragraphs, 50-90 words each"]}
+    {"heading": "...", "image_query": "2-3 English words, generic stock photo (jaise 'kitchen mixer')", "paragraphs": ["2-4 chhote paragraphs (ya ek bullet list), kul 80-160 words"]}
   ],
+  "verdict": "Seedha Faisla: 2-3 line",
   "why_it_matters": "2-3 sentences",
   "faq": [{"q": "...", "a": "1-2 sentences"}],
   "slug_en": "hinglish-slug-from-title",

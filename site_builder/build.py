@@ -131,6 +131,20 @@ def jsonld(p, cfg):
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 
 
+def para_html(text):
+    """A paragraph, or a bullet list when its lines start with '- ' / '• '."""
+    from markupsafe import Markup, escape as esc
+    text = (text or "").strip()
+    lines = [l.strip() for l in text.split("\n") if l.strip()]
+    items = [re.sub(r"^[-•*]\s+", "", l) for l in lines if re.match(r"^[-•*]\s+", l)]
+    if items and len(items) == len(lines):
+        return Markup("<ul class=\"blist\">" + "".join(f"<li>{esc(i)}</li>" for i in items) + "</ul>")
+    if items:  # intro line + bullets
+        intro = [l for l in lines if not re.match(r"^[-•*]\s+", l)]
+        return Markup(f"<p>{esc(' '.join(intro))}</p><ul class=\"blist\">" + "".join(f"<li>{esc(i)}</li>" for i in items) + "</ul>")
+    return Markup(f"<p>{esc(text)}</p>")
+
+
 def seo_title(title, site, limit=60):
     """<title> within ~60 chars: add the site name only when it fits, else cut at a word."""
     title = (title or "").strip()
@@ -237,6 +251,7 @@ def build():
     focal.save()
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     env.globals["seo_title"] = seo_title
+    env.globals["para_html"] = para_html
     guides = [p for p in posts if p.get("type") in ("evergreen", "guide")][:5]
     common = dict(cfg=cfg, base=base, year=datetime.now().year, build_id=int(time.time()), popular_guides=guides)
 
