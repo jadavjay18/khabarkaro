@@ -710,8 +710,52 @@ def load_secrets():
         log("could not read ALL_SECRETS")
 
 
+def image_model_probe():
+    """One-time check: can this Gemini key make images? Result saved in automation/state/image_model.json."""
+    import requests
+    out = ROOT / "automation" / "state" / "image_model.json"
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if out.exists() or not key:
+        return
+    res = {"checked": datetime.now(IST).isoformat(timespec="seconds"), "models": [], "test": {}}
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models", params={"pageSize": 1000},
+                         headers={"x-goog-api-key": key}, timeout=30)
+        for m in r.json().get("models", []):
+            n = m.get("name", "")
+            if "image" in n.lower() or "imagen" in n.lower():
+                res["models"].append({"name": n, "methods": m.get("supportedGenerationMethods", [])})
+    except Exception as e:
+        res["error"] = str(e)[:200]
+    for m in res["models"][:4]:
+        name = m["name"].split("/")[-1]
+        try:
+            if "generateContent" in m["methods"]:
+                body = {"contents": [{"parts": [{"text": "A simple flat illustration of a cup of chai on a table, no text"}]}],
+                        "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}}
+                rr = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{name}:generateContent",
+                                   headers={"x-goog-api-key": key}, json=body, timeout=90)
+            elif "predict" in m["methods"]:
+                rr = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{name}:predict",
+                                   headers={"x-goog-api-key": key}, timeout=90,
+                                   json={"instances": [{"prompt": "A cup of chai on a table"}], "parameters": {"sampleCount": 1}})
+            else:
+                continue
+            got = "inlineData" in rr.text or "bytesBase64Encoded" in rr.text
+            res["test"][name] = {"status": rr.status_code, "image_returned": got,
+                                 "message": "" if got else rr.text[:300]}
+        except Exception as e:
+            res["test"][name] = {"error": str(e)[:200]}
+    out.write_text(json.dumps(res, indent=2) + "\n", encoding="utf-8")
+    log(f"image model probe: {json.dumps(res['test'])[:400]}")
+
+
 def main():
     load_secrets()
+    try:
+        image_model_probe()
+    except Exception as e:
+        log(f"image model probe failed: {e}")
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     auto = cfg.get("automation", {})
     if auto.get("amazon_selftest"):
