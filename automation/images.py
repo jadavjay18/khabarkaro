@@ -496,7 +496,10 @@ def _vision_ok(photo, log, about="", small_url=None):
         return False
     _VISION_LEFT_THIS_PHOTO -= 1
     ans = _ask_vision(small_url or photo["image"], _VISION_CTX, log)
-    return True if ans is None else ans
+    if ans is None:  # the check could not run (image would not download, model timed out): never let it through
+        log(f"  vision: could not check {(small_url or photo['image'])[:80]} — skipped")
+        return False
+    return ans
 
 
 def small(url):
@@ -756,7 +759,8 @@ def _find_photo(query, log, title=None, sensitive=False, subject=None):
         if photo:
             return _take(photo)
     if subject:  # the story's real subject (allowed for sensitive stories too; tragedies never call this): a place, building, organisation, animal or person
-        photo = _wiki_lead(subject, log) or _commons(subject, log, topic=True) or _openverse(subject, log, need_all=subject.split())
+        photo = _wiki_lead(subject, log) or _commons(subject, log, topic=True) or \
+            (_openverse(subject, log, need_all=subject.split()) if len(subject.split()) > 1 else None)  # one word ('Meta') is too vague for Openverse
         if photo:
             return _take(photo)
     if title and not sensitive:  # people named in the headline (the AI check makes sure it is the right person)

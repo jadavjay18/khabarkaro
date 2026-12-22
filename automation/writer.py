@@ -48,7 +48,7 @@ Output sirf JSON, is shape mein:
   "slug_en": "short-english-url-words-5-to-8",
   "sensitive": false,
   "image_query": "2-4 English words, stock photo search: PEHLA shabd main subject (jaise 'motorcycle factory', 'cricket stadium', 'smartphone camera'). Kisi asli insaan ka naam, brand ya logo NAHI.",
-  "photo_subject": "Khabar ka asli subject jiski REAL photo Wikipedia/Wikimedia Commons par mil sake, uska exact English Wikipedia naam. Khabar kisi khaas insaan ke baare mein ho (player, actor, neta, CEO) to PEHLE us insaan ka poora naam (jaise 'Ishan Kishan', 'Narendra Modi'); warna jagah, building, sanstha, company, product ya jaanwar (jaise 'Bombay Stock Exchange', 'Parliament of India', 'Cheetah'). 1-4 English words. Na ho to khali.",
+  "photo_subject": "Khabar ka asli subject jiski REAL photo Wikipedia/Wikimedia Commons par mil sake, uska exact English Wikipedia article title (company ho to poora naam: 'Meta Platforms', 'Apple Inc.', 'Tata Motors'; ek shabd ka gol-mol naam nahi). Khabar kisi khaas insaan ke baare mein ho (player, actor, neta, CEO) to PEHLE us insaan ka poora naam (jaise 'Ishan Kishan', 'Narendra Modi'); warna jagah, building, sanstha, company, product ya jaanwar (jaise 'Bombay Stock Exchange', 'Parliament of India', 'Cheetah'). 1-4 English words. Na ho to khali.",
   "product_keywords": ["0-3 Amazon India search phrases jo is post se seedhe jude ho"]
 }
 
@@ -125,7 +125,7 @@ Output sirf JSON, is shape mein:
   "slug_en": "short-english-url-words-5-to-8",
   "sensitive": false,
   "image_query": "2-4 English words, stock photo search ke liye. PEHLA shabd main subject ho (jo photo mein saaf dikhna chahiye), phir 1-2 detail words: jaise 'motorcycle factory', 'cricket stadium', 'smartphone camera', 'medicine tablets'. Common cheez ya jagah chuno jo stock photo sites par aasani se mile. Kisi asli insaan ka naam, brand ya logo NAHI.",
-  "photo_subject": "Khabar ka asli subject jiski REAL photo Wikipedia/Wikimedia Commons par mil sake, uska exact English Wikipedia naam. Khabar kisi khaas insaan ke baare mein ho (player, actor, neta, CEO) to PEHLE us insaan ka poora naam (jaise 'Ishan Kishan', 'Narendra Modi'); warna jagah, building, sanstha, company, product ya jaanwar (jaise 'Bombay Stock Exchange', 'Parliament of India', 'Cheetah'). 1-4 English words. Na ho to khali.",
+  "photo_subject": "Khabar ka asli subject jiski REAL photo Wikipedia/Wikimedia Commons par mil sake, uska exact English Wikipedia article title (company ho to poora naam: 'Meta Platforms', 'Apple Inc.', 'Tata Motors'; ek shabd ka gol-mol naam nahi). Khabar kisi khaas insaan ke baare mein ho (player, actor, neta, CEO) to PEHLE us insaan ka poora naam (jaise 'Ishan Kishan', 'Narendra Modi'); warna jagah, building, sanstha, company, product ya jaanwar (jaise 'Bombay Stock Exchange', 'Parliament of India', 'Cheetah'). 1-4 English words. Na ho to khali.",
   "product_keywords": ["0-3 Amazon India search phrases jo is khabar se seedhe jude ho, warna empty list"]
 }
 

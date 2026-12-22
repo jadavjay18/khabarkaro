@@ -64,7 +64,7 @@
   "sensitive": true,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "smartphone social media app screen",
-  "photo_subject": "Meta",
+  "photo_subject": "Meta Platforms",
   "source": {
     "name": "Mint",
     "url": "https://www.livemint.com/news/india/indian-government-summons-meta-over-takedowns-of-posts-on-facebook-instagram-11797936932995.html"
@@ -74,15 +74,5 @@
     "India Today",
     "NDTV",
     "Times of India"
-  ],
-  "image": "https://live.staticflickr.com/3033/2765922681_a600d67b09_b.jpg",
-  "image_alt": "Liberty Bell and Meta-Document",
-  "image_credit": {
-    "name": "quinn.anya",
-    "url": "https://www.flickr.com/photos/53326337@N00/2765922681",
-    "site": "Flickr, CC BY-SA 2.0",
-    "site_url": "https://www.flickr.com/photos/53326337@N00/2765922681"
-  },
-  "image_verified": true,
-  "image_checked": true
+  ]
 }
