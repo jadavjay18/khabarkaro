@@ -74,6 +74,9 @@ def is_followup(cluster, seen, log, hours=48):
     return False
 
 
+_SUBJECT_ASKS = [0]
+
+
 def _gemini_text(prompt, log, json_out=True):
     """Small cheap Gemini call (flash-lite models) for checks."""
     import requests
@@ -197,6 +200,20 @@ def backfill_images():
             continue
         if safety.is_tragedy(post_text(p)):
             continue
+        if not p.get("photo_subjects") and _SUBJECT_ASKS[0] < 15:  # older post: ask once which people/places to show
+            _SUBJECT_ASKS[0] += 1
+            ans = _gemini_text("News headline: \"" + p["title"] + "\"\nSummary: " + p.get("summary", "") +
+                               "\nGive 2-3 exact English Wikipedia article titles whose photo would illustrate this story, most "
+                               "specific first (main person or company/app/organisation), and LAST always the place or institution "
+                               "where it happened (e.g. 'Parliament of India', 'Mumbai', 'United States Capitol'). "
+                               'Reply JSON: {"subjects": ["...", "..."]}', log)
+            subs = [x for x in (ans or {}).get("subjects", []) if isinstance(x, str) and x.strip()][:3] if isinstance(ans, dict) else []
+            if subs:
+                p["photo_subjects"] = subs
+                p.pop("image_checked", None)
+                path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if p.get("photo_subjects") and not p.get("photo_subject"):
+            p["photo_subject"] = p["photo_subjects"][0]
         if p.get("sensitive") and not p.get("photo_subject"):
             continue  # sensitive story: only a photo of its named subject, never a guessed stock photo
         if p.get("image_checked"):
@@ -204,7 +221,7 @@ def backfill_images():
         if not p.get("image_query") and not p.get("photo_subject"):
             continue
         photo = images.find_photo("" if p.get("sensitive") else p.get("image_query", ""), log, title=p.get("title"),
-                                  subject=p.get("photo_subject"), sensitive=bool(p.get("sensitive")),
+                                  subject=p.get("photo_subjects") or p.get("photo_subject"), sensitive=bool(p.get("sensitive")),
                                   context=p.get("title"))
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
@@ -913,7 +930,7 @@ def main():
                 log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
         if not safety.is_tragedy(post_text(out)):
             photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive,
-                                      subject=out.get("photo_subject"), context=out["title"])
+                                      subject=out.get("photo_subjects") or out.get("photo_subject"), context=out["title"])
             if photo:
                 out.update(photo)
                 out["image_verified"] = True

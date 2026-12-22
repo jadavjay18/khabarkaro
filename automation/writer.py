@@ -50,6 +50,7 @@ Output sirf JSON, is shape mein:
   "sensitive": false,
   "image_query": "2-4 English words, stock photo search: PEHLA shabd main subject (jaise 'motorcycle factory', 'cricket stadium', 'smartphone camera'). Kisi asli insaan ka naam, brand ya logo NAHI.",
   "photo_subject": "Khabar ka asli subject jiski REAL photo Wikipedia/Wikimedia Commons par mil sake, uska exact English Wikipedia article title (company ho to poora naam: 'Meta Platforms', 'Apple Inc.', 'Tata Motors'; ek shabd ka gol-mol naam nahi). Khabar kisi khaas insaan ke baare mein ho (player, actor, neta, CEO) to PEHLE us insaan ka poora naam (jaise 'Ishan Kishan', 'Narendra Modi'); warna jagah, building, sanstha, company, product ya jaanwar (jaise 'Bombay Stock Exchange', 'Parliament of India', 'Cheetah'). 1-4 English words. Na ho to khali.",
+  "photo_subjects": ["2-3 exact English Wikipedia article titles, sabse specific pehle: (1) khabar ka main insaan ya company/app/sanstha, (2) doosra juda insaan/cheez, (3) AAKHRI hamesha woh jagah ya sanstha jahan khabar hui (jaise 'Parliament of India', 'Supreme Court of India', 'Mumbai', 'United States Capitol', 'Wankhede Stadium') — jiski photo pakka mile"],
   "product_keywords": ["0-3 Amazon India search phrases jo is post se seedhe jude ho"]
 }
 

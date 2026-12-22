@@ -411,8 +411,8 @@ _VISION_USED = 0            # calls this run
 _VISION_LEFT_THIS_PHOTO = 0  # candidates we may still check for the current find_photo
 _VISION_DOWN = set()        # models out of quota this run
 _VISION_ACTIVE = False      # this find_photo relaxed the text rules because the AI check is on
-VISION_MAX_PER_RUN = 60
-VISION_PER_PHOTO = 5
+VISION_MAX_PER_RUN = 90
+VISION_PER_PHOTO = 8
 
 
 def _vision_models():
@@ -449,7 +449,9 @@ def _ask_vision(image_url, context, log):
         "Is this photo an accurate, non-misleading picture for this topic? It must clearly show the main subject: "
         "the named person (the right person), the named place/building/organisation, or the exact kind of object "
         "(e.g. an Indian mixer grinder, not a coffee maker). Say false for: a different person or object type, an "
-        "unrelated scene, a cartoon/caricature/meme, a logo or text-only image, or anything that could mislead readers. "
+        "unrelated scene, a cartoon/caricature/meme, a text-only image, or anything that could mislead readers. "
+        "A company/app/organisation logo, its office or its product IS fine when the story is mainly about that company/app/organisation (news sites do this). "
+        "A photo of the city, country, building or institution where the story happens is fine as a last resort. "
         "A photo of the story's main place, organisation, product, vehicle or setting is fine when it clearly relates "
         "(e.g. a container port for a trade-deal story, the space station for an astronaut story, the company's "
         "scooter for an EV company story). A generic photo is fine only if it clearly shows the topic's main thing. "
@@ -753,14 +755,16 @@ def _pixabay(q, key, log):
 
 
 def _find_photo(query, log, title=None, sensitive=False, subject=None):
-    subject = (subject or "").strip()
+    subjects = [x.strip() for x in (subject if isinstance(subject, list) else [subject or ""]) if x and x.strip()]
+    subject = subjects[0] if subjects else ""
     if title and (subject or not sensitive):  # official government photo of the same event, when PIB has one
         photo = pib_photo(title, subject, log)
         if photo:
             return _take(photo)
-    if subject:  # the story's real subject (allowed for sensitive stories too; tragedies never call this): a place, building, organisation, animal or person
-        photo = _wiki_lead(subject, log) or _commons(subject, log, topic=True) or \
-            (_openverse(subject, log, need_all=subject.split()) if len(subject.split()) > 1 else None)  # one word ('Meta') is too vague for Openverse
+    # the story's real subjects, most specific first (allowed for sensitive stories too; tragedies never call this)
+    for sub in subjects[:-1] if len(subjects) > 1 else subjects:
+        photo = _wiki_lead(sub, log) or _commons(sub, log, topic=True) or \
+            (_openverse(sub, log, need_all=sub.split()) if len(sub.split()) > 1 else None)  # one word ('Meta') is too vague for Openverse
         if photo:
             return _take(photo)
     if title and not sensitive:  # people named in the headline (the AI check makes sure it is the right person)
@@ -771,12 +775,10 @@ def _find_photo(query, log, title=None, sensitive=False, subject=None):
             if photo:
                 return _take(photo)
     query = (query or "").strip()
-    if not query:
-        return None
     unsplash = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
     pexels = os.environ.get("PEXELS_API_KEY", "").strip()
     pixabay = os.environ.get("PIXABAY_API_KEY", "").strip()
-    for q in _queries(query):
+    for q in (_queries(query) if query else []):
         photo = _nasa(q, log)
         if photo:
             return _take(photo)
@@ -799,5 +801,10 @@ def _find_photo(query, log, title=None, sensitive=False, subject=None):
             photo = _commons_search(q, log, topic=True)
             if photo:
                 return _take(photo)
+    if len(subjects) > 1:  # last resort, like news sites: the place/institution where it happened
+        broad = subjects[-1]
+        photo = _wiki_lead(broad, log) or _commons(broad, log, topic=True)
+        if photo:
+            return _take(photo)
     log("  image: no photo clearly matches — headline card will be used")
     return None
