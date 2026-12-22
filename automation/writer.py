@@ -26,9 +26,10 @@ STRICT RULES:
 
 LIKHNE KA ANDAAZ (sabse zaroori — post insaan ki likhi lage, template jaisi nahi):
 A. Pehli 1-2 line mein sabse badi baat + reader ke liye uska matlab. "...ka intezar kiya ja raha hai" jaisi feeki shuruaat NAHI.
-B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
+B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara, sankalan, kadam uthaya, aatmanirbhar (galat jagah), flashpoint" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
 C. Chhote paragraph: 1-3 sentence. Beech-beech mein ek line ka zor wala paragraph bhi chalega. Har section ek jaisa na dikhe.
 D. Har daave ke saath number, naam ya example (source se). "Kaafi badha" nahi, "12% badha".
+D2. English shabd ka Hindi anuvaad karke bracket mein English mat do ("khud se sankalan (cognizance)" galat); seedha woh shabd likho jo log bolte hain ("khud notice liya").
 E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
 F. Headline mein EK main baat (3 khabrein ek saath nahi). Clickbait nahi, par seedhi aur dilchasp.
 G. Filler shabd nahi: "bada khulasa", "ahem bhumika", "gaur karna zaroori", "is lekh mein hum jaanenge", "aaiye jaante hain", "nishkarsh".
@@ -74,7 +75,7 @@ STRICT RULES:
 
 LIKHNE KA ANDAAZ (sabse zaroori — post insaan ki likhi lage, template jaisi nahi):
 A. Pehli 1-2 line mein sabse badi baat + reader ke liye uska matlab. "...ka intezar kiya ja raha hai" jaisi feeki shuruaat NAHI.
-B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
+B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara, sankalan, kadam uthaya, aatmanirbhar (galat jagah), flashpoint" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
 C. Chhote paragraph: 1-3 sentence. Beech-beech mein ek line ka zor wala paragraph bhi chalega. Har section ek jaisa na dikhe.
 D. Har daave ke saath number, naam ya example (source se). "Kaafi badha" nahi, "12% badha".
 E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
@@ -191,7 +192,7 @@ STRICT RULES:
 
 LIKHNE KA ANDAAZ (sabse zaroori — post insaan ki likhi lage, template jaisi nahi):
 A. Pehli 1-2 line mein sabse badi baat + reader ke liye uska matlab. "...ka intezar kiya ja raha hai" jaisi feeki shuruaat NAHI.
-B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
+B. Bol-chaal ki Hinglish, jaise dost WhatsApp par samjhata hai. Sarkari/kitaabi Hindi NAHI: "aayojit, vishesh, aashwasan, pradarshan, silsile, sammanit, uparokt, tatha, evam, hetu, dwara, sankalan, kadam uthaya, aatmanirbhar (galat jagah), flashpoint" ki jagah "hoga, khaas, bharosa diya, khel/performance, isi wajah se, izzat di, aur, ke liye, ne".
 C. Chhote paragraph: 1-3 sentence. Beech-beech mein ek line ka zor wala paragraph bhi chalega. Har section ek jaisa na dikhe.
 D. Har daave ke saath number, naam ya example (source se). "Kaafi badha" nahi, "12% badha".
 E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
