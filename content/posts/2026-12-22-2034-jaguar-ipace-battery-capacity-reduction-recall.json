@@ -1,0 +1,82 @@
+{
+  "type": "news",
+  "slug": "jaguar-ipace-battery-capacity-reduction-recall",
+  "title": "Jaguar I-Pace ki battery capacity permanently hui kam, fires rokne ka faisla",
+  "summary": "Jaguar ne aag lagne ke khatre ko dekhte hue kareeb 18,000 I-Pace electric SUVs ki battery capacity hamesha ke liye 10% kam karne ka faisla kiya hai.",
+  "category": "auto",
+  "date": "2026-12-22T20:34:18+05:30",
+  "key_points": [
+    "Software update ke zariye battery charging ko 90% par cap kar diya gaya hai",
+    "JLR ke mutabiq yeh kadam high-voltage battery mein thermal overload aur fire risk bachane ke liye hai",
+    "Zyaada chalne wali gadiyon ki range aage chalkar aur zyada kam ho sakti hai",
+    "Is faisle se gadi ke resale value aur depreciation par bhi asar pad raha hai"
+  ],
+  "sections": [
+    {
+      "heading": "Kyun liya gaya yeh bada faisla?",
+      "paragraphs": [
+        "Jaguar ne duniya bhar mein apni 18,000 I-Pace electric SUVs ke liye ek naya global safety recall H572 jaari kiya hai. Iske tehat gadiyon ki usable battery capacity ko hamesha ke liye kam kiya ja raha hai, jisse ki battery aag pakadne ke khatre se puri tarah bach sake. Affected vehicles ko ek software update mil raha hai jo battery charging ko 90% par cap kar deta hai.",
+        "Pehle company ne ise ek temporary safety measure bataya tha aur software update ke zariye charging ko 90% par rokne ko kaha tha. Saath hi, owners ko gadiyan buildings se door park karne ki salah di gayi thi kyunki high-voltage battery packs mein thermal overload aur smoke ka risk tha. Lekin ab company ne maan liya hai ki battery ki usable capacity ko permanent taur par restrict karna hi fire risk ko hatane ka sabse asardar tareeqa hai.",
+        "JLR ka kehna hai ki LG Energy Solution Co ke cells ke folded anode tabs ki wajah se internal short circuits ka khatra ho sakta hai. Saare purane preventive updates ke baad bhi jab risk bana raha, tab jaakar yeh permanent kadam uthaya gaya hai. Is badlaav ke baad gadi ke battery display par bhi naya limit dikhega, jahan purani 90% wali limit ki jagah naya reduced maximum capacity 100% ke roop mein dikhayi dega."
+      ]
+    },
+    {
+      "heading": "High-mileage gadiyon par padega aur zyada asar",
+      "paragraphs": [
+        "Jin gadiyon ne bahut lambi doori tay kar li hai, unke owners ke liye pareshani aur bhi zyada badh gayi hai. JLR ke mutabiq, aisi gadiyon ki battery capacity waqt ke saath aur bhi dheere-dheere kam hogi.",
+        "Agar gadi 150,000 miles yaani 241,402 km chal chuki hai, toh 90% ki yeh limit aur bhi ghatne lagegi. Jab gadi 330,000 miles yaani 531,084 km tak pahunchegi, toh usable capacity original capacity ki sirf 80% reh jayegi.",
+        "- Gadi ka display naye reduced maximum capacity ko 100% dikhayega\n- Purani 90% wali limit ki jagah ab naya cap hi full charge mana jayega\n- Iska matlab yeh hai ki car ki displayed 100% charge mein pehle ke mukable kam energy hogi"
+      ]
+    },
+    {
+      "heading": "Owners ka gussa aur resale value par asar",
+      "paragraphs": [
+        "Is permanent faisle se I-Pace owners kaafi naraaz hain kyunki unhein us range ka access nahi mil raha jiske liye unhone paise diye the. Change.org par ek petition ko 2,600 se zyada signatures mil chuke hain, jisme owners ne proper battery fix, buyback ya gadi ki purani value ke hisaab se compensation ki maang ki hai.",
+        "Range ke alawa resale value aur depreciation ko lekar bhi chinta bani hui hai. Kuch online marketplaces aur Kelly Blue Book ke anusar, is recall ki wajah se affected gadiyon ki value mein badi giraawat aa sakti hai jahan gadi apni original MSRP value ka 80% tak lose kar sakti hai. Saath hi ek 2025 depreciation study ke mutabiq I-Pace 5 saal mein 72.2% tak depreciate ho chuki hai.",
+        "Bharat mein bhi Jaguar ne 2021 mein I-Pace ko Rs 1.06 crore ki shuruaati ex-showroom keemat par launch kiya tha jo 2024 tak bikti rahi, halanki abhi yeh saaf nahi hai ki yeh recall India wali gadiyon par bhi lagu hota hai ya nahi."
+      ]
+    },
+    {
+      "heading": "Aage kya hoga",
+      "paragraphs": [
+        "Yeh naya safety recall aur software fix ek aise waqt par aaya hai jab Jaguar apni purane daur ko chhodkar naye all-electric era ki taraf badh rahi hai aur Type 01 electric car lane ki taiyari mein hai. Land Rover bhi electric Range Rover launch karne ki planning kar raha hai.",
+        "Aise mein kabhi 'World Car Of The Year' ka khitab paane wali I-Pace ke owners ke liye yeh battery-cap wala faisla kafi nirashajanak raha hai. Dekhna yeh hoga ki company owners ke protest aur petition par kya aage aadhikarik kadam uthati hai."
+      ]
+    }
+  ],
+  "why_it_matters": "- Agar aapke paas Jaguar I-Pace hai, toh aapki gadi ki driving range permanently 10% kam ho jayegi\n- Gadi ki resale value aur market price par bada asar pad sakta hai",
+  "faq": [
+    {
+      "q": "Jaguar I-Pace ki battery capacity kyun kam ki ja rahi hai?",
+      "a": "Battery mein thermal overload aur aag lagne ke khatre ko rokne ke liye Jaguar ne yeh permanent safety step liya hai."
+    },
+    {
+      "q": "Kitni gadiyon par yeh recall lagu hota hai?",
+      "a": "Yeh global safety recall lagbhag 18,000 I-Pace electric SUVs par lagu hota hai jo 2019 se 2021 ke beech bani hain."
+    },
+    {
+      "q": "Kya zyada chalne wali gadiyon par koi alag rule hai?",
+      "a": "Haan, bohot zyada chal chuki I-Pace gadiyon ki capacity waqt ke saath 80% tak ghat sakti hai."
+    }
+  ],
+  "products": [],
+  "sensitive": true,
+  "generated_by": "gemini-3.5-flash-lite",
+  "image_query": "electric SUV charging station",
+  "photo_subject": "Jaguar I-Pace",
+  "source": {
+    "name": "CarToq",
+    "url": "https://www.cartoq.com/car-news/jaguar-i-pace-battery-capacity-reduced-fire-recall/"
+  },
+  "also_reported_by": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2018_Jaguar_I-Pace_EV400_AWD_Front.jpg/1280px-2018_Jaguar_I-Pace_EV400_AWD_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Jaguar I-Pace",
+  "image_credit": {
+    "name": "Vauxford",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_Jaguar_I-Pace_EV400_AWD_Front.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
+}

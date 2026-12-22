@@ -27,5 +27,21 @@
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
   "image_query": "stage comedy performance audience",
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Bhuvan Bam",
+    "Ambika Soni",
+    "India"
+  ],
+  "photo_subject": "Bhuvan Bam",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ambika_Soni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Ambika Soni",
+  "image_credit": {
+    "name": "World Economic Forum from Cologny, Switzerland",
+    "url": "https://commons.wikimedia.org/wiki/File:Ambika_Soni.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 2.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
