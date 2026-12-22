@@ -190,6 +190,8 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    if (ROOT / "content" / "posts" / "img").exists():  # our own copies of photos (Pixabay etc.)
+        shutil.copytree(ROOT / "content" / "posts" / "img", OUT / "img")
     (OUT / ".nojekyll").write_text("")
     if cfg.get("indexnow_key"):  # IndexNow (Bing, Yandex...) proves site ownership with this file
         (OUT / f"{cfg['indexnow_key']}.txt").write_text(cfg["indexnow_key"])
@@ -230,7 +232,7 @@ def build():
         for sec in p.get("sections", []):
             if sec.get("image") and not sec.get("image_product"):
                 sec["focal"] = focal.focal(sized(sec["image"], 480))
-        p["share_image"] = p.get("image") or (cfg["base_url"] + f"/cards/{p['slug']}.png" if card else None)
+        p["share_image"] = (cfg["base_url"] + p["image"] if (p.get("image") or "").startswith("/") else p.get("image")) or (cfg["base_url"] + f"/cards/{p['slug']}.png" if card else None)
 
     focal.save()
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))

@@ -676,6 +676,79 @@ def _wiki_lead(name, log):
     return ph
 
 
+# --- NASA Image Library: US-government photos (public domain), for space/science stories; no key needed ---
+_SPACE = re.compile(r"\b(space|rocket|isro|nasa|moon|lunar|mars|satellite|astronaut|launch|galaxy|planet|comet|"
+                    r"eclipse|asteroid|orbit|spacex|telescope|chandrayaan|gaganyaan|aditya|meteor|solar)\b", re.I)
+
+
+def _nasa(q, log):
+    if not _SPACE.search(q):
+        return None
+    try:
+        r = requests.get("https://images-api.nasa.gov/search", params={"q": q, "media_type": "image"},
+                         timeout=20, headers={"User-Agent": UA})
+        items = r.json()["collection"]["items"][:8]
+    except Exception as e:
+        log(f"  image: NASA error {e}")
+        return None
+    for it in items:
+        d = (it.get("data") or [{}])[0]
+        href = ((it.get("links") or [{}])[0]).get("href", "")
+        if not href or "logo" in (d.get("title", "") + " ".join(d.get("keywords") or [])).lower():
+            continue
+        url = href.replace("~thumb.", "~large.")
+        if not _fresh(url):
+            continue
+        ph = {"image": url, "image_alt": d.get("title", q)[:150],
+              "image_credit": {"name": d.get("photographer") or d.get("center") or "NASA",
+                               "url": f"https://images.nasa.gov/details/{d.get('nasa_id', '')}",
+                               "site": "NASA (public domain)", "site_url": "https://images.nasa.gov"}}
+        if _vision_ok(ph, log, d.get("title", "")):
+            log(f"  image: NASA photo for '{q}'")
+            return ph
+    return None
+
+
+# --- Pixabay: free for commercial use, no attribution needed; images must be saved on our own server
+#     (no hotlinking), so they go into content/posts/img and are served from /img/ ---
+IMG_DIR = Path(__file__).resolve().parent.parent / "content" / "posts" / "img"
+
+
+def _pixabay(q, key, log):
+    try:
+        r = requests.get("https://pixabay.com/api/", timeout=20, params={
+            "key": key, "q": q[:100], "image_type": "photo", "safesearch": "true", "per_page": 10, "min_width": 1000})
+        hits = r.json().get("hits", [])
+    except Exception as e:
+        log(f"  image: Pixabay error {e}")
+        return None
+    for h in hits:
+        url = h.get("largeImageURL") or h.get("webformatURL")
+        fname = f"pixabay-{h.get('id')}.jpg"
+        if not url or not _fresh("/img/" + fname):
+            continue
+        ph = {"image": url, "image_alt": (h.get("tags") or q)[:150],
+              "image_credit": {"name": h.get("user") or "Pixabay", "url": h.get("pageURL") or "https://pixabay.com",
+                               "site": "Pixabay", "site_url": "https://pixabay.com"}}
+        if not _vision_ok(ph, log, h.get("tags", "")):
+            continue
+        try:  # keep our own copy (Pixabay does not allow permanent hotlinking)
+            from PIL import Image
+            import io
+            raw = requests.get(url, timeout=30).content
+            im = Image.open(io.BytesIO(raw)).convert("RGB")
+            im.thumbnail((1280, 1280))
+            IMG_DIR.mkdir(parents=True, exist_ok=True)
+            im.save(IMG_DIR / fname, "JPEG", quality=82)
+        except Exception as e:
+            log(f"  image: Pixabay save error {e}")
+            continue
+        ph["image"] = "/img/" + fname
+        log(f"  image: Pixabay photo for '{q}' by {ph['image_credit']['name']}")
+        return ph
+    return None
+
+
 def _find_photo(query, log, title=None, sensitive=False, subject=None):
     subject = (subject or "").strip()
     if title and (subject or not sensitive):  # official government photo of the same event, when PIB has one
@@ -698,13 +771,21 @@ def _find_photo(query, log, title=None, sensitive=False, subject=None):
         return None
     unsplash = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
     pexels = os.environ.get("PEXELS_API_KEY", "").strip()
+    pixabay = os.environ.get("PIXABAY_API_KEY", "").strip()
     for q in _queries(query):
+        photo = _nasa(q, log)
+        if photo:
+            return _take(photo)
         if unsplash and not RATE_LIMITED:
             photo = _unsplash(q, unsplash, log)
             if photo:
                 return _take(photo)
         if pexels:
             photo = _pexels(q, pexels, log)
+            if photo:
+                return _take(photo)
+        if pixabay:
+            photo = _pixabay(q, pixabay, log)
             if photo:
                 return _take(photo)
         photo = _openverse(q, log)
