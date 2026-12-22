@@ -26,5 +26,20 @@
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
   "image_query": "airport departure terminal interior view",
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Kuala Lumpur International Airport",
+    "Nepal"
+  ],
+  "photo_subject": "Kuala Lumpur International Airport",
+  "image": "https://live.staticflickr.com/3888/18980521951_881c254279_b.jpg",
+  "image_alt": "Airbus A380 (Malaysia Airlines) - Kuala Lumpur International Airport",
+  "image_credit": {
+    "name": "Jorge Lascar",
+    "url": "https://www.flickr.com/photos/8721758@N06/18980521951",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/8721758@N06/18980521951"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

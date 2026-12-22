@@ -30,5 +30,21 @@
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
   "image_query": "Indian Parliament House interior chamber",
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Kanimozhi",
+    "Supriya Sule",
+    "Parliament of India"
+  ],
+  "photo_subject": "Kanimozhi",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kanimozhi_Karunanidhi_01.jpg/1280px-Kanimozhi_Karunanidhi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Kanimozhi",
+  "image_credit": {
+    "name": "Kalaignarist",
+    "url": "https://commons.wikimedia.org/wiki/File:Kanimozhi_Karunanidhi_01.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -1,137 +1,122 @@
-19:30:57 feed ok   The Hindu (india): 40 recent items
-19:30:57 feed ok   Times of India (india): 37 recent items
-19:30:57 feed ok   Hindustan Times (india): 40 recent items
-19:30:58 feed ok   NDTV (india): 20 recent items
-19:30:58 feed ok   India Today (india): 35 recent items
-19:30:58 feed ok   BBC News (world): 14 recent items
-19:30:58 feed ok   The Hindu (world): 12 recent items
-19:30:58 feed ok   Al Jazeera (world): 25 recent items
-19:30:58 feed ok   Hindustan Times (world): 40 recent items
-19:30:58 feed ok   BBC News (world): 9 recent items
-19:30:59 feed ok   Gadgets 360 (tech): 29 recent items
-19:30:59 feed ok   The Hindu (tech): 6 recent items
-19:30:59 feed ok   Hindustan Times (tech): 4 recent items
-19:30:59 feed ok   Mint (tech): 8 recent items
-19:30:59 feed ok   BBC News (tech): 3 recent items
-19:30:59 feed ok   Mint (business): 13 recent items
-19:31:00 feed ok   Economic Times (business): 39 recent items
-19:31:00 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:00 feed ok   BBC News (business): 8 recent items
-19:31:00 feed ok   ESPNcricinfo (sports): 11 recent items
-19:31:01 feed ok   The Hindu (sports): 17 recent items
-19:31:01 feed ok   Times of India (sports): 18 recent items
-19:31:01 feed ok   Hindustan Times (sports): 3 recent items
-19:31:01 feed ok   The Hindu (entertainment): 8 recent items
-19:31:01 feed ok   Hindustan Times (entertainment): 34 recent items
-19:31:01 feed ok   NDTV (entertainment): 31 recent items
-19:31:01 feed ok   Times of India (entertainment): 20 recent items
-19:31:02 feed ok   News18 (entertainment): 31 recent items
-19:31:02 feed ok   ET Auto (auto): 1 recent items
-19:31:04 feed ok   Rushlane (auto): 8 recent items
-19:31:04 feed ok   CarToq (auto): 12 recent items
-19:31:04 feed ok   Gaadiwaadi (auto): 8 recent items
-19:31:04 feed ok   Hindustan Times (viral): 14 recent items
-19:31:05 feed ok   NDTV (viral): 14 recent items
-19:31:06 feed ok   News18 (viral): 26 recent items
-19:31:06 feed ok   The Better India (viral): 6 recent items
-19:31:06 collected 684 items from 36 feeds
-19:31:08   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-19:31:10   vision: OK  (Meta headquarters building aerial view) for 'Government Ne Meta Officials Ko Phir Bulaya: Facebook Aur In'
-19:31:10   image: Wikipedia main photo of 'Meta Platforms' (CC BY-SA 4.0) by InvadingInvader
-19:31:11   image: no free Commons photo for 'Zaigham Siyali'
-19:31:13   image: no matching Unsplash photo for 'camel trek desert UAE'
-19:31:14   vision: NO  (Tourists riding camels in the desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
-19:31:16   vision: NO  (two women riding camels in desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
-19:31:17   vision: NO  (camels in a desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
-19:31:21   vision: NO  (desert landscape with dead trees and tourists) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
-19:31:21   vision: could not check https://pixabay.com/get/gb4d1dfd50b2277888cc39e05a4f9d8477560af93f39cf7dcfe44b59 — skipped
-19:31:21   vision: could not check https://pixabay.com/get/gac4a66e4dbc1d9e6f102d9176073c1008a8063a86050f90f0613af9 — skipped
-19:31:21   vision: could not check https://pixabay.com/get/g510d195421076a096268279d9597a7951ad4e9aadb9344dcb8d7f9d — skipped
-19:31:21   vision: could not check https://pixabay.com/get/gd1b8572b88ad36298703d34fad90a197fded9ca9b55c5d4307aab6e — skipped
-19:31:22   image: no matching Unsplash photo for 'camel trek'
-19:31:22   image: no free Commons photo for 'United Arab Emirates'
-19:31:22   image: no photo clearly matches — headline card will be used
-19:31:25   vision: NO  (a female musician playing a guitar) for 'Coldplay Concert Backlash: Jasleen Royal Ne Khola Panic Atta'
-19:31:26   image: no free Commons photo for 'Jasleen Royal'
-19:31:26   vision: could not check https://api.openverse.org/v1/images/da9ddf36-79ef-424e-a98d-d06a20713dc6/thumb/ — skipped
-19:31:29   vision: NO  (Coldplay band members performing on stage) for 'Coldplay Concert Backlash: Jasleen Royal Ne Khola Panic Atta'
-19:31:29   image: no free Commons photo for 'Coldplay'
-19:31:31   vision: NO  (Bandra Worli Sea Link in Mumbai) for 'Coldplay Concert Backlash: Jasleen Royal Ne Khola Panic Atta'
-19:31:31   image: no free Commons photo for 'Mumbai'
-19:31:31   image: no photo clearly matches — headline card will be used
-19:31:34   vision: OK  (JSW office building in India) for 'JSW Chery Q Electric Hatchback India Mein 2027 Tak Hogi Laun'
-19:31:34   image: Wikipedia main photo of 'JSW Group' (CC BY-SA 2.0) by JSW Group
-19:31:48   vision: OK  (Toa Payoh MRT station exit in Singapore) for 'Singapore MRT Train Delayed: 63-Year-Old Woman Objects To Ou'
-19:31:48   image: Wikipedia main photo of 'Mass Rapid Transit (Singapore)' (CC BY-SA 4.0) by ZKang123
-19:31:49   image: no free Commons photo for 'Microsoft Azure'
-19:32:51   vision: could not check https://api.openverse.org/v1/images/3dcbbc3d-068b-40fc-91e2-f15f10bd82a3/thumb/ — skipped
-19:32:51   vision: could not check https://api.openverse.org/v1/images/8f88f0f9-a489-4c4b-97bd-6505e2511bc1/thumb/ — skipped
-19:32:59   vision: OK  (an IndiGo airplane) for 'Microsoft Azure Outage: IndiGo Grounds 280+ Flights, Meta Ap'
-19:32:59   image: Wikipedia main photo of 'IndiGo' (CC BY-SA 2.0) by BriYYZ from Toronto, Canada
-19:33:01   image: no free Commons photo for 'Meta Platforms'
-19:33:01   vision: could not check https://api.openverse.org/v1/images/b33ff932-f665-4e87-ae66-464ce247a7fc/thumb/ — skipped
-19:33:01   image: no free Commons photo for 'WhatsApp'
-19:33:04   vision: NO  (Wikipedia Instagram profile page) for 'Meta Outage: WhatsApp, Instagram Aur Facebook Down, Users Pa'
-19:33:04   image: no free Commons photo for 'Instagram'
-19:33:04   image: no photo clearly matches — headline card will be used
-19:33:18   vision: OK  (Vandalur Zoo entrance sign) for 'Vandalur Zoo Tiger Recapture: 8 Din Ka Massive Search Operat'
-19:33:18   image: Wikipedia main photo of 'Arignar Anna Zoological Park' (CC BY-SA 4.0) by Yakshitha
-19:33:22   vision: OK  (Ryanair passenger airplane in flight) for 'Airlines Data Breach Kya Hai? Ryanair Aur Wizz Air Hack Ka A'
-19:33:22   image: Wikipedia main photo of 'Ryanair' (CC BY-SA 2.0) by Anna Zvereva from Tallinn, Estonia
-19:33:28   image: no free Commons photo for 'Government of West Bengal'
-19:33:30   vision: NO  (two women sitting and speaking) for 'West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plat'
-19:33:32   vision: NO  (Mamata Banerjee and speaker at podium) for 'West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plat'
-19:33:34   vision: NO  (Mamata Banerjee and another woman) for 'West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plat'
-19:33:43   vision: NO  (Three people sitting at a table) for 'West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plat'
-19:33:46   vision: OK  (Mamata Banerjee speaking at a podium) for 'West Bengal Ki Gaadiyon Par 'WB' Ki Jagah 'PB-G' Number Plat'
-19:33:46   image: Openverse photo for 'Government of West Bengal' (CC BY 2.0) by Foreign and Commonwealth Office
-19:33:50   vision: NO  (city skyline at sunset) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-19:33:53   vision: NO  (busy traffic roundabout in city street) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-19:33:58   vision: OK  (Iconic Mall building decorated with lights at night) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
-19:33:58   image: Wikimedia Commons photo of 'Muzaffarpur' (CC0) by Muzaffarpur1947
-19:33:58   image: no free Commons photo for 'JSW Group'
-19:33:59   image: no free Commons photo for 'MG Motor India'
-19:34:00   image: no free Commons photo for 'India'
-19:34:00   image: no photo clearly matches — headline card will be used
-19:34:09   vision: OK  (Jensen Huang, Nvidia CEO) for 'Nvidia CEO Jensen Huang Ki Salary Bahi $1, Spy Scandal Aur F'
-19:34:09   image: Wikipedia main photo of 'Jensen Huang' (CC BY-SA 4.0) by Anderseidesvik
-19:34:10   same-story check error: Expecting ',' delimiter: line 1 column 59 (char 58)
-19:34:19   vision: NO  (Michael Waltz, not press secretary) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
-19:34:19   image: no free Commons photo for 'Mike Waltz'
-19:34:19   image: no photo clearly matches — headline card will be used
-19:34:21   vision: NO  (Lalu Prasad Yadav) for 'RJD Cross-Voting Vivad: Rohini Acharya Ne Pariwar Par Lagaye'
-19:34:22   image: no free Commons photo for 'Rohini Acharya'
-19:34:22   image: no free Commons photo for 'Rashtriya Janata Dal'
-19:34:22   vision: could not check https://api.openverse.org/v1/images/d387ad98-03a8-459a-a5a7-ed6c93c0b6ad/thumb/ — skipped
-19:34:26   vision: could not check https://upload.wikimedia.org/wikipedia/commons/9/99/Patna_high_court1.jpg?utm_so — skipped
-19:34:26   image: no free Commons photo for 'Patna'
-19:34:26   image: no photo clearly matches — headline card will be used
-19:34:34   vision: OK  (The United States Capitol building) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
-19:34:36   vision: OK  (Disha Patani posing in red) for 'Koffee With Karan 9: Disha Patani Ne Batayi Apne Baare Mein '
-19:34:40   vision: OK  (Kashmera Shah posing on a red carpet) for 'Kashmera Shah Ne Sunita Ahuja Ke Saath Khatam Ki 14 Saal Pur'
-19:34:40 howto: Running shoes kaise chunein — size aur cushioning
-19:34:43 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:45 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:46 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:50 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:50 gemini: all models busy — waiting 45s and trying once more
-19:35:38 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:39 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:42 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:00 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:00   howto error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:00 category queue (longest waiting first): auto, viral, entertainment, world, business, tech, sports, india
-19:36:02 SAME STORY as suv-sales-4-5m-segment-mahindra-dominates — no new post (update added)
-19:36:03 candidate (2 sources: CarToq, Rushlane): New VinFast Electric Cruiser Bike Patented In India
-19:36:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:18 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:20 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:22 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:36:22 gemini: all models busy — waiting 45s and trying once more
-19:37:08 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:37:11 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:37:13 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:37:51 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:37:51   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:37:51   Gemini unavailable — stopping this run; the story will be retried next run
-19:37:51 done: 0 published, 1 tried
+20:00:50 feed ok   The Hindu (india): 40 recent items
+20:00:50 feed ok   Times of India (india): 36 recent items
+20:00:50 feed ok   Hindustan Times (india): 40 recent items
+20:00:51 feed ok   NDTV (india): 20 recent items
+20:00:51 feed ok   India Today (india): 34 recent items
+20:00:51 feed ok   BBC News (world): 14 recent items
+20:00:51 feed ok   The Hindu (world): 11 recent items
+20:00:51 feed ok   Al Jazeera (world): 25 recent items
+20:00:52 feed ok   Hindustan Times (world): 40 recent items
+20:00:52 feed ok   BBC News (world): 9 recent items
+20:00:52 feed ok   Gadgets 360 (tech): 29 recent items
+20:00:52 feed ok   The Hindu (tech): 6 recent items
+20:00:52 feed ok   Hindustan Times (tech): 4 recent items
+20:00:53 feed ok   Mint (tech): 9 recent items
+20:00:53 feed ok   BBC News (tech): 3 recent items
+20:00:53 feed ok   Mint (business): 13 recent items
+20:00:53 feed ok   Economic Times (business): 39 recent items
+20:00:53 feed ok   The Hindu BusinessLine (business): 40 recent items
+20:00:53 feed ok   BBC News (business): 8 recent items
+20:00:54 feed ok   ESPNcricinfo (sports): 11 recent items
+20:00:54 feed ok   The Hindu (sports): 18 recent items
+20:00:54 feed ok   Times of India (sports): 18 recent items
+20:00:54 feed ok   Hindustan Times (sports): 2 recent items
+20:00:54 feed ok   The Hindu (entertainment): 8 recent items
+20:00:54 feed ok   Hindustan Times (entertainment): 34 recent items
+20:00:55 feed ok   NDTV (entertainment): 31 recent items
+20:00:55 feed ok   Times of India (entertainment): 20 recent items
+20:00:56 feed ok   News18 (entertainment): 30 recent items
+20:00:56 feed ok   ET Auto (auto): 1 recent items
+20:00:57 feed ok   Rushlane (auto): 8 recent items
+20:00:58 feed ok   CarToq (auto): 11 recent items
+20:00:58 feed ok   Gaadiwaadi (auto): 8 recent items
+20:00:58 feed ok   Hindustan Times (viral): 14 recent items
+20:00:59 feed ok   NDTV (viral): 14 recent items
+20:00:59 feed ok   News18 (viral): 28 recent items
+20:01:00 feed ok   The Better India (viral): 5 recent items
+20:01:00 collected 681 items from 36 feeds
+20:01:01   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+20:01:10   vision: NO  (Photo of Michael Waltz) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+20:01:11   image: no free Commons photo for 'Mike Waltz'
+20:01:13   image: no free Commons photo for 'White House Press Secretary'
+20:01:14   vision: could not check https://api.openverse.org/v1/images/a1e47979-5592-45ef-8f18-58f3172dab5c/thumb/ — skipped
+20:01:18   vision: NO  (White House press briefing with Jen Psaki) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+20:01:20   vision: NO  (Anthony Fauci speaking at a podium) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+20:01:21   vision: NO  (White House press briefing room with Karine Jean-Pierre) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+20:01:23   vision: NO  (person writing on paper at podium) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+20:01:38   vision: NO  (The White House) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+20:01:38   image: no free Commons photo for 'White House'
+20:01:38   image: no photo clearly matches — headline card will be used
+20:01:40   vision: NO  (Mike Waltz) for 'Donald Trump Ne UN Ambassador Mike Waltz Ko White House Ka P'
+20:01:49   vision: NO  (Mike Waltz and Maria Elvira Salazar) for 'Donald Trump Ne UN Ambassador Mike Waltz Ko White House Ka P'
+20:01:49   image: no free Commons photo for 'Mike Waltz'
+20:01:51   vision: OK  (Donald Trump) for 'Donald Trump Ne UN Ambassador Mike Waltz Ko White House Ka P'
+20:01:51   image: Wikipedia main photo of 'Donald Trump' (Public domain) by Daniel Torok
+20:01:58   image: no free Commons photo for 'Federal Bureau of Investigation'
+20:02:08   vision: NO  (an emergency response vehicle) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:09   vision: NO  (police truck on the street) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:12   vision: NO  (Black SUV on street) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:16   vision: NO  (FBI evidence response team truck) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:17   vision: NO  (police vehicle) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:26   vision: NO  (a white crisis negotiation van on street) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:36   vision: NO  (an armored vehicle in the street) for 'AI Tool Ke Zariye US Agencies Par Cyber Attack, Chinese Hack'
+20:02:37   vision: could not check https://api.openverse.org/v1/images/a7424af0-a9bf-4227-be61-5f237f68ee73/thumb/ — skipped
+20:02:37   image: no free Commons photo for 'Central Intelligence Agency'
+20:02:38   image: no free Commons photo for 'United States'
+20:02:38   image: no photo clearly matches — headline card will be used
+20:02:40   vision: OK  (John Bolton) for 'Classified Papers Mamle Mein Former US NSA John Bolton Ko 6 '
+20:02:40   image: Wikipedia main photo of 'John Bolton' (Public domain) by White House
+20:02:44   vision: OK  (Malad railway station board) for 'Mumbai Chemist Par Rs 55 Ki Dawa Rs 330 Mein Bechne Ka Aarop'
+20:02:44   image: Wikipedia main photo of 'Malad' (CC0) by Zorawar385
+20:02:58   vision: OK  (Kanimozhi Karunanidhi) for 'Delimitation Bill Par Congress Aur DMK Aamne-Saamne, Kanimoz'
+20:02:58   image: Wikipedia main photo of 'Kanimozhi' (CC BY-SA 4.0) by Kalaignarist
+20:03:25   vision: NO  (Kuala Lumpur International Airport terminal aerial view) for 'Kuala Lumpur Airport Par Window Frame Par Chadha Shirtless S'
+20:03:25   image: no free Commons photo for 'Kuala Lumpur International Airport'
+20:03:29   vision: NO  (Harrods teddy bear cart display) for 'Kuala Lumpur Airport Par Window Frame Par Chadha Shirtless S'
+20:03:31   vision: OK  (Malaysia Airlines airplane at Kuala Lumpur airport) for 'Kuala Lumpur Airport Par Window Frame Par Chadha Shirtless S'
+20:03:31   image: Openverse photo for 'Kuala Lumpur International Airport' (CC BY 2.0) by Jorge Lascar
+20:03:42   vision: OK  (Elon Musk) for 'Iran ne US forces ke khilaf kiya Starlink ka istemal, enrage'
+20:03:42   image: Wikipedia main photo of 'Elon Musk' (CC BY-SA 4.0) by Gage Skidmore
+20:03:53   vision: OK  (Eknath Shinde smiling in white shirt) for 'Delimitation Bill Ke Samarthan Mein Shiv Sena Ne Pass Kiya R'
+20:03:53   image: Wikipedia main photo of 'Eknath Shinde' (CC BY-SA 4.0) by Real96kmaratha
+20:03:57   vision: OK  (OpenAI headquarters building in San Francisco) for 'OpenAI Ne Apple Par Lagaya Trade Secrets Chori Karne Ka Aaro'
+20:03:57   image: Wikipedia main photo of 'OpenAI' (CC BY 4.0) by Coolcaesar
+20:04:12   vision: NO  (People holding balloons with text) for 'Tamil Nadu mein male government employees ke liye 15 din ki '
+20:04:12   image: no free Commons photo for 'Paternity leave'
+20:04:16   vision: NO  (a man and children walking in street) for 'Tamil Nadu mein male government employees ke liye 15 din ki '
+20:04:20   vision: NO  (a graffiti drawing of a train) for 'Tamil Nadu mein male government employees ke liye 15 din ki '
+20:04:22   vision: OK  (man holding baby while working on computer) for 'Tamil Nadu mein male government employees ke liye 15 din ki '
+20:04:22   image: Openverse photo for 'Paternity leave' (CC BY 2.0) by Ciphr Connect
+20:04:30   image: no free Commons photo for 'Women's Reservation Bill'
+20:04:30   image: no free Commons photo for 'Delimitation Commission of India'
+20:04:31   image: no free Commons photo for 'Parliament of India'
+20:04:31   image: no photo clearly matches — headline card will be used
+20:04:39   image: no free Commons photo for 'Hinglish'
+20:04:48   vision: OK  (internal components of a hard disk drive) for 'KhabarKaro par aapka swagat hai — trending khabar, seedhi bh'
+20:04:48   image: Wikipedia main photo of 'Digital media' (CC BY-SA 3.0) by SPBer
+20:04:56   vision: OK  (Meta headquarters building from above) for 'Government Ne Meta Officials Ko Phir Bulaya: Facebook Aur In'
+20:04:57 howto: School bag kaise chunein bachchon ke liye
+20:05:04 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:05:04 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:05:05 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:05:05 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:05:05 gemini: all models busy — waiting 45s and trying once more
+20:05:54 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:07:37   howto rejected: too thin (376 words, need 550)
+20:07:37 category queue (longest waiting first): auto, viral, entertainment, world, business, tech, sports, india
+20:07:42 candidate (2 sources: CarToq, Rushlane): New VinFast Electric Cruiser Bike Patented In India
+20:07:44 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+20:07:44 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+20:08:27   draft too short (346 words) - asking for a fuller version
+20:08:27 gemini: skipping models out of quota today: gemini-3.8-flash
+20:08:27 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:08:41   rejected (news): contains Devanagari (should be Roman Hinglish)
+20:08:49 candidate (2 sources: Gaadiwaadi, Rushlane): Toyota Innova HyCross Limo Launch Price Rs 19.99 L – For Taxi Segment
+20:08:50 gemini: skipping models out of quota today: gemini-3.8-flash
+20:08:51 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:08:53 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:08:53 gemini gemini-flash-latest attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+20:08:53 gemini gemini-flash-latest: daily quota used up — skipping it until the quota resets
+20:08:53   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+20:08:53   Gemini unavailable — stopping this run; the story will be retried next run
+20:08:53 done: 0 published, 2 tried

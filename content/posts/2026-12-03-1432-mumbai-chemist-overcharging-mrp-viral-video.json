@@ -28,5 +28,19 @@
   "generated_by": "gemini-3.8-flash",
   "image_query": "pharmacy medicines shelf",
   "image_removed": "mismatch",
-  "photo_subject": ""
+  "photo_subject": "Malad",
+  "photo_subjects": [
+    "Malad",
+    "Mumbai"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Malad_Station_Signage.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Malad",
+  "image_credit": {
+    "name": "Zorawar385",
+    "url": "https://commons.wikimedia.org/wiki/File:Malad_Station_Signage.png",
+    "site": "Wikimedia Commons, CC0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

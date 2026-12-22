@@ -27,5 +27,12 @@
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
   "image_query": "cybersecurity server computer room",
-  "vision_checked": true
+  "vision_checked": true,
+  "photo_subjects": [
+    "Federal Bureau of Investigation",
+    "Central Intelligence Agency",
+    "United States"
+  ],
+  "photo_subject": "Federal Bureau of Investigation",
+  "image_checked": true
 }
