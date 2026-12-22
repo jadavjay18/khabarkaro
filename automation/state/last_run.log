@@ -1,47 +1,58 @@
-12:01:08 feed ok   The Hindu (india): 40 recent items
-12:01:08 feed ok   Times of India (india): 39 recent items
-12:01:08 feed ok   Hindustan Times (india): 40 recent items
-12:01:08 feed ok   NDTV (india): 20 recent items
-12:01:09 feed ok   India Today (india): 30 recent items
-12:01:09 feed ok   BBC News (world): 8 recent items
-12:01:09 feed ok   The Hindu (world): 14 recent items
-12:01:09 feed ok   Al Jazeera (world): 25 recent items
-12:01:09 feed ok   Hindustan Times (world): 40 recent items
-12:01:09 feed ok   BBC News (world): 9 recent items
-12:01:10 feed ok   Gadgets 360 (tech): 6 recent items
-12:01:10 feed ok   The Hindu (tech): 5 recent items
-12:01:10 feed ok   Hindustan Times (tech): 0 recent items
-12:01:10 feed ok   Mint (tech): 5 recent items
-12:01:10 feed ok   BBC News (tech): 3 recent items
-12:01:10 feed ok   Mint (business): 12 recent items
-12:01:11 feed ok   Economic Times (business): 36 recent items
-12:01:11 feed ok   The Hindu BusinessLine (business): 40 recent items
-12:01:11 feed ok   BBC News (business): 7 recent items
-12:01:12 feed ok   ESPNcricinfo (sports): 6 recent items
-12:01:12 feed ok   The Hindu (sports): 8 recent items
-12:01:12 feed ok   Times of India (sports): 15 recent items
-12:01:12 feed ok   Hindustan Times (sports): 7 recent items
-12:01:12 feed ok   The Hindu (entertainment): 2 recent items
-12:01:12 feed ok   Hindustan Times (entertainment): 17 recent items
-12:01:12 feed ok   NDTV (entertainment): 5 recent items
-12:01:13 feed ok   Times of India (entertainment): 20 recent items
-12:01:13 feed ok   News18 (entertainment): 13 recent items
-12:01:14 feed ok   ET Auto (auto): 1 recent items
-12:01:14 feed ok   Rushlane (auto): 0 recent items
-12:01:15 feed ok   CarToq (auto): 4 recent items
-12:01:15 feed ok   Gaadiwaadi (auto): 3 recent items
-12:01:15 feed ok   Hindustan Times (viral): 6 recent items
-12:01:15 feed ok   NDTV (viral): 6 recent items
-12:01:17 feed ok   News18 (viral): 6 recent items
-12:01:17 feed ok   The Better India (viral): 3 recent items
-12:01:17 collected 501 items from 36 feeds
-12:01:18 guide: Best neckband earphones India mein (December 2026)
-12:01:19   amazon: 5 guide products for 'bluetooth neckband' (reviews not available)
-12:01:19 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-12:01:54   image: Unsplash photo for 'wireless neckband earphones' by Habib Dadkhah
-12:01:54   PUBLISHED guide: Best neckband earphones India mein (December 2026): Top wireless options -> 2026-12-22-1201-best-neckband-earphones-india.json (products: 5)
-12:01:54 howto: Wi-Fi router kaise chunein ghar ke liye
-12:01:54 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-12:02:00   howto rejected: too thin (515 words, need 550)
-12:02:00 category queue (longest waiting first): sports, india, auto, viral, entertainment, world, business
-12:02:00 done: 1 published, 0 tried
+14:31:02 feed ok   The Hindu (india): 40 recent items
+14:31:02 feed ok   Times of India (india): 38 recent items
+14:31:02 feed ok   Hindustan Times (india): 40 recent items
+14:31:02 feed ok   NDTV (india): 20 recent items
+14:31:03 feed ok   India Today (india): 32 recent items
+14:31:03 feed ok   BBC News (world): 10 recent items
+14:31:03 feed ok   The Hindu (world): 16 recent items
+14:31:03 feed ok   Al Jazeera (world): 25 recent items
+14:31:03 feed ok   Hindustan Times (world): 40 recent items
+14:31:04 feed ok   BBC News (world): 10 recent items
+14:31:04 feed ok   Gadgets 360 (tech): 13 recent items
+14:31:04 feed ok   The Hindu (tech): 6 recent items
+14:31:04 feed ok   Hindustan Times (tech): 1 recent items
+14:31:05 feed ok   Mint (tech): 6 recent items
+14:31:05 feed ok   BBC News (tech): 2 recent items
+14:31:05 feed ok   Mint (business): 12 recent items
+14:31:05 feed ok   Economic Times (business): 38 recent items
+14:31:05 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:05 feed ok   BBC News (business): 8 recent items
+14:31:06 feed ok   ESPNcricinfo (sports): 7 recent items
+14:31:06 feed ok   The Hindu (sports): 7 recent items
+14:31:07 feed ok   Times of India (sports): 16 recent items
+14:31:07 feed ok   Hindustan Times (sports): 5 recent items
+14:31:07 feed ok   The Hindu (entertainment): 3 recent items
+14:31:07 feed ok   Hindustan Times (entertainment): 23 recent items
+14:31:07 feed ok   NDTV (entertainment): 13 recent items
+14:31:07 feed ok   Times of India (entertainment): 20 recent items
+14:31:09 feed ok   News18 (entertainment): 19 recent items
+14:31:09 feed ok   ET Auto (auto): 1 recent items
+14:31:11 feed ok   Rushlane (auto): 3 recent items
+14:31:11 feed ok   CarToq (auto): 9 recent items
+14:31:14 feed ok   Gaadiwaadi (auto): 4 recent items
+14:31:14 feed ok   Hindustan Times (viral): 10 recent items
+14:31:14 feed ok   NDTV (viral): 7 recent items
+14:31:15 feed ok   News18 (viral): 14 recent items
+14:31:15 feed ok   The Better India (viral): 3 recent items
+14:31:15 collected 561 items from 36 feeds
+14:31:17   vision: OK  (boAt neckband earphones) for 'Best neckband earphones India mein (December 2026): Top wire'
+14:31:17   guide photos: Amazon product photos on 2026-12-22-1201-best-neckband-earphones-india.json (5 products)
+14:31:18 howto: Trimmer kaise chunein — beard, body aur battery
+14:31:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:19 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:26   howto rejected: too thin (508 words, need 550)
+14:31:26 category queue (longest waiting first): sports, india, auto, viral, entertainment, world, business
+14:31:29 candidate (2 sources: ESPNcricinfo, India Today): Kishan in line to lead India in ODI series against Zimbabwe
+14:33:04 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:33:47   amazon: card for 'cricket bat': Lifelong Cricket Bat | 28 Inches Plastic Cricket Bat for Sof
+14:33:48   amazon: card for 'cricket leather ball': SG Leather Cricket Ball Shield 20 Red
+14:33:49   amazon: card for 'cricket kit bag': GLS Dragon 2.0 Duffle Cricket Bag with 4 Bat Sleeve, Shoe Co
+14:33:49   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+14:33:55   vision: NO  (A stadium bell) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+14:33:57   vision: NO  (Eden Gardens cricket stadium in Kolkata) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+14:33:59   vision: NO  (empty cricket stadium seats) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+14:34:01   vision: NO  (Eden Garden Stadium map in Kolkata) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+14:34:03   vision: OK  (Eden Gardens cricket stadium in India) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+14:34:03   image: Wikimedia Commons photo of 'Eden Gardens' (CC BY-SA 4.0) by Hemang Rindani
+14:34:03   PUBLISHED news: India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Captain, BGT Camp Aur 20 Players Ka Pool  -> 2026-12-22-1433-ishan-kishan-lead-india-zimbabwe-odi-series-bgt-camp.json (products: 3, sensitive: False)
+14:34:03 done: 1 published, 1 tried
