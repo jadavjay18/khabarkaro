@@ -1,0 +1,72 @@
+{
+  "type": "news",
+  "slug": "us-imposes-100-percent-tariff-on-anthracite-coal",
+  "title": "US Ne Anthracite Coal Imports Par Lagaya 100% Tariff, Jaaniye Wajah",
+  "summary": "US President Donald Trump ne national security aur domestic steelmaking ko bachane ke liye foreign anthracite coal imports par 100% tariff ka elaan kiya hai, jo January 2027 se lagu hoga.",
+  "category": "business",
+  "date": "2026-12-22T09:32:23+05:30",
+  "key_points": [
+    "US President Donald Trump ne foreign anthracite coal imports par 100% tariff ka elaan kiya hai.",
+    "Yeh naye duties Section 232 of the Trade Expansion Act ke tahat 11 January 2027 se lagu hongi.",
+    "UK ke liye tariff 10% aur Japan, EU, South Korea jaise deshon ke liye 15% tak capped kiya gaya hai.",
+    "Yeh kadam domestic coal production aur steelmaking industry ko support dene ke liye uthaya gaya hai."
+  ],
+  "sections": [
+    {
+      "heading": "Kya Hai US President Trump Ka Naya Proclamation",
+      "paragraphs": [
+        "US President Donald Trump ne ek naye proclamation par sign kiya hai jiske tahat foreign countries se aane wale anthracite coal par 100% ka tariff lagaya jayega. White House ke mutabiq, yeh faisla national security ko dhyan mein rakh kar liya gaya hai kyunki iska istemaal domestic steelmaking mein hota hai aur isme unfairly low-priced foreign imports kaafi badh gaye hain.",
+        "Yeh naye rules 11 January 2027 ko subah 12:01 baje se lagu honge. Yeh tariffs pehle se lag rahe duties ke alag honge aur inhein Commerce Department ki investigation ke baad Section 232 of the Trade Expansion Act ke tahat jari kiya gaya hai. Proclamation mein kaha gaya hai ki US mein high-grade coal ki abundant supply hone ke bawajud saste foreign imports lagataar penetrate kar rahe hain."
+      ]
+    },
+    {
+      "heading": "Trading Partners Ke Liye Alag-Alag Tariffs Aur Caps",
+      "paragraphs": [
+        "Halanki 100% tariff ka elaan kiya gaya hai, lekin kuch khaas trading partners ke liye isme alag se caps rakhi gayi hain. Japan, South Korea, Taiwan, Switzerland, Liechtenstein aur European Union member states ke liye anthracite coal imports par tariff rate combined roop se 15% tak capped hoga. Wahi, United Kingdom se aane wale imports par 10% ka rate lagega.",
+        "Iske alawa, proclamation mein Commerce Secretary Howard Lutnick aur Trade Representative Jamieson Greer ko yeh nirdesh diya gaya hai ki woh trading partners ke sath baat-cheet karein taaki US national security concerns ko address kiya ja sake. Agar 180 dinon ke andar koi agreement nahi banta hai, toh aur bhi aage ke kadam uthaye ja sakte hain."
+      ]
+    },
+    {
+      "heading": "Domestic Industry Aur Pennsylvania Coal Sector Par Asar",
+      "paragraphs": [
+        "Yeh kadam Trump administration dwara coal sector ko support dene ke abhiyan ka ek aur naya hissa hai. Anthracite ek high-carbon content wala hard coal hai jo steelmills ke blast furnaces mein fuel ke roop mein convert hota hai. US mein iska production main roop se Pennsylvania state mein hota hai, jo ki ek political swing state bhi hai.",
+        "Trump administration ne pichle samay mein coal pollution par lagne wale regulations ko bhi kafi kam kiya hai aur thermal coal se chalne wale power plants ke un units ko chalu rakhne ke liye kadam uthaye hain jo band hone ki katha par the. Is sabhi ka maqsad domestic energy aur manufacturing base ko majboot karna hai."
+      ]
+    },
+    {
+      "heading": "Import Data Aur Aage Ke Halat",
+      "paragraphs": [
+        "Data ke anusar, US ne 2025 mein lagbhag 215,000 metric tons anthracite import kiya tha jiski value $43 million thi. Ismein Peru, China, Britain aur Canada shamil the. US import ka yeh ankda pichle kuch saalon mein kafi fluctuate hua hai, jaise 2024 mein 121,000 tons aur 2023 mein 423,000 tons import hua tha.",
+        "In sabhiimport aakadon ke bawajud, US abhi bhi anthracite ka net exporter bana hua hai kyunki yahan ki zyadatar demand domestic mines se hi poori hoti hai. State of Pennsylvania ke anusaar, 2025 mein wahan ka domestic anthracite production lagbhag 4.5 million tons raha tha, jo pichle saal ke mukable thoda kam hai."
+      ]
+    }
+  ],
+  "why_it_matters": "Yeh tariff aane wale samay mein international trade relations aur steel manufacturing cost ko prabhavit kar sakta hai. Halanki US mein import ki matra kam hai, lekin yeh policy local coal miners aur domestic industry ko bada political aur economic support dene ke liye design ki gayi hai.",
+  "faq": [
+    {
+      "q": "Anthracite coal imports par kitna tariff lagaya gaya hai?",
+      "a": "US ne anthracite coal imports par 100% ka tariff lagane ka elaan kiya hai, jo kuch deshon jaise UK ke liye 10% aur EU-Japan ke liye 15% tak capped hai."
+    },
+    {
+      "q": "Yeh naye tariffs kab se lagu honge?",
+      "a": "Yeh naye tariffs 11 January 2027 ko subah 12:01 baje Eastern Time se lagu honge."
+    },
+    {
+      "q": "Yeh faisla kis kanoon ke tahat liya gaya hai?",
+      "a": "Yeh tariffs Section 232 of the Trade Expansion Act ke tahat Commerce Department ki investigation ke baad jari kiye gaye hain."
+    }
+  ],
+  "products": [],
+  "sensitive": true,
+  "generated_by": "gemini-3.5-flash-lite",
+  "image_query": "coal mine industrial factory",
+  "photo_subject": "White House",
+  "source": {
+    "name": "The Hindu BusinessLine",
+    "url": "https://www.thehindubusinessline.com/news/world/trump-imposes-100-tariff-on-us-anthracite-coal-imports/article71843631.ece"
+  },
+  "also_reported_by": [
+    "Economic Times",
+    "Hindustan Times"
+  ]
+}

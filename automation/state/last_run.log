@@ -1,60 +1,54 @@
-07:00:49 feed ok   The Hindu (india): 40 recent items
-07:00:49 feed ok   Times of India (india): 35 recent items
-07:00:50 feed ok   Hindustan Times (india): 22 recent items
-07:00:50 feed ok   NDTV (india): 20 recent items
-07:00:50 feed ok   India Today (india): 32 recent items
-07:00:50 feed ok   BBC News (world): 11 recent items
-07:00:50 feed ok   The Hindu (world): 10 recent items
-07:00:50 feed ok   Al Jazeera (world): 25 recent items
-07:00:50 feed ok   Hindustan Times (world): 40 recent items
-07:00:51 feed ok   BBC News (world): 9 recent items
-07:00:51 feed ok   Gadgets 360 (tech): 1 recent items
-07:00:51 feed ok   The Hindu (tech): 1 recent items
-07:00:51 feed ok   Hindustan Times (tech): 1 recent items
-07:00:51 feed ok   Mint (tech): 2 recent items
-07:00:51 feed ok   BBC News (tech): 3 recent items
-07:00:51 feed ok   Mint (business): 17 recent items
-07:00:51 feed ok   Economic Times (business): 13 recent items
-07:00:52 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:00:52 feed ok   BBC News (business): 4 recent items
-07:00:52 feed ok   ESPNcricinfo (sports): 12 recent items
-07:00:52 feed ok   The Hindu (sports): 17 recent items
-07:00:52 feed ok   Times of India (sports): 12 recent items
-07:00:53 feed ok   Hindustan Times (sports): 7 recent items
-07:00:53 feed ok   The Hindu (entertainment): 2 recent items
-07:00:53 feed ok   Hindustan Times (entertainment): 8 recent items
-07:00:53 feed ok   NDTV (entertainment): 3 recent items
-07:00:53 feed ok   Times of India (entertainment): 16 recent items
-07:00:54 feed ok   News18 (entertainment): 18 recent items
-07:00:54 feed ok   ET Auto (auto): 0 recent items
-07:00:55 feed ok   Rushlane (auto): 0 recent items
-07:00:55 feed ok   CarToq (auto): 1 recent items
-07:00:55 feed ok   Gaadiwaadi (auto): 0 recent items
-07:00:55 feed ok   Hindustan Times (viral): 2 recent items
-07:00:56 feed ok   NDTV (viral): 3 recent items
-07:00:56 feed ok   News18 (viral): 3 recent items
-07:00:56 feed ok   The Better India (viral): 0 recent items
-07:00:56 collected 430 items from 36 feeds
-07:00:57 category queue (longest waiting first): sports, world, business, india, auto, viral, entertainment
-07:00:57 FOLLOW-UP SKIP (same story as us-senate-passes-china-chip-export-bills-nvidia): china, chip, export, exports, nvidia, passes, restrictions, scandal, tighten, wake
-07:00:57 SAFETY SKIP: British court sentences man to life for raping ex-wife in Pelicot-like case
-07:01:02 candidate (2 sources: Hindustan Times, The Hindu): U.S. House of Representative passes resolution recognising contributions of Indian-Americans
-07:01:03 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-07:01:06 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:01:06 gemini: all models busy — waiting 45s and trying once more
-07:01:51 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-07:01:56   draft too short (317 words) - asking for a fuller version
-07:01:56 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-07:02:09   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-07:02:17   vision: NO  (the us capitol building) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
-07:02:25   vision: NO  (United States Capitol building) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
-07:02:27   vision: NO  (US Capitol building at night) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
-07:02:35   vision: NO  (United States Capitol building) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
-07:02:37   vision: NO  (US Capitol Building) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
-07:02:37   image: no free Commons photo for 'United States Capitol'
-07:02:39   image: no matching Unsplash photo for 'US Capitol building Washington DC'
-07:02:40   image: no matching Unsplash photo for 'capitol washington'
-07:02:40   image: no photo clearly matches — headline card will be used
-07:02:40   PUBLISHED explainer: US House Resolution: Indian-Americans ka itihaas, yogdaan aur July ko Heritage Month banane ki maang samjhiye  -> 2026-12-22-0702-us-house-resolution-indian-americans.json (products: 0, sensitive: True)
-07:02:40 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-07:02:40 done: 1 published, 1 tried
+09:31:01 feed ok   The Hindu (india): 40 recent items
+09:31:01 feed ok   Times of India (india): 36 recent items
+09:31:01 feed ok   Hindustan Times (india): 27 recent items
+09:31:01 feed ok   NDTV (india): 20 recent items
+09:31:01 feed ok   India Today (india): 27 recent items
+09:31:02 feed ok   BBC News (world): 10 recent items
+09:31:02 feed ok   The Hindu (world): 12 recent items
+09:31:02 feed ok   Al Jazeera (world): 25 recent items
+09:31:02 feed ok   Hindustan Times (world): 40 recent items
+09:31:02 feed ok   BBC News (world): 9 recent items
+09:31:02 feed ok   Gadgets 360 (tech): 1 recent items
+09:31:02 feed ok   The Hindu (tech): 2 recent items
+09:31:02 feed ok   Hindustan Times (tech): 0 recent items
+09:31:03 feed ok   Mint (tech): 3 recent items
+09:31:03 feed ok   BBC News (tech): 3 recent items
+09:31:03 feed ok   Mint (business): 16 recent items
+09:31:03 feed ok   Economic Times (business): 18 recent items
+09:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
+09:31:03 feed ok   BBC News (business): 5 recent items
+09:31:04 feed ok   ESPNcricinfo (sports): 6 recent items
+09:31:04 feed ok   The Hindu (sports): 9 recent items
+09:31:04 feed ok   Times of India (sports): 16 recent items
+09:31:04 feed ok   Hindustan Times (sports): 11 recent items
+09:31:04 feed ok   The Hindu (entertainment): 0 recent items
+09:31:04 feed ok   Hindustan Times (entertainment): 10 recent items
+09:31:04 feed ok   NDTV (entertainment): 2 recent items
+09:31:04 feed ok   Times of India (entertainment): 16 recent items
+09:31:05 feed ok   News18 (entertainment): 13 recent items
+09:31:08 feed ok   ET Auto (auto): 1 recent items
+09:31:09 feed ok   Rushlane (auto): 0 recent items
+09:31:09 feed ok   CarToq (auto): 4 recent items
+09:31:09 feed ok   Gaadiwaadi (auto): 1 recent items
+09:31:09 feed ok   Hindustan Times (viral): 3 recent items
+09:31:10 feed ok   NDTV (viral): 3 recent items
+09:31:10 feed ok   News18 (viral): 1 recent items
+09:31:11 feed ok   The Better India (viral): 1 recent items
+09:31:11 collected 431 items from 36 feeds
+09:31:12 howto: Smart TV kaise chunein — size, resolution aur OS
+09:31:12 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:31:19   howto rejected: too thin (498 words, need 550)
+09:31:19 category queue (longest waiting first): business, india, auto, viral, entertainment, world
+09:31:21 candidate (7 sources: Al Jazeera, Economic Times, Hindustan Times, India Today, NDTV, The Hindu, Times of India): Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system
+09:31:22 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:31:23   rejected (news): model skipped: Yeh story ek active military conflict aur war zone se judi hai, jismein missiles aur drones ke istemaal ka zikr hai. Hamari safety guidelines ke mutabiq war, military conflict aur security crisis wali sensitive stories par skip true karna zaroori hai.
+09:31:25 candidate (3 sources: Economic Times, Hindustan Times, The Hindu BusinessLine): Trump imposes 100% tariff on US anthracite coal imports
+09:31:26 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:31:30   draft too short (301 words) - asking for a fuller version
+09:31:30 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:31:34 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:34 gemini: all models busy — waiting 45s and trying once more
+09:32:19 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:32:23   image: tragedy-related story — headline card only
+09:32:23   PUBLISHED news: US Ne Anthracite Coal Imports Par Lagaya 100% Tariff, Jaaniye Wajah  -> 2026-12-22-0932-us-imposes-100-percent-tariff-on-anthracite-coal.json (products: 0, sensitive: True)
+09:32:23 done: 1 published, 2 tried
