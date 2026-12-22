@@ -32,5 +32,15 @@
   "image_query": "indian parliament building",
   "image_removed": "mismatch",
   "photo_subject": "Parliament House New Delhi",
-  "vision_checked": true
+  "vision_checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sushil_Kumar_Shinde%2C_the_Deputy_Speaker_of_Lok_Sabha%2C_Shri_Kariya_Munda_and_other_dignitaries_after_paying_floral_tributes_to_Netaji_Subhas_Chandra_Bose_on_his_birth_anniversary%2C_at_Parliament_House_in_New_Delhi.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Parliament House New Delhi",
+  "image_credit": {
+    "name": "Ministry of Parliamentary Affairs",
+    "url": "https://commons.wikimedia.org/wiki/File:Sushil_Kumar_Shinde,_the_Deputy_Speaker_of_Lok_Sabha,_Shri_Kariya_Munda_and_other_dignitaries_after_paying_floral_tributes_to_Netaji_Subhas_Chandra_Bose_on_his_birth_anniversary,_at_Parliament_House_in_New_Delhi.jpg",
+    "site": "Wikimedia Commons, GODL-India",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

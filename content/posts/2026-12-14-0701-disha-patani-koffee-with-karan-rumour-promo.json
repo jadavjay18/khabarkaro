@@ -64,5 +64,15 @@
     "News18"
   ],
   "image_removed": "mismatch",
-  "photo_subject": "Disha Patani"
+  "photo_subject": "Disha Patani",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Disha_Patani_grace_the_premiere_of_Awarapan_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Disha Patani",
+  "image_credit": {
+    "name": "Bollywood Hungama",
+    "url": "https://commons.wikimedia.org/wiki/File:Disha_Patani_grace_the_premiere_of_Awarapan_2_(cropped).jpg",
+    "site": "Wikimedia Commons, CC BY 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

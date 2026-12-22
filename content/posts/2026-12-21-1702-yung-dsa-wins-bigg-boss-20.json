@@ -74,5 +74,15 @@
     "NDTV",
     "The Hindu"
   ],
-  "vision_checked": true
+  "vision_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bigg_boss_malayalam_season_8_.jip.jpg",
+  "image_alt": "Bigg boss malayalam season 8 .jip",
+  "image_credit": {
+    "name": "Niranjanwik75",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=192580156",
+    "site": "Wikimedia, CC BY 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=192580156"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -75,5 +75,15 @@
   },
   "also_reported_by": [
     "Hindustan Times"
-  ]
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "United States Capitol",
+  "image_credit": {
+    "name": "Martin Falbisoner",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+    "site": "Wikimedia Commons, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

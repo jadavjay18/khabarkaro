@@ -1,58 +1,109 @@
-14:31:02 feed ok   The Hindu (india): 40 recent items
-14:31:02 feed ok   Times of India (india): 38 recent items
-14:31:02 feed ok   Hindustan Times (india): 40 recent items
-14:31:02 feed ok   NDTV (india): 20 recent items
-14:31:03 feed ok   India Today (india): 32 recent items
-14:31:03 feed ok   BBC News (world): 10 recent items
-14:31:03 feed ok   The Hindu (world): 16 recent items
-14:31:03 feed ok   Al Jazeera (world): 25 recent items
-14:31:03 feed ok   Hindustan Times (world): 40 recent items
-14:31:04 feed ok   BBC News (world): 10 recent items
-14:31:04 feed ok   Gadgets 360 (tech): 13 recent items
-14:31:04 feed ok   The Hindu (tech): 6 recent items
-14:31:04 feed ok   Hindustan Times (tech): 1 recent items
-14:31:05 feed ok   Mint (tech): 6 recent items
-14:31:05 feed ok   BBC News (tech): 2 recent items
-14:31:05 feed ok   Mint (business): 12 recent items
-14:31:05 feed ok   Economic Times (business): 38 recent items
-14:31:05 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:05 feed ok   BBC News (business): 8 recent items
-14:31:06 feed ok   ESPNcricinfo (sports): 7 recent items
-14:31:06 feed ok   The Hindu (sports): 7 recent items
-14:31:07 feed ok   Times of India (sports): 16 recent items
-14:31:07 feed ok   Hindustan Times (sports): 5 recent items
-14:31:07 feed ok   The Hindu (entertainment): 3 recent items
-14:31:07 feed ok   Hindustan Times (entertainment): 23 recent items
-14:31:07 feed ok   NDTV (entertainment): 13 recent items
-14:31:07 feed ok   Times of India (entertainment): 20 recent items
-14:31:09 feed ok   News18 (entertainment): 19 recent items
-14:31:09 feed ok   ET Auto (auto): 1 recent items
-14:31:11 feed ok   Rushlane (auto): 3 recent items
-14:31:11 feed ok   CarToq (auto): 9 recent items
-14:31:14 feed ok   Gaadiwaadi (auto): 4 recent items
-14:31:14 feed ok   Hindustan Times (viral): 10 recent items
-14:31:14 feed ok   NDTV (viral): 7 recent items
-14:31:15 feed ok   News18 (viral): 14 recent items
-14:31:15 feed ok   The Better India (viral): 3 recent items
-14:31:15 collected 561 items from 36 feeds
-14:31:17   vision: OK  (boAt neckband earphones) for 'Best neckband earphones India mein (December 2026): Top wire'
-14:31:17   guide photos: Amazon product photos on 2026-12-22-1201-best-neckband-earphones-india.json (5 products)
-14:31:18 howto: Trimmer kaise chunein — beard, body aur battery
-14:31:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:31:19 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:31:26   howto rejected: too thin (508 words, need 550)
-14:31:26 category queue (longest waiting first): sports, india, auto, viral, entertainment, world, business
-14:31:29 candidate (2 sources: ESPNcricinfo, India Today): Kishan in line to lead India in ODI series against Zimbabwe
-14:33:04 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:33:47   amazon: card for 'cricket bat': Lifelong Cricket Bat | 28 Inches Plastic Cricket Bat for Sof
-14:33:48   amazon: card for 'cricket leather ball': SG Leather Cricket Ball Shield 20 Red
-14:33:49   amazon: card for 'cricket kit bag': GLS Dragon 2.0 Duffle Cricket Bag with 4 Bat Sleeve, Shoe Co
-14:33:49   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-14:33:55   vision: NO  (A stadium bell) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
-14:33:57   vision: NO  (Eden Gardens cricket stadium in Kolkata) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
-14:33:59   vision: NO  (empty cricket stadium seats) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
-14:34:01   vision: NO  (Eden Garden Stadium map in Kolkata) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
-14:34:03   vision: OK  (Eden Gardens cricket stadium in India) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
-14:34:03   image: Wikimedia Commons photo of 'Eden Gardens' (CC BY-SA 4.0) by Hemang Rindani
-14:34:03   PUBLISHED news: India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Captain, BGT Camp Aur 20 Players Ka Pool  -> 2026-12-22-1433-ishan-kishan-lead-india-zimbabwe-odi-series-bgt-camp.json (products: 3, sensitive: False)
-14:34:03 done: 1 published, 1 tried
+17:00:47 feed ok   The Hindu (india): 40 recent items
+17:00:47 feed ok   Times of India (india): 39 recent items
+17:00:48 feed ok   Hindustan Times (india): 40 recent items
+17:00:48 feed ok   NDTV (india): 20 recent items
+17:00:48 feed ok   India Today (india): 33 recent items
+17:00:48 feed ok   BBC News (world): 7 recent items
+17:00:48 feed ok   The Hindu (world): 15 recent items
+17:00:49 feed ok   Al Jazeera (world): 25 recent items
+17:00:49 feed ok   Hindustan Times (world): 40 recent items
+17:00:49 feed ok   BBC News (world): 9 recent items
+17:00:49 feed ok   Gadgets 360 (tech): 23 recent items
+17:00:49 feed ok   The Hindu (tech): 6 recent items
+17:00:49 feed ok   Hindustan Times (tech): 3 recent items
+17:00:50 feed ok   Mint (tech): 7 recent items
+17:00:50 feed ok   BBC News (tech): 1 recent items
+17:00:50 feed ok   Mint (business): 16 recent items
+17:00:50 feed ok   Economic Times (business): 39 recent items
+17:00:50 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:00:50 feed ok   BBC News (business): 8 recent items
+17:00:51 feed ok   ESPNcricinfo (sports): 10 recent items
+17:00:51 feed ok   The Hindu (sports): 9 recent items
+17:00:51 feed ok   Times of India (sports): 20 recent items
+17:00:51 feed ok   Hindustan Times (sports): 5 recent items
+17:00:52 feed ok   The Hindu (entertainment): 5 recent items
+17:00:52 feed ok   Hindustan Times (entertainment): 28 recent items
+17:00:52 feed ok   NDTV (entertainment): 22 recent items
+17:00:52 feed ok   Times of India (entertainment): 20 recent items
+17:00:53 feed ok   News18 (entertainment): 25 recent items
+17:00:53 feed ok   ET Auto (auto): 1 recent items
+17:00:55 feed ok   Rushlane (auto): 6 recent items
+17:00:55 feed ok   CarToq (auto): 10 recent items
+17:00:57 feed ok   Gaadiwaadi (auto): 7 recent items
+17:00:58 feed ok   Hindustan Times (viral): 13 recent items
+17:00:58 feed ok   NDTV (viral): 8 recent items
+17:00:59 feed ok   News18 (viral): 20 recent items
+17:00:59 feed ok   The Better India (viral): 5 recent items
+17:00:59 collected 625 items from 36 feeds
+17:01:00   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+17:01:02   vision: OK  (The United States Capitol building) for 'US House Resolution: Indian-Americans ka itihaas, yogdaan au'
+17:01:02   image: Wikipedia main photo of 'United States Capitol' (CC BY-SA 3.0) by Martin Falbisoner
+17:01:02   image: no free Commons photo for 'Bigg Boss'
+17:01:06   vision: NO  (Salman Khan, Bigg Boss logo, and singer) for 'Rapper Yung DSA Bane Bigg Boss 20 Ke Winner, Final Mein Qazi'
+17:01:07   image: Openverse photo for 'Bigg Boss' (CC BY 4.0) by Niranjanwik75
+17:01:07   image: no free Commons photo for 'Zaigham Siyali'
+17:01:08   image: no matching Unsplash photo for 'camel trek desert UAE'
+17:01:09   vision: NO  (tourists riding camels in a desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+17:01:12   vision: NO  (two tourists riding camels in a desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+17:01:14   vision: NO  (camels in a desert landscape) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+17:01:25   vision: NO  (Deadvlei desert landscape in Namibia) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+17:01:37   vision: NO  (a close-up of a camel) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+17:01:38   image: no matching Unsplash photo for 'camel trek'
+17:01:39   image: no photo clearly matches — headline card will be used
+17:01:47   vision: OK  (Harsh Goenka) for 'Harsh Goenka Ne Batayi Zindagi Ki 5 Zaroori Baatein: Social '
+17:01:47   image: Wikipedia main photo of 'Harsh Goenka' (CC BY-SA 4.0) by RX Mathew
+17:02:49   vision: OK  (Disha Patani posing in red dress) for 'Koffee With Karan 9: Disha Patani Ne Batayi Apne Baare Mein '
+17:02:49   image: Wikipedia main photo of 'Disha Patani' (CC BY 3.0) by Bollywood Hungama
+17:02:50   vision: NO  (classic cars parked in a museum) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+17:02:52   vision: NO  (row of parked cars in a lot) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+17:02:55   vision: NO  (car showroom with various luxury vehicles) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+17:02:56   vision: NO  (nissan cars in a modern showroom) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+17:03:00   vision: NO  (a car dealership showroom with vehicles) for 'Bihar Ke Mall Mein 16 Lakh Ki Car Ke Liye 7 Din Se Khade Hai'
+17:03:00   image: no matching Unsplash photo for 'car showroom contest'
+17:03:00   image: no matching Unsplash photo for 'car showroom'
+17:03:01   image: no photo clearly matches — headline card will be used
+17:03:06   vision: NO  (Photo of Michael Waltz) for 'Mike Waltz Bane White House Ke Naye Press Secretary, Kaha Tr'
+17:03:06   image: no free Commons photo for 'Mike Waltz'
+17:03:08   vision: OK  (Kashmera Shah posing at an event) for 'Kashmera Shah Ne Sunita Ahuja Ke Saath Khatam Ki 14 Saal Pur'
+17:03:08   image: Wikipedia main photo of 'Kashmera Shah' (CC BY 3.0) by Bollywood Hungama
+17:03:10   vision: NO  (relief map and ancient Indian inscription) for 'Lok Sabha Seats Me 50% Badhotri Aur Women Quota Par Cabinet '
+17:03:11   vision: NO  (politicians standing around a conference table) for 'Lok Sabha Seats Me 50% Badhotri Aur Women Quota Par Cabinet '
+17:03:13   vision: NO  (Politicians releasing a book about the constitution) for 'Lok Sabha Seats Me 50% Badhotri Aur Women Quota Par Cabinet '
+17:03:19   vision: NO  (Hamid Ansari speaking at podium) for 'Lok Sabha Seats Me 50% Badhotri Aur Women Quota Par Cabinet '
+17:03:21   vision: OK  (Politicians paying tribute inside Indian Parliament) for 'Lok Sabha Seats Me 50% Badhotri Aur Women Quota Par Cabinet '
+17:03:21   image: Wikimedia Commons photo of 'Parliament House New Delhi' (GODL-India) by Ministry of Parliamentary Affairs
+17:03:22   vision: NO  (a cricket stadium) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+17:03:22   image: AI check says wrong photo on 2026-12-22-1433-ishan-kishan-lead-india-zimbabwe-odi-series-bgt-camp.json — finding a better one
+17:03:25   vision: OK  (Eden Gardens cricket stadium in Kolkata) for 'India vs Zimbabwe ODI Series: Ishan Kishan Ban Sakte Hain Ca'
+17:03:25   image: Wikipedia main photo of 'Eden Gardens' (CC BY-SA 4.0) by শরদিন্দু ভট্টাচার্য্য
+17:03:28   vision: NO  (shopping cart with delivery boxes) for 'Amazon par original product kaise pehchane? Duplicate se bac'
+17:03:30   vision: NO  (DoorDash delivery person handing over bag) for 'Amazon par original product kaise pehchane? Duplicate se bac'
+17:03:31   vision: NO  (A delivery person riding a scooter) for 'Amazon par original product kaise pehchane? Duplicate se bac'
+17:03:32   vision: NO  (delivery lockers and packages) for 'Amazon par original product kaise pehchane? Duplicate se bac'
+17:03:34   vision: NO  (Temu logo and smartphone showing Temu app) for 'Amazon par original product kaise pehchane? Duplicate se bac'
+17:03:34   image: no matching Unsplash photo for 'shopping parcel delivery'
+17:03:36   image: no matching Unsplash photo for 'shopping parcel'
+17:03:36   image: no photo clearly matches — headline card will be used
+17:03:36   evergreen: updated 2026-12-09-1430-amazon-par-original-product-kaise-pehchane.json
+17:03:36 howto: Hair dryer aur straightener kaise chunein
+17:03:38 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:03:57   howto rejected: too thin (366 words, need 550)
+17:03:57 category queue (longest waiting first): india, auto, viral, entertainment, world, business, tech, sports
+17:04:00 candidate (5 sources: Hindustan Times, India Today, Mint, NDTV, Times of India): Indian government summons Meta over takedowns of posts on Facebook, Instagram
+17:04:02 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:04:16 gemini gemini-3.6-flash: unreadable reply (Invalid control character at: line 33 column 84 (char 2482)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Facebook aur Instagram Par Posts Block Karne Par Sarkar Sakht, Meta Officers Ko Kiya Summon\",\n  \"summary\": \"MeitY ne Facebook aur Inst
+17:04:20   draft too short (199 words) - asking for a fuller version
+17:06:20 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:07:08 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:07:15   image: no free Commons photo for 'Meta'
+17:08:17   vision: NO  (person holding a camera) for 'Government Ne Meta Officials Ko Phir Bulaya: Facebook Aur In'
+17:08:19   vision: NO  (Lego model of a dragon and minifigure) for 'Government Ne Meta Officials Ko Phir Bulaya: Facebook Aur In'
+17:09:22   image: Openverse photo for 'Meta' (CC BY-SA 2.0) by quinn.anya
+17:09:22   PUBLISHED news: Government Ne Meta Officials Ko Phir Bulaya: Facebook Aur Instagram Par Posts Hatane Par Maanga Jawaab  -> 2026-12-22-1707-government-summons-meta-facebook-instagram-takedowns.json (products: 0, sensitive: True)
+17:09:22 done: 1 published, 1 tried
