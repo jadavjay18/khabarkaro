@@ -1,58 +1,62 @@
-15:00:49 feed ok   The Hindu (india): 40 recent items
-15:00:50 feed ok   Times of India (india): 37 recent items
-15:00:50 feed ok   Hindustan Times (india): 40 recent items
-15:00:50 feed ok   NDTV (india): 20 recent items
-15:00:51 feed ok   India Today (india): 32 recent items
-15:00:51 feed ok   BBC News (world): 12 recent items
-15:00:51 feed ok   The Hindu (world): 11 recent items
-15:00:51 feed ok   Al Jazeera (world): 25 recent items
-15:00:52 feed ok   Hindustan Times (world): 40 recent items
-15:00:52 feed ok   BBC News (world): 8 recent items
-15:00:53 feed ok   Gadgets 360 (tech): 12 recent items
-15:00:53 feed ok   The Hindu (tech): 7 recent items
-15:00:53 feed ok   Hindustan Times (tech): 3 recent items
-15:00:53 feed ok   Mint (tech): 6 recent items
-15:00:53 feed ok   BBC News (tech): 2 recent items
-15:00:53 feed ok   Mint (business): 7 recent items
-15:00:53 feed ok   Economic Times (business): 36 recent items
-15:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
-15:00:55 feed ok   BBC News (business): 4 recent items
-15:00:56 feed ok   ESPNcricinfo (sports): 7 recent items
-15:00:56 feed ok   The Hindu (sports): 4 recent items
-15:00:56 feed ok   Times of India (sports): 14 recent items
-15:00:56 feed ok   Hindustan Times (sports): 4 recent items
-15:00:56 feed ok   The Hindu (entertainment): 13 recent items
-15:00:56 feed ok   Hindustan Times (entertainment): 30 recent items
-15:00:56 feed ok   NDTV (entertainment): 17 recent items
-15:00:56 feed ok   Times of India (entertainment): 20 recent items
-15:00:57 feed ok   News18 (entertainment): 23 recent items
-15:00:57 feed ok   ET Auto (auto): 2 recent items
-15:00:58 feed ok   Rushlane (auto): 4 recent items
-15:00:59 feed ok   CarToq (auto): 7 recent items
-15:01:01 feed ok   Gaadiwaadi (auto): 5 recent items
-15:01:01 feed ok   Hindustan Times (viral): 10 recent items
-15:01:01 feed ok   NDTV (viral): 11 recent items
-15:01:02 feed ok   News18 (viral): 12 recent items
-15:01:02 feed ok   The Better India (viral): 4 recent items
-15:01:02 collected 569 items from 36 feeds
-15:01:03 howto: Induction cooktop kaise chunein
-15:01:11 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:01:11 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:01:12 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:01:16 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:01:16 gemini: all models busy — waiting 45s and trying once more
-15:02:06 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:02:06 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:02:16   howto rejected: missing field why_it_matters
-15:02:16 category queue (longest waiting first): tech, sports, india, auto, viral, entertainment, world, business
-15:02:17 candidate (2 sources: Gadgets 360, Mint): Oppo Rolls Out ColorOS 17 December Update With AI Scam Protection, Manus Integration: Eligible Models, Features
-15:02:23 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:02:37 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-15:02:45   draft too short (408 words) - asking for a fuller version
-15:04:45 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-15:05:14   pib: 0 press releases in feed (HTTP 403, 389 bytes)
-15:05:18   vision: NO  (Oppo Watch 3 smartwatches on display) for 'Oppo ColorOS 17 December Update: AI Scam Protection aur Manu'
-15:05:21   vision: OK  (four Oppo smartphones on display) for 'Oppo ColorOS 17 December Update: AI Scam Protection aur Manu'
-15:05:21   image: Wikimedia Commons photo of 'Oppo' (CC BY-SA 4.0) by 30000lightyears
-15:05:21   PUBLISHED explainer: Oppo ColorOS 17 December Update: AI Scam Protection aur Manus Integration kya hai?  -> 2026-12-23-1505-oppo-coloros-17-december-update-features-explained.json (products: 0, sensitive: True)
-15:05:21 done: 1 published, 1 tried
+17:31:01 feed ok   The Hindu (india): 40 recent items
+17:31:01 feed ok   Times of India (india): 38 recent items
+17:31:01 feed ok   Hindustan Times (india): 40 recent items
+17:31:02 feed ok   NDTV (india): 20 recent items
+17:31:02 feed ok   India Today (india): 33 recent items
+17:31:02 feed ok   BBC News (world): 12 recent items
+17:31:02 feed ok   The Hindu (world): 11 recent items
+17:31:02 feed ok   Al Jazeera (world): 25 recent items
+17:31:02 feed ok   Hindustan Times (world): 40 recent items
+17:31:03 feed ok   BBC News (world): 10 recent items
+17:31:03 feed ok   Gadgets 360 (tech): 19 recent items
+17:31:03 feed ok   The Hindu (tech): 7 recent items
+17:31:03 feed ok   Hindustan Times (tech): 4 recent items
+17:31:03 feed ok   Mint (tech): 8 recent items
+17:31:03 feed ok   BBC News (tech): 2 recent items
+17:31:03 feed ok   Mint (business): 8 recent items
+17:31:04 feed ok   Economic Times (business): 39 recent items
+17:31:04 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:31:04 feed ok   BBC News (business): 5 recent items
+17:31:04 feed ok   ESPNcricinfo (sports): 8 recent items
+17:31:05 feed ok   The Hindu (sports): 4 recent items
+17:31:05 feed ok   Times of India (sports): 19 recent items
+17:31:05 feed ok   Hindustan Times (sports): 8 recent items
+17:31:05 feed ok   The Hindu (entertainment): 19 recent items
+17:31:05 feed ok   Hindustan Times (entertainment): 40 recent items
+17:31:05 feed ok   NDTV (entertainment): 28 recent items
+17:31:05 feed ok   Times of India (entertainment): 20 recent items
+17:31:06 feed ok   News18 (entertainment): 31 recent items
+17:31:07 feed ok   ET Auto (auto): 4 recent items
+17:31:08 feed ok   Rushlane (auto): 4 recent items
+17:31:08 feed ok   CarToq (auto): 9 recent items
+17:31:10 feed ok   Gaadiwaadi (auto): 6 recent items
+17:31:10 feed ok   Hindustan Times (viral): 14 recent items
+17:31:11 feed ok   NDTV (viral): 12 recent items
+17:31:11 feed ok   News18 (viral): 18 recent items
+17:31:12 feed ok   The Better India (viral): 5 recent items
+17:31:12 collected 650 items from 36 feeds
+17:31:15   vision: OK  (four oppo smartphones on display) for 'Oppo ColorOS 17 December Update: AI Scam Protection aur Manu'
+17:31:17 howto: Ceiling fan BLDC kya hai — bijli bachane wala fan kaise chunein
+17:32:15 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:33:23 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:33:24 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:33:25 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:33:25 gemini: all models busy — waiting 45s and trying once more
+17:36:10 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:36:12 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:36:24   howto rejected: too thin (490 words, need 550)
+17:36:24 auction stories first: 1
+17:36:24 category queue (longest waiting first): sports, india, auto, viral, entertainment, world, business, tech
+17:36:29 candidate (2 sources: Hindustan Times, Times of India): Chennai to host inaugural round of Total Chess World Championship
+17:38:29 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:38:29 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:38:30 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:39:58   amazon: card for 'wooden chess board set': Minimakers 12-Inch Foldable Wooden Chess Board Set with Stor
+17:39:58   amazon: card for 'digital chess clock': Zibuyu® Digital Chess Clock Timer, Chess Timer for Board Gam
+17:39:59   amazon: card for 'magnetic travel chess set': ToyTastic Magnetic Educational Chess Board Set with Folding 
+17:39:59   pib: 0 press releases in feed (HTTP 403, 389 bytes)
+17:40:06   vision: OK  (Viswanathan Anand playing chess) for 'Chennai Mein Hoga Total Chess World Championship Tour Ka Peh'
+17:40:06   image: Wikipedia main photo of 'Viswanathan Anand' (CC BY 2.0) by Wolfgang Jekel
+17:40:06   PUBLISHED news: Chennai Mein Hoga Total Chess World Championship Tour Ka Pehla Round  -> 2026-12-23-1739-chennai-host-total-chess-world-championship-tour.json (products: 3, sensitive: False)
+17:40:06 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+17:40:06 done: 1 published, 1 tried
