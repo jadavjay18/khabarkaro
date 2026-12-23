@@ -1,54 +1,95 @@
-10:00:57 feed ok   The Hindu (india): 40 recent items
-10:00:57 feed ok   Times of India (india): 36 recent items
-10:00:57 feed ok   Hindustan Times (india): 36 recent items
-10:00:57 feed ok   NDTV (india): 20 recent items
-10:00:57 feed ok   India Today (india): 26 recent items
-10:00:57 feed ok   BBC News (world): 10 recent items
-10:00:57 feed ok   The Hindu (world): 15 recent items
-10:00:58 feed ok   Al Jazeera (world): 25 recent items
-10:00:58 feed ok   Hindustan Times (world): 40 recent items
-10:00:58 feed ok   BBC News (world): 9 recent items
-10:00:58 feed ok   Gadgets 360 (tech): 1 recent items
-10:00:58 feed ok   The Hindu (tech): 3 recent items
-10:00:58 feed ok   Hindustan Times (tech): 1 recent items
-10:00:58 feed ok   Mint (tech): 1 recent items
-10:00:58 feed ok   BBC News (tech): 3 recent items
-10:00:58 feed ok   Mint (business): 12 recent items
-10:00:59 feed ok   Economic Times (business): 23 recent items
-10:00:59 feed ok   The Hindu BusinessLine (business): 37 recent items
-10:00:59 feed ok   BBC News (business): 3 recent items
-10:01:00 feed ok   ESPNcricinfo (sports): 4 recent items
-10:01:00 feed ok   The Hindu (sports): 7 recent items
-10:01:00 feed ok   Times of India (sports): 11 recent items
-10:01:00 feed ok   Hindustan Times (sports): 8 recent items
-10:01:00 feed ok   The Hindu (entertainment): 5 recent items
-10:01:00 feed ok   Hindustan Times (entertainment): 16 recent items
-10:01:00 feed ok   NDTV (entertainment): 5 recent items
-10:01:00 feed ok   Times of India (entertainment): 20 recent items
-10:01:01 feed ok   News18 (entertainment): 11 recent items
-10:01:01 feed ok   ET Auto (auto): 1 recent items
-10:01:02 feed ok   Rushlane (auto): 2 recent items
-10:01:03 feed ok   CarToq (auto): 5 recent items
-10:01:03 feed ok   Gaadiwaadi (auto): 1 recent items
-10:01:03 feed ok   Hindustan Times (viral): 4 recent items
-10:01:03 feed ok   NDTV (viral): 5 recent items
-10:01:04 feed ok   News18 (viral): 1 recent items
-10:01:04 feed ok   The Better India (viral): 1 recent items
-10:01:04 collected 448 items from 36 feeds
-10:01:05 howto: Non-stick vs cast iron vs steel cookware — kaunsa behtar
-10:01:05 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:01:12   howto rejected: too thin (433 words, need 550)
-10:01:12 category queue (longest waiting first): world, business, tech, sports, india, auto, viral, entertainment
-10:01:13 candidate (4 sources: Al Jazeera, BBC News, Hindustan Times, Times of India): SpaceX completes historic double-catch of orbital rocket
-10:01:13 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:01:18   draft too short (320 words) - asking for a fuller version
-10:01:18 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:01:23   amazon: card for 'telescope for astronomy': Flipco Astronomical Telescope Professional Monocular 60X Zoo
-10:01:23   amazon: card for 'space book': Space Encyclopedia: 8-Book Collection
-10:01:24   amazon: card for 'sci fi books': Dark Matter: The compulsive alternate-universe thriller, now
-10:01:24   embeds: https://twitter.com/nicksortor/status/2135462244800471073
-10:01:25   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-10:01:26   vision: OK  (SpaceX Starship rocket lifting off from launchpad) for 'SpaceX ne racha itihas: Starship rocket ke dono hisso ko peh'
-10:01:26   image: Wikipedia main photo of 'SpaceX Starship' (CC BY 2.0) by Steve Jurvetson
-10:01:26   PUBLISHED news: SpaceX ne racha itihas: Starship rocket ke dono hisso ko pehli baar pakda  -> 2026-12-23-1001-spacex-historic-double-catch-starship.json (products: 3, sensitive: False)
-10:01:26 done: 1 published, 1 tried
+12:31:10 feed ok   The Hindu (india): 40 recent items
+12:31:10 feed ok   Times of India (india): 37 recent items
+12:31:10 feed ok   Hindustan Times (india): 40 recent items
+12:31:10 feed ok   NDTV (india): 20 recent items
+12:31:10 feed ok   India Today (india): 29 recent items
+12:31:11 feed ok   BBC News (world): 12 recent items
+12:31:11 feed ok   The Hindu (world): 9 recent items
+12:31:11 feed ok   Al Jazeera (world): 25 recent items
+12:31:11 feed ok   Hindustan Times (world): 40 recent items
+12:31:11 feed ok   BBC News (world): 10 recent items
+12:31:11 feed ok   Gadgets 360 (tech): 3 recent items
+12:31:11 feed ok   The Hindu (tech): 7 recent items
+12:31:12 feed ok   Hindustan Times (tech): 2 recent items
+12:31:12 feed ok   Mint (tech): 4 recent items
+12:31:12 feed ok   BBC News (tech): 2 recent items
+12:31:12 feed ok   Mint (business): 5 recent items
+12:31:12 feed ok   Economic Times (business): 32 recent items
+12:31:12 feed ok   The Hindu BusinessLine (business): 40 recent items
+12:31:12 feed ok   BBC News (business): 4 recent items
+12:31:13 feed ok   ESPNcricinfo (sports): 5 recent items
+12:31:13 feed ok   The Hindu (sports): 5 recent items
+12:31:13 feed ok   Times of India (sports): 10 recent items
+12:31:13 feed ok   Hindustan Times (sports): 3 recent items
+12:31:13 feed ok   The Hindu (entertainment): 13 recent items
+12:31:13 feed ok   Hindustan Times (entertainment): 21 recent items
+12:31:14 feed ok   NDTV (entertainment): 9 recent items
+12:31:14 feed ok   Times of India (entertainment): 20 recent items
+12:31:15 feed ok   News18 (entertainment): 14 recent items
+12:31:15 feed ok   ET Auto (auto): 1 recent items
+12:31:17 feed ok   Rushlane (auto): 3 recent items
+12:31:17 feed ok   CarToq (auto): 6 recent items
+12:31:17 feed ok   Gaadiwaadi (auto): 3 recent items
+12:31:17 feed ok   Hindustan Times (viral): 6 recent items
+12:31:17 feed ok   NDTV (viral): 6 recent items
+12:31:18 feed ok   News18 (viral): 6 recent items
+12:31:19 feed ok   The Better India (viral): 3 recent items
+12:31:19 collected 495 items from 36 feeds
+12:31:21   vision: OK  (SpaceX Starship rocket launching from tower) for 'SpaceX ne racha itihas: Starship rocket ke dono hisso ko peh'
+12:31:22 howto: Electric kettle kaise chunein
+12:31:22 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:31:30   howto rejected: too thin (384 words, need 550)
+12:31:30 category queue (longest waiting first): business, tech, sports, india, auto, viral, entertainment, world
+12:31:31 candidate (6 sources: Economic Times, Hindustan Times, Mint, The Hindu, The Hindu BusinessLine, Times of India): Dense fog impacts Delhi airport, over 100 flights face delays
+12:31:31 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:31:35   draft too short (276 words) - asking for a fuller version
+12:31:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:31:39 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:31:39 gemini: all models busy — waiting 45s and trying once more
+12:32:24 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:32:25 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:32:25   rejected (explainer): writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:32:25 candidate (2 sources: The Hindu, The Hindu BusinessLine): Tamil Nadu declares 24 out of 38 districts as drought hit; allocates ₹1,000 crore
+12:32:26 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:32:27 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:32:27 gemini: all models busy — waiting 45s and trying once more
+12:33:12 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:33:21   draft too short (391 words) - asking for a fuller version
+12:33:21 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:33:25   rejected (explainer): too thin (391 words, need 600)
+12:33:26 candidate (2 sources: Economic Times, Times of India): India gets 90% road connectivity to China border
+12:33:26 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:33:35   draft too short (422 words) - asking for a fuller version
+12:33:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:33:36 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:33:36 gemini: all models busy — waiting 45s and trying once more
+12:34:21 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:34:27 gemini gemini-3.5-flash-lite: unreadable reply (Invalid control character at: line 34 column 101 (char 4383)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"India-China border roads: 90% kaam poora, BRO ke future aur naye rules par badi report\",\n  \"summary\": \"India-China border par ban rahe
+12:34:27   rejected (explainer): writer error: All Gemini models failed: Invalid control character at: line 34 column 101 (char 4383)
+12:34:28 candidate (2 sources: The Hindu, The Hindu BusinessLine): Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says
+12:34:28 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:34:29 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+12:34:29 gemini: all models busy — waiting 45s and trying once more
+12:35:14 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:35:19   draft too short (290 words) - asking for a fuller version
+12:35:19 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:35:27   rejected (explainer): too thin (561 words, need 600)
+12:35:32 candidate (2 sources: Hindustan Times, Mint): Dense fog envelops parts of Delhi-NCR; AQI remains ‘very poor’
+12:35:32 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:35:42   draft too short (324 words) - asking for a fuller version
+12:35:42 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:35:47   rejected (explainer): too thin (517 words, need 600)
+12:35:52 candidate (2 sources: Economic Times, The Hindu BusinessLine): Nayara Energy cuts petrol, diesel prices nationwide
+12:35:53 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:35:57   draft too short (254 words) - asking for a fuller version
+12:35:57 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+12:36:07   image: tragedy-related story — headline card only
+12:36:07   PUBLISHED news: Nayara Energy ne ghataaye petrol aur diesel ke daam, deshbhar ke 7,200 pumps par sasti hui fuel  -> 2026-12-23-1236-nayara-energy-cuts-petrol-diesel-prices.json (products: 0, sensitive: True)
+12:36:07 held back 2 death/violence stories (need 5+ sources, max 1 a day)
+12:36:07 done: 1 published, 6 tried
