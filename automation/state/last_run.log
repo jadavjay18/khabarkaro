@@ -1,62 +1,62 @@
-17:31:01 feed ok   The Hindu (india): 40 recent items
-17:31:01 feed ok   Times of India (india): 38 recent items
-17:31:01 feed ok   Hindustan Times (india): 40 recent items
-17:31:02 feed ok   NDTV (india): 20 recent items
-17:31:02 feed ok   India Today (india): 33 recent items
-17:31:02 feed ok   BBC News (world): 12 recent items
-17:31:02 feed ok   The Hindu (world): 11 recent items
-17:31:02 feed ok   Al Jazeera (world): 25 recent items
-17:31:02 feed ok   Hindustan Times (world): 40 recent items
-17:31:03 feed ok   BBC News (world): 10 recent items
-17:31:03 feed ok   Gadgets 360 (tech): 19 recent items
-17:31:03 feed ok   The Hindu (tech): 7 recent items
-17:31:03 feed ok   Hindustan Times (tech): 4 recent items
-17:31:03 feed ok   Mint (tech): 8 recent items
-17:31:03 feed ok   BBC News (tech): 2 recent items
-17:31:03 feed ok   Mint (business): 8 recent items
-17:31:04 feed ok   Economic Times (business): 39 recent items
-17:31:04 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:31:04 feed ok   BBC News (business): 5 recent items
-17:31:04 feed ok   ESPNcricinfo (sports): 8 recent items
-17:31:05 feed ok   The Hindu (sports): 4 recent items
-17:31:05 feed ok   Times of India (sports): 19 recent items
-17:31:05 feed ok   Hindustan Times (sports): 8 recent items
-17:31:05 feed ok   The Hindu (entertainment): 19 recent items
-17:31:05 feed ok   Hindustan Times (entertainment): 40 recent items
-17:31:05 feed ok   NDTV (entertainment): 28 recent items
-17:31:05 feed ok   Times of India (entertainment): 20 recent items
-17:31:06 feed ok   News18 (entertainment): 31 recent items
-17:31:07 feed ok   ET Auto (auto): 4 recent items
-17:31:08 feed ok   Rushlane (auto): 4 recent items
-17:31:08 feed ok   CarToq (auto): 9 recent items
-17:31:10 feed ok   Gaadiwaadi (auto): 6 recent items
-17:31:10 feed ok   Hindustan Times (viral): 14 recent items
-17:31:11 feed ok   NDTV (viral): 12 recent items
-17:31:11 feed ok   News18 (viral): 18 recent items
-17:31:12 feed ok   The Better India (viral): 5 recent items
-17:31:12 collected 650 items from 36 feeds
-17:31:15   vision: OK  (four oppo smartphones on display) for 'Oppo ColorOS 17 December Update: AI Scam Protection aur Manu'
-17:31:17 howto: Ceiling fan BLDC kya hai — bijli bachane wala fan kaise chunein
-17:32:15 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:33:23 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:33:24 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:33:25 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:33:25 gemini: all models busy — waiting 45s and trying once more
-17:36:10 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:36:12 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:36:24   howto rejected: too thin (490 words, need 550)
-17:36:24 auction stories first: 1
-17:36:24 category queue (longest waiting first): sports, india, auto, viral, entertainment, world, business, tech
-17:36:29 candidate (2 sources: Hindustan Times, Times of India): Chennai to host inaugural round of Total Chess World Championship
-17:38:29 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:38:29 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:38:30 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:39:58   amazon: card for 'wooden chess board set': Minimakers 12-Inch Foldable Wooden Chess Board Set with Stor
-17:39:58   amazon: card for 'digital chess clock': Zibuyu® Digital Chess Clock Timer, Chess Timer for Board Gam
-17:39:59   amazon: card for 'magnetic travel chess set': ToyTastic Magnetic Educational Chess Board Set with Folding 
-17:39:59   pib: 0 press releases in feed (HTTP 403, 389 bytes)
-17:40:06   vision: OK  (Viswanathan Anand playing chess) for 'Chennai Mein Hoga Total Chess World Championship Tour Ka Peh'
-17:40:06   image: Wikipedia main photo of 'Viswanathan Anand' (CC BY 2.0) by Wolfgang Jekel
-17:40:06   PUBLISHED news: Chennai Mein Hoga Total Chess World Championship Tour Ka Pehla Round  -> 2026-12-23-1739-chennai-host-total-chess-world-championship-tour.json (products: 3, sensitive: False)
-17:40:06 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-17:40:06 done: 1 published, 1 tried
+20:00:55 feed ok   The Hindu (india): 40 recent items
+20:00:55 feed ok   Times of India (india): 31 recent items
+20:00:55 feed ok   Hindustan Times (india): 40 recent items
+20:00:55 feed ok   NDTV (india): 20 recent items
+20:00:56 feed ok   India Today (india): 36 recent items
+20:00:56 feed ok   BBC News (world): 8 recent items
+20:00:56 feed ok   The Hindu (world): 11 recent items
+20:00:56 feed ok   Al Jazeera (world): 25 recent items
+20:00:56 feed ok   Hindustan Times (world): 40 recent items
+20:00:56 feed ok   BBC News (world): 7 recent items
+20:00:57 feed ok   Gadgets 360 (tech): 20 recent items
+20:00:57 feed ok   The Hindu (tech): 6 recent items
+20:00:57 feed ok   Hindustan Times (tech): 3 recent items
+20:00:57 feed ok   Mint (tech): 8 recent items
+20:00:57 feed ok   BBC News (tech): 2 recent items
+20:00:57 feed ok   Mint (business): 12 recent items
+20:00:58 feed ok   Economic Times (business): 39 recent items
+20:00:58 feed ok   The Hindu BusinessLine (business): 40 recent items
+20:00:58 feed ok   BBC News (business): 5 recent items
+20:00:59 feed ok   ESPNcricinfo (sports): 12 recent items
+20:00:59 feed ok   The Hindu (sports): 13 recent items
+20:00:59 feed ok   Times of India (sports): 20 recent items
+20:00:59 feed ok   Hindustan Times (sports): 8 recent items
+20:00:59 feed ok   The Hindu (entertainment): 20 recent items
+20:00:59 feed ok   Hindustan Times (entertainment): 40 recent items
+20:00:59 feed ok   NDTV (entertainment): 30 recent items
+20:00:59 feed ok   Times of India (entertainment): 20 recent items
+20:01:00 feed ok   News18 (entertainment): 29 recent items
+20:01:00 feed ok   ET Auto (auto): 4 recent items
+20:01:01 feed ok   Rushlane (auto): 5 recent items
+20:01:02 feed ok   CarToq (auto): 9 recent items
+20:01:02 feed ok   Gaadiwaadi (auto): 5 recent items
+20:01:02 feed ok   Hindustan Times (viral): 15 recent items
+20:01:02 feed ok   NDTV (viral): 13 recent items
+20:01:03 feed ok   News18 (viral): 23 recent items
+20:01:03 feed ok   The Better India (viral): 5 recent items
+20:01:03 collected 664 items from 36 feeds
+20:01:05   vision: OK  (Viswanathan Anand playing chess) for 'Chennai Mein Hoga Total Chess World Championship Tour Ka Peh'
+20:01:06 howto: Inverter aur battery kaise chunein ghar ke liye
+20:01:06 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:01:55   howto rejected: too thin (529 words, need 550)
+20:01:55 category queue (longest waiting first): india, auto, viral, entertainment, world, business, tech, sports
+20:01:56 candidate (4 sources: Hindustan Times, India Today, NDTV, Times of India): Bhagwant Mann's Aide Rajbir Ghuman, Facing Central Agency Probe, Gets AAP Ticket For Punjab Polls
+20:01:59 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:01:59 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+20:02:05   draft too short (304 words) - asking for a fuller version
+20:04:05 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+20:05:00   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+20:05:03   vision: NO  (Bhagwant Mann wearing a yellow turban) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:03   image: no free Commons photo for 'Bhagwant Mann'
+20:05:05   vision: could not check https://api.openverse.org/v1/images/42ae6cde-ed37-4d69-9245-87dcfdab2538/thumb/ — skipped
+20:05:09   vision: NO  (Two Sikh men sitting outdoors reading newspapers) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:14   vision: NO  (Protesting farmers sitting in a makeshift tent) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:14   image: no matching Unsplash photo for 'election voting Punjab India political rally microphone'
+20:05:16   vision: NO  (Donald Trump superimposed on a brick wall) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:18   vision: NO  (german ballot papers and glasses) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:19   vision: NO  (Barack Obama speaking into a microphone) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:21   vision: NO  (German politician Robert Habeck speaking) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+20:05:22   image: no matching Unsplash photo for 'india election voting'
+20:05:22   image: no photo clearly matches — headline card will be used
+20:05:22   PUBLISHED news: Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke OSD Rajbir Ghuman ko diya Sangrur se ticket  -> 2026-12-23-2005-aap-punjab-polls-sangrur-ticket-osd-rajbir-ghuman-cbi-case.json (products: 0, sensitive: True)
+20:05:22 done: 1 published, 1 tried
