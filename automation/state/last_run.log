@@ -1,64 +1,65 @@
-22:31:00 feed ok   The Hindu (india): 40 recent items
-22:31:00 feed ok   Times of India (india): 35 recent items
-22:31:01 feed ok   Hindustan Times (india): 40 recent items
-22:31:01 feed ok   NDTV (india): 20 recent items
-22:31:01 feed ok   India Today (india): 39 recent items
-22:31:01 feed ok   BBC News (world): 11 recent items
-22:31:01 feed ok   The Hindu (world): 15 recent items
-22:31:01 feed ok   Al Jazeera (world): 25 recent items
-22:31:01 feed ok   Hindustan Times (world): 40 recent items
-22:31:02 feed ok   BBC News (world): 7 recent items
-22:31:02 feed ok   Gadgets 360 (tech): 21 recent items
-22:31:02 feed ok   The Hindu (tech): 2 recent items
-22:31:02 feed ok   Hindustan Times (tech): 2 recent items
-22:31:02 feed ok   Mint (tech): 8 recent items
-22:31:03 feed ok   BBC News (tech): 2 recent items
-22:31:03 feed ok   Mint (business): 15 recent items
-22:31:03 feed ok   Economic Times (business): 38 recent items
-22:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:31:03 feed ok   BBC News (business): 4 recent items
-22:31:04 feed ok   ESPNcricinfo (sports): 12 recent items
-22:31:04 feed ok   The Hindu (sports): 16 recent items
-22:31:04 feed ok   Times of India (sports): 18 recent items
-22:31:04 feed ok   Hindustan Times (sports): 8 recent items
-22:31:05 feed ok   The Hindu (entertainment): 17 recent items
-22:31:05 feed ok   Hindustan Times (entertainment): 37 recent items
-22:31:05 feed ok   NDTV (entertainment): 29 recent items
-22:31:05 feed ok   Times of India (entertainment): 20 recent items
-22:31:06 feed ok   News18 (entertainment): 31 recent items
-22:31:06 feed ok   ET Auto (auto): 3 recent items
-22:31:08 feed ok   Rushlane (auto): 3 recent items
-22:31:08 feed ok   CarToq (auto): 7 recent items
-22:31:08 feed ok   Gaadiwaadi (auto): 4 recent items
-22:31:08 feed ok   Hindustan Times (viral): 12 recent items
-22:31:08 feed ok   NDTV (viral): 9 recent items
-22:31:10 feed ok   News18 (viral): 25 recent items
-22:31:10 feed ok   The Better India (viral): 5 recent items
-22:31:10 collected 660 items from 36 feeds
-22:31:11   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:31:18   vision: NO  (Bhagwant Mann) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:18   image: no free Commons photo for 'Bhagwant Mann'
-22:31:20   vision: could not check https://api.openverse.org/v1/images/42ae6cde-ed37-4d69-9245-87dcfdab2538/thumb/ — skipped
-22:31:21   image: no free Commons photo for 'Aam Aadmi Party'
-22:31:23   vision: NO  (A white van with AAP political banner) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:25   vision: NO  (AAP political party members holding brooms) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:35   vision: NO  (People holding brooms for Aam Aadmi Party) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:36   vision: NO  (political rally participants with brooms) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:46   vision: NO  (people wearing white caps and holding brooms) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:56   vision: NO  (Aam Aadmi Party members holding brooms) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-22:31:56   image: no free Commons photo for 'Sangrur'
-22:31:56   image: no photo clearly matches — headline card will be used
-22:31:57 category queue (longest waiting first): auto, viral, entertainment, world, business, tech, sports, india
-22:31:58 candidate (2 sources: Gaadiwaadi, Rushlane): Updated Bajaj Pulsar NS125 Launched At Rs. 1 Lakh – TFT, Google Maps & Ride Modes
-22:32:03 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:34:04 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:34:05 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:34:12 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:34:12 gemini: all models busy — waiting 45s and trying once more
-22:34:57 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:34:58 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:35:07 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:35:59 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:35:59   writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:35:59   Gemini unavailable — stopping this run; the story will be retried next run
-22:35:59 done: 0 published, 1 tried
+07:01:14 feed ok   The Hindu (india): 40 recent items
+07:01:14 feed ok   Times of India (india): 35 recent items
+07:01:15 feed ok   Hindustan Times (india): 20 recent items
+07:01:15 feed ok   NDTV (india): 20 recent items
+07:01:15 feed ok   India Today (india): 27 recent items
+07:01:15 feed ok   BBC News (world): 13 recent items
+07:01:15 feed ok   The Hindu (world): 14 recent items
+07:01:15 feed ok   Al Jazeera (world): 25 recent items
+07:01:15 feed ok   Hindustan Times (world): 40 recent items
+07:01:15 feed ok   BBC News (world): 2 recent items
+07:01:15 feed ok   Gadgets 360 (tech): 3 recent items
+07:01:15 feed ok   The Hindu (tech): 2 recent items
+07:01:15 feed ok   Hindustan Times (tech): 1 recent items
+07:01:15 feed ok   Mint (tech): 1 recent items
+07:01:16 feed ok   BBC News (tech): 1 recent items
+07:01:16 feed ok   Mint (business): 15 recent items
+07:01:16 feed ok   Economic Times (business): 22 recent items
+07:01:16 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:01:16 feed ok   BBC News (business): 3 recent items
+07:01:16 feed ok   ESPNcricinfo (sports): 1 recent items
+07:01:16 feed ok   The Hindu (sports): 14 recent items
+07:01:16 feed ok   Times of India (sports): 12 recent items
+07:01:16 feed ok   Hindustan Times (sports): 2 recent items
+07:01:16 feed ok   The Hindu (entertainment): 3 recent items
+07:01:16 feed ok   Hindustan Times (entertainment): 9 recent items
+07:01:17 feed ok   NDTV (entertainment): 4 recent items
+07:01:17 feed ok   Times of India (entertainment): 17 recent items
+07:01:17 feed ok   News18 (entertainment): 10 recent items
+07:01:17 feed ok   ET Auto (auto): 0 recent items
+07:01:18 feed ok   Rushlane (auto): 0 recent items
+07:01:18 feed ok   CarToq (auto): 3 recent items
+07:01:18 feed ok   Gaadiwaadi (auto): 0 recent items
+07:01:18 feed ok   Hindustan Times (viral): 2 recent items
+07:01:18 feed ok   NDTV (viral): 0 recent items
+07:01:19 feed ok   News18 (viral): 7 recent items
+07:01:20 feed ok   The Better India (viral): 0 recent items
+07:01:20 collected 408 items from 36 feeds
+07:01:20 auction stories first: 1
+07:01:20 category queue (longest waiting first): auto, viral, entertainment, world, business, india
+07:01:23 candidate (2 sources: Al Jazeera, Hindustan Times): US judge halts Trump administration’s bid to expel Somali refugees
+07:01:28 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:02:17   rejected (news): missing field why_it_matters
+07:02:18 candidate (1 sources: CarToq): All-New Toyota Fortuner Ready For Official Reveal In 2027: What It'll Look Like
+07:02:20 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:02:22 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:02:27 gemini gemini-3.5-flash-lite: unreadable reply (Invalid control character at: line 27 column 53 (char 2389)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Nayi Toyota Fortuner 2027 mein hogi launch: Dekhiye nayi design aur features\",\n  \"summary\": \"Toyota apni popular SUV Fortuner ke next-
+07:02:30 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:02:30 gemini: all models busy — waiting 45s and trying once more
+07:03:15 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+07:03:15 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+07:03:55   amazon: card for 'car phone mount': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
+07:03:55   amazon: card for 'car microfiber cloth': SOFTSPUN 900 GSM, Microfiber Cloth Yellow+Grey Towel Set 40X
+07:03:56   amazon: card for 'car tyre inflator': Portronics Vayu 9.0 Portable & Rechargeable Tyre Inflator wi
+07:03:56   embeds: https://www.instagram.com/p/DhQHIRmn6TG/, https://www.instagram.com/p/DhQUxOQn_B-/
+07:03:56   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+07:04:01   vision: OK  (Toyota Fortuner SUV) for 'Next-Gen Toyota Fortuner Ka Official Reveal 2027 Mein Hoga, '
+07:04:01   image: Wikipedia main photo of 'Toyota Fortuner' (CC BY-SA 4.0) by NZ Car Freak
+07:04:01   PUBLISHED news: Next-Gen Toyota Fortuner Ka Official Reveal 2027 Mein Hoga, Renders Se Dikhi Nayi Look  -> 2026-12-24-0703-next-gen-toyota-fortuner-official-reveal-2027-renders-design-details.json (products: 3, sensitive: False)
+07:04:01 done: 1 published, 2 tried
