@@ -1,69 +1,69 @@
-11:31:02 feed ok   The Hindu (india): 40 recent items
-11:31:02 feed ok   Times of India (india): 37 recent items
-11:31:02 feed ok   Hindustan Times (india): 40 recent items
-11:31:02 feed ok   NDTV (india): 20 recent items
-11:31:03 feed ok   India Today (india): 25 recent items
-11:31:03 feed ok   BBC News (world): 10 recent items
-11:31:03 feed ok   The Hindu (world): 13 recent items
-11:31:03 feed ok   Al Jazeera (world): 25 recent items
-11:31:03 feed ok   Hindustan Times (world): 40 recent items
-11:31:03 feed ok   BBC News (world): 4 recent items
-11:31:03 feed ok   Gadgets 360 (tech): 3 recent items
-11:31:03 feed ok   The Hindu (tech): 9 recent items
-11:31:03 feed ok   Hindustan Times (tech): 2 recent items
-11:31:04 feed ok   Mint (tech): 4 recent items
-11:31:04 feed ok   BBC News (tech): 1 recent items
-11:31:04 feed ok   Mint (business): 13 recent items
-11:31:04 feed ok   Economic Times (business): 27 recent items
-11:31:04 feed ok   The Hindu BusinessLine (business): 39 recent items
-11:31:04 feed ok   BBC News (business): 3 recent items
-11:31:05 feed ok   ESPNcricinfo (sports): 4 recent items
-11:31:05 feed ok   The Hindu (sports): 7 recent items
-11:31:05 feed ok   Times of India (sports): 11 recent items
-11:31:05 feed ok   Hindustan Times (sports): 4 recent items
-11:31:05 feed ok   The Hindu (entertainment): 3 recent items
-11:31:05 feed ok   Hindustan Times (entertainment): 16 recent items
-11:31:05 feed ok   NDTV (entertainment): 6 recent items
-11:31:05 feed ok   Times of India (entertainment): 20 recent items
-11:31:06 feed ok   News18 (entertainment): 13 recent items
-11:31:06 feed ok   ET Auto (auto): 0 recent items
-11:31:07 feed ok   Rushlane (auto): 2 recent items
-11:31:08 feed ok   CarToq (auto): 5 recent items
-11:31:08 feed ok   Gaadiwaadi (auto): 4 recent items
-11:31:09 feed ok   Hindustan Times (viral): 5 recent items
-11:31:09 feed ok   NDTV (viral): 0 recent items
-11:31:09 feed ok   News18 (viral): 9 recent items
-11:31:10 feed ok   The Better India (viral): 2 recent items
-11:31:10 collected 466 items from 36 feeds
-11:31:12   vision: NO  (The Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
-11:31:12   image: AI check says wrong photo on 2026-12-24-0915-italian-creator-deported-egypt-pyramid-stunt.json — finding a better one
-11:31:15   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-11:31:16   vision: NO  (The Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
-11:31:16   image: no free Commons photo for 'Great Pyramid of Giza'
-11:31:20   vision: OK  (The Great Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
-11:31:20   image: Openverse photo for 'Great Pyramid of Giza' (CC BY 2.0) by girolame
-11:31:21 howto: Bike helmet kaise chunein — ISI mark aur size
-11:31:21 gemini: skipping models out of quota today: gemini-3.8-flash
-11:32:42   howto rejected: too thin (468 words, need 550)
-11:32:42 auction stories first: 2
-11:32:42 category queue (longest waiting first): entertainment, world, business, tech, sports, india, auto, viral
-11:32:45 candidate (1 sources: Hindustan Times): US police department scraps plan to auction off K9 dog after public outrage
-11:32:45 gemini: skipping models out of quota today: gemini-3.8-flash
-11:33:31   draft too short (415 words) - asking for a fuller version
-11:33:31 gemini: skipping models out of quota today: gemini-3.8-flash
-11:35:31 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-11:35:40   vision: NO  (a yellow labrador dog standing outdoors) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:40   image: no free Commons photo for 'Labrador Retriever'
-11:35:42   vision: NO  (a black dog panting) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:44   vision: NO  (a dog in water with a stick) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:46   vision: NO  (a black dog in leaves) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:47   vision: NO  (a dog) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:51   vision: NO  (a dog in water) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:52   vision: NO  (a puppy yawning between chair legs) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:54   vision: NO  (a dog standing in water) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
-11:35:54   image: no matching Unsplash photo for 'labrador retriever dog police'
-11:35:55   image: no matching Unsplash photo for 'labrador retriever'
-11:35:56   image: no photo clearly matches — headline card will be used
-11:35:56   PUBLISHED news: US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baad Cancel  -> 2026-12-24-1135-us-police-cancels-k9-lucy-auction-after-outrage.json (products: 0, sensitive: True)
-11:35:56 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-11:35:56 done: 1 published, 1 tried
+14:00:53 feed ok   The Hindu (india): 40 recent items
+14:00:53 feed ok   Times of India (india): 37 recent items
+14:00:53 feed ok   Hindustan Times (india): 40 recent items
+14:00:53 feed ok   NDTV (india): 20 recent items
+14:00:53 feed ok   India Today (india): 29 recent items
+14:00:54 feed ok   BBC News (world): 10 recent items
+14:00:54 feed ok   The Hindu (world): 19 recent items
+14:00:54 feed ok   Al Jazeera (world): 25 recent items
+14:00:54 feed ok   Hindustan Times (world): 40 recent items
+14:00:54 feed ok   BBC News (world): 5 recent items
+14:00:54 feed ok   Gadgets 360 (tech): 12 recent items
+14:00:55 feed ok   The Hindu (tech): 10 recent items
+14:00:55 feed ok   Hindustan Times (tech): 2 recent items
+14:00:55 feed ok   Mint (tech): 6 recent items
+14:00:55 feed ok   BBC News (tech): 1 recent items
+14:00:55 feed ok   Mint (business): 12 recent items
+14:00:55 feed ok   Economic Times (business): 39 recent items
+14:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:00:55 feed ok   BBC News (business): 4 recent items
+14:00:56 feed ok   ESPNcricinfo (sports): 4 recent items
+14:00:56 feed ok   The Hindu (sports): 7 recent items
+14:00:56 feed ok   Times of India (sports): 12 recent items
+14:00:56 feed ok   Hindustan Times (sports): 5 recent items
+14:00:56 feed ok   The Hindu (entertainment): 11 recent items
+14:00:56 feed ok   Hindustan Times (entertainment): 24 recent items
+14:00:56 feed ok   NDTV (entertainment): 16 recent items
+14:00:56 feed ok   Times of India (entertainment): 20 recent items
+14:00:57 feed ok   News18 (entertainment): 20 recent items
+14:00:58 feed ok   ET Auto (auto): 1 recent items
+14:00:59 feed ok   Rushlane (auto): 3 recent items
+14:00:59 feed ok   CarToq (auto): 8 recent items
+14:00:59 feed ok   Gaadiwaadi (auto): 5 recent items
+14:00:59 feed ok   Hindustan Times (viral): 7 recent items
+14:00:59 feed ok   NDTV (viral): 6 recent items
+14:01:00 feed ok   News18 (viral): 13 recent items
+14:01:00 feed ok   The Better India (viral): 4 recent items
+14:01:00 collected 557 items from 36 feeds
+14:01:02   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+14:01:09   vision: NO  (A British police officer with dog) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:10   image: no free Commons photo for 'Police dog'
+14:01:16   vision: NO  (dog dressed as german police officer) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:18   vision: NO  (police officer with dog and crowd) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:23   vision: NO  (a police car with K9 warning) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:24   vision: NO  (meme of women in niqabs with dog face) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:29   vision: NO  (British police car on city street) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:31   vision: NO  (russian police officers with dogs on street) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:33   vision: NO  (a police officer with a German Shepherd) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+14:01:34   image: no free Commons photo for 'Labrador Retriever'
+14:01:35   image: no free Commons photo for 'Nebraska'
+14:01:35   image: no photo clearly matches — headline card will be used
+14:01:36 guide: Best car dash cam India mein (December 2026)
+14:01:37   amazon: 5 guide products for 'car dash camera' (reviews not available)
+14:01:37 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:02:24   vision: OK  (dash cam mounted on windshield in car) for 'Best car dash cam India mein (December 2026): Top 5 options '
+14:02:24   image: Unsplash photo for 'car dash cam' by Nicole Logan
+14:02:24   PUBLISHED guide: Best car dash cam India mein (December 2026): Top 5 options dekhein -> 2026-12-24-1401-best-car-dash-cam-india.json (products: 5)
+14:02:24 howto: Tyre inflator kaise chunein car aur bike ke liye
+14:02:30 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:03:04 gemini gemini-3.6-flash: unreadable reply (Invalid control character at: line 27 column 146 (char 1641)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Tyre Inflator Kaise Chunein Car Aur Bike Ke Liye — Poori Buying Guide\",\n  \"summary\": \"Sahi tyre inflator emergency mein aapka time aur
+14:03:17   howto rejected: too thin (449 words, need 550)
+14:03:17 auction stories first: 1
+14:03:17 category queue (longest waiting first): entertainment, world, business, tech, sports, india, viral, auto
+14:03:17 done: 1 published, 0 tried
