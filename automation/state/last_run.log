@@ -1,54 +1,69 @@
-09:12:38 feed ok   The Hindu (india): 40 recent items
-09:12:38 feed ok   Times of India (india): 35 recent items
-09:12:38 feed ok   Hindustan Times (india): 29 recent items
-09:12:39 feed ok   NDTV (india): 20 recent items
-09:12:39 feed ok   India Today (india): 29 recent items
-09:12:39 feed ok   BBC News (world): 12 recent items
-09:12:40 feed ok   The Hindu (world): 16 recent items
-09:12:40 feed ok   Al Jazeera (world): 25 recent items
-09:12:40 feed ok   Hindustan Times (world): 40 recent items
-09:12:40 feed ok   BBC News (world): 4 recent items
-09:12:40 feed ok   Gadgets 360 (tech): 2 recent items
-09:12:40 feed ok   The Hindu (tech): 5 recent items
-09:12:41 feed ok   Hindustan Times (tech): 1 recent items
-09:12:41 feed ok   Mint (tech): 1 recent items
-09:12:41 feed ok   BBC News (tech): 1 recent items
-09:12:41 feed ok   Mint (business): 16 recent items
-09:12:41 feed ok   Economic Times (business): 21 recent items
-09:12:41 feed ok   The Hindu BusinessLine (business): 39 recent items
-09:12:41 feed ok   BBC News (business): 2 recent items
-09:12:42 feed ok   ESPNcricinfo (sports): 0 recent items
-09:12:42 feed ok   The Hindu (sports): 8 recent items
-09:12:42 feed ok   Times of India (sports): 10 recent items
-09:12:42 feed ok   Hindustan Times (sports): 3 recent items
-09:12:42 feed ok   The Hindu (entertainment): 4 recent items
-09:12:42 feed ok   Hindustan Times (entertainment): 10 recent items
-09:12:43 feed ok   NDTV (entertainment): 5 recent items
-09:12:43 feed ok   Times of India (entertainment): 18 recent items
-09:12:43 feed ok   News18 (entertainment): 9 recent items
-09:12:44 feed ok   ET Auto (auto): 0 recent items
-09:12:44 feed ok   Rushlane (auto): 0 recent items
-09:12:45 feed ok   CarToq (auto): 5 recent items
-09:12:45 feed ok   Gaadiwaadi (auto): 2 recent items
-09:12:45 feed ok   Hindustan Times (viral): 4 recent items
-09:12:45 feed ok   NDTV (viral): 0 recent items
-09:12:46 feed ok   News18 (viral): 6 recent items
-09:12:46 feed ok   The Better India (viral): 1 recent items
-09:12:46 collected 423 items from 36 feeds
-09:12:51   vision: OK  (Toyota Fortuner SUV) for 'Next-Gen Toyota Fortuner Ka Official Reveal 2027 Mein Hoga, '
-09:12:58 howto: Car dash cam kaise chunein
-09:12:58 gemini: skipping models out of quota today: gemini-3.8-flash
-09:14:21   howto rejected: too thin (515 words, need 550)
-09:14:21 auction stories first: 2
-09:14:21 category queue (longest waiting first): viral, entertainment, world, business, sports, india, auto
-09:14:24 candidate (1 sources: News18): Italian Content Creator Deported From Egypt After Climbing Great Pyramid Of Giza At Night, Video Goes Viral
-09:14:25 gemini: skipping models out of quota today: gemini-3.8-flash
-09:14:25 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-09:14:33   draft too short (257 words) - asking for a fuller version
-09:14:33 gemini: skipping models out of quota today: gemini-3.8-flash
-09:15:10   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-09:15:13   vision: OK  (The Great Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
-09:15:13   image: Wikipedia main photo of 'Great Pyramid of Giza' (CC BY-SA 4.0) by Douwe C. van der Zee
-09:15:13   PUBLISHED news: Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator Arrest Ke Baad Deport  -> 2026-12-24-0915-italian-creator-deported-egypt-pyramid-stunt.json (products: 0, sensitive: True)
-09:15:13 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-09:15:13 done: 1 published, 1 tried
+11:31:02 feed ok   The Hindu (india): 40 recent items
+11:31:02 feed ok   Times of India (india): 37 recent items
+11:31:02 feed ok   Hindustan Times (india): 40 recent items
+11:31:02 feed ok   NDTV (india): 20 recent items
+11:31:03 feed ok   India Today (india): 25 recent items
+11:31:03 feed ok   BBC News (world): 10 recent items
+11:31:03 feed ok   The Hindu (world): 13 recent items
+11:31:03 feed ok   Al Jazeera (world): 25 recent items
+11:31:03 feed ok   Hindustan Times (world): 40 recent items
+11:31:03 feed ok   BBC News (world): 4 recent items
+11:31:03 feed ok   Gadgets 360 (tech): 3 recent items
+11:31:03 feed ok   The Hindu (tech): 9 recent items
+11:31:03 feed ok   Hindustan Times (tech): 2 recent items
+11:31:04 feed ok   Mint (tech): 4 recent items
+11:31:04 feed ok   BBC News (tech): 1 recent items
+11:31:04 feed ok   Mint (business): 13 recent items
+11:31:04 feed ok   Economic Times (business): 27 recent items
+11:31:04 feed ok   The Hindu BusinessLine (business): 39 recent items
+11:31:04 feed ok   BBC News (business): 3 recent items
+11:31:05 feed ok   ESPNcricinfo (sports): 4 recent items
+11:31:05 feed ok   The Hindu (sports): 7 recent items
+11:31:05 feed ok   Times of India (sports): 11 recent items
+11:31:05 feed ok   Hindustan Times (sports): 4 recent items
+11:31:05 feed ok   The Hindu (entertainment): 3 recent items
+11:31:05 feed ok   Hindustan Times (entertainment): 16 recent items
+11:31:05 feed ok   NDTV (entertainment): 6 recent items
+11:31:05 feed ok   Times of India (entertainment): 20 recent items
+11:31:06 feed ok   News18 (entertainment): 13 recent items
+11:31:06 feed ok   ET Auto (auto): 0 recent items
+11:31:07 feed ok   Rushlane (auto): 2 recent items
+11:31:08 feed ok   CarToq (auto): 5 recent items
+11:31:08 feed ok   Gaadiwaadi (auto): 4 recent items
+11:31:09 feed ok   Hindustan Times (viral): 5 recent items
+11:31:09 feed ok   NDTV (viral): 0 recent items
+11:31:09 feed ok   News18 (viral): 9 recent items
+11:31:10 feed ok   The Better India (viral): 2 recent items
+11:31:10 collected 466 items from 36 feeds
+11:31:12   vision: NO  (The Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
+11:31:12   image: AI check says wrong photo on 2026-12-24-0915-italian-creator-deported-egypt-pyramid-stunt.json — finding a better one
+11:31:15   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+11:31:16   vision: NO  (The Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
+11:31:16   image: no free Commons photo for 'Great Pyramid of Giza'
+11:31:20   vision: OK  (The Great Pyramid of Giza) for 'Great Pyramid Of Giza Par Stunt Pada Bhari, Italian Creator '
+11:31:20   image: Openverse photo for 'Great Pyramid of Giza' (CC BY 2.0) by girolame
+11:31:21 howto: Bike helmet kaise chunein — ISI mark aur size
+11:31:21 gemini: skipping models out of quota today: gemini-3.8-flash
+11:32:42   howto rejected: too thin (468 words, need 550)
+11:32:42 auction stories first: 2
+11:32:42 category queue (longest waiting first): entertainment, world, business, tech, sports, india, auto, viral
+11:32:45 candidate (1 sources: Hindustan Times): US police department scraps plan to auction off K9 dog after public outrage
+11:32:45 gemini: skipping models out of quota today: gemini-3.8-flash
+11:33:31   draft too short (415 words) - asking for a fuller version
+11:33:31 gemini: skipping models out of quota today: gemini-3.8-flash
+11:35:31 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+11:35:40   vision: NO  (a yellow labrador dog standing outdoors) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:40   image: no free Commons photo for 'Labrador Retriever'
+11:35:42   vision: NO  (a black dog panting) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:44   vision: NO  (a dog in water with a stick) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:46   vision: NO  (a black dog in leaves) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:47   vision: NO  (a dog) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:51   vision: NO  (a dog in water) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:52   vision: NO  (a puppy yawning between chair legs) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:54   vision: NO  (a dog standing in water) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+11:35:54   image: no matching Unsplash photo for 'labrador retriever dog police'
+11:35:55   image: no matching Unsplash photo for 'labrador retriever'
+11:35:56   image: no photo clearly matches — headline card will be used
+11:35:56   PUBLISHED news: US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baad Cancel  -> 2026-12-24-1135-us-police-cancels-k9-lucy-auction-after-outrage.json (products: 0, sensitive: True)
+11:35:56 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+11:35:56 done: 1 published, 1 tried
