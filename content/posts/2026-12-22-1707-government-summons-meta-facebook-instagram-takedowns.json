@@ -90,5 +90,13 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "updates": [
+    {
+      "time": "24 Dec, 10:01 PM IST",
+      "text": "IT Ministry ne ek naya 'online safety' consultation paper bhi publish kiya hai, jisme VPN registration aur WhatsApp interoperability jaise muddon par public inputs maange gaye hain.",
+      "source": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+    }
+  ],
+  "updated": "2026-12-24T22:01:04+05:30"
 }
