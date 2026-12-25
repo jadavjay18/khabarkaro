@@ -1,58 +1,51 @@
-19:31:00 feed ok   The Hindu (india): 40 recent items
-19:31:00 feed ok   Times of India (india): 37 recent items
-19:31:00 feed ok   Hindustan Times (india): 40 recent items
-19:31:00 feed ok   NDTV (india): 20 recent items
-19:31:01 feed ok   India Today (india): 31 recent items
-19:31:01 feed ok   BBC News (world): 1 recent items
-19:31:01 feed ok   The Hindu (world): 20 recent items
-19:31:01 feed ok   Al Jazeera (world): 25 recent items
-19:31:01 feed ok   Hindustan Times (world): 40 recent items
-19:31:01 feed ok   BBC News (world): 4 recent items
-19:31:01 feed ok   Gadgets 360 (tech): 6 recent items
-19:31:01 feed ok   The Hindu (tech): 2 recent items
-19:31:01 feed ok   Hindustan Times (tech): 3 recent items
-19:31:02 feed ok   Mint (tech): 9 recent items
-19:31:02 feed ok   BBC News (tech): 1 recent items
-19:31:02 feed ok   Mint (business): 7 recent items
-19:31:02 feed ok   Economic Times (business): 32 recent items
-19:31:02 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:02 feed ok   BBC News (business): 2 recent items
-19:31:03 feed ok   ESPNcricinfo (sports): 8 recent items
-19:31:03 feed ok   The Hindu (sports): 11 recent items
-19:31:03 feed ok   Times of India (sports): 14 recent items
-19:31:03 feed ok   Hindustan Times (sports): 6 recent items
-19:31:03 feed ok   The Hindu (entertainment): 17 recent items
-19:31:03 feed ok   Hindustan Times (entertainment): 30 recent items
-19:31:03 feed ok   NDTV (entertainment): 17 recent items
-19:31:03 feed ok   Times of India (entertainment): 19 recent items
-19:31:04 feed ok   News18 (entertainment): 21 recent items
-19:31:05 feed ok   ET Auto (auto): 2 recent items
-19:31:06 feed ok   Rushlane (auto): 6 recent items
-19:31:06 feed ok   CarToq (auto): 13 recent items
-19:31:08 feed ok   Gaadiwaadi (auto): 8 recent items
-19:31:08 feed ok   Hindustan Times (viral): 15 recent items
-19:31:08 feed ok   NDTV (viral): 6 recent items
-19:31:09 feed ok   News18 (viral): 15 recent items
-19:31:09 feed ok   The Better India (viral): 5 recent items
-19:31:09 collected 573 items from 36 feeds
-19:31:11   vision: NO  (Sydney Central Station building) for 'Central Railway Ke Ticket Checker Ne Fine Mein Vasule ₹1 Cro'
-19:31:11   image: AI check says wrong photo on 2026-12-25-1708-railway-ticket-checker-bhusaval-collects-1-crore-fine.json — finding a better one
-19:31:13   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-19:31:13   image: no free Commons photo for 'Central Railway'
-19:31:18   vision: OK  (Sydney Central Railway Station building) for 'Central Railway Ke Ticket Checker Ne Fine Mein Vasule ₹1 Cro'
-19:31:18   image: Openverse photo for 'Central Railway' (CC BY 2.0) by Sydney Heritage
-19:31:20   vision: OK  (passengers stranded at an airport waiting lounge) for 'Kashmir Mein Barafbaari Se Srinagar Airport Par Flights Radd'
-19:31:21 howto: Buy Now Pay Later kya hai — fayde aur risk
-19:33:21 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-19:34:06   howto rejected: too thin (392 words, need 550)
-19:34:06 auction stories first: 1
-19:34:06 category queue (longest waiting first): tech, auto, entertainment, world, business, sports, india, viral
-19:34:07 SAME STORY as trump-to-sign-us-china-ai-chip-export-bill — no new post (update added)
-19:34:08 candidate (2 sources: Economic Times, Mint): How tech outages brought 2026 to a standstill
-19:34:09 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:43   draft too short (439 words) - asking for a fuller version
-19:35:04 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:05 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:14   image: tragedy-related story — headline card only
-19:35:14   PUBLISHED explainer: Tech Outages 2026: Flights se banking tak sab thap kyun hua? Samjhiye  -> 2026-12-25-1935-tech-outages-2026-flights-banking-cloud-explained.json (products: 0, sensitive: True)
-19:35:14 done: 1 published, 1 tried
+22:01:09 feed ok   The Hindu (india): 40 recent items
+22:01:09 feed ok   Times of India (india): 36 recent items
+22:01:09 feed ok   Hindustan Times (india): 40 recent items
+22:01:09 feed ok   NDTV (india): 20 recent items
+22:01:09 feed ok   India Today (india): 30 recent items
+22:01:09 feed ok   BBC News (world): 5 recent items
+22:01:09 feed ok   The Hindu (world): 21 recent items
+22:01:09 feed ok   Al Jazeera (world): 25 recent items
+22:01:10 feed ok   Hindustan Times (world): 36 recent items
+22:01:10 feed ok   BBC News (world): 4 recent items
+22:01:10 feed ok   Gadgets 360 (tech): 4 recent items
+22:01:10 feed ok   The Hindu (tech): 1 recent items
+22:01:10 feed ok   Hindustan Times (tech): 2 recent items
+22:01:10 feed ok   Mint (tech): 11 recent items
+22:01:10 feed ok   BBC News (tech): 1 recent items
+22:01:10 feed ok   Mint (business): 7 recent items
+22:01:10 feed ok   Economic Times (business): 33 recent items
+22:01:10 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:01:11 feed ok   BBC News (business): 2 recent items
+22:01:11 feed ok   ESPNcricinfo (sports): 7 recent items
+22:01:11 feed ok   The Hindu (sports): 11 recent items
+22:01:11 feed ok   Times of India (sports): 12 recent items
+22:01:11 feed ok   Hindustan Times (sports): 4 recent items
+22:01:11 feed ok   The Hindu (entertainment): 11 recent items
+22:01:12 feed ok   Hindustan Times (entertainment): 28 recent items
+22:01:12 feed ok   NDTV (entertainment): 14 recent items
+22:01:12 feed ok   Times of India (entertainment): 19 recent items
+22:01:13 feed ok   News18 (entertainment): 18 recent items
+22:01:13 feed ok   ET Auto (auto): 2 recent items
+22:01:14 feed ok   Rushlane (auto): 0 recent items
+22:01:14 feed ok   CarToq (auto): 12 recent items
+22:01:15 feed ok   Gaadiwaadi (auto): 6 recent items
+22:01:15 feed ok   Hindustan Times (viral): 12 recent items
+22:01:15 feed ok   NDTV (viral): 7 recent items
+22:01:16 feed ok   News18 (viral): 11 recent items
+22:01:16 feed ok   The Better India (viral): 4 recent items
+22:01:16 collected 536 items from 36 feeds
+22:01:17 category queue (longest waiting first): auto, entertainment, world, business, india, viral, tech
+22:01:19 candidate (2 sources: CarToq, The Hindu BusinessLine): Anand Mahindra Drives Flagship Beacon Electric SUV Ahead Of 11th January Launch; Calls It His Christmas Gift
+22:03:06   draft too short (435 words) - asking for a fuller version
+22:03:09 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:10 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:18   amazon: card for 'car dash cam': CP PLUS Dash Cam for Car CP-W310
+22:03:19   amazon: card for 'car vacuum cleaner': QLECT 6-in-1 Cordless Handheld Vacuum Cleaner for Car & Home
+22:03:19   amazon: card for 'ev cable organizer': Restech Tata EV Charger Holder I Metal Heavy Duty I Powder C
+22:03:19   embeds: https://twitter.com/anandmahindra/status/2136475763071500606
+22:03:20   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+22:03:25   vision: OK  (Anand Mahindra sitting at conference) for 'Mahindra Beacon Flagship EV: Anand Mahindra Ne Chala Kar Dek'
+22:03:25   image: Wikipedia main photo of 'Anand Mahindra' (CC BY-SA 2.0) by World Economic Forum from Cologny, Switzerland
+22:03:25   PUBLISHED news: Mahindra Beacon Flagship EV: Anand Mahindra Ne Chala Kar Dekhi Nayi SUV  -> 2026-12-25-2203-anand-mahindra-drives-beacon-flagship-ev.json (products: 3, sensitive: False)
+22:03:25 done: 1 published, 1 tried
