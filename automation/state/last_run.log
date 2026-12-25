@@ -1,74 +1,62 @@
-14:30:58 feed ok   The Hindu (india): 40 recent items
-14:30:59 feed ok   Times of India (india): 36 recent items
-14:30:59 feed ok   Hindustan Times (india): 40 recent items
-14:30:59 feed ok   NDTV (india): 20 recent items
-14:30:59 feed ok   India Today (india): 32 recent items
-14:30:59 feed ok   BBC News (world): 5 recent items
-14:30:59 feed ok   The Hindu (world): 13 recent items
-14:30:59 feed ok   Al Jazeera (world): 25 recent items
-14:31:00 feed ok   Hindustan Times (world): 40 recent items
-14:31:00 feed ok   BBC News (world): 7 recent items
-14:31:00 feed ok   Gadgets 360 (tech): 5 recent items
-14:31:00 feed ok   The Hindu (tech): 1 recent items
-14:31:00 feed ok   Hindustan Times (tech): 2 recent items
-14:31:00 feed ok   Mint (tech): 5 recent items
-14:31:00 feed ok   BBC News (tech): 0 recent items
-14:31:00 feed ok   Mint (business): 8 recent items
-14:31:00 feed ok   Economic Times (business): 20 recent items
-14:31:01 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:01 feed ok   BBC News (business): 2 recent items
-14:31:01 feed ok   ESPNcricinfo (sports): 5 recent items
-14:31:01 feed ok   The Hindu (sports): 9 recent items
-14:31:01 feed ok   Times of India (sports): 13 recent items
-14:31:01 feed ok   Hindustan Times (sports): 5 recent items
-14:31:01 feed ok   The Hindu (entertainment): 12 recent items
-14:31:01 feed ok   Hindustan Times (entertainment): 15 recent items
-14:31:02 feed ok   NDTV (entertainment): 11 recent items
-14:31:02 feed ok   Times of India (entertainment): 20 recent items
-14:31:02 feed ok   News18 (entertainment): 12 recent items
-14:31:02 feed ok   ET Auto (auto): 2 recent items
-14:31:03 feed ok   Rushlane (auto): 4 recent items
-14:31:04 feed ok   CarToq (auto): 9 recent items
-14:31:04 feed ok   Gaadiwaadi (auto): 5 recent items
-14:31:04 feed ok   Hindustan Times (viral): 8 recent items
-14:31:04 feed ok   NDTV (viral): 4 recent items
-14:31:05 feed ok   News18 (viral): 11 recent items
-14:31:05 feed ok   The Better India (viral): 3 recent items
-14:31:05 collected 489 items from 36 feeds
-14:31:06 howto: Credit card reward points kaise use karein
-14:33:06 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-14:33:38   howto rejected: too thin (404 words, need 550)
-14:33:38 auction stories first: 2
-14:33:38 category queue (longest waiting first): india, viral, auto, entertainment, world, business, sports
-14:33:38 candidate (6 sources: Economic Times, Hindustan Times, NDTV, The Hindu, The Hindu BusinessLine, Times of India): Fresh snowfall in Kashmir hits Srinagar airport operations; brings road, rail traffic to halt
-14:33:40 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:33:42 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:33:46 gemini gemini-3.5-flash-lite: unreadable reply (Expecting property name enclosed in double quotes: line 27 column 5 (char 1999)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Kashmir Me Christmas Par Barafbari, Srinagar Airport Ki Sabhi Flights Cancel\",\n  \"summary\": \"Kashmir ke kai ilakon mein Christmas ke d
-14:33:49 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:33:49 gemini: all models busy — waiting 45s and trying once more
-14:36:19   amazon: card for 'winter thermal innerwear': Celary Women’s Thermal Set ||Warm Winter Innerwear with Full
-14:36:19   amazon: card for 'waterproof snow gloves': Waterproof Touch Screen Winter Gloves for Men, Splashproof a
-14:36:20   amazon: card for 'snow boots for women and men': KRIDEZ Rain Boots Waterproof Anti-Snow Shoe Covers Reusable 
-14:36:20   pib: 0 press releases in feed (HTTP 403, 387 bytes)
-14:36:22   vision: NO  (Srinagar Airport exterior on a sunny day) for 'Kashmir Mein Barafbaari Se Srinagar Airport Par Flights Radd'
-14:36:22   image: no free Commons photo for 'Srinagar Airport'
-14:36:25   vision: could not check https://api.openverse.org/v1/images/9c7dbeff-b22b-45ee-b813-1e9847f26a40/thumb/ — skipped
-14:36:27   vision: NO  (people waiting inside airport lounge) for 'Kashmir Mein Barafbaari Se Srinagar Airport Par Flights Radd'
-14:36:27   vision: could not check https://api.openverse.org/v1/images/76c4e1d7-dd55-430b-bae1-69eb7eee7471/thumb/ — skipped
-14:36:27   vision: could not check https://api.openverse.org/v1/images/9c3693a1-3884-4e94-bcce-2a1223702798/thumb/ — skipped
-14:36:27   vision: could not check https://api.openverse.org/v1/images/ddec4f94-0dc0-480c-9a15-104057ef9761/thumb/ — skipped
-14:36:27   vision: could not check https://api.openverse.org/v1/images/2b00ccaa-7e81-48c7-b157-66c8feabbca5/thumb/ — skipped
-14:36:27   vision: could not check https://api.openverse.org/v1/images/ecbd2678-f1d2-4dd0-acf3-99778a74a558/thumb/ — skipped
-14:36:28   image: no free Commons photo for 'Flights Radd'
-14:36:28   image: no matching Unsplash photo for 'snow airport runway winter'
-14:36:29   image: no matching Unsplash photo for 'snow airport'
-14:36:30   image: no photo clearly matches — headline card will be used
-14:36:30   PUBLISHED news: Kashmir Mein Barafbaari Se Srinagar Airport Par Flights Radd, Train Aur Sadkein Band  -> 2026-12-25-1436-kashmir-snowfall-srinagar-airport-flights-cancelled-trains-halted.json (products: 3, sensitive: False)
-14:36:30 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-14:36:30 done: 1 published, 1 tried
+17:00:53 feed ok   The Hindu (india): 40 recent items
+17:00:53 feed ok   Times of India (india): 36 recent items
+17:00:53 feed ok   Hindustan Times (india): 40 recent items
+17:00:53 feed ok   NDTV (india): 20 recent items
+17:00:54 feed ok   India Today (india): 33 recent items
+17:00:54 feed ok   BBC News (world): 4 recent items
+17:00:54 feed ok   The Hindu (world): 15 recent items
+17:00:54 feed ok   Al Jazeera (world): 25 recent items
+17:00:54 feed ok   Hindustan Times (world): 40 recent items
+17:00:54 feed ok   BBC News (world): 4 recent items
+17:00:55 feed ok   Gadgets 360 (tech): 6 recent items
+17:00:55 feed ok   The Hindu (tech): 2 recent items
+17:00:55 feed ok   Hindustan Times (tech): 3 recent items
+17:00:55 feed ok   Mint (tech): 7 recent items
+17:00:55 feed ok   BBC News (tech): 0 recent items
+17:00:55 feed ok   Mint (business): 10 recent items
+17:00:55 feed ok   Economic Times (business): 30 recent items
+17:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:00:55 feed ok   BBC News (business): 2 recent items
+17:00:56 feed ok   ESPNcricinfo (sports): 7 recent items
+17:00:56 feed ok   The Hindu (sports): 5 recent items
+17:00:56 feed ok   Times of India (sports): 17 recent items
+17:00:56 feed ok   Hindustan Times (sports): 5 recent items
+17:00:56 feed ok   The Hindu (entertainment): 16 recent items
+17:00:56 feed ok   Hindustan Times (entertainment): 27 recent items
+17:00:56 feed ok   NDTV (entertainment): 13 recent items
+17:00:56 feed ok   Times of India (entertainment): 19 recent items
+17:00:57 feed ok   News18 (entertainment): 17 recent items
+17:00:58 feed ok   ET Auto (auto): 2 recent items
+17:00:59 feed ok   Rushlane (auto): 5 recent items
+17:01:00 feed ok   CarToq (auto): 13 recent items
+17:01:01 feed ok   Gaadiwaadi (auto): 7 recent items
+17:01:01 feed ok   Hindustan Times (viral): 12 recent items
+17:01:02 feed ok   NDTV (viral): 5 recent items
+17:01:03 feed ok   News18 (viral): 13 recent items
+17:01:03 feed ok   The Better India (viral): 4 recent items
+17:01:03 collected 544 items from 36 feeds
+17:01:04   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+17:01:05   vision: NO  (Srinagar Airport exterior on a sunny day) for 'Kashmir Mein Barafbaari Se Srinagar Airport Par Flights Radd'
+17:01:06   image: no free Commons photo for 'Srinagar Airport'
+17:01:08   vision: could not check https://api.openverse.org/v1/images/9c7dbeff-b22b-45ee-b813-1e9847f26a40/thumb/ — skipped
+17:01:09   vision: OK  (passengers waiting at an airport terminal) for 'Kashmir Mein Barafbaari Se Srinagar Airport Par Flights Radd'
+17:01:09   image: Openverse photo for 'Srinagar Airport' (CC BY-SA 2.0) by fran-42
+17:01:10 howto: Credit card ka minimum due kya hai — kyun sirf minimum bharna nuksaan hai
+17:03:00   howto rejected: too thin (418 words, need 550)
+17:03:00 auction stories first: 2
+17:03:00 category queue (longest waiting first): viral, auto, entertainment, world, business, sports, india
+17:03:03 candidate (2 sources: NDTV, News18): Maharashtra Railway Ticket Checker Collects Rs 1 Crore In Fines, Becomes Division's First 'Crorepati'
+17:05:03 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:05:37   draft too short (326 words) - asking for a fuller version
+17:07:37 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:08:37   amazon: card for 'travel backpack': Fur Jaden 55 LTR Rucksack Travel Backpack Bag for Trekking, 
+17:08:37   amazon: search 'luggage tag' -> HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+17:08:37   embeds: https://twitter.com/BhusavalDivn/status/2136081985705852985
+17:08:38   image: no free Commons photo for 'Central Railway zone'
+17:08:38   vision: could not check https://api.openverse.org/v1/images/fcef3d7d-cecb-45a2-a4fc-7e6071cc269a/thumb/ — skipped
+17:08:39   image: no free Commons photo for 'Central Railway'
+17:08:41   vision: OK  (Sydney Central Railway Station building) for 'Central Railway Ke Ticket Checker Ne Fine Mein Vasule ₹1 Cro'
+17:08:41   image: Openverse photo for 'Central Railway' (CC BY 2.0) by Sydney Heritage
+17:08:41   PUBLISHED news: Central Railway Ke Ticket Checker Ne Fine Mein Vasule ₹1 Crore, Bane Division Ke Pehle 'Crorepati' CTI  -> 2026-12-25-1708-railway-ticket-checker-bhusaval-collects-1-crore-fine.json (products: 2, sensitive: False)
+17:08:41 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+17:08:41 done: 1 published, 1 tried

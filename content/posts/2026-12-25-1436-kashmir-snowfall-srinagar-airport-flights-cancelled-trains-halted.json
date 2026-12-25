@@ -98,5 +98,18 @@
     "The Hindu BusinessLine",
     "Times of India"
   ],
+  "photo_subjects": [
+    "Srinagar Airport",
+    "Kashmir valley"
+  ],
+  "image": "https://live.staticflickr.com/8643/15791699763_5e075eb193_b.jpg",
+  "image_alt": "waiting....Srinagar airport",
+  "image_credit": {
+    "name": "fran-42",
+    "url": "https://www.flickr.com/photos/56174478@N05/15791699763",
+    "site": "Flickr, CC BY-SA 2.0",
+    "site_url": "https://www.flickr.com/photos/56174478@N05/15791699763"
+  },
+  "image_verified": true,
   "image_checked": true
 }
