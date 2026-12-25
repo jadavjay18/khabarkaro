@@ -100,5 +100,13 @@
     "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "updates": [
+    {
+      "time": "25 Dec, 07:01 AM IST",
+      "text": "Dusre T20I match mein Ishan Kishan ne 54 ballo par 82 run banakar Bharat ko Sri Lanka ke khilaf 191/8 tak pahunchaya. Is jeet ke sath Bharat ne ghar par lagataar 7 saal se T20I series na harne ka record barkarar rakha hai.",
+      "source": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece"
+    }
+  ],
+  "updated": "2026-12-25T07:01:03+05:30"
 }

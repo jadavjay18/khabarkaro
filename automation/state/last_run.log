@@ -1,53 +1,49 @@
-22:00:52 feed ok   The Hindu (india): 40 recent items
-22:00:52 feed ok   Times of India (india): 37 recent items
-22:00:52 feed ok   Hindustan Times (india): 40 recent items
-22:00:52 feed ok   NDTV (india): 20 recent items
-22:00:52 feed ok   India Today (india): 40 recent items
-22:00:52 feed ok   BBC News (world): 13 recent items
-22:00:52 feed ok   The Hindu (world): 23 recent items
-22:00:53 feed ok   Al Jazeera (world): 25 recent items
-22:00:53 feed ok   Hindustan Times (world): 40 recent items
-22:00:53 feed ok   BBC News (world): 9 recent items
-22:00:53 feed ok   Gadgets 360 (tech): 26 recent items
-22:00:53 feed ok   The Hindu (tech): 8 recent items
-22:00:53 feed ok   Hindustan Times (tech): 0 recent items
-22:00:53 feed ok   Mint (tech): 6 recent items
-22:00:53 feed ok   BBC News (tech): 2 recent items
-22:00:53 feed ok   Mint (business): 15 recent items
-22:00:54 feed ok   Economic Times (business): 36 recent items
-22:00:54 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:00:54 feed ok   BBC News (business): 6 recent items
-22:00:54 feed ok   ESPNcricinfo (sports): 6 recent items
-22:00:54 feed ok   The Hindu (sports): 12 recent items
-22:00:54 feed ok   Times of India (sports): 19 recent items
-22:00:55 feed ok   Hindustan Times (sports): 3 recent items
-22:00:55 feed ok   The Hindu (entertainment): 20 recent items
-22:00:55 feed ok   Hindustan Times (entertainment): 33 recent items
-22:00:55 feed ok   NDTV (entertainment): 34 recent items
-22:00:55 feed ok   Times of India (entertainment): 19 recent items
-22:00:56 feed ok   News18 (entertainment): 33 recent items
-22:00:57 feed ok   ET Auto (auto): 0 recent items
-22:00:58 feed ok   Rushlane (auto): 3 recent items
-22:00:58 feed ok   CarToq (auto): 12 recent items
-22:00:58 feed ok   Gaadiwaadi (auto): 4 recent items
-22:00:58 feed ok   Hindustan Times (viral): 11 recent items
-22:00:58 feed ok   NDTV (viral): 8 recent items
-22:00:59 feed ok   News18 (viral): 21 recent items
-22:00:59 feed ok   The Better India (viral): 6 recent items
-22:00:59 collected 670 items from 36 feeds
-22:01:01 category queue (longest waiting first): business, tech, sports, india, viral, auto, entertainment, world
-22:01:04 SAME STORY as government-summons-meta-facebook-instagram-takedowns — no new post (update added)
-22:01:06 candidate (2 sources: Economic Times, The Hindu BusinessLine): India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study
-22:01:20 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:02:02   draft too short (413 words) - asking for a fuller version
-22:02:04 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:03:00   amazon: card for 'business economics books': Taxmann's CRACKER for Business Economics (Paper 4
-22:03:01   amazon: card for 'export import management books': Taxmann's Export-Import Management – Comprehensive
-22:03:01   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:03:02   image: no free Commons photo for 'Reserve Bank of India'
-22:03:04   vision: could not check https://api.openverse.org/v1/images/13d5e543-f4a3-4ba7-bd58-82099ae2f9d3/thumb/ — skipped
-22:03:04   vision: could not check https://api.openverse.org/v1/images/3b724fd8-a01d-4d9b-8018-09cb953f7393/thumb/ — skipped
-22:03:06   vision: OK  (Reserve Bank of India building) for 'India-US Trade Deal: US Exports Par Tariff 11.5% Hone Ki Umm'
-22:03:06   image: Openverse photo for 'Reserve Bank of India' (CC BY 2.0) by soham_pablo
-22:03:06   PUBLISHED news: India-US Trade Deal: US Exports Par Tariff 11.5% Hone Ki Ummeed, RBI Report Ka Daawa  -> 2026-12-24-2203-india-us-trade-deal-rbi-study-effective-tariff.json (products: 2, sensitive: False)
-22:03:06 done: 1 published, 1 tried
+07:00:52 feed ok   The Hindu (india): 40 recent items
+07:00:52 feed ok   Times of India (india): 34 recent items
+07:00:53 feed ok   Hindustan Times (india): 18 recent items
+07:00:53 feed ok   NDTV (india): 20 recent items
+07:00:53 feed ok   India Today (india): 30 recent items
+07:00:53 feed ok   BBC News (world): 15 recent items
+07:00:53 feed ok   The Hindu (world): 13 recent items
+07:00:54 feed ok   Al Jazeera (world): 25 recent items
+07:00:54 feed ok   Hindustan Times (world): 36 recent items
+07:00:54 feed ok   BBC News (world): 13 recent items
+07:00:54 feed ok   Gadgets 360 (tech): 4 recent items
+07:00:54 feed ok   The Hindu (tech): 2 recent items
+07:00:54 feed ok   Hindustan Times (tech): 0 recent items
+07:00:54 feed ok   Mint (tech): 0 recent items
+07:00:54 feed ok   BBC News (tech): 1 recent items
+07:00:54 feed ok   Mint (business): 16 recent items
+07:00:54 feed ok   Economic Times (business): 22 recent items
+07:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:00:55 feed ok   BBC News (business): 7 recent items
+07:00:55 feed ok   ESPNcricinfo (sports): 4 recent items
+07:00:55 feed ok   The Hindu (sports): 17 recent items
+07:00:55 feed ok   Times of India (sports): 10 recent items
+07:00:55 feed ok   Hindustan Times (sports): 4 recent items
+07:00:55 feed ok   The Hindu (entertainment): 4 recent items
+07:00:56 feed ok   Hindustan Times (entertainment): 8 recent items
+07:00:56 feed ok   NDTV (entertainment): 4 recent items
+07:00:56 feed ok   Times of India (entertainment): 7 recent items
+07:00:57 feed ok   News18 (entertainment): 9 recent items
+07:00:57 feed ok   ET Auto (auto): 0 recent items
+07:00:58 feed ok   Rushlane (auto): 0 recent items
+07:00:58 feed ok   CarToq (auto): 4 recent items
+07:00:58 feed ok   Gaadiwaadi (auto): 0 recent items
+07:00:58 feed ok   Hindustan Times (viral): 2 recent items
+07:00:59 feed ok   NDTV (viral): 4 recent items
+07:00:59 feed ok   News18 (viral): 4 recent items
+07:01:00 feed ok   The Better India (viral): 1 recent items
+07:01:00 collected 418 items from 36 feeds
+07:01:01   vision: OK  (Reserve Bank of India building) for 'India-US Trade Deal: US Exports Par Tariff 11.5% Hone Ki Umm'
+07:01:02 category queue (longest waiting first): sports, india, viral, auto, entertainment, world, business
+07:01:03 SAME STORY as ishan-kishan-lead-india-zimbabwe-odi-series-bgt-camp — no new post (update added)
+07:01:03 candidate (5 sources: Economic Times, Hindustan Times, India Today, NDTV, Times of India): Trump to sign bill tightening China chip curbs
+07:01:35 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:35 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:01:40   draft too short (263 words) - asking for a fuller version
+07:01:40 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+07:01:40 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+07:02:36   image: tragedy-related story — headline card only
+07:02:36   PUBLISHED news: US-China AI Chip War: Donald Trump sign karenge export roone wala naya bill  -> 2026-12-25-0702-trump-to-sign-us-china-ai-chip-export-bill.json (products: 0, sensitive: True)
+07:02:36 done: 1 published, 1 tried
