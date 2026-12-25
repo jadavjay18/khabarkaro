@@ -1,0 +1,91 @@
+{
+  "type": "explainer",
+  "slug": "tech-outages-2026-flights-banking-cloud-explained",
+  "title": "Tech Outages 2026: Flights se banking tak sab thap kyun hua? Samjhiye",
+  "summary": "2026 mein cloud crash, software defects, drone strikes aur power failures ne flights, banking aur social media ko baar-baar thap kiya. Jaaniye is global tech crisis ka sach.",
+  "category": "tech",
+  "date": "2026-12-25T19:35:14+05:30",
+  "key_points": [
+    "Microsoft Azure outage ki wajah se IndiGo ki 287 flights cancel hui aur 51,000 se zyada yatri prabhavit hue.",
+    "Kotak Mahindra Bank, Indian Bank aur Bank of India ke digital aur UPI systems mein ghanton ya dinon tak rukawat aayi.",
+    "Middle East mein AWS facilities par drone strikes aur Delhi mein data centre fire ne cloud servers ko bhari nuksan diya.",
+    "Cloudflare ke mutabiq 2026 ke 137 outages mein se 102 power failures, war aur shutdowns ki wajah se hue."
+  ],
+  "sections": [
+    {
+      "heading": "Ek chhota glitch aur poori duniya thap: Kaise faila sankat?",
+      "paragraphs": [
+        "2026 mein tech world ne dekha ki kaise ek hi company ke system mein aayi choti si kharabi us par nirbhar hazaron doosri services ko pal bhar mein zameen par la sakti hai. Is saal alag-alag triggers ne poore desh aur duniya mein travel, payments aur daily office work ko buri tarah roka.",
+        "In sabhi ghatnaon mein ek aam pattern yehi raha ki ek jagah aayi technical problem aage failti chali gayi. Chahe software bug ho, internal security scan ho ya physical attack, kisi ek network par bani dependency ne sabko pareshan kiya.",
+        "Yahan tak ki aviation sector ko sabse bada jhatka 14 December ko laga, jab Microsoft Azure ke ek outage ne IndiGo ki poori reservation aur check-in system ko baithaa diya.",
+        "- IndiGo flights: Microsoft ke ek internal aur authorized security scan ki wajah se ek hidden software defect trigger ho gaya, jisse airline ko 287 flights cancel karni padi.\n- Passenger impact: Is sudden breakdown se 51,000 se zyada yatri achanak airport par ya raste mein pareshan ho gaye."
+      ]
+    },
+    {
+      "heading": "Microsoft 365 aur Meta ke global glitches ne kya kiya?",
+      "paragraphs": [
+        "Sirf flight operations hi nahi, balki office communication aur social media apps bhi is dauran bade paimane par aate-jaate down hote rahe. November ke mahine mein ek global Microsoft 365 outage ne users ko unke Outlook inboxes se bahar kar diya aur emails ghanton delay ho gaye.",
+        "Is email freeze ka asar domestic airlines jaise IndiGo, Air India aur Akasa Air par bhi pada, jisse unki email-based customer support team ke liye passenger queries ka jawab dena mushkil ho gaya. Air India ne is dauran apni emails ko doosre raste par divert kiya taaki communication chalta rahe.",
+        "Microsoft ke networking gateway ke 80% se zyada servers apne peak time par bilkul unresponsive ho chuke the, jise theek karne mein lamba waqt laga.",
+        "Wahin 14 December ko hi ek alag global glitch ne Meta ke popular apps jaise Instagram, Facebook aur WhatsApp ko bhi ghanton ke liye thap kar diya, jisse businesses ki Ads Manager services bhi ruk gayi."
+      ]
+    },
+    {
+      "heading": "Banking aur UPI services par pada seedha asar",
+      "paragraphs": [
+        "Digital payments aur banking par nirbhar aam nagrikon ke liye bhi 2026 ka saal kaafi mushkil saabit hua, kyunki private aur public dono sectors ke banks is technical crisis ki lapet mein aaye.",
+        "Kotak Mahindra Bank ke customers ko 13 December ki raat se lagbhag 19 ghante lambi outage jhelni padi, jahan unka UPI, net banking aur mobile app sab band ho gaya. Bank ki security monitoring systems ne cloud infrastructure mein suspicious activity detect ki thi, jiske baad yeh precautionary kadam uthaya gaya.",
+        "Public sector lenders bhi isse alag nahi rahe. Indian Bank ki internet banking services ek precautionary security maintenance ke chalte lagbhag 1.2 crore customers ke liye dinon tak band rahi jab tak ki services restore nahi huin.",
+        "Iske alag, State-owned Bank of India ko bhi persistent cyberattack attempts ke chalte apni kai digital banking services temporary taur par suspend karni padi taaki data aur systems safe rahein."
+      ]
+    },
+    {
+      "heading": "Aag, drone strikes aur data centre failures",
+      "paragraphs": [
+        "Software bugs aur virtual glitches ke alawa physical disasters aur geopolitical conflicts ne bhi cloud infrastructure ko physical damage diya, jise theek karna aasaan nahi tha.",
+        "March ki shuruat mein Middle East mein hue drone strikes ne AWS (Amazon Web Services) ki teen facilities ko direct aur indirect nuksan pahunchaya. UAE ke do sites seedhe hit hue aur Bahrain ki facility ke paas bhi attack hua, jahan aag bujhane ke liye use kiye gaye paani ne servers ko aur zyada kharab kar diya.",
+        "September mein AWS ne maana ki wo Bahrain aur UAE ke data centres par rakha kuch data wapas recover ya restore nahi kar paye. June mein Delhi ke ek third-party data centre mein aag lagne ki wajah se Google Cloud services Delhi, Mumbai aur Chennai mein slow ho gayin aur network latency badh gayi.",
+        "October ke dauran Mumbai airport ko bhi ek network disruption ke baad manual processes par switch karna pada, jahan flightradar24 ke anusaar flights mein average departure delay 50 minute tak dekha gaya aur 13% flights cancel karni padi."
+      ]
+    },
+    {
+      "heading": "Aage ki raah: Deshi servers aur power grids ka sawal",
+      "paragraphs": [
+        "In sabhi lagataar ho rahi incidents ke baad ab sarkar aur tech companies ke beech is baat par charcha tez ho gayi hai ki hamara digital infrastructure doosre desho ke servers par kitna nirbhar hai.",
+        "Civil Aviation Minister K Rammohan Naidu ne ek bayan mein kaha ki ye review karna zaroori hai ki hamare systems kitne foreign servers par dependent hain aur hum unhe poori tarah indigenous yaani swadeshi kaise bana sakte hain.",
+        "Cloudflare Radar ke annual review ke mutabiq, 2026 mein kul 137 internet disruptions mein se 102 aisi thi jo power failures, war, aur government shutdowns ki wajah se huein, jo ki pure network bugs se kahin zyada bada khatra sabit ho raha hai."
+      ]
+    }
+  ],
+  "why_it_matters": "- Agar aap kisi flight se travel karne wale hain, to aisi tech outages aapke boarding, check-in aur reservation ko ghanton rok sakti hain.\n- Digital payments ya UPI sudden crash hone par emergency ke liye kuch physical cash ya doosra payment option haath mein rakhna behtar hai.\n- Office ke zaroori documents aur important emails ka local ya offline backup hamesha maintain karein taaki cloud down hone par kaam na ruke.",
+  "faq": [
+    {
+      "q": "2026 mein IndiGo ki flights kyun cancel hui thi?",
+      "a": "Microsoft Azure mein ek internal security scan ke chalte latent software defect trigger ho gaya tha, jisne airline ke check-in system ko down kar diya aur 287 flights cancel karni padiin."
+    },
+    {
+      "q": "Kotak Mahindra Bank ki services kitni der tak band rahiin?",
+      "a": "Kotak Mahindra Bank ke customers ko 13 December ki raat se 19 ghante lambi outage jhelni padi thi, jismein UPI, net banking aur mobile app services thap rahi."
+    },
+    {
+      "q": "Middle East mein AWS facilities ko kya nuksan hua tha?",
+      "a": "March 2026 mein drone strikes ki wajah se UAE aur Bahrain mein AWS ke data centres ki buildings aur power supply ko nuksan pahuncha tha, aur baad mein kuch data bhi restore nahi ho paya."
+    },
+    {
+      "q": "Cloudflare ke mutabiq 2026 ke outages ka sabse bada kaaran kya tha?",
+      "a": "Cloudflare ke annual review ke anusaar, 2026 ke 137 outages mein se 102 kaaran power failures, geopolitical conflicts aur government-directed shutdowns the."
+    }
+  ],
+  "products": [],
+  "sensitive": true,
+  "generated_by": "gemini-3.5-flash-lite",
+  "image_query": "server rack data center",
+  "photo_subject": "Cloud computing",
+  "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/india/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again/articleshow/137036422.cms"
+  },
+  "also_reported_by": [
+    "Mint"
+  ]
+}
