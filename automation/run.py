@@ -37,6 +37,12 @@ def post_text(p):
     return p.get("title", "") + " " + " ".join(paras)
 
 
+def core_text(p):
+    """What the story is ABOUT (headline, summary, key points) — the tragedy check reads this,
+    not every paragraph, so 'war of words' or a passing mention of an old war doesn't count."""
+    return " ".join([p.get("title", ""), p.get("summary", "")] + list(p.get("key_points", [])))
+
+
 def load_seen():
     try:
         return json.loads(SEEN.read_text(encoding="utf-8"))
@@ -198,7 +204,7 @@ def backfill_images():
             path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("image") or p.get("fallback_checked") or p.get("type") == "evergreen":
             continue
-        if safety.is_tragedy(post_text(p)):
+        if safety.is_tragedy(core_text(p)):
             continue
         if not p.get("photo_subjects") and _SUBJECT_ASKS[0] < 15:  # older post: ask once which people/places to show
             _SUBJECT_ASKS[0] += 1
@@ -444,7 +450,7 @@ def tragedy_posted_today():
             p = json.loads(path.read_text(encoding="utf-8"))
             if datetime.fromisoformat(p["date"]).astimezone(IST).date() != today:
                 continue
-            if safety.is_tragedy(post_text(p)):
+            if safety.is_tragedy(core_text(p)):
                 return True
         except Exception:
             continue
@@ -919,7 +925,7 @@ def main():
         slug = out["slug"] = unique_slug(out["slug"])
         if kind == "explainer":
             explainer_due = False
-        if not sensitive and not safety.is_tragedy(post_text(out)):
+        if not sensitive and not safety.is_tragedy(core_text(out)):
             embeds = []
             for it in c["items"][:3]:
                 for e in collect.EMBEDS.get(it["link"], []):
@@ -928,7 +934,7 @@ def main():
             if embeds:
                 out["embeds"] = embeds[:2]
                 log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
-        if not safety.is_tragedy(post_text(out)):
+        if not safety.is_tragedy(core_text(out)):
             photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive,
                                       subject=out.get("photo_subjects") or out.get("photo_subject"), context=out["title"])
             if photo:
