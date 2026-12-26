@@ -1,52 +1,64 @@
-22:00:51 feed ok   The Hindu (india): 40 recent items
-22:00:51 feed ok   Times of India (india): 36 recent items
-22:00:52 feed ok   Hindustan Times (india): 40 recent items
-22:00:52 feed ok   NDTV (india): 20 recent items
-22:00:52 feed ok   India Today (india): 34 recent items
-22:00:52 feed ok   BBC News (world): 8 recent items
-22:00:52 feed ok   The Hindu (world): 20 recent items
-22:00:53 feed ok   Al Jazeera (world): 25 recent items
-22:00:53 feed ok   Hindustan Times (world): 40 recent items
-22:00:53 feed ok   BBC News (world): 1 recent items
-22:00:53 feed ok   Gadgets 360 (tech): 5 recent items
-22:00:54 feed ok   The Hindu (tech): 0 recent items
-22:00:55 feed ok   Hindustan Times (tech): 2 recent items
-22:00:55 feed ok   Mint (tech): 6 recent items
-22:00:55 feed ok   BBC News (tech): 0 recent items
-22:00:55 feed ok   Mint (business): 11 recent items
-22:00:56 feed ok   Economic Times (business): 29 recent items
-22:00:56 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:00:56 feed ok   BBC News (business): 3 recent items
-22:00:57 feed ok   ESPNcricinfo (sports): 10 recent items
-22:00:57 feed ok   The Hindu (sports): 13 recent items
-22:00:57 feed ok   Times of India (sports): 18 recent items
-22:00:57 feed ok   Hindustan Times (sports): 3 recent items
-22:00:57 feed ok   The Hindu (entertainment): 8 recent items
-22:00:57 feed ok   Hindustan Times (entertainment): 23 recent items
-22:00:57 feed ok   NDTV (entertainment): 23 recent items
-22:00:57 feed ok   Times of India (entertainment): 20 recent items
-22:00:59 feed ok   News18 (entertainment): 38 recent items
-22:00:59 feed ok   ET Auto (auto): 0 recent items
-22:01:00 feed ok   Rushlane (auto): 4 recent items
-22:01:00 feed ok   CarToq (auto): 8 recent items
-22:01:01 feed ok   Gaadiwaadi (auto): 4 recent items
-22:01:01 feed ok   Hindustan Times (viral): 10 recent items
-22:01:01 feed ok   NDTV (viral): 8 recent items
-22:01:02 feed ok   News18 (viral): 14 recent items
-22:01:02 feed ok   The Better India (viral): 2 recent items
-22:01:02 collected 566 items from 36 feeds
-22:01:04   vision: OK  (Cristiano Ronaldo in Portugal jersey) for 'Football Year Ender 2026: Man City Verdict Se Ronaldo Ke San'
-22:01:05 category queue (longest waiting first): auto, entertainment, world, business, viral, india, sports
-22:01:06 candidate (1 sources: CarToq): Maruti Suzuki Is Preparing An Electric MPV: Can It Replicate The Success Of The Ertiga?
-22:03:07 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:03:16 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:03:17 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:05:17 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:05:17 gemini: all models busy — waiting 45s and trying once more
-22:08:02 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:08:03 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:08:05 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:10:05 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:10:05   writer error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
-22:10:05   Gemini unavailable — stopping this run; the story will be retried next run
-22:10:05 done: 0 published, 1 tried
+22:31:02 feed ok   The Hindu (india): 40 recent items
+22:31:02 feed ok   Times of India (india): 36 recent items
+22:31:02 feed ok   Hindustan Times (india): 40 recent items
+22:31:02 feed ok   NDTV (india): 20 recent items
+22:31:02 feed ok   India Today (india): 34 recent items
+22:31:02 feed ok   BBC News (world): 8 recent items
+22:31:02 feed ok   The Hindu (world): 21 recent items
+22:31:03 feed ok   Al Jazeera (world): 25 recent items
+22:31:03 feed ok   Hindustan Times (world): 40 recent items
+22:31:03 feed ok   BBC News (world): 1 recent items
+22:31:03 feed ok   Gadgets 360 (tech): 5 recent items
+22:31:03 feed ok   The Hindu (tech): 0 recent items
+22:31:03 feed ok   Hindustan Times (tech): 2 recent items
+22:31:03 feed ok   Mint (tech): 5 recent items
+22:31:03 feed ok   BBC News (tech): 0 recent items
+22:31:03 feed ok   Mint (business): 11 recent items
+22:31:03 feed ok   Economic Times (business): 33 recent items
+22:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:31:03 feed ok   BBC News (business): 3 recent items
+22:31:04 feed ok   ESPNcricinfo (sports): 10 recent items
+22:31:04 feed ok   The Hindu (sports): 14 recent items
+22:31:04 feed ok   Times of India (sports): 19 recent items
+22:31:04 feed ok   Hindustan Times (sports): 3 recent items
+22:31:04 feed ok   The Hindu (entertainment): 7 recent items
+22:31:04 feed ok   Hindustan Times (entertainment): 22 recent items
+22:31:04 feed ok   NDTV (entertainment): 21 recent items
+22:31:04 feed ok   Times of India (entertainment): 20 recent items
+22:31:05 feed ok   News18 (entertainment): 35 recent items
+22:31:05 feed ok   ET Auto (auto): 0 recent items
+22:31:06 feed ok   Rushlane (auto): 4 recent items
+22:31:07 feed ok   CarToq (auto): 8 recent items
+22:31:07 feed ok   Gaadiwaadi (auto): 4 recent items
+22:31:07 feed ok   Hindustan Times (viral): 9 recent items
+22:31:07 feed ok   NDTV (viral): 8 recent items
+22:31:08 feed ok   News18 (viral): 14 recent items
+22:31:08 feed ok   The Better India (viral): 2 recent items
+22:31:08 collected 564 items from 36 feeds
+22:31:09 category queue (longest waiting first): tech, auto, entertainment, world, viral, india, sports
+22:31:11 SAME STORY as tech-outages-2026-flights-banking-cloud-explained — no new post (update added)
+22:31:12 candidate (1 sources: CarToq): Despite EU Ban, 3 Times More Buyers Interested In BYD Ti7 PHEV Than Land Rover Defender: AutoTrader Report
+22:33:13 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:33:14 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:33:19   draft too short (310 words) - asking for a fuller version
+22:35:20 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:35:58   amazon: card for 'car phone holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
+22:35:59   amazon: card for 'microfiber cleaning cloth car': SOFTSPUN 900 GSM, Microfiber Cloth Yellow+Grey Towel Set 40X
+22:35:59   amazon: card for 'car vacuum cleaner': kitchen gizmo Portable 3-in-1 Car Vaccum Cleaner with Blower
+22:36:00   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+22:36:04   vision: NO  (a Land Rover Defender car) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:05   image: no free Commons photo for 'Land Rover Defender'
+22:36:12   vision: NO  (Land Rover Defender parked in an alleyway) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:19   vision: NO  (grey Land Rover Defender vehicle) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:22   vision: NO  (Land Rover Defender cars) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:25   vision: NO  (Land Rover Defender parked on street) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:27   vision: NO  (Land Rover Defender pickup truck) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:28   vision: NO  (a Land Rover Defender) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:30   vision: NO  (Land Rover Defender) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+22:36:30   image: no free Commons photo for 'Guna Zyada'
+22:36:31   image: no free Commons photo for 'Rahe Interest'
+22:36:32   image: no matching Unsplash photo for 'hybrid suv car'
+22:36:33   image: no matching Unsplash photo for 'hybrid suv'
+22:36:34   image: no photo clearly matches — headline card will be used
+22:36:34   PUBLISHED news: EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD Ti7 Mein Kyun Dikha Rahe Interest?  -> 2026-12-26-2235-byd-ti7-phev-uk-enquiries-land-rover-defender.json (products: 3, sensitive: False)
+22:36:34 done: 1 published, 1 tried
