@@ -1,59 +1,62 @@
-12:01:08 feed ok   The Hindu (india): 40 recent items
-12:01:08 feed ok   Times of India (india): 39 recent items
-12:01:08 feed ok   Hindustan Times (india): 19 recent items
-12:01:08 feed ok   NDTV (india): 20 recent items
-12:01:08 feed ok   India Today (india): 31 recent items
-12:01:08 feed ok   BBC News (world): 7 recent items
-12:01:08 feed ok   The Hindu (world): 9 recent items
-12:01:08 feed ok   Al Jazeera (world): 25 recent items
-12:01:08 feed ok   Hindustan Times (world): 40 recent items
-12:01:08 feed ok   BBC News (world): 1 recent items
-12:01:09 feed ok   Gadgets 360 (tech): 1 recent items
-12:01:09 feed ok   The Hindu (tech): 0 recent items
-12:01:09 feed ok   Hindustan Times (tech): 1 recent items
-12:01:09 feed ok   Mint (tech): 1 recent items
-12:01:09 feed ok   BBC News (tech): 1 recent items
-12:01:09 feed ok   Mint (business): 7 recent items
-12:01:09 feed ok   Economic Times (business): 13 recent items
-12:01:09 feed ok   The Hindu BusinessLine (business): 9 recent items
-12:01:09 feed ok   BBC News (business): 0 recent items
-12:01:10 feed ok   ESPNcricinfo (sports): 3 recent items
-12:01:10 feed ok   The Hindu (sports): 5 recent items
-12:01:10 feed ok   Times of India (sports): 12 recent items
-12:01:10 feed ok   Hindustan Times (sports): 8 recent items
-12:01:10 feed ok   The Hindu (entertainment): 1 recent items
-12:01:10 feed ok   Hindustan Times (entertainment): 11 recent items
-12:01:10 feed ok   NDTV (entertainment): 5 recent items
-12:01:10 feed ok   Times of India (entertainment): 19 recent items
-12:01:11 feed ok   News18 (entertainment): 18 recent items
-12:01:11 feed ok   ET Auto (auto): 1 recent items
-12:01:12 feed ok   Rushlane (auto): 0 recent items
-12:01:12 feed ok   CarToq (auto): 6 recent items
-12:01:12 feed ok   Gaadiwaadi (auto): 4 recent items
-12:01:12 feed ok   Hindustan Times (viral): 4 recent items
-12:01:12 feed ok   NDTV (viral): 2 recent items
-12:01:13 feed ok   News18 (viral): 7 recent items
-12:01:13 feed ok   The Better India (viral): 2 recent items
-12:01:13 collected 372 items from 36 feeds
-12:01:17   vision: OK  (Imran Khan speaking) for 'Adhure Hum Adhure Tum Review: Imran Khan Ki Wapsi Theek-Thaa'
-12:01:18 howto: Cashback apps kaise kaam karte hain
-12:02:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:03:26   howto rejected: too thin (450 words, need 550)
-12:03:26 category queue (longest waiting first): business, india, viral, auto, entertainment, world
-12:03:28 candidate (2 sources: Economic Times, The Hindu BusinessLine): BPA, PVC barred in new BIS standard for children's plastic tableware
-12:05:29 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-12:06:08   draft too short (349 words) - asking for a fuller version
-12:08:09 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-12:08:42   amazon: card for 'bpa free sipper bottle': Boldfit Water Bottles Sipper Bottle for Adults, Kids,Unbreak
-12:08:42   amazon: card for 'silicone baby feeding set': TONY STARK Baby 6 Pcs Silicone Feeding Set Bpa-Free,Microwav
-12:08:43   amazon: card for 'kids plastic tableware set': Ikea Kalas BPA Free Plastic Kids Tableware Set - Bowl, Plate
-12:08:43   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-12:08:43   image: no free Commons photo for 'Bureau of Indian Standards'
-12:08:50   vision: NO  (packaged plastic cutlery on pizza box) for 'Bacchon ke Plastic Tableware par BIS Sakht: BPA aur PVC Par '
-12:08:50   image: no free Commons photo for 'Plastic Tableware'
-12:08:55   vision: NO  (yellow objects and toys) for 'Bacchon ke Plastic Tableware par BIS Sakht: BPA aur PVC Par '
-12:08:58   vision: OK  (colorful plastic bowls) for 'Bacchon ke Plastic Tableware par BIS Sakht: BPA aur PVC Par '
-12:08:58   image: Unsplash photo for 'baby plastic tableware' by Glen Carrie
-12:08:58   PUBLISHED news: Bacchon ke Plastic Tableware par BIS Sakht: BPA aur PVC Par Lagaya Ban  -> 2026-12-26-1208-bis-new-standard-kids-plastic-tableware-bpa-pvc-ban.json (products: 3, sensitive: False)
-12:08:58 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-12:08:58 done: 1 published, 1 tried
+14:30:58 feed ok   The Hindu (india): 40 recent items
+14:30:59 feed ok   Times of India (india): 39 recent items
+14:30:59 feed ok   Hindustan Times (india): 28 recent items
+14:30:59 feed ok   NDTV (india): 20 recent items
+14:30:59 feed ok   India Today (india): 34 recent items
+14:30:59 feed ok   BBC News (world): 8 recent items
+14:30:59 feed ok   The Hindu (world): 9 recent items
+14:30:59 feed ok   Al Jazeera (world): 25 recent items
+14:31:00 feed ok   Hindustan Times (world): 40 recent items
+14:31:00 feed ok   BBC News (world): 1 recent items
+14:31:00 feed ok   Gadgets 360 (tech): 3 recent items
+14:31:00 feed ok   The Hindu (tech): 0 recent items
+14:31:00 feed ok   Hindustan Times (tech): 1 recent items
+14:31:00 feed ok   Mint (tech): 2 recent items
+14:31:00 feed ok   BBC News (tech): 1 recent items
+14:31:01 feed ok   Mint (business): 9 recent items
+14:31:01 feed ok   Economic Times (business): 11 recent items
+14:31:01 feed ok   The Hindu BusinessLine (business): 16 recent items
+14:31:01 feed ok   BBC News (business): 1 recent items
+14:31:02 feed ok   ESPNcricinfo (sports): 5 recent items
+14:31:02 feed ok   The Hindu (sports): 6 recent items
+14:31:02 feed ok   Times of India (sports): 15 recent items
+14:31:02 feed ok   Hindustan Times (sports): 6 recent items
+14:31:02 feed ok   The Hindu (entertainment): 5 recent items
+14:31:02 feed ok   Hindustan Times (entertainment): 15 recent items
+14:31:02 feed ok   NDTV (entertainment): 11 recent items
+14:31:03 feed ok   Times of India (entertainment): 20 recent items
+14:31:03 feed ok   News18 (entertainment): 25 recent items
+14:31:04 feed ok   ET Auto (auto): 1 recent items
+14:31:05 feed ok   Rushlane (auto): 4 recent items
+14:31:06 feed ok   CarToq (auto): 8 recent items
+14:31:06 feed ok   Gaadiwaadi (auto): 5 recent items
+14:31:06 feed ok   Hindustan Times (viral): 6 recent items
+14:31:06 feed ok   NDTV (viral): 3 recent items
+14:31:07 feed ok   News18 (viral): 10 recent items
+14:31:07 feed ok   The Better India (viral): 2 recent items
+14:31:07 collected 435 items from 36 feeds
+14:31:12   vision: OK  (colorful plastic bowls) for 'Bacchon ke Plastic Tableware par BIS Sakht: BPA aur PVC Par '
+14:31:13 guide: Best electric kettle India mein (December 2026)
+14:31:14   amazon: 5 guide products for 'electric kettle' (reviews not available)
+14:31:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:31:50   draft too short (562 words) - asking for a fuller version
+14:31:51 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:33:24   vision: OK  (electric kettle) for 'Best Electric Kettle India mein (December 2026): Top 5 Kitch'
+14:33:24   image: Unsplash photo for 'electric kettle kitchen' by engin akyurt
+14:33:24   PUBLISHED guide: Best Electric Kettle India mein (December 2026): Top 5 Kitchen Options -> 2026-12-26-1431-best-electric-kettle-india.json (products: 5)
+14:33:24 howto: Sale mein fake 'limited stock' aur timer tricks kaise pehchanein
+14:35:24 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+14:37:24 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+14:37:32 gemini gemini-3.5-flash-lite: unreadable reply (Invalid control character at: line 20 column 84 (char 1396)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Online sale mein fake 'limited stock' aur timer tricks kaise pehchanein — poori guide\",\n  \"summary\": \"Online sale mein countdown timer
+14:37:38 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:37:38 gemini: all models busy — waiting 45s and trying once more
+14:38:25 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:38:55   howto rejected: too thin (373 words, need 550)
+14:38:55 category queue (longest waiting first): sports, india, auto, entertainment, world, business, viral
+14:38:55 done: 1 published, 0 tried
