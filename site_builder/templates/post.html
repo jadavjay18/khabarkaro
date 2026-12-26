@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import promo, sdi_logo, sdi_buttons %}
 {% block title %}{{ seo_title(p.title, cfg.site_name) }}{% endblock %}
-{% block description %}{{ p.summary }}{% endblock %}
+{% block description %}{{ meta_desc(p.summary) }}{% endblock %}
 {% block canonical %}{{ p.url }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block slug %}{{ p.slug }}{% endblock %}
@@ -74,6 +74,7 @@
     <h2 class="hl" id="s{{ loop.index }}">{{ sec.heading }}</h2>
     {% if sec.image %}<figure class="sec-fig{% if sec.image_product %} prod{% endif %}">{% if sec.image_link %}<a href="{{ sec.image_link }}" target="_blank" rel="sponsored nofollow noopener">{% endif %}<img src="{{ sec.image }}" alt="{{ sec.image_alt or sec.heading }}" {% if sec.image_product %}width="500" height="500"{% else %}width="800" height="450"{% endif %} loading="lazy" decoding="async"{% if sec.focal %} style="object-position:{{ sec.focal }}"{% endif %}>{% if sec.image_link %}</a>{% endif %}{% if sec.image_credit %}<figcaption class="meta">Photo: <a href="{{ sec.image_credit.url }}" target="_blank" rel="{% if sec.image_product %}sponsored {% endif %}noopener nofollow">{{ sec.image_credit.name }}</a> on <a href="{{ sec.image_credit.site_url or sec.image_credit.url }}" target="_blank" rel="{% if sec.image_product %}sponsored {% endif %}noopener nofollow">{{ sec.image_credit.site }}</a></figcaption>{% endif %}</figure>{% endif %}
     {% for para in sec.paragraphs %}{{ para_html(para) }}{% endfor %}
+    {% if loop.index == 2 and p.body_links %}<p class="also"><strong>Ye bhi padhein:</strong> {% for r in p.body_links %}<a href="{{ cfg.base_url }}/post/{{ r.slug }}/">{{ r.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
     {% if sec.product and not p.sensitive %}
     <div class="inline-prod">
       <div class="pimg">{% if sec.product.image %}<img src="{{ sec.product.image }}" alt="{{ sec.product.name }}" loading="lazy">{% endif %}</div>

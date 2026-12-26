@@ -145,6 +145,25 @@ def para_html(text):
     return Markup(f"<p>{esc(text)}</p>")
 
 
+def meta_desc(text, limit=155):
+    """Meta description within ~155 characters, cut at a word."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
+
+
+CAT_DESC = {
+    "india": "Desh ki badi khabrein — politics, sarkar ke faisle, courts aur aapke shehar ka haal, seedhi Hinglish mein samjhaya.",
+    "world": "Duniya bhar ki zaroori khabrein — US, China, Middle East aur padosi desh — aur India par unka asar, aasaan Hinglish mein.",
+    "tech": "Naye phones, apps, AI aur internet ki duniya ki khabrein — kya naya aaya, kaam ka hai ya nahi, Hinglish mein.",
+    "business": "Share market, companies, paisa aur naukri ki khabrein — aapki jeb par kya asar, seedhe shabdon mein.",
+    "sports": "Cricket, football aur baaki khel ki latest khabrein, match results aur players ki baat — Hinglish mein.",
+    "entertainment": "Bollywood, OTT, TV aur celebs ki taaza khabrein — box office, nayi films aur reviews, Hinglish mein.",
+    "auto": "Nayi cars, bikes aur EV ki khabrein — launch, features, service cost aur kharidne se pehle kya jaanein.",
+    "viral": "Internet par jo chal raha hai — viral videos, trends aur dilchasp khabrein, sach aur context ke saath.",
+    "guides": "Kharidne se pehle padhiye — mixer grinder se smartphone tak buying guides aur paisa bachane ki tips, Hinglish mein.",
+}
+
+
 def seo_title(title, site, limit=60):
     """<title> within ~60 chars: add the site name only when it fits, else cut at a word."""
     title = (title or "").strip()
@@ -251,6 +270,8 @@ def build():
     focal.save()
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     env.globals["seo_title"] = seo_title
+    env.globals["meta_desc"] = meta_desc
+    env.globals["CAT_DESC"] = CAT_DESC
     env.globals["para_html"] = para_html
     guides = [p for p in posts if p.get("type") in ("evergreen", "guide")][:5]
     common = dict(cfg=cfg, base=base, year=datetime.now().year, build_id=int(time.time()), popular_guides=guides)
@@ -271,10 +292,17 @@ def build():
 
     # Posts
     tpl = env.get_template("post.html")
+    stop = {"aur", "hai", "hain", "mein", "par", "ke", "ki", "ka", "ko", "se", "ne", "kya", "kaise", "ye", "yeh", "the",
+            "and", "for", "with", "india", "best", "news", "naya", "nayi", "baad", "liye", "karein", "guide", "poori"}
+    words = {id(r): {w for w in re.findall(r"[a-z0-9]{3,}", r["title"].lower())} - stop for r in posts}
     for p in posts:
-        same = [r for r in posts if r is not p and r["category"] == p["category"]]
-        other = [r for r in posts if r is not p and r["category"] != p["category"]]
-        related = (same + other)[:4]
+        mine = words[id(p)]
+        def score(r):
+            return len(mine & words[id(r)]) * 3 + (2 if r["category"] == p["category"] else 0)
+        ranked = sorted((r for r in posts if r is not p), key=lambda r: (score(r), r["date"]), reverse=True)
+        related = ranked[:4]
+        # 1-2 contextual links inside the article body (internal linking helps Google index and rank pages)
+        p["body_links"] = [r for r in ranked if len(mine & words[id(r)]) >= 1][:2] or ranked[:1]
         p["jsonld"] = jsonld(p, cfg)
         write(f"post/{p['slug']}/index.html", tpl.render(**common, active=p["category"], p=p, related=related))
 

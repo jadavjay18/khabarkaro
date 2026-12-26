@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, promo %}
 {% block title %}{{ cat.name }} News in Hinglish{% if page_no > 1 %} — Page {{ page_no }}{% endif %} | {{ cfg.site_name }}{% endblock %}
-{% block description %}{{ cat.name }} ki latest aur trending khabar, aasaan Hinglish mein — {{ cfg.site_name }}.{% endblock %}
+{% block description %}{{ CAT_DESC.get(cat.slug) or (cat.name ~ " ki latest aur trending khabar, aasaan Hinglish mein — " ~ cfg.site_name ~ ".") }}{% endblock %}
 {% block canonical %}/category/{{ cat.slug }}/{% if page_no > 1 %}page/{{ page_no }}/{% endif %}{% endblock %}
 {% block content %}
 <section>

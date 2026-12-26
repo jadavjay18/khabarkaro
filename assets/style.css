@@ -205,3 +205,4 @@ aside.sidebar{display:flex;flex-direction:column;gap:20px}
 .blist{margin:8px 0 16px;padding-left:22px}.blist li{margin:6px 0}
 .verdict{background:#ECFDF5;border-left:4px solid #059669;padding:12px 16px;border-radius:8px;margin:12px 0 20px}
 .impact{background:#F8FAFC;border:1px solid var(--line);border-radius:10px;padding:4px 16px 10px;margin:20px 0}
+.also{background:#FFF7ED;border-left:3px solid #E4572E;padding:10px 14px;border-radius:6px;font-size:15px}
