@@ -411,6 +411,7 @@ _VISION_USED = 0            # calls this run
 _VISION_LEFT_THIS_PHOTO = 0  # candidates we may still check for the current find_photo
 _VISION_DOWN = set()        # models out of quota this run
 _VISION_ACTIVE = False      # this find_photo relaxed the text rules because the AI check is on
+_TRAGEDY = False
 VISION_MAX_PER_RUN = 90
 VISION_PER_PHOTO = 8
 
@@ -458,6 +459,10 @@ def _ask_vision(image_url, context, log):
         "A photo of the named person is fine even if other people are also in it. "
         "The building or institution where the event happens is fine (e.g. the US Capitol for a US Congress/House story, "
         "Parliament for a bill story), and so is a named player/team or their stadium for a sports story. "
+        + (("THIS IS A SAD STORY (death, attack or disaster). Only a calm, respectful photo is OK: a normal portrait of "
+            "the famous person (for an obituary) or a calm everyday photo of the place/building/city. Say false for any "
+            "injured, dead or crying people, blood, fire, smoke, explosions, wreckage, weapons, damaged buildings or "
+            "rescue scenes. ") if _TRAGEDY else "") +
         "The website is Indian: unless the topic names another country, institutions like the Supreme Court, "
         "Parliament, police or railways mean the INDIAN ones, so a foreign building (e.g. the US Supreme Court) is false. "
         'Reply JSON only: {"match": true or false, "shows": "what the photo shows, max 8 words"}'
@@ -533,13 +538,16 @@ def category_photo(category, log):
         _RELAXED = False
 
 
-def find_photo(query, log, title=None, sensitive=False, subject=None, context=None):
+def find_photo(query, log, title=None, sensitive=False, subject=None, context=None, tragedy=False):
     """Order: the story's named subject (Commons, then Openverse) -> person in the
     title -> Unsplash -> Pexels -> Openverse for the topic. Every candidate is
     checked by the AI photo check against `context` (the headline) when it is
     available. Never a photo already used on another post."""
-    global _VISION_CTX, _VISION_LEFT_THIS_PHOTO, _RELAXED, _VISION_ACTIVE
+    global _VISION_CTX, _VISION_LEFT_THIS_PHOTO, _RELAXED, _VISION_ACTIVE, _TRAGEDY
     _VISION_CTX = (context or title or "").strip() or None
+    _TRAGEDY = bool(tragedy)
+    if tragedy and not (_VISION_CTX and vision_available()):
+        return None  # a sad story never gets a photo the AI check hasn't seen
     _VISION_LEFT_THIS_PHOTO = VISION_PER_PHOTO
     _VISION_ACTIVE = bool(_VISION_CTX and vision_available())
     if _VISION_ACTIVE:
@@ -550,6 +558,7 @@ def find_photo(query, log, title=None, sensitive=False, subject=None, context=No
         _VISION_CTX = None
         _RELAXED = False
         _VISION_ACTIVE = False
+        _TRAGEDY = False
 
 
 # --- PIB: official Government of India press-release photos (free to reuse with credit) ---

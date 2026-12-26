@@ -83,6 +83,12 @@ def is_followup(cluster, seen, log, hours=48):
 _SUBJECT_ASKS = [0]
 
 
+TRAGEDY_SUBJECTS = ("This is a SAD story (death, attack or disaster). Give 1-2 exact English Wikipedia article titles for a "
+                    "RESPECTFUL photo: the famous person who died (obituary) or a public figure officially responding, and "
+                    "LAST always the city/building/place where it happened. NEVER victims, injured people or the attack itself. "
+                    'Reply JSON: {"subjects": ["...", "..."]}')
+
+
 def _gemini_text(prompt, log, json_out=True):
     """Small cheap Gemini call (flash-lite models) for checks."""
     import requests
@@ -204,15 +210,21 @@ def backfill_images():
             path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("image") or p.get("fallback_checked") or p.get("type") == "evergreen":
             continue
-        if safety.is_tragedy(core_text(p)):
+        tragic = safety.is_tragedy(core_text(p))
+        if tragic and p.get("tragedy_subjects_asked") and not p.get("photo_subjects"):
             continue
-        if not p.get("photo_subjects") and _SUBJECT_ASKS[0] < 15:  # older post: ask once which people/places to show
-            _SUBJECT_ASKS[0] += 1
-            ans = _gemini_text("News headline: \"" + p["title"] + "\"\nSummary: " + p.get("summary", "") +
-                               "\nGive 2-3 exact English Wikipedia article titles whose photo would illustrate this story, most "
-                               "specific first (main person or company/app/organisation), and LAST always the place or institution "
-                               "where it happened (e.g. 'Parliament of India', 'Mumbai', 'United States Capitol'). "
-                               'Reply JSON: {"subjects": ["...", "..."]}', log)
+        if (not p.get("photo_subjects") or (tragic and not p.get("tragedy_subjects_asked"))) and _SUBJECT_ASKS[0] < 15:
+            _SUBJECT_ASKS[0] += 1  # ask once which people/places to show (respectful ones for sad stories)
+            ask = TRAGEDY_SUBJECTS if tragic else (
+                "Give 2-3 exact English Wikipedia article titles whose photo would illustrate this story, most "
+                "specific first (main person or company/app/organisation), and LAST always the place or institution "
+                "where it happened (e.g. 'Parliament of India', 'Mumbai', 'United States Capitol'). "
+                'Reply JSON: {"subjects": ["...", "..."]}')
+            if tragic:
+                p["tragedy_subjects_asked"] = True
+                p.pop("photo_subjects", None)
+                p.pop("photo_subject", None)
+            ans = _gemini_text("News headline: \"" + p["title"] + "\"\nSummary: " + p.get("summary", "") + "\n" + ask, log)
             subs = [x for x in (ans or {}).get("subjects", []) if isinstance(x, str) and x.strip()][:3] if isinstance(ans, dict) else []
             if subs:
                 p["photo_subjects"] = subs
@@ -220,15 +232,15 @@ def backfill_images():
                 path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if p.get("photo_subjects") and not p.get("photo_subject"):
             p["photo_subject"] = p["photo_subjects"][0]
-        if p.get("sensitive") and not p.get("photo_subject"):
-            continue  # sensitive story: only a photo of its named subject, never a guessed stock photo
+        if (p.get("sensitive") or tragic) and not p.get("photo_subject"):
+            continue  # sensitive/sad story: only a photo of its named subject, never a guessed stock photo
         if p.get("image_checked"):
             continue  # no matching photo: the headline card stays (a generic photo misleads readers)
         if not p.get("image_query") and not p.get("photo_subject"):
             continue
-        photo = images.find_photo("" if p.get("sensitive") else p.get("image_query", ""), log, title=p.get("title"),
-                                  subject=p.get("photo_subjects") or p.get("photo_subject"), sensitive=bool(p.get("sensitive")),
-                                  context=p.get("title"))
+        photo = images.find_photo("" if (p.get("sensitive") or tragic) else p.get("image_query", ""), log, title=p.get("title"),
+                                  subject=p.get("photo_subjects") or p.get("photo_subject"),
+                                  sensitive=bool(p.get("sensitive")) or tragic, context=p.get("title"), tragedy=tragic)
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:
@@ -941,8 +953,21 @@ def main():
                 out.update(photo)
                 out["image_verified"] = True
             out["image_checked"] = True
-        else:
-            log("  image: tragedy-related story — headline card only")
+        else:  # sad story: only a calm, respectful photo of the person (obituary) or the place
+            ans = _gemini_text("News headline: \"" + out["title"] + "\"\nSummary: " + out.get("summary", "") + "\n" + TRAGEDY_SUBJECTS, log)
+            subs = [x for x in (ans or {}).get("subjects", []) if isinstance(x, str) and x.strip()][:2] if isinstance(ans, dict) else []
+            out["tragedy_subjects_asked"] = True
+            photo = None
+            if subs:
+                out["photo_subjects"], out["photo_subject"] = subs, subs[0]
+                photo = images.find_photo("", log, title=out["title"], sensitive=True, subject=subs,
+                                          context=out["title"], tragedy=True)
+            if photo:
+                out.update(photo)
+                out["image_verified"] = True
+            else:
+                log("  image: sad story — no respectful photo found, headline card")
+            out["image_checked"] = True
         path = POSTS / f"{now:%Y-%m-%d-%H%M}-{slug}.json"
         path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         seen.append({**record, "status": "published", "slug": slug})
