@@ -1,51 +1,55 @@
-22:01:09 feed ok   The Hindu (india): 40 recent items
-22:01:09 feed ok   Times of India (india): 36 recent items
-22:01:09 feed ok   Hindustan Times (india): 40 recent items
-22:01:09 feed ok   NDTV (india): 20 recent items
-22:01:09 feed ok   India Today (india): 30 recent items
-22:01:09 feed ok   BBC News (world): 5 recent items
-22:01:09 feed ok   The Hindu (world): 21 recent items
-22:01:09 feed ok   Al Jazeera (world): 25 recent items
-22:01:10 feed ok   Hindustan Times (world): 36 recent items
-22:01:10 feed ok   BBC News (world): 4 recent items
-22:01:10 feed ok   Gadgets 360 (tech): 4 recent items
-22:01:10 feed ok   The Hindu (tech): 1 recent items
-22:01:10 feed ok   Hindustan Times (tech): 2 recent items
-22:01:10 feed ok   Mint (tech): 11 recent items
-22:01:10 feed ok   BBC News (tech): 1 recent items
-22:01:10 feed ok   Mint (business): 7 recent items
-22:01:10 feed ok   Economic Times (business): 33 recent items
-22:01:10 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:01:11 feed ok   BBC News (business): 2 recent items
-22:01:11 feed ok   ESPNcricinfo (sports): 7 recent items
-22:01:11 feed ok   The Hindu (sports): 11 recent items
-22:01:11 feed ok   Times of India (sports): 12 recent items
-22:01:11 feed ok   Hindustan Times (sports): 4 recent items
-22:01:11 feed ok   The Hindu (entertainment): 11 recent items
-22:01:12 feed ok   Hindustan Times (entertainment): 28 recent items
-22:01:12 feed ok   NDTV (entertainment): 14 recent items
-22:01:12 feed ok   Times of India (entertainment): 19 recent items
-22:01:13 feed ok   News18 (entertainment): 18 recent items
-22:01:13 feed ok   ET Auto (auto): 2 recent items
-22:01:14 feed ok   Rushlane (auto): 0 recent items
-22:01:14 feed ok   CarToq (auto): 12 recent items
-22:01:15 feed ok   Gaadiwaadi (auto): 6 recent items
-22:01:15 feed ok   Hindustan Times (viral): 12 recent items
-22:01:15 feed ok   NDTV (viral): 7 recent items
-22:01:16 feed ok   News18 (viral): 11 recent items
-22:01:16 feed ok   The Better India (viral): 4 recent items
-22:01:16 collected 536 items from 36 feeds
-22:01:17 category queue (longest waiting first): auto, entertainment, world, business, india, viral, tech
-22:01:19 candidate (2 sources: CarToq, The Hindu BusinessLine): Anand Mahindra Drives Flagship Beacon Electric SUV Ahead Of 11th January Launch; Calls It His Christmas Gift
-22:03:06   draft too short (435 words) - asking for a fuller version
-22:03:09 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:03:10 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:03:18   amazon: card for 'car dash cam': CP PLUS Dash Cam for Car CP-W310
-22:03:19   amazon: card for 'car vacuum cleaner': QLECT 6-in-1 Cordless Handheld Vacuum Cleaner for Car & Home
-22:03:19   amazon: card for 'ev cable organizer': Restech Tata EV Charger Holder I Metal Heavy Duty I Powder C
-22:03:19   embeds: https://twitter.com/anandmahindra/status/2136475763071500606
-22:03:20   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:03:25   vision: OK  (Anand Mahindra sitting at conference) for 'Mahindra Beacon Flagship EV: Anand Mahindra Ne Chala Kar Dek'
-22:03:25   image: Wikipedia main photo of 'Anand Mahindra' (CC BY-SA 2.0) by World Economic Forum from Cologny, Switzerland
-22:03:25   PUBLISHED news: Mahindra Beacon Flagship EV: Anand Mahindra Ne Chala Kar Dekhi Nayi SUV  -> 2026-12-25-2203-anand-mahindra-drives-beacon-flagship-ev.json (products: 3, sensitive: False)
-22:03:25 done: 1 published, 1 tried
+07:00:53 feed ok   The Hindu (india): 40 recent items
+07:00:53 feed ok   Times of India (india): 30 recent items
+07:00:53 feed ok   Hindustan Times (india): 17 recent items
+07:00:54 feed ok   NDTV (india): 20 recent items
+07:00:54 feed ok   India Today (india): 23 recent items
+07:00:54 feed ok   BBC News (world): 6 recent items
+07:00:54 feed ok   The Hindu (world): 14 recent items
+07:00:54 feed ok   Al Jazeera (world): 25 recent items
+07:00:54 feed ok   Hindustan Times (world): 39 recent items
+07:00:54 feed ok   BBC News (world): 1 recent items
+07:00:55 feed ok   Gadgets 360 (tech): 1 recent items
+07:00:55 feed ok   The Hindu (tech): 0 recent items
+07:00:55 feed ok   Hindustan Times (tech): 0 recent items
+07:00:55 feed ok   Mint (tech): 4 recent items
+07:00:55 feed ok   BBC News (tech): 2 recent items
+07:00:55 feed ok   Mint (business): 11 recent items
+07:00:55 feed ok   Economic Times (business): 11 recent items
+07:00:55 feed ok   The Hindu BusinessLine (business): 34 recent items
+07:00:55 feed ok   BBC News (business): 1 recent items
+07:00:56 feed ok   ESPNcricinfo (sports): 4 recent items
+07:00:56 feed ok   The Hindu (sports): 14 recent items
+07:00:56 feed ok   Times of India (sports): 6 recent items
+07:00:56 feed ok   Hindustan Times (sports): 6 recent items
+07:00:56 feed ok   The Hindu (entertainment): 0 recent items
+07:00:57 feed ok   Hindustan Times (entertainment): 4 recent items
+07:00:57 feed ok   NDTV (entertainment): 0 recent items
+07:00:57 feed ok   Times of India (entertainment): 10 recent items
+07:00:58 feed ok   News18 (entertainment): 0 recent items
+07:00:58 feed ok   ET Auto (auto): 0 recent items
+07:00:59 feed ok   Rushlane (auto): 0 recent items
+07:00:59 feed ok   CarToq (auto): 4 recent items
+07:00:59 feed ok   Gaadiwaadi (auto): 0 recent items
+07:00:59 feed ok   Hindustan Times (viral): 4 recent items
+07:01:00 feed ok   NDTV (viral): 3 recent items
+07:01:00 feed ok   News18 (viral): 0 recent items
+07:01:01 feed ok   The Better India (viral): 0 recent items
+07:01:01 collected 334 items from 36 feeds
+07:01:02   vision: OK  (Anand Mahindra wearing suit and red tie) for 'Mahindra Beacon Flagship EV: Anand Mahindra Ne Chala Kar Dek'
+07:01:03 category queue (longest waiting first): entertainment, world, business, sports, india, viral, tech, auto
+07:01:04 candidate (2 sources: Hindustan Times, Times of India): 'Avengers: Doomsday' box office collection day 9 vs 'Dune: Part Three' day 7
+07:03:04 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+07:03:20   rejected (news): model skipped: Sources contain contradictory box office collection figures for Avengers: Doomsday on Christmas Day (Rs 17.75 crore in TOI vs Rs 8.85 crore in HT) and total net collections (Rs 448.40 crore vs Rs 439.50 crore).
+07:03:21 candidate (1 sources: Times of India): 'Dada' BO day 2: Nandamuri Balakrishna's film sees 57.6% drop
+07:03:21   skip: not enough source material (423 chars)
+07:03:21 SAFETY SKIP: Clint Eastwood's children share emotional Christmas tributes celebrating their father
+07:03:21 candidate (1 sources: Times of India): 'Irandu Vaanam' BO day 1: Mamitha film at 70.69% in night shows
+07:03:22   skip: not enough source material (403 chars)
+07:03:22 candidate (1 sources: Times of India): 'Athimanoharam' BO day 2: Film matches 'Thudarum' collection
+07:03:22   skip: not enough source material (409 chars)
+07:03:23 candidate (1 sources: Times of India): Drunk Mehmood once offered Rajiv Gandhi a film, handed him Rs 5,000
+07:03:23   skip: not enough source material (399 chars)
+07:03:23 candidate (1 sources: Times of India): Mehmood slapped Rajesh Khanna on ‘Janta Hawaldar’ set over his tantrums
+07:03:23   skip: not enough source material (403 chars)
+07:03:23 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+07:03:23 done: 0 published, 6 tried
