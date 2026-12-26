@@ -1,59 +1,52 @@
-19:30:55 feed ok   The Hindu (india): 40 recent items
-19:30:55 feed ok   Times of India (india): 38 recent items
-19:30:56 feed ok   Hindustan Times (india): 40 recent items
-19:30:56 feed ok   NDTV (india): 20 recent items
-19:30:56 feed ok   India Today (india): 34 recent items
-19:30:57 feed ok   BBC News (world): 7 recent items
-19:30:57 feed ok   The Hindu (world): 19 recent items
-19:30:57 feed ok   Al Jazeera (world): 25 recent items
-19:30:57 feed ok   Hindustan Times (world): 40 recent items
-19:30:58 feed ok   BBC News (world): 0 recent items
-19:30:58 feed ok   Gadgets 360 (tech): 6 recent items
-19:30:58 feed ok   The Hindu (tech): 0 recent items
-19:30:58 feed ok   Hindustan Times (tech): 2 recent items
-19:30:58 feed ok   Mint (tech): 6 recent items
-19:30:58 feed ok   BBC News (tech): 0 recent items
-19:30:58 feed ok   Mint (business): 10 recent items
-19:30:58 feed ok   Economic Times (business): 26 recent items
-19:30:59 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:30:59 feed ok   BBC News (business): 3 recent items
-19:31:00 feed ok   ESPNcricinfo (sports): 6 recent items
-19:31:00 feed ok   The Hindu (sports): 7 recent items
-19:31:00 feed ok   Times of India (sports): 20 recent items
-19:31:00 feed ok   Hindustan Times (sports): 3 recent items
-19:31:00 feed ok   The Hindu (entertainment): 8 recent items
-19:31:00 feed ok   Hindustan Times (entertainment): 25 recent items
-19:31:00 feed ok   NDTV (entertainment): 22 recent items
-19:31:00 feed ok   Times of India (entertainment): 19 recent items
-19:31:01 feed ok   News18 (entertainment): 40 recent items
-19:31:02 feed ok   ET Auto (auto): 1 recent items
-19:31:03 feed ok   Rushlane (auto): 6 recent items
-19:31:03 feed ok   CarToq (auto): 9 recent items
-19:31:04 feed ok   Gaadiwaadi (auto): 7 recent items
-19:31:04 feed ok   Hindustan Times (viral): 9 recent items
-19:31:04 feed ok   NDTV (viral): 7 recent items
-19:31:05 feed ok   News18 (viral): 17 recent items
-19:31:05 feed ok   The Better India (viral): 3 recent items
-19:31:05 collected 565 items from 36 feeds
-19:31:07   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-19:31:07   image: no free Commons photo for 'Bharatiya Janata Party'
-19:31:13   vision: NO  (man speaking at a podium) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
-19:31:13   vision: could not check https://api.openverse.org/v1/images/6161f6ee-3ded-4370-94e2-2d203b78506a/thumb/ — skipped
-19:31:13   vision: could not check https://api.openverse.org/v1/images/65ff1e7c-32cb-4fdf-beab-77b580ebbc75/thumb/ — skipped
-19:31:13   vision: could not check https://api.openverse.org/v1/images/2662b84a-0539-4db2-b59a-0ca034b9ad4d/thumb/ — skipped
-19:31:15   vision: NO  (a speaker at a podium) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
-19:31:15   vision: could not check https://api.openverse.org/v1/images/ce01e8a6-1098-481e-90e8-27934e1cb0f7/thumb/ — skipped
-19:31:15   vision: could not check https://api.openverse.org/v1/images/a6f5ab2f-82f4-49ab-9c9e-783223087696/thumb/ — skipped
-19:31:21   vision: NO  (Manmohan Singh shaking hands with men in turbans) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
-19:31:21   image: no free Commons photo for 'Shiromani Akali Dal'
-19:31:21   image: no free Commons photo for 'Chandigarh Municipal Corporation'
-19:31:21   image: no photo clearly matches — headline card will be used
-19:31:23 howto: Refurbished product kya hota hai — lena chahiye ya nahi
-19:31:26 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:01   howto rejected: too thin (492 words, need 550)
-19:32:01 category queue (longest waiting first): sports, tech, auto, entertainment, world, business, viral, india
-19:32:02 candidate (2 sources: Hindustan Times, The Hindu): Karnataka 2026, a year in review
-19:33:44   vision: OK  (Cristiano Ronaldo in Portugal jersey) for 'Football Year Ender 2026: Man City Verdict Se Ronaldo Ke San'
-19:33:44   image: Wikipedia main photo of 'Cristiano Ronaldo' (CC BY-SA 4.0) by Bryan Berlin
-19:33:44   PUBLISHED news: Football Year Ender 2026: Man City Verdict Se Ronaldo Ke Sanyas Tak Ke Bade Vivad  -> 2026-12-26-1933-football-controversies-2026-man-city-ronaldo-fifa.json (products: 0, sensitive: True)
-19:33:44 done: 1 published, 1 tried
+22:00:51 feed ok   The Hindu (india): 40 recent items
+22:00:51 feed ok   Times of India (india): 36 recent items
+22:00:52 feed ok   Hindustan Times (india): 40 recent items
+22:00:52 feed ok   NDTV (india): 20 recent items
+22:00:52 feed ok   India Today (india): 34 recent items
+22:00:52 feed ok   BBC News (world): 8 recent items
+22:00:52 feed ok   The Hindu (world): 20 recent items
+22:00:53 feed ok   Al Jazeera (world): 25 recent items
+22:00:53 feed ok   Hindustan Times (world): 40 recent items
+22:00:53 feed ok   BBC News (world): 1 recent items
+22:00:53 feed ok   Gadgets 360 (tech): 5 recent items
+22:00:54 feed ok   The Hindu (tech): 0 recent items
+22:00:55 feed ok   Hindustan Times (tech): 2 recent items
+22:00:55 feed ok   Mint (tech): 6 recent items
+22:00:55 feed ok   BBC News (tech): 0 recent items
+22:00:55 feed ok   Mint (business): 11 recent items
+22:00:56 feed ok   Economic Times (business): 29 recent items
+22:00:56 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:00:56 feed ok   BBC News (business): 3 recent items
+22:00:57 feed ok   ESPNcricinfo (sports): 10 recent items
+22:00:57 feed ok   The Hindu (sports): 13 recent items
+22:00:57 feed ok   Times of India (sports): 18 recent items
+22:00:57 feed ok   Hindustan Times (sports): 3 recent items
+22:00:57 feed ok   The Hindu (entertainment): 8 recent items
+22:00:57 feed ok   Hindustan Times (entertainment): 23 recent items
+22:00:57 feed ok   NDTV (entertainment): 23 recent items
+22:00:57 feed ok   Times of India (entertainment): 20 recent items
+22:00:59 feed ok   News18 (entertainment): 38 recent items
+22:00:59 feed ok   ET Auto (auto): 0 recent items
+22:01:00 feed ok   Rushlane (auto): 4 recent items
+22:01:00 feed ok   CarToq (auto): 8 recent items
+22:01:01 feed ok   Gaadiwaadi (auto): 4 recent items
+22:01:01 feed ok   Hindustan Times (viral): 10 recent items
+22:01:01 feed ok   NDTV (viral): 8 recent items
+22:01:02 feed ok   News18 (viral): 14 recent items
+22:01:02 feed ok   The Better India (viral): 2 recent items
+22:01:02 collected 566 items from 36 feeds
+22:01:04   vision: OK  (Cristiano Ronaldo in Portugal jersey) for 'Football Year Ender 2026: Man City Verdict Se Ronaldo Ke San'
+22:01:05 category queue (longest waiting first): auto, entertainment, world, business, viral, india, sports
+22:01:06 candidate (1 sources: CarToq): Maruti Suzuki Is Preparing An Electric MPV: Can It Replicate The Success Of The Ertiga?
+22:03:07 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:03:16 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:17 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:05:17 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:05:17 gemini: all models busy — waiting 45s and trying once more
+22:08:02 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:08:03 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:08:05 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:10:05 gemini gemini-flash-latest attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:10:05   writer error: All Gemini models failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
+22:10:05   Gemini unavailable — stopping this run; the story will be retried next run
+22:10:05 done: 0 published, 1 tried
