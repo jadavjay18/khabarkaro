@@ -60,7 +60,7 @@
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
   "image_query": "movie cinema theater",
-  "photo_subject": "Bhumi Pednekar",
+  "photo_subject": "Imran Khan (actor)",
   "source": {
     "name": "NDTV",
     "url": "https://www.ndtv.com/entertainment/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-gurfateh-pirzada-serve-love-divorce-and-a-messy-triangle-12483592#publisher=newsstand"
@@ -70,19 +70,7 @@
     "Hindustan Times"
   ],
   "photo_subjects": [
-    "Imran Khan",
-    "Bhumi Pednekar",
+    "Imran Khan (actor)",
     "Netflix"
-  ],
-  "image": "https://live.staticflickr.com/3732/12616298385_e9d58feefb_b.jpg",
-  "image_alt": "Imran Khan - TeachAIDS Recording Session",
-  "image_credit": {
-    "name": "TeachAids",
-    "url": "https://www.flickr.com/photos/58535265@N02/12616298385",
-    "site": "Flickr, CC BY-SA 2.0",
-    "site_url": "https://www.flickr.com/photos/58535265@N02/12616298385"
-  },
-  "image_verified": true,
-  "image_checked": true,
-  "vision_checked": true
+  ]
 }

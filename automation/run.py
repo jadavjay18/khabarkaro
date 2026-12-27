@@ -37,6 +37,11 @@ def post_text(p):
     return p.get("title", "") + " " + " ".join(paras)
 
 
+def photo_context(p):
+    """What the AI photo check sees: headline + category + summary, so it can tell apart people with the same name."""
+    return f"{p.get('title', '')} [category: {p.get('category', '')}] — {p.get('summary', '')[:220]}"
+
+
 def core_text(p):
     """What the story is ABOUT (headline, summary, key points) — the tragedy check reads this,
     not every paragraph, so 'war of words' or a passing mention of an old war doesn't count."""
@@ -259,7 +264,8 @@ def backfill_images():
         if not p.get("photo_subjects") and _SUBJECT_ASKS[0] < 15:  # older post: ask once which people/places to show
             _SUBJECT_ASKS[0] += 1
             ans = _gemini_text("News headline: \"" + p["title"] + "\"\nSummary: " + p.get("summary", "") +
-                               "\nGive 2-3 exact English Wikipedia article titles whose photo would illustrate this story, most "
+                               "\nGive 2-3 exact English Wikipedia article titles (with the disambiguation in brackets when "
+                               "a name is shared, e.g. 'Imran Khan (actor)' not 'Imran Khan') whose photo would illustrate this story, most "
                                "specific first (main person or company/app/organisation), and LAST always the place or institution "
                                "where it happened (e.g. 'Parliament of India', 'Mumbai', 'United States Capitol'). "
                                'Reply JSON: {"subjects": ["...", "..."]}', log)
@@ -278,7 +284,7 @@ def backfill_images():
             continue
         photo = images.find_photo("" if p.get("sensitive") else p.get("image_query", ""), log, title=p.get("title"),
                                   subject=p.get("photo_subjects") or p.get("photo_subject"), sensitive=bool(p.get("sensitive")),
-                                  context=p.get("title"))
+                                  context=photo_context(p))
         if photo is None and (images.out_of_photos()):
             return  # no key yet / hourly limit used up; try again next run
         if photo:
@@ -996,7 +1002,7 @@ def main():
                 log(f"  embeds: {', '.join(e['url'] for e in embeds[:2])}")
         if not safety.is_tragedy(core_text(out)):
             photo = images.find_photo(out["image_query"], log, title=out["title"], sensitive=sensitive,
-                                      subject=out.get("photo_subjects") or out.get("photo_subject"), context=out["title"])
+                                      subject=out.get("photo_subjects") or out.get("photo_subject"), context=photo_context(out))
             if photo:
                 out.update(photo)
                 out["image_verified"] = True
