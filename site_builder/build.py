@@ -262,6 +262,7 @@ def build():
         p["thumb"] = sized(p.get("image"), 480) if p.get("image") else (card_thumb or card)
         if p.get("image") and not p.get("image_product"):
             p["focal"] = focal.focal(sized(p["image"], 480))
+            p["image_tall"] = focal.is_tall(sized(p["image"], 480))
         for sec in p.get("sections", []):
             if sec.get("image") and not sec.get("image_product"):
                 sec["focal"] = focal.focal(sized(sec["image"], 480))

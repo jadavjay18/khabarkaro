@@ -54,6 +54,7 @@ def _detect(url):
     if img is None:
         return DEFAULT
     h, w = img.shape[:2]
+    _load()[url + "#ratio"] = round(w / h, 3)
     faces = _faces(img)
     if not faces:
         return DEFAULT
@@ -67,13 +68,19 @@ def _detect(url):
     return f"{clamp(cx)}% {clamp(cy)}%"
 
 
+def is_tall(url):
+    """True for portrait / square-ish photos: they are shown whole (no heavy zoom-crop) in 16:9 frames."""
+    r = _load().get(url + "#ratio")
+    return bool(r) and r < 1.2
+
+
 def focal(url, limit=150):
     """CSS object-position for this photo (cached; new photos analysed up to `limit` per build)."""
     global _new
     if not url or "media-amazon.com" in url:
         return None
     c = _load()
-    if url in c:
+    if url in c and (url + "#ratio") in c:
         return c[url]
     if _new >= limit:
         return DEFAULT
