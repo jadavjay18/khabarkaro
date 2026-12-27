@@ -1,134 +1,62 @@
-12:01:06 feed ok   The Hindu (india): 40 recent items
-12:01:06 feed ok   Times of India (india): 35 recent items
-12:01:06 feed ok   Hindustan Times (india): 18 recent items
-12:01:06 feed ok   NDTV (india): 20 recent items
-12:01:06 feed ok   India Today (india): 28 recent items
-12:01:07 feed ok   BBC News (world): 10 recent items
-12:01:07 feed ok   The Hindu (world): 9 recent items
-12:01:07 feed ok   Al Jazeera (world): 25 recent items
-12:01:07 feed ok   Hindustan Times (world): 40 recent items
-12:01:07 feed ok   BBC News (world): 0 recent items
-12:01:07 feed ok   Gadgets 360 (tech): 2 recent items
-12:01:07 feed ok   The Hindu (tech): 0 recent items
-12:01:08 feed ok   Hindustan Times (tech): 1 recent items
-12:01:08 feed ok   Mint (tech): 0 recent items
-12:01:08 feed ok   BBC News (tech): 0 recent items
-12:01:08 feed ok   Mint (business): 9 recent items
-12:01:08 feed ok   Economic Times (business): 13 recent items
-12:01:08 feed ok   The Hindu BusinessLine (business): 16 recent items
-12:01:08 feed ok   BBC News (business): 0 recent items
-12:01:09 feed ok   ESPNcricinfo (sports): 6 recent items
-12:01:09 feed ok   The Hindu (sports): 1 recent items
-12:01:09 feed ok   Times of India (sports): 9 recent items
-12:01:09 feed ok   Hindustan Times (sports): 5 recent items
-12:01:09 feed ok   The Hindu (entertainment): 0 recent items
-12:01:09 feed ok   Hindustan Times (entertainment): 11 recent items
-12:01:10 feed ok   NDTV (entertainment): 7 recent items
-12:01:10 feed ok   Times of India (entertainment): 20 recent items
-12:01:10 feed ok   News18 (entertainment): 15 recent items
-12:01:11 feed ok   ET Auto (auto): 1 recent items
-12:01:12 feed ok   Rushlane (auto): 0 recent items
-12:01:12 feed ok   CarToq (auto): 6 recent items
-12:01:12 feed ok   Gaadiwaadi (auto): 3 recent items
-12:01:12 feed ok   Hindustan Times (viral): 7 recent items
-12:01:12 feed ok   NDTV (viral): 2 recent items
-12:01:13 feed ok   News18 (viral): 7 recent items
-12:01:14 feed ok   The Better India (viral): 2 recent items
-12:01:14 collected 368 items from 36 feeds
-12:01:15   vision: NO  (Shah Rukh Khan poster on a street pole) for 'King Durga Puja Scene Controversy: Backlash Ke Baad SRK Aur '
-12:01:15   image: AI check says wrong photo on 2026-12-27-0707-shah-rukh-khan-king-durga-puja-scene-removed-controversy.json — finding a better one
-12:01:16   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-12:01:17   image: no free Commons photo for 'Shah Rukh Khan'
-12:01:25   vision: OK  (Shah Rukh Khan poster on a street) for 'King Durga Puja Scene Controversy: Backlash Ke Baad SRK Aur '
-12:01:25   image: Openverse photo for 'Shah Rukh Khan' (CC BY 2.0) by RubyGoes
-12:01:26   vision: OK  (BYD building and logo) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-12:01:29   vision: OK  (Jake Paul) for 'Dubai mein Cedric Doumbe se knockout haare Jake Paul, match '
-12:01:32   vision: OK  (portrait of Donald Trump) for 'US-China AI Chip War: Donald Trump sign karenge export roone'
-12:01:34   vision: OK  (Nayara Energy logo) for 'Nayara Energy ne ghataaye petrol aur diesel ke daam, deshbha'
-12:01:36   vision: OK  (comedian Kunal Kamra holding a microphone) for 'Kunal Kamra ne cancel kiye Mumbai shows, Shiv Sena ki dhamki'
-12:01:40   vision: OK  (portrait of Donald Trump) for 'US Ne Anthracite Coal Imports Par Lagaya 100% Tariff, Jaaniy'
-12:01:43   vision: OK  (imran khan in recording studio) for 'Adhure Hum Adhure Tum Trailer: Imran Khan Ka Rom-Com Comebac'
-12:01:45   vision: NO  (bumper sticker about Jeffrey Epstein) for 'Epstein Transparency Act II Kya Hai? Trump Ka Veto Aur Congr'
-12:01:45   image: AI check says wrong photo on 2026-12-18-0701-epstein-files-transparency-act-veto-override-explained.json — finding a better one
-12:01:46   image: no free Commons photo for 'Jeffrey Epstein'
-12:01:48   vision: OK  (Donald Trump with Jeffrey Epstein and Ghislaine Maxwell) for 'Epstein Transparency Act II Kya Hai? Trump Ka Veto Aur Congr'
-12:01:48   image: Openverse photo for 'Jeffrey Epstein' (CC0) by rupertomiller@hotmail. 6672 6121 hijo 66852945
-12:01:52   vision: NO  (A squash match in progress) for 'World Squash Championships: India Ne Switzerland Ko Harakar '
-12:01:52   image: AI check says wrong photo on 2026-12-17-2259-india-beats-switzerland-world-squash-championships-semis.json — finding a better one
-12:01:52   image: no free Commons photo for 'India men's national squash team'
-12:01:53   image: no free Commons photo for 'World Squash Championships'
-12:01:54   vision: could not check https://api.openverse.org/v1/images/40e3bfe3-827a-4076-afc6-c94bca789007/thumb/ — skipped
-12:01:55   vision: could not check https://api.openverse.org/v1/images/141aafae-f86d-4a85-8595-49b4304e90c9/thumb/ — skipped
-12:01:55   vision: could not check https://api.openverse.org/v1/images/114fc388-be5a-4d99-8d97-0c99ee8044b9/thumb/ — skipped
-12:01:55   vision: could not check https://api.openverse.org/v1/images/df449f32-a6cd-409b-9b14-c4863ae72cda/thumb/ — skipped
-12:01:55   vision: could not check https://api.openverse.org/v1/images/a79d1e3b-9793-4582-8780-01b0a495ae23/thumb/ — skipped
-12:01:55   vision: could not check https://api.openverse.org/v1/images/d95b894f-045f-4b0d-b3c9-dbd4502814c5/thumb/ — skipped
-12:01:55   vision: could not check https://api.openverse.org/v1/images/da7ca9c2-c7c0-43e1-928d-4f72ee62896a/thumb/ — skipped
-12:01:56   vision: could not check https://api.openverse.org/v1/images/ead1e7ee-d9db-4588-ae5b-65f166472229/thumb/ — skipped
-12:01:56   image: no free Commons photo for 'South Korea'
-12:01:56   image: no photo clearly matches — headline card will be used
-12:01:59   vision: NO  (aurora borealis from space) for 'Canada Spy Chief Ka Bada Bayaan: Threat List Se India Ka Naa'
-12:01:59   image: AI check says wrong photo on 2026-12-17-1635-canada-spy-chief-skips-india-threat-list.json — finding a better one
-12:02:00   image: no free Commons photo for 'Canadian Security Intelligence Service'
-12:02:01   image: no free Commons photo for 'Dan Rogers (intelligence official)'
-12:02:02   image: no free Commons photo for 'Canada'
-12:02:02   image: no photo clearly matches — headline card will be used
-12:02:04   vision: OK  (satellite view of the Gulf of Aden) for 'Gulf of Aden Mein Chinese Ship Dubi, Do Bhartiya Samet Chaar'
-12:02:07   vision: OK  (Locator map highlighting Belgium and India) for 'India Aur Belgium Ke Beech Strategic Partnership: Migration '
-12:02:11   vision: OK  (Vladimir Putin) for 'US G20 Summit: Putin Zoom Se Judenge, Zelenskyy Ko Bulawa Na'
-12:02:13   vision: OK  (Ram Charan standing and posing) for 'Ram Charan Ne Share Ki Cousin Sai Durgha Tej Ki Wedding Phot'
-12:02:14   vision: OK  (Laxman Utekar at a press conference) for 'Laxman Utekar Clarifies: Shraddha Kapoor Ki 'Eetha' Mein Nah'
-12:02:16   vision: OK  (Gadi Eisenkot) for 'Gadi Eisenkot Israel ke naye PM kaise bane? Samjhiye poori k'
-12:02:19   vision: OK  (Katrina Kaif in floral saree) for 'Katrina Kaif Aur Vicky Kaushal Ne Manayi Shaadi Ki 5th Anniv'
-12:02:24   vision: NO  (bridge with railway tracks) for 'Ganges Water Pact: Bangladesh Ne Bharat Se Manga Naya Samjha'
-12:02:24   image: AI check says wrong photo on 2026-12-09-1701-bangladesh-proposes-new-ganges-water-pact-with-india.json — finding a better one
-12:02:25   image: no free Commons photo for 'Ganges Water Treaty'
-12:02:26   image: no free Commons photo for 'Bangladesh–India relations'
-12:02:29   vision: OK  (Dhaka skyline, Bangladesh) for 'Ganges Water Pact: Bangladesh Ne Bharat Se Manga Naya Samjha'
-12:02:29   image: Wikipedia main photo of 'Dhaka' (CC BY-SA 4.0) by Sifat777
-12:02:31   vision: OK  (Salman Khan in black jacket) for 'Maatrubhumi Song Row: 'Madirapan' Par Ben Ke Khilaf Salman K'
-12:02:33   vision: OK  (Salman Khan walking on a street) for 'Box Office Clash: Salman Khan ki Maatrubhumi aur Shraddha Ka'
-12:02:36   vision: NO  (Rashtrapati Bhavan Mughal Garden) for 'Parliament Ki Special Sitting: Delimitation Aur Women's Quot'
-12:02:36   image: AI check says wrong photo on 2026-11-27-0003-parliament-special-sitting-delimitation-womens-quota-buzz.json — finding a better one
-12:02:37   image: no free Commons photo for 'Women's Reservation Bill'
-12:02:38   image: no free Commons photo for 'Delimitation Commission of India'
-12:02:39   image: no free Commons photo for 'Parliament of India'
-12:02:39   image: no photo clearly matches — headline card will be used
-12:02:39 howto: Online shopping mein size galat aaye to kya karein
-12:02:39 gemini: skipping models out of quota today: gemini-3.8-flash, gemini-flash-latest
-12:02:39 gemini gemini-3.6-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-12:02:39 gemini gemini-3.6-flash: daily quota used up — skipping it until the quota resets
-12:02:44 gemini gemini-3.5-flash-lite: unreadable reply (Expecting property name enclosed in double quotes: line 72 column 7 (char 4647)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Online shopping mein size galat aaye to kya karein — poori guide\",\n  \"summary\": \"Online kapde ya jootey mangwaye aur size fit nahi bai
-12:02:44   howto error: All Gemini models failed: Expecting property name enclosed in double quotes: line 72 column 7 (char 4647)
-12:02:44 auction stories first: 1
-12:02:44 category queue (longest waiting first): viral, india, sports, auto, entertainment, world
-12:02:45 SAME STORY as sheikh-hasina-bangladesh-return-plan-legal-hurdles-explained — no new post (update added)
-12:02:46 candidate (2 sources: Hindustan Times, NDTV): Olive Ridley turtle travels over 7,000 km from Odisha to Sri Lanka and back, Temjen Imna Along reacts
-12:02:46 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-12:02:50   draft too short (303 words) - asking for a fuller version
-12:02:50 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-12:03:03   amazon: card for 'wildlife photography book': Birds of the Himalayas: A Photographic Field Guide
-12:03:04   amazon: card for 'nature documentary blu ray': Dynasties
-12:03:05   amazon: card for 'eco friendly water bottle': Eha Earth Friendly Eco Spring Water Bottle for Office & Scho
-12:03:05   embeds: https://twitter.com/PCCFWL_Odisha/status/2135647650653274267, https://twitter.com/AlongImna/status/2136817216155001133
-12:03:09   vision: NO  (turtle swimming underwater) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:09   image: no free Commons photo for 'Olive Ridley sea turtle'
-12:03:12   vision: NO  (a turtle in a wooden box) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:16   vision: NO  (sea turtle swimming in the ocean) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:16   vision: could not check https://api.openverse.org/v1/images/33997c99-3c33-4a72-abdd-a5fb97f9548a/thumb/ — skipped
-12:03:18   vision: NO  (people working on sea turtles in enclosures) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:20   vision: NO  (people on a boat releasing a turtle) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:22   vision: NO  (turtle being handled by handlers) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:25   vision: NO  (turtle swimming in ocean) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-12:03:25   image: no free Commons photo for 'Temjen Imna Along'
-12:03:26   image: no matching Unsplash photo for 'Olive Ridley sea turtle swimming ocean'
-12:03:27   image: no matching Unsplash photo for 'olive ridley'
-12:03:29   image: no photo clearly matches — headline card will be used
-12:03:29   PUBLISHED news: Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale turtle par Temjen Imna Along ka reaction  -> 2026-12-27-1203-olive-ridley-turtle-7000-km-journey-odisha.json (products: 3, sensitive: False)
-12:03:29 done: 1 published, 1 tried
+14:30:58 feed ok   The Hindu (india): 40 recent items
+14:30:59 feed ok   Times of India (india): 35 recent items
+14:30:59 feed ok   Hindustan Times (india): 23 recent items
+14:30:59 feed ok   NDTV (india): 20 recent items
+14:31:00 feed ok   India Today (india): 30 recent items
+14:31:00 feed ok   BBC News (world): 8 recent items
+14:31:00 feed ok   The Hindu (world): 12 recent items
+14:31:00 feed ok   Al Jazeera (world): 25 recent items
+14:31:00 feed ok   Hindustan Times (world): 40 recent items
+14:31:00 feed ok   BBC News (world): 4 recent items
+14:31:01 feed ok   Gadgets 360 (tech): 3 recent items
+14:31:01 feed ok   The Hindu (tech): 0 recent items
+14:31:01 feed ok   Hindustan Times (tech): 1 recent items
+14:31:01 feed ok   Mint (tech): 1 recent items
+14:31:01 feed ok   BBC News (tech): 0 recent items
+14:31:02 feed ok   Mint (business): 11 recent items
+14:31:02 feed ok   Economic Times (business): 25 recent items
+14:31:02 feed ok   The Hindu BusinessLine (business): 25 recent items
+14:31:02 feed ok   BBC News (business): 2 recent items
+14:31:03 feed ok   ESPNcricinfo (sports): 7 recent items
+14:31:03 feed ok   The Hindu (sports): 1 recent items
+14:31:03 feed ok   Times of India (sports): 15 recent items
+14:31:03 feed ok   Hindustan Times (sports): 3 recent items
+14:31:03 feed ok   The Hindu (entertainment): 0 recent items
+14:31:03 feed ok   Hindustan Times (entertainment): 20 recent items
+14:31:04 feed ok   NDTV (entertainment): 9 recent items
+14:31:04 feed ok   Times of India (entertainment): 20 recent items
+14:31:05 feed ok   News18 (entertainment): 22 recent items
+14:31:05 feed ok   ET Auto (auto): 1 recent items
+14:31:06 feed ok   Rushlane (auto): 0 recent items
+14:31:06 feed ok   CarToq (auto): 10 recent items
+14:31:09 feed ok   Gaadiwaadi (auto): 4 recent items
+14:31:09 feed ok   Hindustan Times (viral): 10 recent items
+14:31:09 feed ok   NDTV (viral): 2 recent items
+14:31:10 feed ok   News18 (viral): 9 recent items
+14:31:10 feed ok   The Better India (viral): 2 recent items
+14:31:10 collected 440 items from 36 feeds
+14:31:14   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+14:31:16   vision: OK  (Temjen Imna Along) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
+14:31:16   image: Wikipedia main photo of 'Temjen Imna Along' (GODL-India) by Ministry of Tribal Affairs
+14:31:18 howto: Festival gifting ideas budget mein — kaise chunein
+14:31:26 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:36   howto rejected: too thin (437 words, need 550)
+14:32:36 auction stories first: 1
+14:32:36 category queue (longest waiting first): business, india, auto, entertainment, world, viral
+14:32:38 candidate (2 sources: Economic Times, The Hindu BusinessLine): Govt begins phased assessment of 25 GW legacy wind projects
+14:34:39 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+14:34:39 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:34:40 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:34:53 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:34:53 gemini: all models busy — waiting 45s and trying once more
+14:35:40 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:35:41 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:35:45   draft too short (278 words) - asking for a fuller version
+14:36:35 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:37:47   amazon: card for 'solar power bank': AMYTEL 10000mAh Solar Power Bank with 4 Built-in Cables, Dua
+14:37:48   amazon: card for 'digital wattmeter plug': Blackt Electrotech BT72PM Digital Energy Meter Plug (3-Pin) 
+14:37:48   image: no free Commons photo for 'Wind power in India'
+14:37:53   vision: OK  (wind power turbines in a field) for 'Sarkar ne 25 GW purane wind power projects ke upgrade ka kaa'
+14:37:54   image: Unsplash photo for 'wind turbine farm power generation' by Zac Wolff
+14:37:54   PUBLISHED news: Sarkar ne 25 GW purane wind power projects ke upgrade ka kaam shuru kiya  -> 2026-12-27-1437-govt-begins-assessment-of-25-gw-legacy-wind-projects.json (products: 2, sensitive: False)
+14:37:54 done: 1 published, 1 tried
