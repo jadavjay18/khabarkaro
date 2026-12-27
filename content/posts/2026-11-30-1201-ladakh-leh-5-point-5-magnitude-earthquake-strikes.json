@@ -29,5 +29,11 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "snow mountain landscape ladakh"
+  "image_query": "snow mountain landscape ladakh",
+  "photo_subjects": [
+    "Leh",
+    "Ladakh"
+  ],
+  "photo_subject": "Leh",
+  "image_checked": true
 }

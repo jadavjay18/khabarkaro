@@ -27,5 +27,21 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "cinema hall movie theater screen"
+  "image_query": "cinema hall movie theater screen",
+  "photo_subjects": [
+    "Salman Khan",
+    "Shraddha Kapoor",
+    "India"
+  ],
+  "photo_subject": "Salman Khan",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Salman_khan_spotted.jpg/960px-Salman_khan_spotted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Salman Khan",
+  "image_credit": {
+    "name": "Shrinivaskulkarni1388",
+    "url": "https://commons.wikimedia.org/wiki/File:Salman_khan_spotted.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

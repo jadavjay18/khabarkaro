@@ -68,5 +68,21 @@
     "NDTV",
     "News18",
     "Times of India"
-  ]
+  ],
+  "photo_subjects": [
+    "Katrina Kaif",
+    "Vicky Kaushal",
+    "Mumbai"
+  ],
+  "photo_subject": "Katrina Kaif",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Katrina_Kaif_at_the_Bharat_audio_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Katrina Kaif",
+  "image_credit": {
+    "name": "PR WIRE Silverscreen Media Inc. (https://silverscreen.in)",
+    "url": "https://commons.wikimedia.org/wiki/File:Katrina_Kaif_at_the_Bharat_audio_launch.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

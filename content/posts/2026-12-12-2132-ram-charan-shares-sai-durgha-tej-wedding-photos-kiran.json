@@ -69,5 +69,21 @@
     "Hindustan Times",
     "News18",
     "Times of India"
-  ]
+  ],
+  "photo_subjects": [
+    "Ram Charan",
+    "Sai Durgha Tej",
+    "Hyderabad"
+  ],
+  "photo_subject": "Ram Charan",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ram_Charan_at_Game_Changer_trailer_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Ram Charan",
+  "image_credit": {
+    "name": "Bollywood Hungama",
+    "url": "https://commons.wikimedia.org/wiki/File:Ram_Charan_at_Game_Changer_trailer_launch.jpg",
+    "site": "Wikimedia Commons, CC BY 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

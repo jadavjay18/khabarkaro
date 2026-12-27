@@ -68,5 +68,21 @@
     "NDTV",
     "News18",
     "Times of India"
-  ]
+  ],
+  "photo_subjects": [
+    "Laxman Utekar",
+    "Shraddha Kapoor",
+    "Nana Patekar"
+  ],
+  "photo_subject": "Laxman Utekar",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Indian_Panorama_Directors_Ram%2C_Indranil_Roychowdury_and_Laxman_Utekar_briefing_the_Media%2C_at_the_44th_India_International_Film_Festival_of_India_%28IFFI-2013%29%2C_in_Panaji%2C_Goa_on_November_27%2C_2013..jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Laxman Utekar",
+  "image_credit": {
+    "name": "Government of India",
+    "url": "https://commons.wikimedia.org/wiki/File:Indian_Panorama_Directors_Ram,_Indranil_Roychowdury_and_Laxman_Utekar_briefing_the_Media,_at_the_44th_India_International_Film_Festival_of_India_(IFFI-2013),_in_Panaji,_Goa_on_November_27,_2013..jpg",
+    "site": "Wikimedia Commons, GODL-India",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
