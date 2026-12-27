@@ -45,7 +45,7 @@ def photo_context(p):
 def core_text(p):
     """What the story is ABOUT (headline, summary, key points) — the tragedy check reads this,
     not every paragraph, so 'war of words' or a passing mention of an old war doesn't count."""
-    return " ".join([p.get("title", ""), p.get("summary", "")] + list(p.get("key_points", [])))
+    return " ".join([p.get("title", ""), p.get("summary", "")])
 
 
 def load_seen():
@@ -222,6 +222,34 @@ def unique_slug(base):
         slug = f"{base}-{n}"
         n += 1
     return slug
+
+
+def check_broken_images(limit=40):
+    """Photos that stopped loading (404/410) are removed so a new one is found (newest posts first)."""
+    import requests
+    n = 0
+    for path in sorted(POSTS.glob("*.json"), reverse=True):
+        if n >= limit:
+            return
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        url = p.get("image") or ""
+        if not url.startswith("http") or p.get("image_product"):
+            continue
+        n += 1
+        try:
+            r = requests.head(url, timeout=12, allow_redirects=True, headers={"User-Agent": "KhabarKaro/1.0"})
+            if r.status_code == 405:
+                r = requests.get(url, timeout=12, stream=True, headers={"User-Agent": "KhabarKaro/1.0"})
+        except Exception:
+            continue
+        if r.status_code in (404, 410):
+            log(f"  broken photo ({r.status_code}) removed on {path.name}")
+            for k in ("image", "image_alt", "image_credit", "image_verified", "image_checked", "vision_checked", "focal"):
+                p.pop(k, None)
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def backfill_images():
@@ -866,6 +894,10 @@ def main():
         return 0
 
     amazon_guide_photos(auto)
+    try:
+        check_broken_images()
+    except Exception as e:
+        log(f"broken-image check error: {e}")
     backfill_images()
     try:
         backfill_proofread()

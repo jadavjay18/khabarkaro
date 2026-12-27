@@ -72,5 +72,15 @@
     "Ajith Kumar",
     "Chennai"
   ],
-  "image_checked": true
+  "image_checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Ajith_Kumar_%28actor%2Cracer%29.jpg/960px-Ajith_Kumar_%28actor%2Cracer%29.jpg",
+  "image_alt": "Actor Ajith Kumar",
+  "image_credit": {
+    "name": "SALMAN2008",
+    "url": "https://commons.wikimedia.org/wiki/File:Ajith_Kumar_(actor,racer).jpg",
+    "site": "Wikimedia Commons, CC0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "vision_checked": true
 }
