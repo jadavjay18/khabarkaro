@@ -1,88 +1,57 @@
-17:00:49 feed ok   The Hindu (india): 40 recent items
-17:00:49 feed ok   Times of India (india): 37 recent items
-17:00:50 feed ok   Hindustan Times (india): 35 recent items
-17:00:50 feed ok   NDTV (india): 20 recent items
-17:00:51 feed ok   India Today (india): 33 recent items
-17:00:51 feed ok   BBC News (world): 6 recent items
-17:00:51 feed ok   The Hindu (world): 11 recent items
-17:00:51 feed ok   Al Jazeera (world): 25 recent items
-17:00:51 feed ok   Hindustan Times (world): 40 recent items
-17:00:51 feed ok   BBC News (world): 5 recent items
-17:00:52 feed ok   Gadgets 360 (tech): 4 recent items
-17:00:52 feed ok   The Hindu (tech): 0 recent items
-17:00:52 feed ok   Hindustan Times (tech): 2 recent items
-17:00:52 feed ok   Mint (tech): 1 recent items
-17:00:52 feed ok   BBC News (tech): 0 recent items
-17:00:52 feed ok   Mint (business): 18 recent items
-17:00:52 feed ok   Economic Times (business): 33 recent items
-17:00:52 feed ok   The Hindu BusinessLine (business): 33 recent items
-17:00:52 feed ok   BBC News (business): 2 recent items
-17:00:53 feed ok   ESPNcricinfo (sports): 7 recent items
-17:00:53 feed ok   The Hindu (sports): 2 recent items
-17:00:53 feed ok   Times of India (sports): 19 recent items
-17:00:53 feed ok   Hindustan Times (sports): 2 recent items
-17:00:53 feed ok   The Hindu (entertainment): 4 recent items
-17:00:53 feed ok   Hindustan Times (entertainment): 24 recent items
-17:00:53 feed ok   NDTV (entertainment): 14 recent items
-17:00:53 feed ok   Times of India (entertainment): 20 recent items
-17:00:54 feed ok   News18 (entertainment): 31 recent items
-17:00:55 feed ok   ET Auto (auto): 1 recent items
-17:00:56 feed ok   Rushlane (auto): 3 recent items
-17:00:56 feed ok   CarToq (auto): 12 recent items
-17:00:58 feed ok   Gaadiwaadi (auto): 5 recent items
-17:00:58 feed ok   Hindustan Times (viral): 13 recent items
-17:00:58 feed ok   NDTV (viral): 3 recent items
-17:00:59 feed ok   News18 (viral): 12 recent items
-17:00:59 feed ok   The Better India (viral): 2 recent items
-17:00:59 collected 519 items from 36 feeds
-17:01:00   vision: OK  (wind power turbines in a green field) for 'Sarkar ne 25 GW purane wind power projects ke upgrade ka kaa'
-17:01:02   vision: OK  (Temjen Imna Along smiling in blue shirt) for 'Odisha se Sri Lanka aur wapas: 7,000 km ka safar karne wale '
-17:01:04 howto: Online electronics par extended warranty leni chahiye ya nahi
-17:03:04 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:03:05 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:03:10   howto rejected: missing field why_it_matters
-17:03:10 category queue (longest waiting first): india, auto, entertainment, world, viral, business
-17:03:11 candidate (5 sources: Hindustan Times, India Today, Mint, NDTV, The Hindu): Pune couple arrested in Rs 93-crore Bank of Maharashtra cyber fraud case
-17:04:14 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:04:16 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:04:20   draft too short (367 words) - asking for a fuller version
-17:04:34 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:04:38 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:04:41   rejected (explainer): too thin (383 words, need 600)
-17:04:42 candidate (5 sources: Hindustan Times, India Today, NDTV, The Hindu, Times of India): Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary in UP's Amroha
-17:05:08 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:05:08 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:05:12 gemini gemini-3.5-flash-lite: unreadable reply (Expecting ',' delimiter: line 24 column 5 (char 1827)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Mohammed Shami ne RLD join ki: Political debut aur aage ka safar kya hai?\",\n  \"summary\": \"Team India ke star fast bowler Mohammed Sham
-17:05:15 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:05:15 gemini: all models busy — waiting 45s and trying once more
-17:06:38 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:06:41 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:06:44   draft too short (334 words) - asking for a fuller version
-17:06:52 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:06:53 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:06:58 gemini gemini-3.5-flash-lite: unreadable reply (Invalid control character at: line 18 column 82 (char 1641)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Mohammed Shami ka RLD join karna aur UP politics mein entry kya hai?\",\n  \"summary\": \"Team India ke fast bowler Mohammed Shami ne RLD j
-17:07:01 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:07:01 gemini: all models busy — waiting 45s and trying once more
-17:09:47 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:10:18   rejected (explainer): too thin (585 words, need 600)
-17:10:18 candidate (4 sources: Hindustan Times, India Today, NDTV, Times of India): 'Had he informed us, would have provided security': DKS after fans mob Kohli's car
-17:12:19 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:13:32   draft too short (305 words) - asking for a fuller version
-17:15:32 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:16:19   pib: 0 press releases in feed (HTTP 403, 389 bytes)
-17:16:21   vision: OK  (Virat Kohli in cricket uniform) for 'Virat Kohli Car Mobbed Case: Celeb Privacy Aur Security Prot'
-17:16:21   image: Wikipedia main photo of 'Virat Kohli' (GODL-India) by Prime Minister's Office
-17:16:21   PUBLISHED explainer: Virat Kohli Car Mobbed Case: Celeb Privacy Aur Security Protocol Samjhiye  -> 2026-12-27-1716-virat-kohli-kabini-car-mobbed-security-privacy-explainer.json (products: 0, sensitive: True)
-17:16:21 done: 1 published, 3 tried
+19:28:27 feed ok   The Hindu (india): 40 recent items
+19:28:28 feed ok   Times of India (india): 36 recent items
+19:28:28 feed ok   Hindustan Times (india): 34 recent items
+19:28:28 feed ok   NDTV (india): 20 recent items
+19:28:29 feed ok   India Today (india): 32 recent items
+19:28:29 feed ok   BBC News (world): 7 recent items
+19:28:29 feed ok   The Hindu (world): 12 recent items
+19:28:29 feed ok   Al Jazeera (world): 25 recent items
+19:28:29 feed ok   Hindustan Times (world): 40 recent items
+19:28:29 feed ok   BBC News (world): 6 recent items
+19:28:30 feed ok   Gadgets 360 (tech): 5 recent items
+19:28:30 feed ok   The Hindu (tech): 0 recent items
+19:28:30 feed ok   Hindustan Times (tech): 2 recent items
+19:28:30 feed ok   Mint (tech): 2 recent items
+19:28:30 feed ok   BBC News (tech): 0 recent items
+19:28:30 feed ok   Mint (business): 18 recent items
+19:28:30 feed ok   Economic Times (business): 34 recent items
+19:28:30 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:28:30 feed ok   BBC News (business): 3 recent items
+19:28:31 feed ok   ESPNcricinfo (sports): 7 recent items
+19:28:31 feed ok   The Hindu (sports): 10 recent items
+19:28:31 feed ok   Times of India (sports): 18 recent items
+19:28:31 feed ok   Hindustan Times (sports): 1 recent items
+19:28:31 feed ok   The Hindu (entertainment): 5 recent items
+19:28:31 feed ok   Hindustan Times (entertainment): 30 recent items
+19:28:31 feed ok   NDTV (entertainment): 25 recent items
+19:28:31 feed ok   Times of India (entertainment): 20 recent items
+19:28:32 feed ok   News18 (entertainment): 34 recent items
+19:28:32 feed ok   ET Auto (auto): 1 recent items
+19:28:33 feed ok   Rushlane (auto): 3 recent items
+19:28:34 feed ok   CarToq (auto): 12 recent items
+19:28:36 feed ok   Gaadiwaadi (auto): 7 recent items
+19:28:36 feed ok   Hindustan Times (viral): 13 recent items
+19:28:36 feed ok   NDTV (viral): 3 recent items
+19:28:37 feed ok   News18 (viral): 15 recent items
+19:28:37 feed ok   The Better India (viral): 3 recent items
+19:28:37 collected 563 items from 36 feeds
+19:28:39   vision: OK  (Virat Kohli in cricket uniform) for 'Virat Kohli Car Mobbed Case: Celeb Privacy Aur Security Prot'
+19:28:41 howto: Delivery boy OTP scam se kaise bachein
+19:30:41 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+19:30:42 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:30:43 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:30:46 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:30:46 gemini: all models busy — waiting 45s and trying once more
+19:31:34 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:32:04   howto rejected: too thin (349 words, need 550)
+19:32:04 category queue (longest waiting first): auto, entertainment, world, viral, business, india
+19:32:05 candidate (1 sources: CarToq): Solar For Charging EV To Save Money: What Nobody Tells You
+19:34:05 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+19:34:32   amazon: card for 'EV car charger': Statiq 7.4kW Portable EV Charger
+19:34:32   amazon: card for 'car tyre inflator': UN1QUE Tyre Inflator for Car, 150PSI Car Air Pump, 12V DC Po
+19:34:33   amazon: card for 'car microfiber cloth': SOFTSPUN 900 GSM, Microfiber Cloth Yellow+Grey Towel Set 40X
+19:34:34   pib: 0 press releases in feed (HTTP 403, 389 bytes)
+19:34:36   vision: OK  (solar panels installed on a roof) for 'EV Charge Karne Ke Liye Solar Panel Lagwana Kitna Sahi? Rs 3'
+19:34:36   image: Wikipedia main photo of 'Solar panel' (CC BY-SA 4.0) by Wikipedeon
+19:34:36   PUBLISHED news: EV Charge Karne Ke Liye Solar Panel Lagwana Kitna Sahi? Rs 3.39 Lakh Ke Setup Ki Real Saving Math  -> 2026-12-27-1934-tata-punch-ev-owner-solar-panel-charging-cost-breakdown.json (products: 3, sensitive: False)
+19:34:36 done: 1 published, 1 tried
