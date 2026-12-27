@@ -207,3 +207,4 @@ aside.sidebar{display:flex;flex-direction:column;gap:20px}
 .impact{background:#F8FAFC;border:1px solid var(--line);border-radius:10px;padding:4px 16px 10px;margin:20px 0}
 .also{background:#FFF7ED;border-left:3px solid #E4572E;padding:10px 14px;border-radius:6px;font-size:15px}
 .post-img.tall{background:#111827}.post-img.tall img{object-fit:contain}
+.prod a.pname,.inline-prod a.pname{color:inherit;text-decoration:none}.prod a.pname:hover,.inline-prod a.pname:hover{text-decoration:underline}.prod a.pimg{display:flex;cursor:pointer}
