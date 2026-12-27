@@ -579,7 +579,7 @@ def publish_guide(cfg, auto, models):
         log(f"  guide rejected: {err}")
         mark_guide_done(topic)
         return None
-    post["category"] = topic.get("category", post["category"])
+    post["category"] = "guides"  # buying guides always live in Guides
     prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
     out = _record(post, "guide", model, prods, False)
     out["slug"] = unique_slug(out["slug"])
@@ -663,7 +663,7 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
         "slug": writer.slugify(post.get("slug_en") or post["title"]),
         "title": post["title"].strip(),
         "summary": post["summary"].strip(),
-        "category": post["category"],
+        "category": "guides" if kind in ("guide", "evergreen") else post["category"],
         "date": now.isoformat(timespec="seconds"),
         "key_points": post["key_points"][:5],
         "sections": post.get("sections") or [],
