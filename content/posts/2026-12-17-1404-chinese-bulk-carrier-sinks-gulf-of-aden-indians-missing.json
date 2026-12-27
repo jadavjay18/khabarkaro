@@ -70,5 +70,21 @@
     "Economic Times",
     "Hindustan Times",
     "Times of India"
-  ]
+  ],
+  "photo_subjects": [
+    "MV LILAC",
+    "Gulf of Aden",
+    "Djibouti"
+  ],
+  "photo_subject": "MV LILAC",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/ISS-42_Flyover_of_Gulf_of_Aden_and_Horn_of_Africa_%28cropped%29.jpg/1280px-ISS-42_Flyover_of_Gulf_of_Aden_and_Horn_of_Africa_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Gulf of Aden",
+  "image_credit": {
+    "name": "NASA/ESA/Samantha Cristoforetti",
+    "url": "https://commons.wikimedia.org/wiki/File:ISS-42_Flyover_of_Gulf_of_Aden_and_Horn_of_Africa_(cropped).jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

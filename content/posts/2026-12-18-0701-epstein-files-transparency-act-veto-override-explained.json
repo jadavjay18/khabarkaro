@@ -82,5 +82,20 @@
     "The Hindu BusinessLine",
     "Times of India"
   ],
-  "photo_subject": "United States Capitol"
+  "photo_subject": "United States Capitol",
+  "photo_subjects": [
+    "Jeffrey Epstein",
+    "Donald Trump",
+    "United States Congress"
+  ],
+  "image": "https://live.staticflickr.com/65535/49781960223_c3bc8f3916_b.jpg",
+  "image_alt": "Jeffrey Epstein",
+  "image_credit": {
+    "name": "Gamma Man",
+    "url": "https://www.flickr.com/photos/51625243@N06/49781960223",
+    "site": "Flickr, CC BY 2.0",
+    "site_url": "https://www.flickr.com/photos/51625243@N06/49781960223"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

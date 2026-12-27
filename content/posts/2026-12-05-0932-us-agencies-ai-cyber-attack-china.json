@@ -33,5 +33,15 @@
     "Central Intelligence Agency",
     "United States"
   ],
-  "photo_subject": "Federal Bureau of Investigation"
+  "photo_subject": "Federal Bureau of Investigation",
+  "image": "https://live.staticflickr.com/5586/14014834387_ecf0d65986_b.jpg",
+  "image_alt": "FBI Federal Bureau of Investigation Evidence Response Team GMC C5500",
+  "image_credit": {
+    "name": "Seluryar",
+    "url": "https://www.flickr.com/photos/90403972@N00/14014834387",
+    "site": "Flickr, CC BY-SA 2.0",
+    "site_url": "https://www.flickr.com/photos/90403972@N00/14014834387"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

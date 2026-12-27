@@ -80,5 +80,15 @@
     "Meta Platforms",
     "WhatsApp",
     "Instagram"
-  ]
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+  "image_alt": "Meta Platforms Headquarters Menlo Park California",
+  "image_credit": {
+    "name": "LPS.1",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=116589359",
+    "site": "Wikimedia, CC0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=116589359"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -91,5 +91,19 @@
     "url": "https://www.cartoq.com/car-news/byd-ti7-phev-uk-interest-range-rover-sport/"
   },
   "also_reported_by": [],
+  "photo_subjects": [
+    "BYD Auto",
+    "Land Rover Defender",
+    "United Kingdom"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/BYD_Zhengzhou_All-Terrain_Circuit_entrance.png/1280px-BYD_Zhengzhou_All-Terrain_Circuit_entrance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "BYD Auto",
+  "image_credit": {
+    "name": "iMoD Official",
+    "url": "https://commons.wikimedia.org/wiki/File:BYD_Zhengzhou_All-Terrain_Circuit_entrance.png",
+    "site": "Wikimedia Commons, CC BY 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
   "image_checked": true
 }

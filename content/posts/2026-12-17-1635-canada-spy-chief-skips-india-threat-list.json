@@ -71,5 +71,20 @@
   "also_reported_by": [
     "The Hindu"
   ],
-  "photo_subject": "Canadian Security Intelligence Service"
+  "photo_subject": "Canadian Security Intelligence Service",
+  "photo_subjects": [
+    "Canadian Security Intelligence Service",
+    "Dan Rogers (intelligence official)",
+    "Canada"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21%2C_2016_01.jpg/960px-NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21%2C_2016_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Canada",
+  "image_credit": {
+    "name": "NASA",
+    "url": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21,_2016_01.jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

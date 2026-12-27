@@ -62,5 +62,21 @@
   },
   "also_reported_by": [
     "Times of India"
-  ]
+  ],
+  "photo_subjects": [
+    "India men's national squash team",
+    "World Squash Championships",
+    "South Korea"
+  ],
+  "photo_subject": "India men's national squash team",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/02016_0067_World_Junior_Squash_Championships%2C_Bielsko_Biala.jpg",
+  "image_alt": "02016 0067 World Junior Squash Championships, Bielsko Biala",
+  "image_credit": {
+    "name": "Silar",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=50657491",
+    "site": "Wikimedia, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=50657491"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

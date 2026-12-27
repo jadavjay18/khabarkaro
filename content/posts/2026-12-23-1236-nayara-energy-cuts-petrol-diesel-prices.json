@@ -69,5 +69,19 @@
   },
   "also_reported_by": [
     "The Hindu BusinessLine"
-  ]
+  ],
+  "photo_subjects": [
+    "Nayara Energy",
+    "India"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Logo_Nayara_Energy.jpg/1280px-Logo_Nayara_Energy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Nayara Energy",
+  "image_credit": {
+    "name": "Kartikkinikar",
+    "url": "https://commons.wikimedia.org/wiki/File:Logo_Nayara_Energy.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

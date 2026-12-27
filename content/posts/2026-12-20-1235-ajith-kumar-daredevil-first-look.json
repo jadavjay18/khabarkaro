@@ -60,12 +60,17 @@
   "sensitive": true,
   "generated_by": "gemini-3.5-flash-lite",
   "image_query": "action movie poster rugged actor sunglasses",
-  "photo_subject": "",
+  "photo_subject": "Ajith Kumar",
   "source": {
     "name": "News18",
     "url": "https://www.news18.com/movies/regional-cinema/daredevil-first-look-ajith-kumar-lights-a-cigarette-in-rugged-avatar-wields-barbed-wire-bat-ws-l-10475276.html"
   },
   "also_reported_by": [
     "Hindustan Times"
-  ]
+  ],
+  "photo_subjects": [
+    "Ajith Kumar",
+    "Chennai"
+  ],
+  "image_checked": true
 }

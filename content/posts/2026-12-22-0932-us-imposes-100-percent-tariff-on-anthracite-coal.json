@@ -68,5 +68,20 @@
   "also_reported_by": [
     "Economic Times",
     "Hindustan Times"
-  ]
+  ],
+  "photo_subjects": [
+    "Donald Trump",
+    "Anthracite",
+    "United States"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/960px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Donald Trump",
+  "image_credit": {
+    "name": "Shealeah Craighead",
+    "url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

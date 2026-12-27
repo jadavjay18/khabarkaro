@@ -1,64 +1,166 @@
-22:31:02 feed ok   The Hindu (india): 40 recent items
-22:31:02 feed ok   Times of India (india): 36 recent items
-22:31:02 feed ok   Hindustan Times (india): 40 recent items
-22:31:02 feed ok   NDTV (india): 20 recent items
-22:31:02 feed ok   India Today (india): 34 recent items
-22:31:02 feed ok   BBC News (world): 8 recent items
-22:31:02 feed ok   The Hindu (world): 21 recent items
-22:31:03 feed ok   Al Jazeera (world): 25 recent items
-22:31:03 feed ok   Hindustan Times (world): 40 recent items
-22:31:03 feed ok   BBC News (world): 1 recent items
-22:31:03 feed ok   Gadgets 360 (tech): 5 recent items
-22:31:03 feed ok   The Hindu (tech): 0 recent items
-22:31:03 feed ok   Hindustan Times (tech): 2 recent items
-22:31:03 feed ok   Mint (tech): 5 recent items
-22:31:03 feed ok   BBC News (tech): 0 recent items
-22:31:03 feed ok   Mint (business): 11 recent items
-22:31:03 feed ok   Economic Times (business): 33 recent items
-22:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:31:03 feed ok   BBC News (business): 3 recent items
-22:31:04 feed ok   ESPNcricinfo (sports): 10 recent items
-22:31:04 feed ok   The Hindu (sports): 14 recent items
-22:31:04 feed ok   Times of India (sports): 19 recent items
-22:31:04 feed ok   Hindustan Times (sports): 3 recent items
-22:31:04 feed ok   The Hindu (entertainment): 7 recent items
-22:31:04 feed ok   Hindustan Times (entertainment): 22 recent items
-22:31:04 feed ok   NDTV (entertainment): 21 recent items
-22:31:04 feed ok   Times of India (entertainment): 20 recent items
-22:31:05 feed ok   News18 (entertainment): 35 recent items
-22:31:05 feed ok   ET Auto (auto): 0 recent items
-22:31:06 feed ok   Rushlane (auto): 4 recent items
-22:31:07 feed ok   CarToq (auto): 8 recent items
-22:31:07 feed ok   Gaadiwaadi (auto): 4 recent items
-22:31:07 feed ok   Hindustan Times (viral): 9 recent items
-22:31:07 feed ok   NDTV (viral): 8 recent items
-22:31:08 feed ok   News18 (viral): 14 recent items
-22:31:08 feed ok   The Better India (viral): 2 recent items
-22:31:08 collected 564 items from 36 feeds
-22:31:09 category queue (longest waiting first): tech, auto, entertainment, world, viral, india, sports
-22:31:11 SAME STORY as tech-outages-2026-flights-banking-cloud-explained — no new post (update added)
-22:31:12 candidate (1 sources: CarToq): Despite EU Ban, 3 Times More Buyers Interested In BYD Ti7 PHEV Than Land Rover Defender: AutoTrader Report
-22:33:13 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:33:14 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-22:33:19   draft too short (310 words) - asking for a fuller version
-22:35:20 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:35:58   amazon: card for 'car phone holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
-22:35:59   amazon: card for 'microfiber cleaning cloth car': SOFTSPUN 900 GSM, Microfiber Cloth Yellow+Grey Towel Set 40X
-22:35:59   amazon: card for 'car vacuum cleaner': kitchen gizmo Portable 3-in-1 Car Vaccum Cleaner with Blower
-22:36:00   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:36:04   vision: NO  (a Land Rover Defender car) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:05   image: no free Commons photo for 'Land Rover Defender'
-22:36:12   vision: NO  (Land Rover Defender parked in an alleyway) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:19   vision: NO  (grey Land Rover Defender vehicle) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:22   vision: NO  (Land Rover Defender cars) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:25   vision: NO  (Land Rover Defender parked on street) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:27   vision: NO  (Land Rover Defender pickup truck) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:28   vision: NO  (a Land Rover Defender) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:30   vision: NO  (Land Rover Defender) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
-22:36:30   image: no free Commons photo for 'Guna Zyada'
-22:36:31   image: no free Commons photo for 'Rahe Interest'
-22:36:32   image: no matching Unsplash photo for 'hybrid suv car'
-22:36:33   image: no matching Unsplash photo for 'hybrid suv'
-22:36:34   image: no photo clearly matches — headline card will be used
-22:36:34   PUBLISHED news: EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD Ti7 Mein Kyun Dikha Rahe Interest?  -> 2026-12-26-2235-byd-ti7-phev-uk-enquiries-land-rover-defender.json (products: 3, sensitive: False)
-22:36:34 done: 1 published, 1 tried
+07:00:48 feed ok   The Hindu (india): 40 recent items
+07:00:49 feed ok   Times of India (india): 33 recent items
+07:00:49 feed ok   Hindustan Times (india): 16 recent items
+07:00:50 feed ok   NDTV (india): 20 recent items
+07:00:50 feed ok   India Today (india): 27 recent items
+07:00:50 feed ok   BBC News (world): 14 recent items
+07:00:50 feed ok   The Hindu (world): 13 recent items
+07:00:50 feed ok   Al Jazeera (world): 25 recent items
+07:00:50 feed ok   Hindustan Times (world): 39 recent items
+07:00:51 feed ok   BBC News (world): 1 recent items
+07:00:51 feed ok   Gadgets 360 (tech): 0 recent items
+07:00:51 feed ok   The Hindu (tech): 0 recent items
+07:00:51 feed ok   Hindustan Times (tech): 1 recent items
+07:00:51 feed ok   Mint (tech): 1 recent items
+07:00:51 feed ok   BBC News (tech): 0 recent items
+07:00:51 feed ok   Mint (business): 6 recent items
+07:00:53 feed ok   Economic Times (business): 19 recent items
+07:00:53 feed ok   The Hindu BusinessLine (business): 25 recent items
+07:00:53 feed ok   BBC News (business): 1 recent items
+07:00:53 feed ok   ESPNcricinfo (sports): 9 recent items
+07:00:53 feed ok   The Hindu (sports): 12 recent items
+07:00:54 feed ok   Times of India (sports): 7 recent items
+07:00:54 feed ok   Hindustan Times (sports): 6 recent items
+07:00:54 feed ok   The Hindu (entertainment): 0 recent items
+07:00:54 feed ok   Hindustan Times (entertainment): 6 recent items
+07:00:54 feed ok   NDTV (entertainment): 2 recent items
+07:00:55 feed ok   Times of India (entertainment): 17 recent items
+07:00:56 feed ok   News18 (entertainment): 9 recent items
+07:00:56 feed ok   ET Auto (auto): 0 recent items
+07:00:57 feed ok   Rushlane (auto): 0 recent items
+07:00:57 feed ok   CarToq (auto): 4 recent items
+07:00:57 feed ok   Gaadiwaadi (auto): 0 recent items
+07:00:57 feed ok   Hindustan Times (viral): 4 recent items
+07:00:57 feed ok   NDTV (viral): 3 recent items
+07:00:58 feed ok   News18 (viral): 3 recent items
+07:00:58 feed ok   The Better India (viral): 0 recent items
+07:00:58 collected 363 items from 36 feeds
+07:01:02   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+07:01:04   vision: OK  (BYD corporate building exterior with logo) for 'EU Ban Ke Baad Bhi UK Mein Defender Se 3 Guna Zyada Log BYD '
+07:01:04   image: Wikipedia main photo of 'BYD Auto' (CC BY 3.0) by iMoD Official
+07:01:04   image: no free Commons photo for 'Bharatiya Janata Party'
+07:01:14   vision: NO  (Ram Madhav speaking at a conference) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
+07:01:14   vision: could not check https://api.openverse.org/v1/images/6161f6ee-3ded-4370-94e2-2d203b78506a/thumb/ — skipped
+07:01:14   vision: could not check https://api.openverse.org/v1/images/65ff1e7c-32cb-4fdf-beab-77b580ebbc75/thumb/ — skipped
+07:01:14   vision: could not check https://api.openverse.org/v1/images/2662b84a-0539-4db2-b59a-0ca034b9ad4d/thumb/ — skipped
+07:01:17   vision: NO  (A speaker at the Horasis India Meeting) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
+07:01:17   vision: could not check https://api.openverse.org/v1/images/ce01e8a6-1098-481e-90e8-27934e1cb0f7/thumb/ — skipped
+07:01:17   vision: could not check https://api.openverse.org/v1/images/a6f5ab2f-82f4-49ab-9c9e-783223087696/thumb/ — skipped
+07:01:23   vision: NO  (Manmohan Singh shaking hands with people) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
+07:01:23   image: no free Commons photo for 'Shiromani Akali Dal'
+07:01:24   image: no free Commons photo for 'Chandigarh Municipal Corporation'
+07:01:24   image: no photo clearly matches — headline card will be used
+07:01:26   image: no free Commons photo for 'Russian Armed Forces'
+07:01:27   vision: could not check https://api.openverse.org/v1/images/dfcf1802-7e61-48c9-8f6b-059a17230a49/thumb/ — skipped
+07:01:27   vision: could not check https://api.openverse.org/v1/images/c9e76ccd-80d6-40e6-abc0-c7ebb772de33/thumb/ — skipped
+07:01:28   vision: could not check https://api.openverse.org/v1/images/9449efaa-1350-47a8-b9b0-0d9be4060fb8/thumb/ — skipped
+07:01:28   vision: could not check https://api.openverse.org/v1/images/690d4f76-032d-452e-900d-542f81033bd0/thumb/ — skipped
+07:01:28   vision: could not check https://api.openverse.org/v1/images/e968cfce-33a7-4e23-9a03-b627c33d25ed/thumb/ — skipped
+07:01:28   vision: could not check https://api.openverse.org/v1/images/13930ca2-d204-4ba9-ad11-f9039ec5d228/thumb/ — skipped
+07:01:32   vision: NO  (Russian Orthodox Cathedral in Russia) for 'Finland Airspace Row: Missile Girane Ke Baad Ab Russian Mili'
+07:01:32   vision: could not check https://api.openverse.org/v1/images/acfa970b-6512-4cd4-adaa-43a19f43c5b3/thumb/ — skipped
+07:01:33   image: no free Commons photo for 'Finland'
+07:01:33   image: no photo clearly matches — headline card will be used
+07:01:37   vision: OK  (Jake Paul) for 'Dubai mein Cedric Doumbe se knockout haare Jake Paul, match '
+07:01:37   image: Wikipedia main photo of 'Jake Paul' (Public domain) by The White House
+07:01:47   vision: OK  (Donald Trump in a suit) for 'US-China AI Chip War: Donald Trump sign karenge export roone'
+07:01:47   image: Wikimedia Commons photo of 'Donald Trump' (Public domain) by Daniel Torok
+07:01:52   vision: NO  (UK police officer with german shepherd dog) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:01:58   vision: NO  (A K9 police dog with a badge) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:03   vision: NO  (police officer with dog training outdoors) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:11   vision: NO  (police officer and children with a dog) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:11   image: no free Commons photo for 'Police dog'
+07:02:18   vision: NO  (dog dressed as a police officer) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:29   vision: NO  (police dog handler and German Shepherd) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:38   vision: NO  (a police car with text) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:44   vision: NO  (meme of police niqab with dog face) for 'US Mein K9 Dog Lucy Ki Auction Ka Plan Public Outrage Ke Baa'
+07:02:45   image: no free Commons photo for 'Labrador Retriever'
+07:02:45   image: no free Commons photo for 'Nebraska'
+07:02:45   image: no photo clearly matches — headline card will be used
+07:02:52   vision: NO  (Bhagwant Mann) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:02:57   vision: NO  (Bhagwant Mann sitting with politicians) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:03:01   vision: NO  (Bhagwant Mann receiving a bouquet from Shivraj Singh Chouhan) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:03:03   vision: NO  (CM Bhagwant Mann sitting between flags) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:03:04   vision: NO  (AAP leaders sitting together on sofa) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:03:04   image: no free Commons photo for 'Bhagwant Mann'
+07:03:05   vision: could not check https://api.openverse.org/v1/images/42ae6cde-ed37-4d69-9245-87dcfdab2538/thumb/ — skipped
+07:03:05   image: no free Commons photo for 'Aam Aadmi Party'
+07:03:09   vision: NO  (an Aam Aadmi Party campaign vehicle) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:03:13   vision: NO  (Aam Aadmi Party election campaign rally) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
+07:03:14   image: no free Commons photo for 'Sangrur'
+07:03:14   image: no photo clearly matches — headline card will be used
+07:03:17   vision: OK  (Nayara Energy logo) for 'Nayara Energy ne ghataaye petrol aur diesel ke daam, deshbha'
+07:03:17   image: Wikipedia main photo of 'Nayara Energy' (CC BY-SA 4.0) by Kartikkinikar
+07:03:19   vision: OK  (comedian Kunal Kamra holding a microphone) for 'Kunal Kamra ne cancel kiye Mumbai shows, Shiv Sena ki dhamki'
+07:03:19   image: Wikipedia main photo of 'Kunal Kamra' (CC BY-SA 4.0) by Garvmalik1
+07:03:21   vision: OK  (Donald Trump in a suit) for 'US Ne Anthracite Coal Imports Par Lagaya 100% Tariff, Jaaniy'
+07:03:21   image: Wikimedia Commons photo of 'Donald Trump' (Public domain) by Shealeah Craighead
+07:03:21   image: no free Commons photo for 'Zaigham Siyali'
+07:03:22   image: no matching Unsplash photo for 'camel trek desert UAE'
+07:03:23   vision: NO  (tourists riding camels in a desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+07:03:25   vision: NO  (Two foreign women riding camels in desert) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+07:03:27   vision: NO  (camels in a desert landscape) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+07:03:28   vision: NO  (dead trees in a desert landscape) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+07:03:29   vision: NO  (close up of a camel head) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+07:03:30   vision: NO  (Giza pyramids and a camel in Egypt) for '14 saal ke Indian boy Zaigham Siyali ne UAE desert mein kiya'
+07:03:34   vision: could not check https://pixabay.com/get/g431109ab9aa1e732b93c4f592bbe6c59105e21b9802cc03782b5e63 — skipped
+07:04:34   vision: could not check https://pixabay.com/get/g776cef9969140272c1bc1ae144583a61b05770019ac3291c6701172 — skipped
+07:04:35   image: no matching Unsplash photo for 'camel trek'
+07:04:37   image: no free Commons photo for 'United Arab Emirates'
+07:04:37   image: no photo clearly matches — headline card will be used
+07:04:38   image: no free Commons photo for 'Ajith Kumar'
+07:04:38   vision: could not check https://api.openverse.org/v1/images/da777d79-c197-486e-b33c-550596799ee2/thumb/ — skipped
+07:04:38   vision: could not check https://api.openverse.org/v1/images/f7dbc6da-f94e-4104-8348-eacece84651d/thumb/ — skipped
+07:04:38   vision: could not check https://api.openverse.org/v1/images/b86edcb9-dd75-4e17-9d22-6959da228457/thumb/ — skipped
+07:04:38   vision: could not check https://api.openverse.org/v1/images/b7179d1a-df6a-4566-a06a-8767c5232ab4/thumb/ — skipped
+07:04:39   vision: could not check https://api.openverse.org/v1/images/fee044cd-7152-4691-a8e9-63f4101b16b7/thumb/ — skipped
+07:04:39   vision: could not check https://api.openverse.org/v1/images/cbfbeccd-d91c-4bc8-945d-56b4ffe10f32/thumb/ — skipped
+07:04:39   vision: could not check https://api.openverse.org/v1/images/6417b09e-c1d8-4afb-81a6-d4f233089ec8/thumb/ — skipped
+07:04:39   vision: could not check https://api.openverse.org/v1/images/b01f01b0-2f2e-4f24-aff0-bd0b688f0bcc/thumb/ — skipped
+07:04:40   image: no free Commons photo for 'Chennai'
+07:04:40   image: no photo clearly matches — headline card will be used
+07:04:40   image: no free Commons photo for 'Andy Burnham'
+07:05:41   vision: could not check https://api.openverse.org/v1/images/44aaf7b8-188d-4cb8-9d93-8dc5e67e3da4/thumb/ — skipped
+07:05:41   vision: could not check https://api.openverse.org/v1/images/746006cb-77c1-4dd7-bbba-1020a03f84cb/thumb/ — skipped
+07:05:42   image: no free Commons photo for 'House of Lords'
+07:05:43   image: no free Commons photo for 'Buckingham Palace'
+07:05:43   image: no photo clearly matches — headline card will be used
+07:05:44   image: no free Commons photo for 'Imran Khan'
+07:05:44   image: Openverse photo for 'Imran Khan' (CC BY-SA 2.0) by TeachAids
+07:05:45   image: no free Commons photo for 'Jeffrey Epstein'
+07:05:45   image: Openverse photo for 'Jeffrey Epstein' (CC BY 2.0) by Gamma Man
+07:05:46   image: no free Commons photo for 'India men's national squash team'
+07:05:47   image: no free Commons photo for 'World Squash Championships'
+07:05:47   image: Openverse photo for 'World Squash Championships' (CC BY-SA 4.0) by Silar
+07:05:47   image: Wikipedia main photo of 'Jasleen Royal' (CC BY-SA 4.0) by Karanevilkataria
+07:05:49   image: no free Commons photo for 'Canadian Security Intelligence Service'
+07:05:50   image: no free Commons photo for 'Dan Rogers (intelligence official)'
+07:05:50   image: Wikimedia Commons photo of 'Canada' (Public domain) by NASA
+07:05:51   image: no free Commons photo for 'MV LILAC'
+07:05:53   image: Wikipedia main photo of 'Gulf of Aden' (Public domain) by NASA/ESA/Samantha Cristoforetti
+07:05:53   image: Wikipedia main photo of 'India–Belgium relations' (CC BY-SA 4.0) by Aquintero82
+07:05:54   image: no free Commons photo for 'Meta Platforms'
+07:05:54   image: Openverse photo for 'Meta Platforms' (CC0) by LPS.1
+07:05:54   image: Wikipedia main photo of 'Vladimir Putin' (CC BY 4.0) by Kremlin.ru
+07:05:54   image: Wikipedia main photo of 'Gadi Eisenkot' (CC BY-SA 3.0) by יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)
+07:05:55   image: Wikimedia Commons photo of 'JSW Group' (GODL-India) by President's Secretariat
+07:05:56   image: no free Commons photo for 'Women Test'
+07:05:56   image: Openverse photo for 'Women Test' (CC BY-SA 3.0) by Jörg Gettwart
+07:05:56   image: Wikipedia main photo of 'Farakka Barrage' (CC BY-SA 4.0) by Pinakpani
+07:05:57   image: Wikipedia main photo of 'Mike Waltz' (Public domain) by Unknown authorUnknown author
+07:05:57   image: Wikipedia main photo of 'Rohini Acharya' (GODL-India) by Government of India
+07:05:58   image: no free Commons photo for 'Federal Bureau of Investigation'
+07:05:58   image: Openverse photo for 'Federal Bureau of Investigation' (CC BY-SA 2.0) by Seluryar
+07:05:58   image: no free Commons photo for 'Women's Reservation Bill'
+07:05:59   image: no free Commons photo for 'Delimitation Commission of India'
+07:06:00   image: Wikimedia Commons photo of 'Parliament of India' (CC BY-SA 4.0) by Abuh98
+07:06:00 category queue (longest waiting first): entertainment, world, business, viral, india, sports, auto
+07:06:01 candidate (2 sources: India Today, News18): SRK Reacts To Backlash Over King's Durga Pandal Scene; Aaradhya Bachchan Dances To Jai Jai Shiv Shankar At School Event
+07:06:02 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+07:06:02 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+07:06:31   draft too short (349 words) - asking for a fuller version
+07:06:31 gemini: skipping models out of quota today: gemini-3.8-flash
+07:07:10   image: no free Commons photo for 'Shah Rukh Khan'
+07:07:10   image: Openverse photo for 'Shah Rukh Khan' (CC BY 2.0) by RubyGoes
+07:07:10   PUBLISHED news: King Durga Puja Scene Controversy: Backlash Ke Baad SRK Aur Siddharth Anand Ne Hata Direct Scene, Runtime Hua Chhota  -> 2026-12-27-0707-shah-rukh-khan-king-durga-puja-scene-removed-controversy.json (products: 0, sensitive: True)
+07:07:10 done: 1 published, 1 tried

@@ -72,5 +72,15 @@
     "Hindustan Times",
     "Times of India"
   ],
-  "photo_subject": "Farakka Barrage"
+  "photo_subject": "Farakka Barrage",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Highway_on_Farakka_Barrage%2C_a_barrage_in_Farakka%2C_West_Bengal_13.jpg/1280px-Highway_on_Farakka_Barrage%2C_a_barrage_in_Farakka%2C_West_Bengal_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Farakka Barrage",
+  "image_credit": {
+    "name": "Pinakpani",
+    "url": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_13.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -74,5 +74,15 @@
     "Coldplay",
     "Mumbai"
   ],
-  "photo_subject": "Jasleen Royal"
+  "photo_subject": "Jasleen Royal",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jasleen_Royal_performing_in_Rajasthan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Jasleen Royal",
+  "image_credit": {
+    "name": "Karanevilkataria",
+    "url": "https://commons.wikimedia.org/wiki/File:Jasleen_Royal_performing_in_Rajasthan_(cropped).jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

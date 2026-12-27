@@ -34,5 +34,15 @@
     "Rashtriya Janata Dal",
     "Patna"
   ],
-  "photo_subject": "Rohini Acharya"
+  "photo_subject": "Rohini Acharya",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/The_Union_Minister_for_Railways%2C_Shri_Lalu_Prasad_addressing_the_Media_to_announce_a_policy_matter_in_New_Delhi_on_September_12%2C_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Rohini Acharya",
+  "image_credit": {
+    "name": "Government of India",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Railways,_Shri_Lalu_Prasad_addressing_the_Media_to_announce_a_policy_matter_in_New_Delhi_on_September_12,_2004.jpg",
+    "site": "Wikimedia Commons, GODL-India",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

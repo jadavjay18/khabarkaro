@@ -62,5 +62,20 @@
   },
   "also_reported_by": [
     "Hindustan Times"
-  ]
+  ],
+  "photo_subjects": [
+    "Jake Paul",
+    "Cedric Doumbe",
+    "KSI"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Jake Paul",
+  "image_credit": {
+    "name": "The White House",
+    "url": "https://commons.wikimedia.org/wiki/File:Jake_Paul_March_2026_(3x4_cropped).jpg",
+    "site": "Wikimedia Commons, Public domain",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
