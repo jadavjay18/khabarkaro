@@ -183,8 +183,11 @@ def sized(url, w):
         base, _, qs = url.partition("?")
         keep = [kv for kv in qs.split("&") if kv and kv.split("=")[0] not in ("w", "q", "fm", "auto", "fit", "crop")]
         return base + "?" + "&".join(keep + [f"w={w}", "q=70", "auto=format", "fit=crop"])
-    if "upload.wikimedia.org" in url and "/thumb/" in url:
-        return re.sub(r"/(\d+)px-", f"/{w}px-", url)
+    if "wikimedia.org" in url and "/thumb/" in url:
+        # Wikimedia only serves standard thumbnail widths (others give an error): snap up to the next one
+        steps = [250, 330, 500, 960, 1280, 1920]
+        w2 = next((x for x in steps if x >= w), 1920)
+        return re.sub(r"/(\d+)px-", f"/{w2}px-", url)
     if "images.pexels.com" in url:
         base, _, _ = url.partition("?")
         return f"{base}?auto=compress&cs=tinysrgb&fit=crop&w={w}&h={int(w * 9 / 16)}"
