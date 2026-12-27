@@ -73,11 +73,17 @@
     "Times of India"
   ],
   "photo_subject": "Farakka Barrage",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Highway_on_Farakka_Barrage%2C_a_barrage_in_Farakka%2C_West_Bengal_13.jpg/1280px-Highway_on_Farakka_Barrage%2C_a_barrage_in_Farakka%2C_West_Bengal_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "image_alt": "Farakka Barrage",
+  "vision_checked": true,
+  "photo_subjects": [
+    "Ganges Water Treaty",
+    "Bangladesh–India relations",
+    "Dhaka"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg/1280px-Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Dhaka",
   "image_credit": {
-    "name": "Pinakpani",
-    "url": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_13.jpg",
+    "name": "Sifat777",
+    "url": "https://commons.wikimedia.org/wiki/File:Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
     "site": "Wikimedia Commons, CC BY-SA 4.0",
     "site_url": "https://commons.wikimedia.org"
   },
