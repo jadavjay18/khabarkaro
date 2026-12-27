@@ -33,6 +33,7 @@ D2. English shabd ka Hindi anuvaad karke bracket mein English mat do ("khud se s
 E. Jahan list banti ho (steps, features, kaun khele, kya check karein, fayde-nuksaan) wahan BULLET LIST do: us paragraph string ko "- " se shuru hone wali alag-alag lines mein likho, jaise "- Pehli baat\n- Doosri baat". Har post mein kam se kam ek bullet list ho, lekin poori post list na ho.
 F. Headline mein EK main baat (3 khabrein ek saath nahi). Clickbait nahi, par seedhi aur dilchasp.
 G. Filler shabd nahi: "bada khulasa", "ahem bhumika", "gaur karna zaroori", "is lekh mein hum jaanenge", "aaiye jaante hain", "nishkarsh".
+G2. Spelling dhyan se: Hinglish shabd sahi likho (rokne, karega, hoga), headline dobara padh kar check karo.
 H. Aakhri section ek kaam ki baat ya agle kadam par khatam ho, summary dohra kar nahi.
 
 Output sirf JSON, is shape mein:

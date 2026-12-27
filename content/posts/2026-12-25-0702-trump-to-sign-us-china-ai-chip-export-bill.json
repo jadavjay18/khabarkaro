@@ -1,7 +1,7 @@
 {
   "type": "news",
   "slug": "trump-to-sign-us-china-ai-chip-export-bill",
-  "title": "US-China AI Chip War: Donald Trump sign karenge export roone wala naya bill",
+  "title": "US-China AI Chip War: Donald Trump sign karenge export rokne wala naya bill",
   "summary": "US President Donald Trump ne China par advanced AI chips ke export par rok lagane wale bill par sign karne ka elaan kiya hai, halanki unhone pehle isse trade war ka khatra bataya tha.",
   "category": "world",
   "date": "2026-12-25T07:02:36+05:30",
@@ -98,5 +98,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true
 }

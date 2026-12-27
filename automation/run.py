@@ -161,6 +161,56 @@ def same_story_update(cluster, log):
     return True
 
 
+PROOF_PROMPT = ("You are a Hinglish (Hindi in Roman letters) copy editor. Fix ONLY spelling mistakes and typos "
+                "(e.g. 'roone' -> 'rokne', 'karenga' -> 'karega', broken English words) in these texts. Do not rewrite, "
+                "shorten or change meaning, names or numbers. Reply JSON with the same keys and corrected values.\n\n")
+
+
+def proofread(post, log):
+    """Spell-check title, summary, key points and headings (one cheap Gemini call)."""
+    src = {"title": post.get("title", ""), "summary": post.get("summary", ""),
+           "key_points": post.get("key_points", []),
+           "headings": [s.get("heading", "") for s in post.get("sections", [])]}
+    ans = _gemini_text(PROOF_PROMPT + json.dumps(src, ensure_ascii=False), log)
+    if not isinstance(ans, dict):
+        return False
+    changed = False
+    for k in ("title", "summary"):
+        v = ans.get(k)
+        if isinstance(v, str) and v.strip() and v != post.get(k) and abs(len(v) - len(post.get(k, ""))) < 25:
+            log(f"  proofread {k}: '{post.get(k)}' -> '{v}'")
+            post[k] = v.strip()
+            changed = True
+    kp = ans.get("key_points")
+    if isinstance(kp, list) and len(kp) == len(post.get("key_points", [])) and all(isinstance(x, str) for x in kp):
+        if kp != post.get("key_points"):
+            post["key_points"], changed = kp, True
+    hs = ans.get("headings")
+    if isinstance(hs, list) and len(hs) == len(post.get("sections", [])):
+        for sec, h in zip(post["sections"], hs):
+            if isinstance(h, str) and h.strip() and h != sec.get("heading"):
+                sec["heading"], changed = h.strip(), True
+    return changed
+
+
+def backfill_proofread(limit=12):
+    """Older posts: spell-check headline/summary once (flag proofread). URLs (slugs) never change."""
+    n = 0
+    for path in sorted(POSTS.glob("*.json"), reverse=True):
+        if n >= limit:
+            return
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if p.get("proofread") or p.get("redirect_to"):
+            continue
+        n += 1
+        proofread(p, log)
+        p["proofread"] = True
+        path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def unique_slug(base):
     slug, n = base, 2
     while any(POSTS.glob(f"*-{slug}.json")):
@@ -811,6 +861,10 @@ def main():
 
     amazon_guide_photos(auto)
     backfill_images()
+    try:
+        backfill_proofread()
+    except Exception as e:
+        log(f"proofread backfill error: {e}")
     backfill_evergreen(auto)
 
     published, tried = 0, 0
@@ -906,6 +960,12 @@ def main():
         if err.startswith("too thin"):
             post, model2, err = _expand(post, prompt, need, models, system, categories)
             model = model2 or model
+        if not err:
+            try:
+                proofread(post, log)
+                post["proofread"] = True
+            except Exception as e:
+                log(f"  proofread error: {e}")
         record = {"tok": sorted(c["tok"]), "links": [i["link"] for i in c["items"]], "ts": int(time.time())}
         if err:
             log(f"  rejected ({kind}): {err}")
