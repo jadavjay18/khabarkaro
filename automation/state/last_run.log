@@ -1,51 +1,49 @@
-09:00:49 feed ok   The Hindu (india): 40 recent items
-09:00:49 feed ok   Times of India (india): 36 recent items
-09:00:49 feed ok   Hindustan Times (india): 23 recent items
-09:00:49 feed ok   NDTV (india): 20 recent items
-09:00:50 feed ok   India Today (india): 29 recent items
-09:00:50 feed ok   BBC News (world): 10 recent items
-09:00:50 feed ok   The Hindu (world): 29 recent items
-09:00:50 feed ok   Al Jazeera (world): 25 recent items
-09:00:50 feed ok   Hindustan Times (world): 31 recent items
-09:00:51 feed ok   BBC News (world): 3 recent items
-09:00:51 feed ok   Gadgets 360 (tech): 0 recent items
-09:00:51 feed ok   The Hindu (tech): 4 recent items
-09:00:51 feed ok   Hindustan Times (tech): 2 recent items
-09:00:51 feed ok   Mint (tech): 1 recent items
-09:00:52 feed ok   BBC News (tech): 2 recent items
-09:00:52 feed ok   Mint (business): 19 recent items
-09:00:52 feed ok   Economic Times (business): 17 recent items
-09:00:52 feed ok   The Hindu BusinessLine (business): 11 recent items
-09:00:52 feed ok   BBC News (business): 6 recent items
-09:00:53 feed ok   ESPNcricinfo (sports): 8 recent items
-09:00:53 feed ok   The Hindu (sports): 11 recent items
-09:00:54 feed ok   Times of India (sports): 11 recent items
-09:00:54 feed ok   Hindustan Times (sports): 6 recent items
-09:00:54 feed ok   The Hindu (entertainment): 1 recent items
-09:00:54 feed ok   Hindustan Times (entertainment): 9 recent items
-09:00:54 feed ok   NDTV (entertainment): 3 recent items
-09:00:54 feed ok   Times of India (entertainment): 17 recent items
-09:00:55 feed ok   News18 (entertainment): 9 recent items
-09:00:56 feed ok   ET Auto (auto): 0 recent items
-09:00:57 feed ok   Rushlane (auto): 0 recent items
-09:00:57 feed ok   CarToq (auto): 3 recent items
-09:00:57 feed ok   Gaadiwaadi (auto): 1 recent items
-09:00:57 feed ok   Hindustan Times (viral): 4 recent items
-09:00:58 feed ok   NDTV (viral): 0 recent items
-09:00:59 feed ok   News18 (viral): 2 recent items
-09:00:59 feed ok   The Better India (viral): 1 recent items
-09:00:59 collected 394 items from 36 feeds
-09:01:25   proofread title: 'Sarkari e-auction (MSTC) se gaadi, scrap aur saman kaise kharidein? Process aur sawdhaniyan' -> 'Sarkari e-auction (MSTC) se gaadi, scrap aur saman kaise kharidein? Process aur savdhaaniyan'
-09:01:31 howto: Kids ke liye online shopping safety tips
-09:01:31 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-09:01:37   howto rejected: too thin (484 words, need 550)
-09:01:37 auction stories first: 1
-09:01:37 category queue (longest waiting first): entertainment, world, viral, business, india, auto, sports
-09:01:42 candidate (1 sources: News18): Bigg Boss Kannada 13 Winner: Commoner Dhanush Manjunath Takes Home Trophy, Rs 50 Lakh And Car
-09:01:43 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-09:01:43 gemini gemini-3.5-flash-lite attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-09:01:43 gemini gemini-3.5-flash-lite: rate limit hit — switching to next model
-09:01:43   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-09:01:43   Gemini unavailable — stopping this run; the story will be retried next run
-09:01:43 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-09:01:43 done: 0 published, 1 tried
+09:30:58 feed ok   The Hindu (india): 40 recent items
+09:30:58 feed ok   Times of India (india): 35 recent items
+09:30:58 feed ok   Hindustan Times (india): 24 recent items
+09:30:58 feed ok   NDTV (india): 20 recent items
+09:30:59 feed ok   India Today (india): 30 recent items
+09:30:59 feed ok   BBC News (world): 10 recent items
+09:30:59 feed ok   The Hindu (world): 30 recent items
+09:30:59 feed ok   Al Jazeera (world): 25 recent items
+09:30:59 feed ok   Hindustan Times (world): 35 recent items
+09:30:59 feed ok   BBC News (world): 3 recent items
+09:30:59 feed ok   Gadgets 360 (tech): 2 recent items
+09:31:00 feed ok   The Hindu (tech): 4 recent items
+09:31:00 feed ok   Hindustan Times (tech): 2 recent items
+09:31:00 feed ok   Mint (tech): 1 recent items
+09:31:00 feed ok   BBC News (tech): 2 recent items
+09:31:00 feed ok   Mint (business): 19 recent items
+09:31:00 feed ok   Economic Times (business): 19 recent items
+09:31:00 feed ok   The Hindu BusinessLine (business): 11 recent items
+09:31:00 feed ok   BBC News (business): 6 recent items
+09:31:01 feed ok   ESPNcricinfo (sports): 7 recent items
+09:31:01 feed ok   The Hindu (sports): 11 recent items
+09:31:01 feed ok   Times of India (sports): 12 recent items
+09:31:01 feed ok   Hindustan Times (sports): 5 recent items
+09:31:01 feed ok   The Hindu (entertainment): 0 recent items
+09:31:01 feed ok   Hindustan Times (entertainment): 9 recent items
+09:31:02 feed ok   NDTV (entertainment): 3 recent items
+09:31:02 feed ok   Times of India (entertainment): 18 recent items
+09:31:03 feed ok   News18 (entertainment): 10 recent items
+09:31:03 feed ok   ET Auto (auto): 1 recent items
+09:31:04 feed ok   Rushlane (auto): 0 recent items
+09:31:05 feed ok   CarToq (auto): 3 recent items
+09:31:05 feed ok   Gaadiwaadi (auto): 1 recent items
+09:31:05 feed ok   Hindustan Times (viral): 5 recent items
+09:31:05 feed ok   NDTV (viral): 1 recent items
+09:31:06 feed ok   News18 (viral): 3 recent items
+09:31:06 feed ok   The Better India (viral): 1 recent items
+09:31:06 collected 408 items from 36 feeds
+09:31:30 howto: Ghar ke liye CCTV camera kaise chunein
+09:31:30 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:31:39   howto rejected: too thin (367 words, need 550)
+09:31:39 auction stories first: 1
+09:31:39 category queue (longest waiting first): tech, entertainment, world, viral, business, india, auto, sports
+09:31:42 candidate (2 sources: Mint, The Hindu): How nations were hacked in 2026
+09:31:43 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+09:31:43 gemini gemini-3.5-flash-lite attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+09:31:43 gemini gemini-3.5-flash-lite: rate limit hit — switching to next model
+09:31:43   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+09:31:43   Gemini unavailable — stopping this run; the story will be retried next run
+09:31:43 done: 0 published, 1 tried
