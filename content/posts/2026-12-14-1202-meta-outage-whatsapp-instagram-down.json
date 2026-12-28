@@ -8,7 +8,7 @@
   "key_points": [
     "WhatsApp, Instagram, Facebook aur Messenger jaise Meta apps par ek saath dikhi technical problem.",
     "Downdetector par hazaron complaints darj hui, jisme media sending aur feeds load na hone ki shikayatein aayi.",
-    "Meta ki status page par business messaging aur advertising tools mein bhi disruption note kiya gaya.",
+    "Meta ke status page par business messaging aur advertising tools mein bhi disruption note kiya gaya.",
     "Apps band hone par users ne X par jaakar memes share kiye aur #MetaDown trend karne laga."
   ],
   "sections": [
@@ -90,5 +90,6 @@
     "site_url": "https://commons.wikimedia.org/w/index.php?curid=116589359"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }

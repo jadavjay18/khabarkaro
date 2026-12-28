@@ -1,52 +1,76 @@
-10:01:02 feed ok   The Hindu (india): 40 recent items
-10:01:03 feed ok   Times of India (india): 37 recent items
-10:01:03 feed ok   Hindustan Times (india): 24 recent items
-10:01:03 feed ok   NDTV (india): 20 recent items
-10:01:03 feed ok   India Today (india): 30 recent items
-10:01:03 feed ok   BBC News (world): 9 recent items
-10:01:04 feed ok   The Hindu (world): 28 recent items
-10:01:04 feed ok   Al Jazeera (world): 25 recent items
-10:01:04 feed ok   Hindustan Times (world): 40 recent items
-10:01:04 feed ok   BBC News (world): 3 recent items
-10:01:04 feed ok   Gadgets 360 (tech): 2 recent items
-10:01:05 feed ok   The Hindu (tech): 6 recent items
-10:01:05 feed ok   Hindustan Times (tech): 3 recent items
-10:01:05 feed ok   Mint (tech): 2 recent items
-10:01:05 feed ok   BBC News (tech): 2 recent items
-10:01:05 feed ok   Mint (business): 19 recent items
-10:01:05 feed ok   Economic Times (business): 20 recent items
-10:01:05 feed ok   The Hindu BusinessLine (business): 13 recent items
-10:01:05 feed ok   BBC News (business): 5 recent items
-10:01:06 feed ok   ESPNcricinfo (sports): 6 recent items
-10:01:06 feed ok   The Hindu (sports): 11 recent items
-10:01:06 feed ok   Times of India (sports): 12 recent items
-10:01:06 feed ok   Hindustan Times (sports): 5 recent items
-10:01:06 feed ok   The Hindu (entertainment): 1 recent items
-10:01:06 feed ok   Hindustan Times (entertainment): 10 recent items
-10:01:07 feed ok   NDTV (entertainment): 3 recent items
-10:01:07 feed ok   Times of India (entertainment): 18 recent items
-10:01:08 feed ok   News18 (entertainment): 8 recent items
-10:01:08 feed ok   ET Auto (auto): 1 recent items
-10:01:09 feed ok   Rushlane (auto): 1 recent items
-10:01:09 feed ok   CarToq (auto): 3 recent items
-10:01:09 feed ok   Gaadiwaadi (auto): 1 recent items
-10:01:09 feed ok   Hindustan Times (viral): 6 recent items
-10:01:10 feed ok   NDTV (viral): 1 recent items
-10:01:11 feed ok   News18 (viral): 3 recent items
-10:01:11 feed ok   The Better India (viral): 1 recent items
-10:01:11 collected 419 items from 36 feeds
-10:01:37 howto: Smart plug aur smart bulb kya hain — kaise use karein
-10:01:37 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:01:43   howto rejected: too thin (452 words, need 550)
-10:01:43 auction stories first: 2
-10:01:43 category queue (longest waiting first): entertainment, world, viral, business, india, auto, sports
-10:01:46 candidate (2 sources: India Today, Times of India): Bengal cops prevent possible attack on Sheikh Hasina, arrest 3 with two pistols, 15 rounds
-10:01:48   skip: not enough source material (83 chars)
-10:01:49 candidate (2 sources: Hindustan Times, News18): Indian Idol Legends Return winner: Sayli Kamble and Ashish Kulkarni beat Rishi Singh-Anshika Chonkar, Devender Pal Singh-Mayuri to lift the trophy
-10:01:49 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:01:49 gemini gemini-3.5-flash-lite attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-10:01:49 gemini gemini-3.5-flash-lite: rate limit hit — switching to next model
-10:01:49   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
-10:01:49   Gemini unavailable — stopping this run; the story will be retried next run
-10:01:49 held back 2 death/violence stories (need 5+ sources, max 1 a day)
-10:01:49 done: 0 published, 2 tried
+10:31:06 feed ok   The Hindu (india): 40 recent items
+10:31:06 feed ok   Times of India (india): 37 recent items
+10:31:06 feed ok   Hindustan Times (india): 24 recent items
+10:31:06 feed ok   NDTV (india): 20 recent items
+10:31:06 feed ok   India Today (india): 29 recent items
+10:31:06 feed ok   BBC News (world): 8 recent items
+10:31:06 feed ok   The Hindu (world): 27 recent items
+10:31:07 feed ok   Al Jazeera (world): 25 recent items
+10:31:07 feed ok   Hindustan Times (world): 40 recent items
+10:31:07 feed ok   BBC News (world): 3 recent items
+10:31:07 feed ok   Gadgets 360 (tech): 2 recent items
+10:31:07 feed ok   The Hindu (tech): 7 recent items
+10:31:07 feed ok   Hindustan Times (tech): 3 recent items
+10:31:08 feed ok   Mint (tech): 2 recent items
+10:31:08 feed ok   BBC News (tech): 2 recent items
+10:31:08 feed ok   Mint (business): 19 recent items
+10:31:08 feed ok   Economic Times (business): 22 recent items
+10:31:08 feed ok   The Hindu BusinessLine (business): 15 recent items
+10:31:08 feed ok   BBC News (business): 5 recent items
+10:31:08 feed ok   ESPNcricinfo (sports): 5 recent items
+10:31:09 feed ok   The Hindu (sports): 8 recent items
+10:31:09 feed ok   Times of India (sports): 12 recent items
+10:31:09 feed ok   Hindustan Times (sports): 4 recent items
+10:31:09 feed ok   The Hindu (entertainment): 3 recent items
+10:31:09 feed ok   Hindustan Times (entertainment): 11 recent items
+10:31:09 feed ok   NDTV (entertainment): 8 recent items
+10:31:09 feed ok   Times of India (entertainment): 18 recent items
+10:31:10 feed ok   News18 (entertainment): 10 recent items
+10:31:10 feed ok   ET Auto (auto): 1 recent items
+10:31:11 feed ok   Rushlane (auto): 0 recent items
+10:31:12 feed ok   CarToq (auto): 4 recent items
+10:31:12 feed ok   Gaadiwaadi (auto): 1 recent items
+10:31:12 feed ok   Hindustan Times (viral): 6 recent items
+10:31:12 feed ok   NDTV (viral): 1 recent items
+10:31:13 feed ok   News18 (viral): 4 recent items
+10:31:13 feed ok   The Better India (viral): 1 recent items
+10:31:13 collected 427 items from 36 feeds
+10:31:41 howto: Printer kaise chunein ghar ke liye — inkjet ya ink tank
+10:31:41 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:31:47   howto rejected: too thin (404 words, need 550)
+10:31:47 category queue (longest waiting first): tech, entertainment, world, viral, business, india, auto, sports
+10:31:48 SAME STORY as tech-outages-2026-flights-banking-cloud-explained — no new post (update added)
+10:31:48 candidate (3 sources: Hindustan Times, NDTV, News18): Sayli Kamble Patil, Ashish Kulkarni Win Indian Idol Legends Return
+10:31:49 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:31:50 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+10:31:50 gemini: all models busy — waiting 45s and trying once more
+10:32:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:32:40   draft too short (218 words) - asking for a fuller version
+10:32:40 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:32:42 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+10:32:42 gemini: all models busy — waiting 45s and trying once more
+10:33:27 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:33:30   rejected (news): too thin (370 words, need 450)
+10:33:31 candidate (2 sources: NDTV, News18): Dhanush Manjunath Wins Bigg Boss Kannada 13, Takes Home Rs 50 lakh And A Car
+10:33:31 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:33:35   draft too short (211 words) - asking for a fuller version
+10:33:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:33:45   rejected (news): too thin (414 words, need 450)
+10:33:46 candidate (2 sources: Hindustan Times, Times of India): Salman Khan gets emotional as he greets fans through bulletproof glass at Galaxy Apartments on 61st birthday, thanks them for ‘all the love’
+10:33:46 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:33:52   draft too short (330 words) - asking for a fuller version
+10:33:52 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:33:57   rejected (news): contains Devanagari (should be Roman Hinglish)
+10:33:58 candidate (1 sources: The Hindu): Meenakshi Srinivasan weaves Kunti’s emotional world into a compelling dance piece
+10:33:58 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+10:34:03 gemini gemini-3.5-flash-lite: unreadable reply (Expecting ',' delimiter: line 18 column 5 (char 1502)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Meenakshi Srinivasan ne Kunti ki kahani ko dance mein piroya\",\n  \"summary\": \"Meenakshi Srinivasan ne Kalakshetra ke December Festival 
+10:34:03   writer error: All Gemini models failed: Expecting ',' delimiter: line 18 column 5 (char 1502)
+10:34:03   Gemini unavailable — stopping this run; the story will be retried next run
+10:34:03 held back 2 death/violence stories (need 5+ sources, max 1 a day)
+10:34:03 done: 0 published, 4 tried

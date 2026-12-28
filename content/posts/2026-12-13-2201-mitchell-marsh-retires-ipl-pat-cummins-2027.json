@@ -6,10 +6,10 @@
   "category": "sports",
   "date": "2026-12-13T22:01:41+05:30",
   "key_points": [
-    "Mitchell Marsh ne 10 seasons ke baad IPL se sanyaas lene ka aalaan kiya.",
+    "Mitchell Marsh ne 10 seasons ke baad IPL se sanyaas lene ka elaan kiya.",
     "Marsh ab 5 hafte ki Pakistan Super League (PSL) mein hissa lenge.",
     "Pat Cummins ka filhaal IPL 2027 mein Sunrisers Hyderabad ke liye khelne ka plan hai.",
-    "Australia ke 9 Test matches aur World Cup tayariyon ki wajah se players workload manage kar rahe hain."
+    "Australia ke 9 Test matches aur World Cup taiyariyon ki wajah se players workload manage kar rahe hain."
   ],
   "sections": [
     {
@@ -97,5 +97,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true
 }
