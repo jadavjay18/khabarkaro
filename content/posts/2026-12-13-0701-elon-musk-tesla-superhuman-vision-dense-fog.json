@@ -6,7 +6,7 @@
   "category": "viral",
   "date": "2026-12-13T07:01:46+05:30",
   "key_points": [
-    "X par ek user ne thick fog ke beech Tesla ke FSD v15.0.3 ka video share kiya.",
+    "X par ek user ne thick fog ke beech Tesla ke FSD v12.5.3 ka video share kiya.",
     "Elon Musk ne quote-post karke kaha ki Tesla ke paas superhuman vision hai.",
     "Tesla ke manual ke mutabik fog, rain aur snow mein FSD par poori tarah depend nahi rehna chahiye.",
     "US NHTSA poor visibility conditions ko lekar lagbhag 32 lakh Tesla gaadiyon ki jaanch kar raha hai."
@@ -83,5 +83,6 @@
     "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }

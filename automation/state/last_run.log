@@ -1,76 +1,54 @@
-10:31:06 feed ok   The Hindu (india): 40 recent items
-10:31:06 feed ok   Times of India (india): 37 recent items
-10:31:06 feed ok   Hindustan Times (india): 24 recent items
-10:31:06 feed ok   NDTV (india): 20 recent items
-10:31:06 feed ok   India Today (india): 29 recent items
-10:31:06 feed ok   BBC News (world): 8 recent items
-10:31:06 feed ok   The Hindu (world): 27 recent items
-10:31:07 feed ok   Al Jazeera (world): 25 recent items
-10:31:07 feed ok   Hindustan Times (world): 40 recent items
-10:31:07 feed ok   BBC News (world): 3 recent items
-10:31:07 feed ok   Gadgets 360 (tech): 2 recent items
-10:31:07 feed ok   The Hindu (tech): 7 recent items
-10:31:07 feed ok   Hindustan Times (tech): 3 recent items
-10:31:08 feed ok   Mint (tech): 2 recent items
-10:31:08 feed ok   BBC News (tech): 2 recent items
-10:31:08 feed ok   Mint (business): 19 recent items
-10:31:08 feed ok   Economic Times (business): 22 recent items
-10:31:08 feed ok   The Hindu BusinessLine (business): 15 recent items
-10:31:08 feed ok   BBC News (business): 5 recent items
-10:31:08 feed ok   ESPNcricinfo (sports): 5 recent items
-10:31:09 feed ok   The Hindu (sports): 8 recent items
-10:31:09 feed ok   Times of India (sports): 12 recent items
-10:31:09 feed ok   Hindustan Times (sports): 4 recent items
-10:31:09 feed ok   The Hindu (entertainment): 3 recent items
-10:31:09 feed ok   Hindustan Times (entertainment): 11 recent items
-10:31:09 feed ok   NDTV (entertainment): 8 recent items
-10:31:09 feed ok   Times of India (entertainment): 18 recent items
-10:31:10 feed ok   News18 (entertainment): 10 recent items
-10:31:10 feed ok   ET Auto (auto): 1 recent items
-10:31:11 feed ok   Rushlane (auto): 0 recent items
-10:31:12 feed ok   CarToq (auto): 4 recent items
-10:31:12 feed ok   Gaadiwaadi (auto): 1 recent items
-10:31:12 feed ok   Hindustan Times (viral): 6 recent items
-10:31:12 feed ok   NDTV (viral): 1 recent items
-10:31:13 feed ok   News18 (viral): 4 recent items
-10:31:13 feed ok   The Better India (viral): 1 recent items
-10:31:13 collected 427 items from 36 feeds
-10:31:41 howto: Printer kaise chunein ghar ke liye — inkjet ya ink tank
-10:31:41 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:31:47   howto rejected: too thin (404 words, need 550)
-10:31:47 category queue (longest waiting first): tech, entertainment, world, viral, business, india, auto, sports
-10:31:48 SAME STORY as tech-outages-2026-flights-banking-cloud-explained — no new post (update added)
-10:31:48 candidate (3 sources: Hindustan Times, NDTV, News18): Sayli Kamble Patil, Ashish Kulkarni Win Indian Idol Legends Return
-10:31:49 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:31:50 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-10:31:50 gemini: all models busy — waiting 45s and trying once more
-10:32:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:32:40   draft too short (218 words) - asking for a fuller version
-10:32:40 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:32:42 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-10:32:42 gemini: all models busy — waiting 45s and trying once more
-10:33:27 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:33:30   rejected (news): too thin (370 words, need 450)
-10:33:31 candidate (2 sources: NDTV, News18): Dhanush Manjunath Wins Bigg Boss Kannada 13, Takes Home Rs 50 lakh And A Car
-10:33:31 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:33:35   draft too short (211 words) - asking for a fuller version
-10:33:35 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:33:45   rejected (news): too thin (414 words, need 450)
-10:33:46 candidate (2 sources: Hindustan Times, Times of India): Salman Khan gets emotional as he greets fans through bulletproof glass at Galaxy Apartments on 61st birthday, thanks them for ‘all the love’
-10:33:46 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:33:52   draft too short (330 words) - asking for a fuller version
-10:33:52 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:33:57   rejected (news): contains Devanagari (should be Roman Hinglish)
-10:33:58 candidate (1 sources: The Hindu): Meenakshi Srinivasan weaves Kunti’s emotional world into a compelling dance piece
-10:33:58 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
-10:34:03 gemini gemini-3.5-flash-lite: unreadable reply (Expecting ',' delimiter: line 18 column 5 (char 1502)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Meenakshi Srinivasan ne Kunti ki kahani ko dance mein piroya\",\n  \"summary\": \"Meenakshi Srinivasan ne Kalakshetra ke December Festival 
-10:34:03   writer error: All Gemini models failed: Expecting ',' delimiter: line 18 column 5 (char 1502)
-10:34:03   Gemini unavailable — stopping this run; the story will be retried next run
-10:34:03 held back 2 death/violence stories (need 5+ sources, max 1 a day)
-10:34:03 done: 0 published, 4 tried
+11:00:54 feed ok   The Hindu (india): 40 recent items
+11:00:54 feed ok   Times of India (india): 36 recent items
+11:00:54 feed ok   Hindustan Times (india): 24 recent items
+11:00:54 feed ok   NDTV (india): 20 recent items
+11:00:54 feed ok   India Today (india): 29 recent items
+11:00:55 feed ok   BBC News (world): 8 recent items
+11:00:55 feed ok   The Hindu (world): 28 recent items
+11:00:55 feed ok   Al Jazeera (world): 25 recent items
+11:00:55 feed ok   Hindustan Times (world): 40 recent items
+11:00:55 feed ok   BBC News (world): 3 recent items
+11:00:55 feed ok   Gadgets 360 (tech): 3 recent items
+11:00:55 feed ok   The Hindu (tech): 7 recent items
+11:00:55 feed ok   Hindustan Times (tech): 3 recent items
+11:00:55 feed ok   Mint (tech): 1 recent items
+11:00:55 feed ok   BBC News (tech): 2 recent items
+11:00:56 feed ok   Mint (business): 18 recent items
+11:00:56 feed ok   Economic Times (business): 22 recent items
+11:00:56 feed ok   The Hindu BusinessLine (business): 19 recent items
+11:00:56 feed ok   BBC News (business): 5 recent items
+11:00:56 feed ok   ESPNcricinfo (sports): 5 recent items
+11:00:56 feed ok   The Hindu (sports): 8 recent items
+11:00:56 feed ok   Times of India (sports): 13 recent items
+11:00:57 feed ok   Hindustan Times (sports): 3 recent items
+11:00:57 feed ok   The Hindu (entertainment): 5 recent items
+11:00:57 feed ok   Hindustan Times (entertainment): 12 recent items
+11:00:57 feed ok   NDTV (entertainment): 8 recent items
+11:00:57 feed ok   Times of India (entertainment): 20 recent items
+11:00:58 feed ok   News18 (entertainment): 11 recent items
+11:00:58 feed ok   ET Auto (auto): 1 recent items
+11:00:59 feed ok   Rushlane (auto): 1 recent items
+11:01:00 feed ok   CarToq (auto): 3 recent items
+11:01:00 feed ok   Gaadiwaadi (auto): 1 recent items
+11:01:00 feed ok   Hindustan Times (viral): 5 recent items
+11:01:00 feed ok   NDTV (viral): 1 recent items
+11:01:01 feed ok   News18 (viral): 5 recent items
+11:01:01 feed ok   The Better India (viral): 1 recent items
+11:01:01 collected 436 items from 36 feeds
+11:01:16   proofread summary: 'Amethi ke Korwa facility mein bani Bharat ki pehli 100% desi AK-203 assault rifle 'SHER' Defence Minister Rajnath Singh ko sounpi gayi hai. Army trials clear hone ke baad iska mass production shuru hoga.' -> 'Amethi ke Korwa facility mein bani Bharat ki pehli 100% desi AK-203 assault rifle 'SHER' Defence Minister Rajnath Singh ko sonpi gayi hai. Army trials clear hone ke baad iska mass production shuru hoga.'
+11:01:27   proofread title: 'Amazon aur Flipkart par return aur refund kaise karein? Step-by-step tareeka aur zaroori sawdhaniyan' -> 'Amazon aur Flipkart par return aur refund kaise karein? Step-by-step tareeka aur zaroori savdhaniyan'
+11:01:27 howto: Monitor kaise chunein — size, refresh rate aur panel
+11:01:27 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+11:01:34   howto rejected: too thin (456 words, need 550)
+11:01:34 category queue (longest waiting first): tech, entertainment, world, viral, business, india, auto, sports
+11:01:34 candidate (3 sources: Hindustan Times, NDTV, The Hindu): Google rolls out Gemini safeguards to curb cryptography risks
+11:01:34 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+11:01:38   draft too short (285 words) - asking for a fuller version
+11:01:38 gemini: skipping models out of quota today: gemini-3.6-flash, gemini-3.8-flash, gemini-flash-latest
+11:01:48   amazon: card for 'coding laptop': Acer Smartchoice Aspire One, AMD Ryzen 3-7320U, 8GB LPDDR5 R
+11:01:49   amazon: card for 'cybersecurity books': Beginners Guide to Ethical Hacking & Cybersecurity with Arti
+11:01:49   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+11:01:51   vision: OK  (Google office building exterior) for 'Google ne Gemini AI models mein jode naye encryption safegua'
+11:01:51   image: Wikipedia main photo of 'Google DeepMind' (CC BY-SA 4.0) by The wub
+11:01:51   PUBLISHED news: Google ne Gemini AI models mein jode naye encryption safeguards  -> 2026-12-28-1101-google-gemini-encryption-safeguards.json (products: 2, sensitive: False)
+11:01:51 done: 1 published, 1 tried

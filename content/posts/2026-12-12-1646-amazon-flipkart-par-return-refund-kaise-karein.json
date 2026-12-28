@@ -1,7 +1,7 @@
 {
   "type": "evergreen",
   "slug": "amazon-flipkart-par-return-refund-kaise-karein",
-  "title": "Amazon aur Flipkart par return aur refund kaise karein? Step-by-step tareeka aur zaroori sawdhaniyan",
+  "title": "Amazon aur Flipkart par return aur refund kaise karein? Step-by-step tareeka aur zaroori savdhaniyan",
   "summary": "Galat, kharab ya pasand na aaye product ko return karne ka tareeka, refund kitne din mein aata hai aur return reject hone se kaise bachein.",
   "category": "guides",
   "date": "2026-12-12T16:46:00+05:30",
@@ -118,5 +118,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true
 }

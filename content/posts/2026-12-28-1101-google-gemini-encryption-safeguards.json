@@ -1,0 +1,97 @@
+{
+  "type": "news",
+  "slug": "google-gemini-encryption-safeguards",
+  "title": "Google ne Gemini AI models mein jode naye encryption safeguards",
+  "summary": "Google DeepMind ne apne latest Gemini models par naye safeguards shuru kiye hain taaki AI ka galat use karke internet encryption na todi ja sake.",
+  "category": "tech",
+  "date": "2026-12-28T11:01:49+05:30",
+  "key_points": [
+    "Google ke latest Gemini models Carbon aur Neon par naye security safeguards laagu kiye gaye hain.",
+    "Generative AI Prohibited Use Policy ko update karke encryption software ki security kamzor karne par rok lagayi gayi hai.",
+    "Cybersecurity defenders aur researchers abhi bhi post-quantum cryptography ke liye Gemini ka use kar sakenge.",
+    "US National Security Agency ki warning ke baad Google aur doosri tech companies ne yeh kadam uthaya hai."
+  ],
+  "sections": [
+    {
+      "heading": "Carbon aur Neon models par naye restrictions",
+      "paragraphs": [
+        "Google DeepMind ne apne latest artificial intelligence models, jinka naam Carbon aur Neon hai, par naye safeguards roll out karne ka ailaan kiya hai. Is update ka main maqsad yeh hai ki koi bhi in advanced AI models ka use karke aam taur par istemal hone wale cryptographic schemes ko tod na sake.",
+        "Company ne apni Generative AI Prohibited Use Policy mein bhi badlav kiya hai. Is nayi policy ke zariye bilkul saaf kar diya gaya hai ki models ka use kisi bhi aise tareeqe ke liye nahi kiya ja sakega jo widely used encryption software ki security ko kamzor kare. Halanki, Google ne abhi tak yeh nahi bataya hai ki agar koi user is rule ko todta hai, toh us par kis tarah ki karwayi ki jayegi."
+      ]
+    },
+    {
+      "heading": "Cryptography par kyon mandra raha hai khatra",
+      "paragraphs": [
+        "- Cryptography aaj ke samay mein internet security ka sabse zaroori hissa hai jo private messages, financial transactions, software updates aur cloud infrastructure ko secure rakhti hai.\n- Hal hi ke saalon mein cryptanalysis mein aaye advances ki wajah se AI aur quantum computers ke zariye purane encryption methods ko compromise karne ki chinta badh gayi hai.\n- US National Security Agency (NSA) ne pichle dino warning di thi ki leading AI companies ke kuch undisclosed discoveries ki wajah se sensitive data ko bachane wale systems par bada khatra aa sakta hai.",
+        "Isi warning ke baad Google aur doosri major US tech companies ne aam organizations se appeal ki thi ki woh jitni jaldi ho sake post-quantum cryptography par shift ho jayein. Google ne bataya ki yeh naye safeguards cybersecurity defenders aur US government ke sath lambi baatcheet ke baad taiyar kiye gaye hain."
+      ]
+    },
+    {
+      "heading": "Cybersecurity experts ke liye kya badlaav hai",
+      "paragraphs": [
+        "Google ka kehna hai ki yeh naye restrictions is tarah se design kiye gaye hain taaki legitimate research aur defensive security work par inka kam se kam asar pade. Jo log cybersecurity ke field mein kaam kar rahe hain, woh abhi bhi apne defensive kaamo ke liye Gemini ka istemal jari rakh sakte hain.",
+        "- Cybersecurity professionals apne code ko post-quantum cryptography par safely migrate kar sakte hain.\n- Developers cryptographic libraries ke sath apne software ko secure banane ke liye models ka use kar sakte hain.\n- Academic aur educational purposes ke liye cryptography aur analysis algorithms padhane par koi rok nahi hogi."
+      ]
+    },
+    {
+      "heading": "False positives aur aage ki tayari",
+      "paragraphs": [
+        "Google ne yeh bhi maana hai ki cryptanalysis jaisi dual-use technologies par safekeeping lagane se kabhi-kabhi kuch legitimate requests bhi block ho sakti hain. Company aisi 'false positives' ki samasya ko kam karne ke liye in measures ko lagataar refine karne par kaam kar rahi hai.",
+        "Yeh poora kadam aane wale khatron se nipatne ke liye uthaya gaya hai. Is mahine ki shuruat mein Google aur saat doosri AI labs ne post-quantum encryption par jane ka pledge liya tha, jo NSA, Cybersecurity and Infrastructure Security Agency aur Office of the National Cyber Director ke advisory ke baad aaya tha. Google apne Fairwind Program ke zariye cybersecurity defenders ke sath milkar emerging cyber threats se ladne ki koshish kar raha hai."
+      ]
+    }
+  ],
+  "why_it_matters": "- Aam developers ya routine coding karne walo par in naye rules ka koi bada negative asar nahi padega.\n- Cybersecurity experts apne defensive review aur encryption code ko secure karne ke liye Gemini ka use pehle ki tarah kar sakenge.",
+  "faq": [
+    {
+      "q": "Google ke kin Gemini models par naye safeguards laagu kiye gaye hain?",
+      "a": "Google ne apne latest Gemini models, Carbon aur Neon, par yeh naye safeguards shuru kiye hain."
+    },
+    {
+      "q": "Kya cybersecurity experts abhi bhi Gemini ka use kar sakte hain?",
+      "a": "Haan, cybersecurity professionals defensive security work aur post-quantum cryptography mein code port karne ke liye Gemini ka use jari rakh sakte hain."
+    },
+    {
+      "q": "Yeh naye safeguards kyun laye gaye hain?",
+      "a": "US security agencies ki warnings aur AI ke zariye encryption systems par badhte khatre ko dekhte hue yeh kadam uthaya gaya hai."
+    }
+  ],
+  "products": [
+    {
+      "name": "Acer Smartchoice Aspire One, AMD Ryzen 3-7320U, 8GB LPDDR5 RAM/ 256GB SSD, 14.0\"/35.56cm TN HD…",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GYRK1RZC?tag=khabarkaro-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/41fR22ybHhL._SL500_.jpg",
+      "asin": "B0GYRK1RZC"
+    },
+    {
+      "name": "Beginners Guide to Ethical Hacking & Cybersecurity with Artificial Intelligence [Paperback]",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/9392549490?tag=khabarkaro-21&linkCode=osi&th=1&psc=1",
+      "image": "https://m.media-amazon.com/images/I/51vWadcWqpL._SL500_.jpg",
+      "asin": "9392549490"
+    }
+  ],
+  "sensitive": false,
+  "generated_by": "gemini-3.5-flash-lite",
+  "image_query": "artificial intelligence cybersecurity server room",
+  "photo_subject": "Google DeepMind",
+  "source": {
+    "name": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
+  },
+  "also_reported_by": [
+    "Hindustan Times",
+    "NDTV"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Platform_37_-_2026-04-25_2.jpg/1280px-Platform_37_-_2026-04-25_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Google DeepMind",
+  "image_credit": {
+    "name": "The wub",
+    "url": "https://commons.wikimedia.org/wiki/File:Platform_37_-_2026-04-25_2.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
