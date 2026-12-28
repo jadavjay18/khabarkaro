@@ -1,7 +1,7 @@
 {
   "type": "evergreen",
   "slug": "sarkari-e-auction-mstc-se-saman-kaise-kharidein",
-  "title": "Sarkari e-auction (MSTC) se gaadi, scrap aur saman kaise kharidein? Process aur sawdhaniyan",
+  "title": "Sarkari e-auction (MSTC) se gaadi, scrap aur saman kaise kharidein? Process aur savdhaaniyan",
   "summary": "Sarkari vibhag purani gaadiyan, machinery aur scrap online nilami mein bechte hain. Registration, EMD, bidding aur delivery ka poora process aur risk.",
   "category": "guides",
   "date": "2026-12-17T22:47:00+05:30",
@@ -134,5 +134,6 @@
     "site_url": "https://www.flickr.com/photos/30163640@N00/7957393388"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }
