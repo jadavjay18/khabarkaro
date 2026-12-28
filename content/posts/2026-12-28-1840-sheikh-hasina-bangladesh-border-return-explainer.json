@@ -88,5 +88,13 @@
   "image_verified": true,
   "image_checked": true,
   "vision_checked": true,
-  "proofread": true
+  "proofread": true,
+  "updates": [
+    {
+      "time": "28 Dec, 09:31 PM IST",
+      "text": "Sheikh Hasina ko border par rokne ke baad Dhaka mein Awami League ka headquarters bulldozer se tod diya gaya hai.",
+      "source": "https://www.indiatoday.in/india-today-insight/story/what-sheikh-hasinas-failed-return-implies-for-awami-league-delhi-dhaka-ties-3070368-2026-12-28?utm_source=rss"
+    }
+  ],
+  "updated": "2026-12-28T21:31:32+05:30"
 }
