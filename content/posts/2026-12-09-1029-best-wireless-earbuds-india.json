@@ -6,7 +6,7 @@
   "category": "guides",
   "date": "2026-12-09T10:30:16+05:30",
   "key_points": [
-    "Battery playback time aur fast charging capabilities apnee zarurat ke hisab se dhyan se check karein.",
+    "Battery playback time aur fast charging capabilities apni zarurat ke hisab se dhyan se check karein.",
     "Clear calling ke liye Quad Mics, ENC ya 2-mic AI Noise Cancellation waale earbuds dekhein.",
     "Gaming ke dauran audio lag se bachne ke liye low latency mode (ms) zaroori hota hai.",
     "Workouts aur outdoor use ke liye IPX4 ya IPX5 water aur sweat resistance zaroori hoti hai."
@@ -200,5 +200,6 @@
   "image_link": "https://www.amazon.in/dp/B0FC2YFSN4?tag=khabarkaro-21&linkCode=osi&th=1&psc=1",
   "image_product": true,
   "vision_checked": true,
-  "amazon_photos": true
+  "amazon_photos": true,
+  "proofread": true
 }
