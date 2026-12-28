@@ -1,61 +1,67 @@
-18:31:00 feed ok   The Hindu (india): 40 recent items
-18:31:00 feed ok   Times of India (india): 39 recent items
-18:31:01 feed ok   Hindustan Times (india): 40 recent items
-18:31:01 feed ok   NDTV (india): 20 recent items
-18:31:01 feed ok   India Today (india): 34 recent items
-18:31:01 feed ok   BBC News (world): 9 recent items
-18:31:01 feed ok   The Hindu (world): 31 recent items
-18:31:02 feed ok   Al Jazeera (world): 25 recent items
-18:31:02 feed ok   Hindustan Times (world): 40 recent items
-18:31:02 feed ok   BBC News (world): 0 recent items
-18:31:02 feed ok   Gadgets 360 (tech): 24 recent items
-18:31:02 feed ok   The Hindu (tech): 11 recent items
-18:31:02 feed ok   Hindustan Times (tech): 3 recent items
-18:31:02 feed ok   Mint (tech): 12 recent items
-18:31:03 feed ok   BBC News (tech): 1 recent items
-18:31:03 feed ok   Mint (business): 19 recent items
-18:31:03 feed ok   Economic Times (business): 28 recent items
-18:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
-18:31:03 feed ok   BBC News (business): 5 recent items
-18:31:04 feed ok   ESPNcricinfo (sports): 9 recent items
-18:31:04 feed ok   The Hindu (sports): 4 recent items
-18:31:04 feed ok   Times of India (sports): 18 recent items
-18:31:04 feed ok   Hindustan Times (sports): 3 recent items
-18:31:04 feed ok   The Hindu (entertainment): 16 recent items
-18:31:05 feed ok   Hindustan Times (entertainment): 27 recent items
-18:31:05 feed ok   NDTV (entertainment): 32 recent items
-18:31:05 feed ok   Times of India (entertainment): 20 recent items
-18:31:06 feed ok   News18 (entertainment): 31 recent items
-18:31:06 feed ok   ET Auto (auto): 2 recent items
-18:31:07 feed ok   Rushlane (auto): 6 recent items
-18:31:07 feed ok   CarToq (auto): 16 recent items
-18:31:08 feed ok   Gaadiwaadi (auto): 6 recent items
-18:31:08 feed ok   Hindustan Times (viral): 18 recent items
-18:31:08 feed ok   NDTV (viral): 8 recent items
-18:31:09 feed ok   News18 (viral): 18 recent items
-18:31:09 feed ok   The Better India (viral): 5 recent items
-18:31:09 collected 660 items from 36 feeds
-18:31:26   vision: OK  (TP-Link WiFi router device) for 'Best WiFi Router India Mein (December 2026): Ghar Ke Liye Sa'
-18:31:26   guide photos: Amazon product photos on 2026-12-28-1602-best-wifi-router-india.json (3 products)
-18:33:08   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-18:33:16 proofread backfill error: 'sections'
-18:33:16 howto: Yoga mat aur gym equipment ghar ke liye kaise chunein
-18:33:30 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-18:33:31 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-18:33:31 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-18:34:26 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-18:34:26 gemini: all models busy — waiting 45s and trying once more
-18:35:12 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-18:37:12 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-18:37:20   howto rejected: too thin (448 words, need 550)
-18:37:21 auction stories first: 2
-18:37:21 category queue (longest waiting first): world, viral, business, india, auto, tech, entertainment
-18:37:21 candidate (2 sources: Hindustan Times, Times of India): Sheikh Hasina staged a sinister drama, can only be extradited: Bangladesh
-18:39:22 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-18:40:00   draft too short (344 words) - asking for a fuller version
-18:40:09 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-18:40:41   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-18:40:43   vision: OK  (Sheikh Hasina) for 'Sheikh Hasina Ka Bangladesh Lautne Ka Dawa Kya Hai? Border D'
-18:40:43   image: Wikipedia main photo of 'Sheikh Hasina' (Public domain) by Press Information Department
-18:40:43   PUBLISHED explainer: Sheikh Hasina Ka Bangladesh Lautne Ka Dawa Kya Hai? Border Drama Samjhiye  -> 2026-12-28-1840-sheikh-hasina-bangladesh-border-return-explainer.json (products: 0, sensitive: True)
-18:40:43 done: 1 published, 1 tried
+21:00:50 feed ok   The Hindu (india): 40 recent items
+21:00:50 feed ok   Times of India (india): 38 recent items
+21:00:50 feed ok   Hindustan Times (india): 40 recent items
+21:00:50 feed ok   NDTV (india): 20 recent items
+21:00:51 feed ok   India Today (india): 34 recent items
+21:00:51 feed ok   BBC News (world): 9 recent items
+21:00:51 feed ok   The Hindu (world): 26 recent items
+21:00:51 feed ok   Al Jazeera (world): 25 recent items
+21:00:51 feed ok   Hindustan Times (world): 40 recent items
+21:00:51 feed ok   BBC News (world): 1 recent items
+21:00:52 feed ok   Gadgets 360 (tech): 27 recent items
+21:00:52 feed ok   The Hindu (tech): 10 recent items
+21:00:52 feed ok   Hindustan Times (tech): 3 recent items
+21:00:52 feed ok   Mint (tech): 13 recent items
+21:00:52 feed ok   BBC News (tech): 1 recent items
+21:00:52 feed ok   Mint (business): 21 recent items
+21:00:52 feed ok   Economic Times (business): 31 recent items
+21:00:52 feed ok   The Hindu BusinessLine (business): 40 recent items
+21:00:53 feed ok   BBC News (business): 5 recent items
+21:00:53 feed ok   ESPNcricinfo (sports): 11 recent items
+21:00:53 feed ok   The Hindu (sports): 10 recent items
+21:00:53 feed ok   Times of India (sports): 18 recent items
+21:00:53 feed ok   Hindustan Times (sports): 2 recent items
+21:00:53 feed ok   The Hindu (entertainment): 17 recent items
+21:00:53 feed ok   Hindustan Times (entertainment): 27 recent items
+21:00:54 feed ok   NDTV (entertainment): 33 recent items
+21:00:54 feed ok   Times of India (entertainment): 20 recent items
+21:00:55 feed ok   News18 (entertainment): 29 recent items
+21:00:56 feed ok   ET Auto (auto): 1 recent items
+21:00:57 feed ok   Rushlane (auto): 7 recent items
+21:00:57 feed ok   CarToq (auto): 16 recent items
+21:00:57 feed ok   Gaadiwaadi (auto): 6 recent items
+21:00:57 feed ok   Hindustan Times (viral): 19 recent items
+21:00:57 feed ok   NDTV (viral): 9 recent items
+21:00:59 feed ok   News18 (viral): 18 recent items
+21:00:59 feed ok   The Better India (viral): 5 recent items
+21:00:59 collected 672 items from 36 feeds
+21:01:06   vision: OK  (Sheikh Hasina) for 'Sheikh Hasina Ka Bangladesh Lautne Ka Dawa Kya Hai? Border D'
+21:01:22 proofread backfill error: 'sections'
+21:01:22 auction stories first: 1
+21:01:22 category queue (longest waiting first): world, viral, business, auto, tech, entertainment, india
+21:01:23 candidate (3 sources: Al Jazeera, BBC News, Times of India): US launches strike on Cuba: What we know
+21:03:23 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+21:04:05   rejected (news): missing field why_it_matters
+21:04:14 candidate (3 sources: Al Jazeera, Hindustan Times, The Hindu): China warns of countermeasures over proposed US AI chip restrictions
+21:06:15 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+21:06:41   draft too short (303 words) - asking for a fuller version
+21:08:41 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+21:10:41 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+21:10:42 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:10:50 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:10:50 gemini: all models busy — waiting 45s and trying once more
+21:11:35 gemini gemini-3.8-flash attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+21:11:35 gemini gemini-3.8-flash: daily quota used up — skipping it until the quota resets
+21:11:41 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:11:41 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:12:05 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:12:05   rejected (news): writer error: All Gemini models failed: 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:12:06 candidate (2 sources: Hindustan Times, The Hindu): ‘Most foolish thing they could do is retaliate’: Trump warns Cuba after overnight military strikes
+21:12:07 gemini: skipping models out of quota today: gemini-3.8-flash
+21:12:11 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:12:13 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+21:12:13 gemini gemini-flash-latest attempt 1: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+21:12:13 gemini gemini-flash-latest: daily quota used up — skipping it until the quota resets
+21:12:13   writer error: All Gemini models failed: 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li
+21:12:13   Gemini unavailable — stopping this run; the story will be retried next run
+21:12:13 done: 0 published, 3 tried
