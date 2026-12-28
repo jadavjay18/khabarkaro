@@ -1,7 +1,7 @@
 {
   "type": "news",
   "slug": "nayara-energy-cuts-petrol-diesel-prices",
-  "title": "Nayara Energy ne ghataaye petrol aur diesel ke daam, deshbhar ke 7,200 pumps par sasti hui fuel",
+  "title": "Nayara Energy ne ghataaye petrol aur diesel ke daam, deshbhar ke 7,200 pumps par sasta hua fuel",
   "summary": "Private sector ki fuel retailer Nayara Energy ne international market mein crude oil sasta hone ke baad petrol ₹5 aur diesel ₹3 pratitre ghata diya hai.",
   "category": "business",
   "date": "2026-12-23T12:36:07+05:30",
@@ -84,5 +84,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true
 }
