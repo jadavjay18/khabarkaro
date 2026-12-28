@@ -9,7 +9,7 @@
     "Punch EV chalane se owner ka monthly bijli bill Rs 5,000-6,000 se badhkar Rs 12,000 pahunch gaya.",
     "5 kW rooftop solar plant lagwane par Rs 3.39 lakh ka kharcha aaya, subsidy ke baad Rs 2.61 lakh net cost bani.",
     "Poore ghar ke bijli bill par bachat ke hisaab se 4 saal 4 mahine mein investment recover ho jayegi.",
-    "Lekin agar sirf EV charging ke kharcha bachanay ke hisaab se dekhein to paisa vasool hone mein 9 saal se zyada lagenge."
+    "Lekin agar sirf EV charging ke kharcha bachane ke hisaab se dekhein to paisa vasool hone mein 9 saal se zyada lagenge."
   ],
   "sections": [
     {
@@ -100,5 +100,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true
 }

@@ -1,7 +1,7 @@
 {
   "type": "news",
   "slug": "shah-rukh-khan-king-durga-puja-scene-removed-controversy",
-  "title": "King Durga Puja Scene Controversy: Backlash Ke Baad SRK Aur Siddharth Anand Ne Hata Direct Scene, Runtime Hua Chhota",
+  "title": "King Durga Puja Scene Controversy: Backlash Ke Baad SRK Aur Siddharth Anand Ne Hataya Direct Scene, Runtime Hua Chhota",
   "summary": "Shah Rukh Khan ki film King se controversial Durga Puja fight scene hata diya gaya hai. Objections aur legal notice ke baad CBFC cuts ke saath film ka total runtime lagbhag 9 minute kam ho gaya hai.",
   "category": "entertainment",
   "date": "2026-12-27T07:07:09+05:30",
@@ -98,5 +98,24 @@
     "site_url": "https://www.flickr.com/photos/61997808@N00/10751903176"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true,
+  "updates": [
+    {
+      "time": "28 Dec, 07:04 AM IST",
+      "text": "Stunt artist Nabanita Choudhury ne Durga Puja scene ko hatane ke baad defend kiya hai, aur kaha hai ki artists ne poori imaandari se kaam kiya tha aur unka iraada kisi ki religious sentiments ko hurt karne ka nahi tha.",
+      "source": "https://www.indiatoday.in/movies/bollywood/story/shah-rukh-khan-king-stunt-performer-defends-deleted-durga-puja-scene-3069679-2026-12-27?utm_source=rss"
+    },
+    {
+      "time": "28 Dec, 07:05 AM IST",
+      "text": "Director Siddharth Anand ne film 'King' ki safalta par khushi jatate hue audience ka shukriya ada kiya hai aur cinema halls ki full footage share ki hai. Saath hi unhone film ke khilaf chal rahi paid negativity par bhi apna reaction diya hai aur Shah Rukh Khan ko 'unshakable' bataya hai.",
+      "source": "https://www.hindustantimes.com/entertainment/bollywood/siddharth-anand-calls-shah-rukh-khan-unshakable-as-king-crosses-160-crore-reacts-to-post-on-paid-negativity-against-the-film-101798388103342.html"
+    },
+    {
+      "time": "28 Dec, 07:05 AM IST",
+      "text": "King film ne Bharat mein chaar dino mein gross 200 crore rupaye ka akda paar kar liya hai aur worldwide collection 350 crore ki taraf badh rahi hai. Sunday ko film ne net 36.75 crore rupaye kamaye, jisme Hindi ke alawa Telugu aur Tamil ka bhi yogdaan raha.",
+      "source": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-shah-rukh-khan-starrer-grosses-rs-200-crore-india-headed-for-rs-350-crore-worldwide-in-debut-weekend/articleshow/137093689.cms"
+    }
+  ],
+  "updated": "2026-12-28T07:05:13+05:30"
 }

@@ -94,5 +94,19 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true,
+  "updates": [
+    {
+      "time": "28 Dec, 07:04 AM IST",
+      "text": "Salman Khan ne apne 61st birthday par Mumbai ke Galaxy Apartments mein bulletproof balcony se fans ko greet kiya aur unhe dekhne ke liye bahar bhari bheed jama hui thi.",
+      "source": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-greets-fans-from-bulletproof-balcony-at-mumbai-home-on-61st-birthday-3069749-2026-12-28?utm_source=rss"
+    },
+    {
+      "time": "28 Dec, 07:04 AM IST",
+      "text": "Singer Chinmayi Sripaada aur Shriram Nene ne Virat Kohli aur Anushka Sharma ke Kabini incident ke baad India chhodne ke faisle par react karte hue unka support kiya hai.",
+      "source": "https://www.ndtv.com/entertainment/good-thing-he-left-india-chinmayi-sripaada-reacts-after-virat-kohli-calls-out-fans-for-scaring-his-kids-12518818#publisher=newsstand"
+    }
+  ],
+  "updated": "2026-12-28T07:04:01+05:30"
 }

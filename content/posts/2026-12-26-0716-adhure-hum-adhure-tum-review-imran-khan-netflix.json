@@ -82,5 +82,13 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "updates": [
+    {
+      "time": "28 Dec, 07:05 AM IST",
+      "text": "Imran Khan ne bataya hai ki unki 12 saal ki beti Imara unhe 'uncool' maanti hai aur nahi chahti ki woh uske doston ke paas rahe.",
+      "source": "https://www.hindustantimes.com/entertainment/bollywood/imran-khan-says-his-12-year-old-daughter-imara-finds-him-very-uncool-lame-doesnt-want-him-around-her-friends-101798376782941.html"
+    }
+  ],
+  "updated": "2026-12-28T07:05:14+05:30"
 }
