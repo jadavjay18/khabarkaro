@@ -1,59 +1,66 @@
-15:00:53 feed ok   The Hindu (india): 40 recent items
-15:00:53 feed ok   Times of India (india): 36 recent items
-15:00:53 feed ok   Hindustan Times (india): 40 recent items
-15:00:54 feed ok   NDTV (india): 20 recent items
-15:00:54 feed ok   India Today (india): 30 recent items
-15:00:54 feed ok   BBC News (world): 8 recent items
-15:00:54 feed ok   The Hindu (world): 28 recent items
-15:00:54 feed ok   Al Jazeera (world): 25 recent items
-15:00:55 feed ok   Hindustan Times (world): 40 recent items
-15:00:55 feed ok   BBC News (world): 5 recent items
-15:00:55 feed ok   Gadgets 360 (tech): 14 recent items
-15:00:55 feed ok   The Hindu (tech): 3 recent items
-15:00:56 feed ok   Hindustan Times (tech): 2 recent items
-15:00:56 feed ok   Mint (tech): 5 recent items
-15:00:56 feed ok   BBC News (tech): 1 recent items
-15:00:56 feed ok   Mint (business): 7 recent items
-15:00:56 feed ok   Economic Times (business): 36 recent items
-15:00:56 feed ok   The Hindu BusinessLine (business): 40 recent items
-15:00:56 feed ok   BBC News (business): 2 recent items
-15:00:56 feed ok   ESPNcricinfo (sports): 5 recent items
-15:00:57 feed ok   The Hindu (sports): 5 recent items
-15:00:57 feed ok   Times of India (sports): 15 recent items
-15:00:57 feed ok   Hindustan Times (sports): 5 recent items
-15:00:57 feed ok   The Hindu (entertainment): 8 recent items
-15:00:58 feed ok   Hindustan Times (entertainment): 22 recent items
-15:00:58 feed ok   NDTV (entertainment): 22 recent items
-15:00:59 feed ok   Times of India (entertainment): 20 recent items
-15:00:59 feed ok   News18 (entertainment): 19 recent items
-15:00:59 feed ok   ET Auto (auto): 2 recent items
-15:01:01 feed ok   Rushlane (auto): 5 recent items
-15:01:01 feed ok   CarToq (auto): 8 recent items
-15:01:01 feed ok   Gaadiwaadi (auto): 6 recent items
-15:01:02 feed ok   Hindustan Times (viral): 8 recent items
-15:01:02 feed ok   NDTV (viral): 7 recent items
-15:01:03 feed ok   News18 (viral): 15 recent items
-15:01:04 feed ok   The Better India (viral): 4 recent items
-15:01:04 collected 558 items from 36 feeds
-15:01:05   amazon: 6 guide products for 'car accessories' (reviews not available)
-15:01:08   vision: OK  (set of car cleaning brushes and duster) for 'Car accessories jo sach mein kaam ki hain — poori guide'
-15:01:08   guide photos: Amazon product photos on 2026-12-29-1232-useful-car-accessories-buying-guide.json (6 products)
-15:01:20 proofread backfill error: 'sections'
-15:01:20   amazon: card for 'car accessories': ORJILO Car Duster Kit for Car Cleaning,5 PCS Microfiber Car 
-15:01:20   evergreen: updated 2026-12-29-1232-useful-car-accessories-buying-guide.json
-15:01:20 auction stories first: 3
-15:01:20 category queue (longest waiting first): auto, sports, tech, entertainment, india, viral, world, business
-15:01:26 SAME STORY as sheikh-hasina-bangladesh-border-return-explainer — no new post (update added)
-15:01:29 candidate (2 sources: India Today, Times of India): 'Coach Irwansyah and I will not be continuing': PV Sindhu pens farewell message
-15:03:09   draft too short (373 words) - asking for a fuller version
-15:03:59   proofread title: 'PV Sindhu Aur Coach Irwansyah Ki Rahin Hui Juda, 2 Saal Baad Khatam Hua Sath' -> 'PV Sindhu Aur Coach Irwansyah Ki Rahein Hui Juda, 2 Saal Baad Khatam Hua Saath'
-15:03:59   proofread summary: 'PV Sindhu ne Indonesian coach Irwansyah se alag hone ka ailaan kiya. Ab unki nayi Danish-Icelandic coaching team Bengaluru mein unhein train karegi.' -> 'PV Sindhu ne Indonesian coach Irwansyah se alag hone ka elaan kiya. Ab unki nayi Danish-Icelandic coaching team Bengaluru mein unhein train karegi.'
-15:04:00   amazon: card for 'badminton racket': Silver's SB-100 Combo-5 (2 Badminton Rackets + 2 Pcs Plastic
-15:04:00   amazon: card for 'badminton grip': GP 20 Polyurethane Badminton Racquet Overgrip, 1.7mm, Assort
-15:04:01   amazon: card for 'badminton kit bag': Hundred Cosmogear Badminton Kit-Bag (Navy)|Double Zipper|Bag
-15:04:02   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-15:05:05   vision: OK  (PV Sindhu smiling in traditional pink attire) for 'PV Sindhu Aur Coach Irwansyah Ki Rahein Hui Juda, 2 Saal Baa'
-15:05:05   image: Wikipedia main photo of 'P. V. Sindhu' (CC BY-SA 3.0) by https://silverscreen.in
-15:05:05   PUBLISHED news: PV Sindhu Aur Coach Irwansyah Ki Rahein Hui Juda, 2 Saal Baad Khatam Hua Saath  -> 2026-12-29-1504-pv-sindhu-parts-ways-coach-irwansyah.json (products: 3, sensitive: False)
-15:05:05 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-15:05:05 done: 1 published, 1 tried
+17:31:22 feed ok   The Hindu (india): 40 recent items
+17:31:22 feed ok   Times of India (india): 40 recent items
+17:31:22 feed ok   Hindustan Times (india): 40 recent items
+17:31:22 feed ok   NDTV (india): 20 recent items
+17:31:23 feed ok   India Today (india): 33 recent items
+17:31:23 feed ok   BBC News (world): 9 recent items
+17:31:23 feed ok   The Hindu (world): 30 recent items
+17:31:23 feed ok   Al Jazeera (world): 25 recent items
+17:31:23 feed ok   Hindustan Times (world): 40 recent items
+17:31:23 feed ok   BBC News (world): 5 recent items
+17:31:23 feed ok   Gadgets 360 (tech): 26 recent items
+17:31:23 feed ok   The Hindu (tech): 3 recent items
+17:31:23 feed ok   Hindustan Times (tech): 2 recent items
+17:31:23 feed ok   Mint (tech): 8 recent items
+17:31:23 feed ok   BBC News (tech): 1 recent items
+17:31:24 feed ok   Mint (business): 8 recent items
+17:31:24 feed ok   Economic Times (business): 38 recent items
+17:31:24 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:31:24 feed ok   BBC News (business): 3 recent items
+17:31:24 feed ok   ESPNcricinfo (sports): 6 recent items
+17:31:24 feed ok   The Hindu (sports): 5 recent items
+17:31:24 feed ok   Times of India (sports): 19 recent items
+17:31:24 feed ok   Hindustan Times (sports): 7 recent items
+17:31:24 feed ok   The Hindu (entertainment): 14 recent items
+17:31:24 feed ok   Hindustan Times (entertainment): 26 recent items
+17:31:25 feed ok   NDTV (entertainment): 29 recent items
+17:31:25 feed ok   Times of India (entertainment): 20 recent items
+17:31:25 feed ok   News18 (entertainment): 27 recent items
+17:31:25 feed ok   ET Auto (auto): 3 recent items
+17:31:26 feed ok   Rushlane (auto): 0 recent items
+17:31:26 feed ok   CarToq (auto): 10 recent items
+17:31:26 feed ok   Gaadiwaadi (auto): 7 recent items
+17:31:26 feed ok   Hindustan Times (viral): 11 recent items
+17:31:26 feed ok   NDTV (viral): 13 recent items
+17:31:28 feed ok   News18 (viral): 20 recent items
+17:31:28 feed ok   The Better India (viral): 5 recent items
+17:31:28 collected 633 items from 36 feeds
+17:31:30   vision: OK  (PV Sindhu smiling in traditional attire) for 'PV Sindhu Aur Coach Irwansyah Ki Rahein Hui Juda, 2 Saal Baa'
+17:31:33 proofread backfill error: 'sections'
+17:31:33 auction stories first: 3
+17:31:33 category queue (longest waiting first): auto, entertainment, india, viral, world, business, sports
+17:31:34 candidate (1 sources: NDTV): Who Is Kana Shindo? Japanese Politician's Bold Photoshoot Goes Viral In Bid To Woo Gen Z
+17:31:42 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:32:04 gemini gemini-3.6-flash: unreadable reply (Invalid control character at: line 32 column 214 (char 2330)): {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Japan Ki Politician Kana Shindo Ka Swimwear Photoshoot Viral, Gen Z Ko Jodne Ki Koshish\",\n  \"summary\": \"Tokyo assembly member Kana Shi
+17:32:15   draft too short (414 words) - asking for a fuller version
+17:32:27 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:32:49   rejected (news): missing field why_it_matters
+17:32:50 candidate (2 sources: ET Auto, The Hindu BusinessLine): Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyres factory
+17:33:10 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:33:21   draft too short (236 words) - asking for a fuller version
+17:33:24 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+17:33:43   amazon: card for 'car tyre inflator pump': UN1QUE Tyre Inflator for Car, 150PSI Car Air Pump, 12V DC Po
+17:33:44   amazon: card for 'car tubeless tyre repair kit': OLKINO 12-in-1 Tubeless Tyre Puncture Repair Kit for Cars & 
+17:33:44   amazon: card for 'car tyre pressure monitoring system': Skyshop® C240 Prime Solar Powered TPMS with Smart Voice Aler
+17:33:44   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+17:33:46   vision: OK  (Yokohama marine fender covered with tires) for 'Yokohama Vizag Plant Me Karega ₹1,000 Crore Invest, Badhegi '
+17:33:46   image: Wikipedia main photo of 'Yokohama Rubber Company' (CC BY-SA 4.0) by Castle Hills AS
+17:33:46   PUBLISHED news: Yokohama Vizag Plant Me Karega ₹1,000 Crore Invest, Badhegi Tyre Capacity  -> 2026-12-29-1733-yokohama-invests-1000-crore-vizag-tyre-plant-expansion.json (products: 3, sensitive: False)
+17:33:46 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+17:33:46 done: 1 published, 2 tried
