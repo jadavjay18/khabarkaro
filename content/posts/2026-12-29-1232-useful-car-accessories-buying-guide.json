@@ -1,0 +1,96 @@
+{
+  "type": "evergreen",
+  "slug": "useful-car-accessories-buying-guide",
+  "title": "Car accessories jo sach mein kaam ki hain — poori guide",
+  "summary": "Gaadi mein faltu kachra bharne ki jagah wahi cheezein lagao jo safar aasaan aur safe banayein.",
+  "category": "guides",
+  "date": "2026-12-29T12:32:00+05:30",
+  "sensitive": false,
+  "image_query": "car interior gadgets dashboard",
+  "key_points": [
+    "Faltu showbaazi wale items se door rahein",
+    "Safety aur utility wali cheezein pehle chunein",
+    "Wiring aur fuse ka khas khayal rakhein",
+    "Sahi quality ke parts lambe samay tak chalte hain"
+  ],
+  "sections": [
+    {
+      "heading": "Dashboard camera lagana kyon zaroori hai",
+      "image_query": "dashcam installed in car",
+      "paragraphs": [
+        "Road par kab kiska accident ho jaye ya koi bina baat panga le le, keh nahi sakte. Ek accha dashcam aage aur peeche ka poora view record karta hai, jo kisi bhi jhagde ya insurance claim mein sabse bada saboot banta hai.",
+        "Sasta lene ke chakkar mein aisi quality mat lo jo raat ko number plate bhi na padh paye. Aise model chuno jisme loop recording aur night vision achhi ho taaki raat ke safar mein bhi poori safety bani rahe.",
+        "- HD ya 4K resolution wala camera chuno jo raat mein bhi saaf dikhaye\n- Parking mode wala option dekho jo gaadi khadi hone par bhi nazar rakhe\n- Memory card ki capacity check kar lo taaki purani recording apne aap delete hokar nayi save ho sake"
+      ]
+    },
+    {
+      "heading": "Portable tyre inflator aur puncture kit",
+      "image_query": "portable tyre inflator car",
+      "paragraphs": [
+        "Suneishaan raaste par tyre puncture ho jaye toh pasina chhoot jata hai. Har waqt stepney badalna ya jack lagana mushkil hota hai, isliye portable tyre inflator aur tubeless puncture kit gaadi mein honi hi chahiye.",
+        "Yeh chhote pumps seedha car ke 12V socket ya battery se chal jate hain. 5 se 10 minute mein hawa bhar dete hain taaki aap kisi paas ke mechanic tak aaram se pahunch sakein.",
+        "- Digital display wala inflator lo jisme pressure set karne par apne aap band ho jaye\n- Metal body wale pumps zyada garam nahi hote aur lambe samay tak chalte hain\n- Puncture kit ke sath rubber strip aur tool acchi quality ka hona chahiye"
+      ]
+    },
+    {
+      "heading": "Mobile holder aur fast charging ka jugaad",
+      "image_query": "car mobile holder charger",
+      "paragraphs": [
+        "Google Maps dekhte waqt phone haath mein rakhna jaan ko risk mein dalna hai. Ek mazboot dashboard ya AC vent wala mobile holder lo jo kharab raste par bhi phone ko hilne na de.",
+        "Sath hi ek accha dual USB fast car charger zaroor rakhein jo QC ya PD charging support kare. Saste charger phone ki battery kharab kar sakte hain, isliye kisi badiya brand ka chayan karein.",
+        "- Magnet wale holder se accha clamp wala holder hota hai jo phone girne nahi deta\n- Aisa charger lo jo multiple devices ko ek sath fast charge kar sake\n- Wire lambi aur flexible ho taaki peeche baithe log bhi aaram se phone laga sakein"
+      ]
+    },
+    {
+      "heading": "Seat covers aur floor mats ka sahi chunav",
+      "image_query": "car floor mats interior",
+      "paragraphs": [
+        "Gaadi ka andar ka hissa saaf rakhna hai toh 7D ya 3D floor mats sabse best hain. Yeh mitthi, kachra aur paani ko seedha carpet par nahi jaane dete aur inhein nikal kar saaf karna bahut aasan hota hai.",
+        "Seat covers lete waqt leatherette ya fabric ka chunav apni jagah ke mausam ke hisaab se karein. Garmi mein leather wale cover bahut garam ho jate hain, jabki sardiyon mein theek lagte hain.",
+        "- Waterproof mats lo jo geeli mitti ya coffee girne par bhi carpet bachayein\n- Aise seat covers chuno jisme air bags ke liye side meincut diya ho\n- Fitting aisi ho ki seat adjust karne mein koi rukawat na aaye"
+      ]
+    },
+    {
+      "heading": "Aam galtiyan jo log karte hain",
+      "image_query": "car accessories clutter",
+      "paragraphs": [
+        "Log aksar saste Chinese gadgets ya 300 rupaye wale compressor khareed lete hain jo pehli hi baar mein fook jate hain. Faltu ke dashboard toys aur bante hue idols se blind spot ban jata hai jo accident ka karan banta hai.",
+        "Kabhie bhi gaadi ki wiring cut karke local accessories mat lagwao, isse car ki warranty khatam ho sakti hai aur short circuit ka khatra rehta hai. Hamesha socket-to-socket ya coup-to-coupler fitting hi karwayein.",
+        "Official website ya authorized store par jaakar accessories ki compatibility zaroor check kar lein. Zyadatar naye models mein electrical load ka dhyan rakhna padta hai taaki car ki battery par asar na pade."
+      ]
+    }
+  ],
+  "why_it_matters": "Sahi accessories safar ko aasan aur emergency ke waqt jaan-maal ki raksha karti hain. Faltu kachra hatakar sirf kaam ki cheezein rakhne se gaadi bhi saaf suthri rehti hai.",
+  "faq": [
+    {
+      "q": "Kya dashcam lagane se gaadi ki warranty khatam hoti hai?",
+      "a": "Nahi, agar aap cigarette lighter socket ya USB port se power le rahe hain toh warranty par koi asar nahi padta."
+    },
+    {
+      "q": "Kaun sa mobile holder sabse badiya hota hai?",
+      "a": "Dashboard ya windshield par suction mount wala ya AC vent par clamp hone wala sturdy holder sabse safe rehta hai."
+    },
+    {
+      "q": "Portable inflator tyre mein kitni der mein hawa bharta hai?",
+      "a": "Aam taur par ek standard car tyre ko 0 se 30 PSI tak laane mein 5 se 7 minute ka samay lagta hai."
+    },
+    {
+      "q": "Kya 7D mats saaf karne mein aasan hote hain?",
+      "a": "Haan, inhein gaadi se nikal kar paani se dho sakte hain ya geele kapde se pooch kar asaani se saaf kiya ja sakta hai."
+    }
+  ],
+  "generated_by": "gemini-3.5-flash-lite",
+  "product_keywords": [
+    "car accessories"
+  ],
+  "image": "https://images.unsplash.com/photo-1605036242577-8ee228902af1?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8MXx8Y2FyJTIwaW50ZXJpb3IlMjBnYWRnZXRzJTIwZGFzaGJvYXJkfGVufDF8MHx8fDE3OTg1Mjc3MjF8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
+  "image_alt": "black bmw car steering wheel",
+  "image_credit": {
+    "name": "Christian Wiediger",
+    "url": "https://unsplash.com/@christianw?utm_source=khabarkaro&utm_medium=referral",
+    "site": "Unsplash",
+    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+  },
+  "image_verified": true,
+  "image_checked": true
+}
