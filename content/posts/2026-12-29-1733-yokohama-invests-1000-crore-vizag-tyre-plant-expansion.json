@@ -95,6 +95,11 @@
   "also_reported_by": [
     "ET Auto"
   ],
+  "vision_checked": true,
+  "photo_subjects": [
+    "Yokohama Rubber Company",
+    "Visakhapatnam"
+  ],
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Yokohama_fender.png/1280px-Yokohama_fender.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "image_alt": "Yokohama Rubber Company",
   "image_credit": {
@@ -104,5 +109,6 @@
     "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }
