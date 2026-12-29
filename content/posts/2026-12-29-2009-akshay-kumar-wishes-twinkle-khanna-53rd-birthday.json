@@ -65,5 +65,19 @@
     "Hindustan Times",
     "NDTV"
   ],
-  "image_checked": true
+  "photo_subjects": [
+    "Twinkle Khanna",
+    "Akshay Kumar"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Twinkle_Khanna_snapped_post_an_ad_shoot_in_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_alt": "Twinkle Khanna",
+  "image_credit": {
+    "name": "Bollywood Hungama",
+    "url": "https://commons.wikimedia.org/wiki/File:Twinkle_Khanna_snapped_post_an_ad_shoot_in_2016_(cropped).jpg",
+    "site": "Wikimedia Commons, CC BY 3.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true,
+  "proofread": true
 }

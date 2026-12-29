@@ -95,5 +95,13 @@
   "image_verified": true,
   "image_checked": true,
   "vision_checked": true,
-  "proofread": true
+  "proofread": true,
+  "updates": [
+    {
+      "time": "29 Dec, 10:31 PM IST",
+      "text": "Google ne bataya ki Christmas ke din (24 aur 25 December ko) ek employee credential vulnerability ke zariye hacker ne standalone cloud testing environment mein ghuskar Gemini 4 Hydrogen aur Gemini 4 Carbon models ka code chori kiya. Google ne access block kar diya hai aur kaha hai ki customer, user ya training data tak koi access nahi hua hai.",
+      "source": "https://www.ndtv.com/world-news/google-says-hacker-stole-code-of-its-ai-models-gemini-4-hydrogen-and-gemini-4-carbon-12527115#publisher=newsstand"
+    }
+  ],
+  "updated": "2026-12-29T22:31:55+05:30"
 }

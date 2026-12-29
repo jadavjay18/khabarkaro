@@ -1,72 +1,54 @@
-20:00:53 feed ok   The Hindu (india): 40 recent items
-20:00:53 feed ok   Times of India (india): 40 recent items
-20:00:53 feed ok   Hindustan Times (india): 40 recent items
-20:00:54 feed ok   NDTV (india): 20 recent items
-20:00:54 feed ok   India Today (india): 39 recent items
-20:00:54 feed ok   BBC News (world): 6 recent items
-20:00:55 feed ok   The Hindu (world): 28 recent items
-20:00:55 feed ok   Al Jazeera (world): 25 recent items
-20:00:55 feed ok   Hindustan Times (world): 40 recent items
-20:00:55 feed ok   BBC News (world): 5 recent items
-20:00:55 feed ok   Gadgets 360 (tech): 27 recent items
-20:00:55 feed ok   The Hindu (tech): 3 recent items
-20:00:55 feed ok   Hindustan Times (tech): 1 recent items
-20:00:56 feed ok   Mint (tech): 7 recent items
-20:00:56 feed ok   BBC News (tech): 0 recent items
-20:00:56 feed ok   Mint (business): 12 recent items
-20:00:56 feed ok   Economic Times (business): 38 recent items
-20:00:56 feed ok   The Hindu BusinessLine (business): 40 recent items
-20:00:57 feed ok   BBC News (business): 3 recent items
-20:00:57 feed ok   ESPNcricinfo (sports): 6 recent items
-20:00:58 feed ok   The Hindu (sports): 10 recent items
-20:00:58 feed ok   Times of India (sports): 19 recent items
-20:00:58 feed ok   Hindustan Times (sports): 7 recent items
-20:00:58 feed ok   The Hindu (entertainment): 16 recent items
-20:00:59 feed ok   Hindustan Times (entertainment): 27 recent items
-20:00:59 feed ok   NDTV (entertainment): 36 recent items
-20:00:59 feed ok   Times of India (entertainment): 20 recent items
-20:01:00 feed ok   News18 (entertainment): 31 recent items
-20:01:01 feed ok   ET Auto (auto): 4 recent items
-20:01:02 feed ok   Rushlane (auto): 7 recent items
-20:01:02 feed ok   CarToq (auto): 8 recent items
-20:01:02 feed ok   Gaadiwaadi (auto): 6 recent items
-20:01:02 feed ok   Hindustan Times (viral): 12 recent items
-20:01:02 feed ok   NDTV (viral): 15 recent items
-20:01:04 feed ok   News18 (viral): 24 recent items
-20:01:04 feed ok   The Better India (viral): 5 recent items
-20:01:04 collected 667 items from 36 feeds
-20:01:11   vision: NO  (marine pneumatic fender made with tires) for 'Yokohama Vizag Plant Me Karega ₹1,000 Crore Invest, Badhegi '
-20:01:11   image: AI check says wrong photo on 2026-12-29-1733-yokohama-invests-1000-crore-vizag-tyre-plant-expansion.json — finding a better one
-20:01:16   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-20:01:18   vision: OK  (Yokohama marine fender covered with tires) for 'Yokohama Vizag Plant Me Karega ₹1,000 Crore Invest, Badhegi '
-20:01:18   image: Wikipedia main photo of 'Yokohama Rubber Company' (CC BY-SA 4.0) by Castle Hills AS
-20:01:33 proofread backfill error: 'sections'
-20:01:33 auction stories first: 2
-20:01:33 category queue (longest waiting first): tech, entertainment, india, viral, world, business, sports, auto
-20:01:39 SAME STORY as sheikh-hasina-bangladesh-border-return-explainer — no new post (update added)
-20:01:40 candidate (2 sources: Gadgets 360, Hindustan Times): Otter.ai CEO says AI assistants could soon listen to employees all day and record workplace conversations
-20:03:40 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-20:04:04   draft too short (300 words) - asking for a fuller version
-20:04:05 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:04:26   rejected (explainer): too thin (449 words, need 600)
-20:04:27 SAME STORY as shah-rukh-khan-king-durga-puja-scene-removed-controversy — no new post (update added)
-20:04:28 candidate (3 sources: Hindustan Times, NDTV, News18): Akshay Kumar's Birthday Wish For Wife Twinkle Khanna Is All Things Love: 'Already Hit The Jackpot'
-20:04:31 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-20:06:31 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-20:06:39   draft too short (281 words) - asking for a fuller version
-20:08:39 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-20:09:22   vision: NO  (Akshay Kumar posing at an event) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
-20:09:22   image: no free Commons photo for 'Akshay Kumar'
-20:09:25   vision: could not check https://api.openverse.org/v1/images/95bb6f9b-cb31-4d49-bcc7-190aa550756c/thumb/ — skipped
-20:09:25   vision: could not check https://api.openverse.org/v1/images/95bc33f3-e2cd-49b4-8d1d-d16aa086aa6d/thumb/ — skipped
-20:09:25   vision: could not check https://api.openverse.org/v1/images/ba7031e8-80fd-4734-9319-4a9de588d778/thumb/ — skipped
-20:09:28   vision: NO  (a photographer taking pictures of a couple) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
-20:09:33   vision: NO  (man and woman taking selfie) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
-20:09:37   vision: NO  (two archery targets on wooden stands) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
-20:09:41   vision: NO  (an unidentified couple hugging on a beach) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
-20:09:41   image: no matching Unsplash photo for 'couple archery vacation photos'
-20:09:42   image: no matching Unsplash photo for 'couple archery'
-20:09:43   image: no photo clearly matches — headline card will be used
-20:09:43   PUBLISHED news: Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holiday Photo, Kaha 'Hit The Jackpot'  -> 2026-12-29-2009-akshay-kumar-wishes-twinkle-khanna-53rd-birthday.json (products: 0, sensitive: True)
-20:09:43 held back 2 death/violence stories (need 5+ sources, max 1 a day)
-20:09:43 done: 1 published, 2 tried
+22:31:07 feed ok   The Hindu (india): 40 recent items
+22:31:07 feed ok   Times of India (india): 40 recent items
+22:31:08 feed ok   Hindustan Times (india): 40 recent items
+22:31:08 feed ok   NDTV (india): 20 recent items
+22:31:08 feed ok   India Today (india): 38 recent items
+22:31:08 feed ok   BBC News (world): 8 recent items
+22:31:08 feed ok   The Hindu (world): 23 recent items
+22:31:09 feed ok   Al Jazeera (world): 25 recent items
+22:31:09 feed ok   Hindustan Times (world): 40 recent items
+22:31:09 feed ok   BBC News (world): 5 recent items
+22:31:09 feed ok   Gadgets 360 (tech): 29 recent items
+22:31:09 feed ok   The Hindu (tech): 0 recent items
+22:31:09 feed ok   Hindustan Times (tech): 1 recent items
+22:31:09 feed ok   Mint (tech): 9 recent items
+22:31:10 feed ok   BBC News (tech): 0 recent items
+22:31:10 feed ok   Mint (business): 13 recent items
+22:31:10 feed ok   Economic Times (business): 37 recent items
+22:31:10 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:31:10 feed ok   BBC News (business): 3 recent items
+22:31:11 feed ok   ESPNcricinfo (sports): 8 recent items
+22:31:11 feed ok   The Hindu (sports): 14 recent items
+22:31:11 feed ok   Times of India (sports): 19 recent items
+22:31:11 feed ok   Hindustan Times (sports): 5 recent items
+22:31:11 feed ok   The Hindu (entertainment): 16 recent items
+22:31:11 feed ok   Hindustan Times (entertainment): 25 recent items
+22:31:11 feed ok   NDTV (entertainment): 33 recent items
+22:31:11 feed ok   Times of India (entertainment): 20 recent items
+22:31:12 feed ok   News18 (entertainment): 31 recent items
+22:31:13 feed ok   ET Auto (auto): 3 recent items
+22:31:14 feed ok   Rushlane (auto): 5 recent items
+22:31:14 feed ok   CarToq (auto): 9 recent items
+22:31:14 feed ok   Gaadiwaadi (auto): 5 recent items
+22:31:14 feed ok   Hindustan Times (viral): 9 recent items
+22:31:14 feed ok   NDTV (viral): 15 recent items
+22:31:15 feed ok   News18 (viral): 26 recent items
+22:31:16 feed ok   The Better India (viral): 5 recent items
+22:31:16 collected 659 items from 36 feeds
+22:31:21   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+22:31:28   vision: OK  (Twinkle Khanna) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
+22:31:28   image: Wikipedia main photo of 'Twinkle Khanna' (CC BY 3.0) by Bollywood Hungama
+22:31:45 proofread backfill error: 'sections'
+22:31:45 auction stories first: 2
+22:31:45 category queue (longest waiting first): india, viral, world, business, sports, auto, entertainment
+22:31:55 SAME STORY as google-gemini-encryption-safeguards — no new post (update added)
+22:31:56 candidate (2 sources: Hindustan Times, India Today): Jharkhand final SIR list out: 34 lakh names deleted, 10.67 lakh new voters added
+22:33:56 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:34:36   draft too short (398 words) - asking for a fuller version
+22:34:38 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:35:20   vision: NO  (woman speaking at a podium) for 'Jharkhand SIR Voter List Kya Hai? Name Deletions Aur Revisio'
+22:35:22   vision: OK  (Election Commission of India Republic Day tableau) for 'Jharkhand SIR Voter List Kya Hai? Name Deletions Aur Revisio'
+22:35:22   image: Wikimedia Commons photo of 'Election Commission of India' (GODL-India) by Ministry of Defence
+22:35:22   PUBLISHED explainer: Jharkhand SIR Voter List Kya Hai? Name Deletions Aur Revision Process Samjhiye  -> 2026-12-29-2235-jharkhand-final-voter-list-sir-explainer.json (products: 0, sensitive: True)
+22:35:22 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+22:35:22 done: 1 published, 1 tried
