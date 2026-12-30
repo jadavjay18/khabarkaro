@@ -21,7 +21,7 @@
       ]
     },
     {
-      "heading": "North Korea ka inkaar aur sanaks ka rasta",
+      "heading": "North Korea ka inkaar aur sanksaht ka rasta",
       "paragraphs": [
         "North Korea ne in saare aaropon ko saaf inkaar kar diya hai. Leader Kim Jong Un ki behan Kim Yo Jong ne US ke daawon ko 'absurd rhetoric' bataya hai. Unhone kaha ki North Korea Binance hack ko koi accidental case ya isolated scheme nahi dekhta, balki yeh Washington ki purani hostile policy ka hissa hai.",
         "Kim Yo Jong ke mutabiq America is mamle ka istemal karke political aur strategic fayda uthane ki koshish kar raha hai, jisse political side effects paida ho rahe hain.",
@@ -72,14 +72,21 @@
   "also_reported_by": [
     "Hindustan Times"
   ],
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Binance_t-shirt_and_bag_-_2022-07-09.jpg/960px-Binance_t-shirt_and_bag_-_2022-07-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "image_alt": "Binance",
+  "vision_checked": true,
+  "photo_subjects": [
+    "North Korea",
+    "Binance",
+    "South Korea"
+  ],
+  "image": "https://live.staticflickr.com/4086/5015232313_cb39b64a58_b.jpg",
+  "image_alt": "North Korea - Kim Il-Sung statue",
   "image_credit": {
-    "name": "Bretwa",
-    "url": "https://commons.wikimedia.org/wiki/File:Binance_t-shirt_and_bag_-_2022-07-09.jpg",
-    "site": "Wikimedia Commons, CC BY-SA 4.0",
-    "site_url": "https://commons.wikimedia.org"
+    "name": "Roman Harak",
+    "url": "https://www.flickr.com/photos/51812388@N02/5015232313",
+    "site": "Flickr, CC BY-SA 2.0",
+    "site_url": "https://www.flickr.com/photos/51812388@N02/5015232313"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }
