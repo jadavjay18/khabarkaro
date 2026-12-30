@@ -1,63 +1,58 @@
-19:31:02 feed ok   The Hindu (india): 40 recent items
-19:31:02 feed ok   Times of India (india): 38 recent items
-19:31:02 feed ok   Hindustan Times (india): 40 recent items
-19:31:03 feed ok   NDTV (india): 20 recent items
-19:31:03 feed ok   India Today (india): 32 recent items
-19:31:03 feed ok   BBC News (world): 20 recent items
-19:31:03 feed ok   The Hindu (world): 23 recent items
-19:31:03 feed ok   Al Jazeera (world): 25 recent items
-19:31:03 feed ok   Hindustan Times (world): 40 recent items
-19:31:04 feed ok   BBC News (world): 6 recent items
-19:31:04 feed ok   Gadgets 360 (tech): 17 recent items
-19:31:04 feed ok   The Hindu (tech): 5 recent items
-19:31:04 feed ok   Hindustan Times (tech): 4 recent items
-19:31:04 feed ok   Mint (tech): 14 recent items
-19:31:05 feed ok   BBC News (tech): 1 recent items
-19:31:05 feed ok   Mint (business): 16 recent items
-19:31:05 feed ok   Economic Times (business): 37 recent items
-19:31:05 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:05 feed ok   BBC News (business): 3 recent items
-19:31:06 feed ok   ESPNcricinfo (sports): 14 recent items
-19:31:06 feed ok   The Hindu (sports): 15 recent items
-19:31:06 feed ok   Times of India (sports): 19 recent items
-19:31:07 feed ok   Hindustan Times (sports): 3 recent items
-19:31:07 feed ok   The Hindu (entertainment): 19 recent items
-19:31:07 feed ok   Hindustan Times (entertainment): 35 recent items
-19:31:08 feed ok   NDTV (entertainment): 32 recent items
-19:31:08 feed ok   Times of India (entertainment): 19 recent items
-19:31:09 feed ok   News18 (entertainment): 30 recent items
-19:31:09 feed ok   ET Auto (auto): 1 recent items
-19:31:10 feed ok   Rushlane (auto): 6 recent items
-19:31:10 feed ok   CarToq (auto): 11 recent items
-19:31:11 feed ok   Gaadiwaadi (auto): 7 recent items
-19:31:11 feed ok   Hindustan Times (viral): 14 recent items
-19:31:11 feed ok   NDTV (viral): 12 recent items
-19:31:13 feed ok   News18 (viral): 17 recent items
-19:31:13 feed ok   The Better India (viral): 5 recent items
-19:31:13 collected 680 items from 36 feeds
-19:31:24   vision: OK  (Crompton mixer grinder with jars) for 'Best mixer grinder India mein (December 2026): Sahi kitchen '
-19:31:24   guide photos: Amazon product photos on 2026-12-30-1701-best-mixer-grinder-india.json (5 products)
-19:31:45 proofread backfill error: 'sections'
-19:31:45 howto: Gold coin online kharidne se pehle kya dhyan rakhein
-19:31:49 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:31:51 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:06   howto rejected: too thin (368 words, need 550)
-19:32:06 auction stories first: 2
-19:32:06 category queue (longest waiting first): business, sports, auto, entertainment, india, viral, tech, world
-19:32:16 SAME STORY as sheikh-hasina-bangladesh-border-return-explainer — no new post (update added)
-19:32:25 candidate (1 sources: The Hindu): ‘Emily in Paris’ Season 6 review: Emily bids a sweet, shallow, stylish adieu
-19:32:32 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:55 gemini gemini-3.6-flash: unreadable reply (Invalid control character at: line 19 column 91 (char 1512)): {
-  "candidates": [
-    {
-      "content": {
-        "parts": [
-          {
-            "text": "{\n  \"skip\": false,\n  \"skip_reason\": \"\",\n  \"title\": \"Emily In Paris Season 6 Review: Lily Collins Ki Hit Series Ka Sweet Aur Stylish Farewell\",\n  \"summary\": \"Netflix ki popular romantic-c
-19:33:09   draft too short (396 words) - asking for a fuller version
-19:33:21 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:34:18   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-19:34:29   vision: OK  (Ashley Park at an event) for 'Emily in Paris Season 6 Review: Final Season Mein Designer F'
-19:34:29   image: Wikimedia Commons photo of 'Emily in Paris' (CC BY-SA 4.0) by Colleen Sturtevant
-19:34:29   PUBLISHED news: Emily in Paris Season 6 Review: Final Season Mein Designer Fashion Aur Climax Ka Poora Drama  -> 2026-12-30-1934-emily-in-paris-season-6-review-final-season.json (products: 0, sensitive: True)
-19:34:29 done: 1 published, 1 tried
+22:00:57 feed ok   The Hindu (india): 40 recent items
+22:00:57 feed ok   Times of India (india): 36 recent items
+22:00:57 feed ok   Hindustan Times (india): 40 recent items
+22:00:57 feed ok   NDTV (india): 20 recent items
+22:00:58 feed ok   India Today (india): 38 recent items
+22:00:58 feed ok   BBC News (world): 20 recent items
+22:00:58 feed ok   The Hindu (world): 25 recent items
+22:00:58 feed ok   Al Jazeera (world): 25 recent items
+22:00:59 feed ok   Hindustan Times (world): 40 recent items
+22:00:59 feed ok   BBC News (world): 7 recent items
+22:00:59 feed ok   Gadgets 360 (tech): 17 recent items
+22:00:59 feed ok   The Hindu (tech): 3 recent items
+22:00:59 feed ok   Hindustan Times (tech): 4 recent items
+22:00:59 feed ok   Mint (tech): 14 recent items
+22:01:00 feed ok   BBC News (tech): 2 recent items
+22:01:00 feed ok   Mint (business): 18 recent items
+22:01:00 feed ok   Economic Times (business): 35 recent items
+22:01:00 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:01:00 feed ok   BBC News (business): 4 recent items
+22:01:00 feed ok   ESPNcricinfo (sports): 14 recent items
+22:01:00 feed ok   The Hindu (sports): 14 recent items
+22:01:01 feed ok   Times of India (sports): 19 recent items
+22:01:01 feed ok   Hindustan Times (sports): 1 recent items
+22:01:01 feed ok   The Hindu (entertainment): 18 recent items
+22:01:01 feed ok   Hindustan Times (entertainment): 31 recent items
+22:01:01 feed ok   NDTV (entertainment): 31 recent items
+22:01:01 feed ok   Times of India (entertainment): 20 recent items
+22:01:02 feed ok   News18 (entertainment): 30 recent items
+22:01:02 feed ok   ET Auto (auto): 2 recent items
+22:01:03 feed ok   Rushlane (auto): 4 recent items
+22:01:04 feed ok   CarToq (auto): 13 recent items
+22:01:04 feed ok   Gaadiwaadi (auto): 5 recent items
+22:01:04 feed ok   Hindustan Times (viral): 14 recent items
+22:01:04 feed ok   NDTV (viral): 11 recent items
+22:01:05 feed ok   News18 (viral): 20 recent items
+22:01:05 feed ok   The Better India (viral): 5 recent items
+22:01:05 collected 680 items from 36 feeds
+22:01:13   vision: OK  (Actress Ashley Park from Emily in Paris) for 'Emily in Paris Season 6 Review: Final Season Mein Designer F'
+22:01:19 proofread backfill error: 'sections'
+22:01:19 auction stories first: 2
+22:01:19 category queue (longest waiting first): business, sports, auto, india, viral, tech, world, entertainment
+22:01:20 candidate (4 sources: Economic Times, NDTV, The Hindu BusinessLine, Times of India): Regulator Seeks Records Of Meeting At Which Neville Tata Appointed SDTT Trustee
+22:01:25 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:25 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:03:27 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:30 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:30 gemini: all models busy — waiting 45s and trying once more
+22:04:35 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:06:35 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:06:50   draft too short (331 words) - asking for a fuller version
+22:08:50 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:09:19   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+22:09:20   image: no free Commons photo for 'Tata Trusts'
+22:09:25   vision: NO  (A business meeting in an office) for 'Tata Trusts Dispute: Neville Tata Ki Board Appointment Par R'
+22:09:32   vision: OK  (modern corporate conference room) for 'Tata Trusts Dispute: Neville Tata Ki Board Appointment Par R'
+22:09:32   image: Unsplash photo for 'corporate boardroom meeting' by Aakriti Raina
+22:09:32   PUBLISHED news: Tata Trusts Dispute: Neville Tata Ki Board Appointment Par Regulator Ne Maange Saare Records  -> 2026-12-30-2209-tata-trusts-neville-tata-appointment-records-charity-commissioner.json (products: 0, sensitive: True)
+22:09:32 done: 1 published, 1 tried
