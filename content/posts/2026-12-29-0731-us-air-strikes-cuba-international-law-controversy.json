@@ -69,5 +69,18 @@
   "also_reported_by": [
     "Hindustan Times"
   ],
-  "proofread": true
+  "proofread": true,
+  "updates": [
+    {
+      "time": "30 Dec, 09:36 AM IST",
+      "text": "Donald Trump ne bataya hai ki US Secretary of State Marco Rubio Cuba ke sath ghanto baatcheet kar rahe hain taaki US ki shartein maani ja sakein. Ye baatcheet 'Shield of the Americas' coalition ke Latin American leaders ki meeting ke dauran hui.",
+      "source": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+    },
+    {
+      "time": "30 Dec, 09:36 AM IST",
+      "text": "Mexican government official ne kaha hai ki Mexico Cuba ke saath apni purani diplomacy ke chalaye refuge dene ke liye taiyar hai aur aane wale kisi bhi byakti ko hamesha asylum offer karta hai.",
+      "source": "https://www.thehindu.com/news/international/mexico-would-consider-refuge-for-cuban-officials-sources-say/article71871132.ece"
+    }
+  ],
+  "updated": "2026-12-30T09:36:16+05:30"
 }

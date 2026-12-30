@@ -1,54 +1,64 @@
-07:00:48 feed ok   The Hindu (india): 40 recent items
-07:00:48 feed ok   Times of India (india): 28 recent items
-07:00:48 feed ok   Hindustan Times (india): 17 recent items
-07:00:49 feed ok   NDTV (india): 20 recent items
-07:00:49 feed ok   India Today (india): 32 recent items
-07:00:49 feed ok   BBC News (world): 14 recent items
-07:00:49 feed ok   The Hindu (world): 22 recent items
-07:00:50 feed ok   Al Jazeera (world): 25 recent items
-07:00:50 feed ok   Hindustan Times (world): 34 recent items
-07:00:50 feed ok   BBC News (world): 2 recent items
-07:00:50 feed ok   Gadgets 360 (tech): 5 recent items
-07:00:50 feed ok   The Hindu (tech): 2 recent items
-07:00:50 feed ok   Hindustan Times (tech): 1 recent items
-07:00:50 feed ok   Mint (tech): 3 recent items
-07:00:51 feed ok   BBC News (tech): 2 recent items
-07:00:51 feed ok   Mint (business): 14 recent items
-07:00:51 feed ok   Economic Times (business): 21 recent items
-07:00:51 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:00:51 feed ok   BBC News (business): 2 recent items
-07:00:52 feed ok   ESPNcricinfo (sports): 9 recent items
-07:00:52 feed ok   The Hindu (sports): 12 recent items
-07:00:52 feed ok   Times of India (sports): 12 recent items
-07:00:52 feed ok   Hindustan Times (sports): 5 recent items
-07:00:52 feed ok   The Hindu (entertainment): 0 recent items
-07:00:52 feed ok   Hindustan Times (entertainment): 8 recent items
-07:00:53 feed ok   NDTV (entertainment): 3 recent items
-07:00:53 feed ok   Times of India (entertainment): 19 recent items
-07:00:53 feed ok   News18 (entertainment): 9 recent items
-07:00:54 feed ok   ET Auto (auto): 0 recent items
-07:00:55 feed ok   Rushlane (auto): 0 recent items
-07:00:55 feed ok   CarToq (auto): 5 recent items
-07:00:55 feed ok   Gaadiwaadi (auto): 0 recent items
-07:00:55 feed ok   Hindustan Times (viral): 3 recent items
-07:00:56 feed ok   NDTV (viral): 2 recent items
-07:00:56 feed ok   News18 (viral): 5 recent items
-07:00:56 feed ok   The Better India (viral): 0 recent items
-07:00:56 collected 416 items from 36 feeds
-07:01:01   vision: OK  (Election Commission of India parade float) for 'Jharkhand SIR Voter List Kya Hai? Name Deletions Aur Revisio'
-07:01:02   vision: OK  (Twinkle Khanna) for 'Twinkle Khanna Ke Birthday Par Akshay Kumar Ne Share Ki Holi'
-07:01:06 proofread backfill error: 'sections'
-07:01:06 auction stories first: 1
-07:01:06 category queue (longest waiting first): viral, world, business, sports, auto, entertainment, india
-07:01:06 candidate (1 sources: Hindustan Times): ‘Peak founder mode’: Ryanair CEO Michael O’Leary spotted checking passengers’ boarding passes at airport
-07:01:10 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:01:37   draft too short (259 words) - asking for a fuller version
-07:01:40 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-07:03:40 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-07:03:46   embeds: https://twitter.com/ryan_morr/status/2137916750985314438
-07:03:47   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-07:03:48   vision: OK  (Ryanair CEO Michael O'Leary sitting on stage) for 'Ryanair CEO Michael O'Leary Airport Par Check Karte Dikh Boa'
-07:03:48   image: Wikimedia Commons photo of 'Michael O'Leary' (CC BY 2.0) by World Travel & Tourism Council
-07:03:48   PUBLISHED news: Ryanair CEO Michael O'Leary Airport Par Check Karte Dikh Boarding Pass, Photo Viral  -> 2026-12-30-0703-ryanair-ceo-michael-oleary-checking-boarding-passes.json (products: 0, sensitive: False)
-07:03:48 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-07:03:48 done: 1 published, 1 tried
+09:30:58 feed ok   The Hindu (india): 40 recent items
+09:30:58 feed ok   Times of India (india): 36 recent items
+09:30:58 feed ok   Hindustan Times (india): 24 recent items
+09:30:59 feed ok   NDTV (india): 20 recent items
+09:30:59 feed ok   India Today (india): 28 recent items
+09:30:59 feed ok   BBC News (world): 12 recent items
+09:30:59 feed ok   The Hindu (world): 24 recent items
+09:30:59 feed ok   Al Jazeera (world): 25 recent items
+09:30:59 feed ok   Hindustan Times (world): 40 recent items
+09:31:00 feed ok   BBC News (world): 2 recent items
+09:31:00 feed ok   Gadgets 360 (tech): 6 recent items
+09:31:00 feed ok   The Hindu (tech): 2 recent items
+09:31:00 feed ok   Hindustan Times (tech): 1 recent items
+09:31:00 feed ok   Mint (tech): 2 recent items
+09:31:00 feed ok   BBC News (tech): 2 recent items
+09:31:01 feed ok   Mint (business): 14 recent items
+09:31:01 feed ok   Economic Times (business): 21 recent items
+09:31:01 feed ok   The Hindu BusinessLine (business): 33 recent items
+09:31:01 feed ok   BBC News (business): 3 recent items
+09:31:02 feed ok   ESPNcricinfo (sports): 8 recent items
+09:31:02 feed ok   The Hindu (sports): 12 recent items
+09:31:02 feed ok   Times of India (sports): 14 recent items
+09:31:02 feed ok   Hindustan Times (sports): 7 recent items
+09:31:02 feed ok   The Hindu (entertainment): 0 recent items
+09:31:02 feed ok   Hindustan Times (entertainment): 9 recent items
+09:31:02 feed ok   NDTV (entertainment): 4 recent items
+09:31:02 feed ok   Times of India (entertainment): 20 recent items
+09:31:03 feed ok   News18 (entertainment): 7 recent items
+09:31:03 feed ok   ET Auto (auto): 0 recent items
+09:31:04 feed ok   Rushlane (auto): 2 recent items
+09:31:04 feed ok   CarToq (auto): 4 recent items
+09:31:04 feed ok   Gaadiwaadi (auto): 1 recent items
+09:31:04 feed ok   Hindustan Times (viral): 4 recent items
+09:31:05 feed ok   NDTV (viral): 0 recent items
+09:31:05 feed ok   News18 (viral): 0 recent items
+09:31:06 feed ok   The Better India (viral): 1 recent items
+09:31:06 collected 428 items from 36 feeds
+09:31:09   vision: OK  (Michael O'Leary sitting on a stage) for 'Ryanair CEO Michael O'Leary Airport Par Check Karte Dikh Boa'
+09:31:12 proofread backfill error: 'sections'
+09:31:12 category queue (longest waiting first): world, business, sports, auto, entertainment, india, viral
+09:31:13 candidate (5 sources: Economic Times, Hindustan Times, NDTV, The Hindu, Times of India): Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway
+09:31:24 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:31:49   rejected (news): missing field why_it_matters
+09:31:50 candidate (3 sources: Hindustan Times, Mint, The Hindu): Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge
+09:31:54 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:32:41   rejected (news): missing field why_it_matters
+09:32:41 candidate (2 sources: Hindustan Times, Mint): AI-assisted cyberattacks hit Wyoming government systems; state becomes fourth in US to declare emergency
+09:33:56 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:34:31   draft too short (357 words) - asking for a fuller version
+09:35:12 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:36:07   rejected (news): contains Devanagari (should be Roman Hinglish)
+09:36:14 SAME STORY as nithin-kamath-calls-phuket-chaotic — no new post (update added)
+09:36:15 SAME STORY as us-air-strikes-cuba-international-law-controversy — no new post (update added)
+09:36:16 SAME STORY as us-air-strikes-cuba-international-law-controversy — no new post (update added)
+09:36:16 candidate (2 sources: Hindustan Times, The Hindu): North Korea stole record $7 billion in cryptocurrency in 2026: Seoul
+09:37:19 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:37:58   draft too short (310 words) - asking for a fuller version
+09:38:00 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:39:20   pib: 0 press releases in feed (HTTP 403, 389 bytes)
+09:39:28   vision: OK  (Binance branded t-shirt and tote bag) for 'North Korea Ne 2026 Mein Churaye $7 Billion Ke Crypto, South'
+09:39:28   image: Wikimedia Commons photo of 'Binance' (CC BY-SA 4.0) by Bretwa
+09:39:28   PUBLISHED news: North Korea Ne 2026 Mein Churaye $7 Billion Ke Crypto, South Korea Ne Jari Ki Report  -> 2026-12-30-0939-north-korea-stole-7-billion-cryptocurrency-2026-south-korea-report.json (products: 0, sensitive: True)
+09:39:28 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+09:39:28 done: 1 published, 4 tried

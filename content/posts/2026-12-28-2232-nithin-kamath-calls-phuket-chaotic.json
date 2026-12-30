@@ -110,5 +110,13 @@
   "image_verified": true,
   "image_checked": true,
   "vision_checked": true,
-  "proofread": true
+  "proofread": true,
+  "updates": [
+    {
+      "time": "30 Dec, 09:36 AM IST",
+      "text": "Treasury secretary Bessent ne ek video share kiya hai jisme US intervention ke baad Phuket airport par stranded IRGC members check-in counter par staff ke sath bahas karte dikh rahe hain.",
+      "source": "https://www.hindustantimes.com/world-news/us-targets-irans-vacationing-irgc-members-thailand-phuket-grounds-flights-expect-this-to-happen-101798598076279.html"
+    }
+  ],
+  "updated": "2026-12-30T09:36:14+05:30"
 }
