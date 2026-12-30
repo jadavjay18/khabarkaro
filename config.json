@@ -10,15 +10,51 @@
   "ga_measurement_id": "G-4MVPNS6DB2",
   "posts_per_category_section": 3,
   "categories": [
-    {"slug": "india", "name": "India", "color": "#7C2D12"},
-    {"slug": "world", "name": "World", "color": "#1E3A8A"},
-    {"slug": "tech", "name": "Tech", "color": "#1F2937"},
-    {"slug": "business", "name": "Business", "color": "#065F46"},
-    {"slug": "sports", "name": "Sports", "color": "#9A3412"},
-    {"slug": "entertainment", "name": "Entertainment", "color": "#581C87"},
-    {"slug": "auto", "name": "Auto", "color": "#334155"},
-    {"slug": "viral", "name": "Viral", "color": "#9D174D"},
-    {"slug": "guides", "name": "Guides", "color": "#0F766E"}
+    {
+      "slug": "india",
+      "name": "India",
+      "color": "#7C2D12"
+    },
+    {
+      "slug": "world",
+      "name": "World",
+      "color": "#1E3A8A"
+    },
+    {
+      "slug": "tech",
+      "name": "Tech",
+      "color": "#1F2937"
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "color": "#065F46"
+    },
+    {
+      "slug": "sports",
+      "name": "Sports",
+      "color": "#9A3412"
+    },
+    {
+      "slug": "entertainment",
+      "name": "Entertainment",
+      "color": "#581C87"
+    },
+    {
+      "slug": "auto",
+      "name": "Auto",
+      "color": "#334155"
+    },
+    {
+      "slug": "viral",
+      "name": "Viral",
+      "color": "#9D174D"
+    },
+    {
+      "slug": "guides",
+      "name": "Guides",
+      "color": "#0F766E"
+    }
   ],
   "super_deals_india": {
     "name": "Super Deals India",
@@ -30,9 +66,9 @@
   "social": {
     "Telegram": "https://t.me/Khabar_Karo",
     "WhatsApp": "https://whatsapp.com/channel/0029Val7IHlAO7R92p4MWu3w",
-    "Instagram": "",
-    "Facebook": "",
-    "YouTube": "",
+    "Instagram": "https://www.instagram.com/khabarkaronews/",
+    "Facebook": "https://www.facebook.com/KhabarkaroNews/",
+    "YouTube": "https://www.youtube.com/@KhabarKaroNews",
     "X": "",
     "LinkedIn": ""
   },
@@ -43,38 +79,121 @@
     "amazon_selftest": false,
     "posts_per_run": 1,
     "min_sources": 2,
-    "min_sources_by_category": {"entertainment": 1, "auto": 1, "viral": 1},
+    "min_sources_by_category": {
+      "entertainment": 1,
+      "auto": 1,
+      "viral": 1
+    },
     "breaking_min_sources": 7,
     "tragedy_min_sources": 5,
     "max_tragedy_posts_per_day": 1,
     "max_age_hours": 12,
     "max_candidates_per_run": 6,
     "min_source_chars": 700,
-    "vision_models": ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"],
-    "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"],
+    "vision_models": [
+      "gemini-3.5-flash-lite",
+      "gemini-flash-lite-latest",
+      "gemini-flash-latest"
+    ],
+    "gemini_models": [
+      "gemini-3.8-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-flash-latest"
+    ],
     "amazon_tag": "khabarkaro-21",
-    "posting_hours_ist": [7, 23],
+    "posting_hours_ist": [
+      7,
+      23
+    ],
     "howto_every_hours": 24,
     "min_hours_between_posts": 2,
     "explainer_every_hours": 20,
-    "explainer_categories": ["business", "tech", "india", "auto", "sports", "world"],
+    "explainer_categories": [
+      "business",
+      "tech",
+      "india",
+      "auto",
+      "sports",
+      "world"
+    ],
     "guide_every_hours": 48,
     "guide_topics": [
-      {"name": "wireless earbuds", "keyword": "wireless earbuds bluetooth", "category": "tech"},
-      {"name": "power bank", "keyword": "power bank fast charging", "category": "tech"},
-      {"name": "smartwatch", "keyword": "smartwatch bluetooth calling", "category": "tech"},
-      {"name": "bluetooth speaker", "keyword": "portable bluetooth speaker", "category": "tech"},
-      {"name": "air fryer", "keyword": "air fryer", "category": "viral"},
-      {"name": "beard trimmer", "keyword": "beard trimmer men", "category": "viral"},
-      {"name": "neckband earphones", "keyword": "bluetooth neckband", "category": "tech"},
-      {"name": "car dash cam", "keyword": "car dash camera", "category": "auto"},
-      {"name": "electric kettle", "keyword": "electric kettle", "category": "viral"},
-      {"name": "wifi router", "keyword": "wifi router dual band", "category": "tech"},
-      {"name": "mixer grinder", "keyword": "mixer grinder", "category": "viral"},
-      {"name": "bike helmet", "keyword": "full face helmet ISI", "category": "auto"},
-      {"name": "gaming mouse", "keyword": "gaming mouse rgb", "category": "tech"},
-      {"name": "hair dryer", "keyword": "hair dryer", "category": "viral"},
-      {"name": "cricket bat", "keyword": "kashmir willow cricket bat", "category": "sports"}
+      {
+        "name": "wireless earbuds",
+        "keyword": "wireless earbuds bluetooth",
+        "category": "tech"
+      },
+      {
+        "name": "power bank",
+        "keyword": "power bank fast charging",
+        "category": "tech"
+      },
+      {
+        "name": "smartwatch",
+        "keyword": "smartwatch bluetooth calling",
+        "category": "tech"
+      },
+      {
+        "name": "bluetooth speaker",
+        "keyword": "portable bluetooth speaker",
+        "category": "tech"
+      },
+      {
+        "name": "air fryer",
+        "keyword": "air fryer",
+        "category": "viral"
+      },
+      {
+        "name": "beard trimmer",
+        "keyword": "beard trimmer men",
+        "category": "viral"
+      },
+      {
+        "name": "neckband earphones",
+        "keyword": "bluetooth neckband",
+        "category": "tech"
+      },
+      {
+        "name": "car dash cam",
+        "keyword": "car dash camera",
+        "category": "auto"
+      },
+      {
+        "name": "electric kettle",
+        "keyword": "electric kettle",
+        "category": "viral"
+      },
+      {
+        "name": "wifi router",
+        "keyword": "wifi router dual band",
+        "category": "tech"
+      },
+      {
+        "name": "mixer grinder",
+        "keyword": "mixer grinder",
+        "category": "viral"
+      },
+      {
+        "name": "bike helmet",
+        "keyword": "full face helmet ISI",
+        "category": "auto"
+      },
+      {
+        "name": "gaming mouse",
+        "keyword": "gaming mouse rgb",
+        "category": "tech"
+      },
+      {
+        "name": "hair dryer",
+        "keyword": "hair dryer",
+        "category": "viral"
+      },
+      {
+        "name": "cricket bat",
+        "keyword": "kashmir willow cricket bat",
+        "category": "sports"
+      }
     ]
   },
   "telegram_channel": "@Khabar_Karo",
