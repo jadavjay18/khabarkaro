@@ -1,67 +1,69 @@
-14:31:00 feed ok   The Hindu (india): 40 recent items
-14:31:00 feed ok   Times of India (india): 38 recent items
-14:31:00 feed ok   Hindustan Times (india): 40 recent items
-14:31:01 feed ok   NDTV (india): 20 recent items
-14:31:01 feed ok   India Today (india): 30 recent items
-14:31:01 feed ok   BBC News (world): 10 recent items
-14:31:01 feed ok   The Hindu (world): 36 recent items
-14:31:01 feed ok   Al Jazeera (world): 25 recent items
-14:31:01 feed ok   Hindustan Times (world): 40 recent items
-14:31:02 feed ok   BBC News (world): 9 recent items
-14:31:02 feed ok   Gadgets 360 (tech): 17 recent items
-14:31:02 feed ok   The Hindu (tech): 9 recent items
-14:31:02 feed ok   Hindustan Times (tech): 0 recent items
-14:31:02 feed ok   Mint (tech): 6 recent items
-14:31:02 feed ok   BBC News (tech): 2 recent items
-14:31:02 feed ok   Mint (business): 8 recent items
-14:31:02 feed ok   Economic Times (business): 35 recent items
-14:31:02 feed ok   The Hindu BusinessLine (business): 40 recent items
-14:31:03 feed ok   BBC News (business): 6 recent items
-14:31:03 feed ok   ESPNcricinfo (sports): 5 recent items
-14:31:03 feed ok   The Hindu (sports): 1 recent items
-14:31:03 feed ok   Times of India (sports): 14 recent items
-14:31:03 feed ok   Hindustan Times (sports): 5 recent items
-14:31:03 feed ok   The Hindu (entertainment): 9 recent items
-14:31:03 feed ok   Hindustan Times (entertainment): 18 recent items
-14:31:04 feed ok   NDTV (entertainment): 18 recent items
-14:31:04 feed ok   Times of India (entertainment): 20 recent items
-14:31:04 feed ok   News18 (entertainment): 20 recent items
-14:31:05 feed ok   ET Auto (auto): 1 recent items
-14:31:06 feed ok   Rushlane (auto): 4 recent items
-14:31:06 feed ok   CarToq (auto): 9 recent items
-14:31:09 feed ok   Gaadiwaadi (auto): 4 recent items
-14:31:09 feed ok   Hindustan Times (viral): 8 recent items
-14:31:09 feed ok   NDTV (viral): 9 recent items
-14:31:09 feed ok   News18 (viral): 15 recent items
-14:31:10 feed ok   The Better India (viral): 2 recent items
-14:31:10 collected 573 items from 36 feeds
-14:31:15   vision: OK  (António Guterres) for 'UN Boss Antonio Guterres Ki Bidayi: Catherine Pollard Bani C'
-14:31:31   proofread title: 'Maatrubhumi Song Row: 'Madirapan' Par Ben Ke Khilaf Salman Khan Ki Yachika Par SC Ka Inkaar' -> 'Maatrubhumi Song Row: 'Madirapan' Par Ban Ke Khilaf Salman Khan Ki Yachika Par SC Ka Inkaar'
-14:31:34   card title: england-batting-order-change-joe-root-south-africa-decider -> Joe Root karenge *No. 3* par batting?
-14:31:35   card title: pv-sindhu-parts-ways-coach-irwansyah -> PV Sindhu aur coach Irwansyah ki *rahein* judaa
-14:32:29   card title: useful-car-accessories-buying-guide -> Gaadi mein lagao sirf *kaam ki* accessories
-14:32:29   card title: sensex-nifty-crude-hormuz-dec2026 -> Hormuz *hamle* ke baad crude oil $91 ke paar
-14:32:30   card title: us-air-strikes-cuba-international-law-controversy -> US aircracks Cuba par, *Congress* mein bawaal
-14:32:31   card title: nithin-kamath-calls-phuket-chaotic -> Phuket ab shaant nahi, *Nithin Kamath* ka dobara na jaane ka elaan
-14:32:32   card title: sheikh-hasina-bangladesh-border-return-explainer -> Sheikh Hasina ki *Bangladesh* lautne ki koshish
-14:32:32   card title: best-wifi-router-india -> Ghar ke liye best *WiFi* router options
-14:32:32 howto: Air fryer kharidne se pehle kya dekhein
-14:32:37 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:37 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:38 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:39 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-14:32:39 gemini: all models busy — waiting 45s and trying once more
-14:35:24 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-14:36:17   vision: NO  (a modern kitchen with an oven) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:18   vision: NO  (tomatoes and kitchen appliances) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:21   vision: NO  (commercial deep fryer in restaurant kitchen) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:22   vision: NO  (A modern kitchen with cabinets and appliances) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:24   vision: NO  (toasters on shelves in a store) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:26   vision: NO  (kitchen with stove and microwave) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:28   vision: NO  (modern kitchen with stove and island) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:30   vision: OK  (display shelf with various kitchen appliances) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-14:36:30   image: Unsplash photo for 'modern air fryer kitchen' by Zoshua Colah
-14:36:30   PUBLISHED howto: Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne Ki Poori Guide -> 2026-12-31-1436-air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide.json
-14:36:30 auction stories first: 1
-14:36:30 category queue (longest waiting first): india, viral, tech, entertainment, business, sports, auto, world
-14:36:30 done: 1 published, 0 tried
+17:00:50 feed ok   The Hindu (india): 40 recent items
+17:00:51 feed ok   Times of India (india): 36 recent items
+17:00:51 feed ok   Hindustan Times (india): 40 recent items
+17:00:51 feed ok   NDTV (india): 20 recent items
+17:00:51 feed ok   India Today (india): 31 recent items
+17:00:51 feed ok   BBC News (world): 12 recent items
+17:00:51 feed ok   The Hindu (world): 37 recent items
+17:00:51 feed ok   Al Jazeera (world): 25 recent items
+17:00:51 feed ok   Hindustan Times (world): 40 recent items
+17:00:52 feed ok   BBC News (world): 9 recent items
+17:00:52 feed ok   Gadgets 360 (tech): 24 recent items
+17:00:52 feed ok   The Hindu (tech): 10 recent items
+17:00:52 feed ok   Hindustan Times (tech): 1 recent items
+17:00:52 feed ok   Mint (tech): 8 recent items
+17:00:52 feed ok   BBC News (tech): 2 recent items
+17:00:52 feed ok   Mint (business): 14 recent items
+17:00:52 feed ok   Economic Times (business): 35 recent items
+17:00:52 feed ok   The Hindu BusinessLine (business): 40 recent items
+17:00:52 feed ok   BBC News (business): 6 recent items
+17:00:53 feed ok   ESPNcricinfo (sports): 5 recent items
+17:00:53 feed ok   The Hindu (sports): 1 recent items
+17:00:53 feed ok   Times of India (sports): 19 recent items
+17:00:53 feed ok   Hindustan Times (sports): 6 recent items
+17:00:53 feed ok   The Hindu (entertainment): 12 recent items
+17:00:53 feed ok   Hindustan Times (entertainment): 26 recent items
+17:00:53 feed ok   NDTV (entertainment): 24 recent items
+17:00:53 feed ok   Times of India (entertainment): 20 recent items
+17:00:54 feed ok   News18 (entertainment): 29 recent items
+17:00:54 feed ok   ET Auto (auto): 1 recent items
+17:00:55 feed ok   Rushlane (auto): 4 recent items
+17:00:55 feed ok   CarToq (auto): 12 recent items
+17:00:58 feed ok   Gaadiwaadi (auto): 7 recent items
+17:00:58 feed ok   Hindustan Times (viral): 13 recent items
+17:00:58 feed ok   NDTV (viral): 11 recent items
+17:00:59 feed ok   News18 (viral): 19 recent items
+17:00:59 feed ok   The Better India (viral): 5 recent items
+17:00:59 collected 644 items from 36 feeds
+17:01:00   amazon: 6 guide products for 'air fryer' (reviews not available)
+17:01:04   vision: OK  (Philips air fryer on white background) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+17:01:04   guide photos: Amazon product photos on 2026-12-31-1436-air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide.json (6 products)
+17:01:38   card title: air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide -> Sahi *Air Fryer* kharidne ki complete guide
+17:01:38   amazon: card for 'air fryer': PHILIPS Air Fryer NA120/00, 4.2 Litre, Large, 100% Food Safe
+17:01:38   evergreen: updated 2026-12-31-1436-air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide.json
+17:01:38 auction stories first: 1
+17:01:38 category queue (longest waiting first): india, viral, tech, entertainment, business, sports, auto, world
+17:01:40 candidate (1 sources: NDTV): Watch: Andhra Police Bids Emotional Farewell To Sniffer Dog Dolly After 11 Years Of Service
+17:01:40   skip: not enough source material (93 chars)
+17:01:40 candidate (3 sources: Hindustan Times, The Hindu BusinessLine, Times of India): Justice (retired) Sharma takes charge as Delimitation Commission chairman amid Opposition criticism
+17:03:41 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:04:21   draft too short (567 words) - asking for a fuller version
+17:06:21 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+17:07:26   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+17:07:27   image: no free Commons photo for 'Parliament of India'
+17:07:29   vision: could not check https://api.openverse.org/v1/images/39092533-3ae6-41f1-85b1-1880d8d32c79/thumb/ — skipped
+17:07:29   vision: could not check https://api.openverse.org/v1/images/5b283b73-8cc9-44a1-968b-c013c579c16e/thumb/ — skipped
+17:07:29   vision: could not check https://api.openverse.org/v1/images/b0b49922-49f6-411b-bba4-6da3eb1d845a/thumb/ — skipped
+17:07:29   vision: could not check https://api.openverse.org/v1/images/3f475ff9-a044-462c-ae73-5f38e2aba043/thumb/ — skipped
+17:07:29   vision: could not check https://api.openverse.org/v1/images/eb67a930-534e-4be0-a5b1-8a7eb635d9ad/thumb/ — skipped
+17:07:29   vision: could not check https://api.openverse.org/v1/images/ce8d6eb2-48ba-429c-aff4-2e63f50c83aa/thumb/ — skipped
+17:07:30   vision: could not check https://api.openverse.org/v1/images/5ae25aaa-0144-4a6a-9a27-703291d1caee/thumb/ — skipped
+17:07:30   vision: could not check https://api.openverse.org/v1/images/ec708b7a-3124-498e-88ac-a7c437447bed/thumb/ — skipped
+17:07:30   image: no free Commons photo for 'Election Commission of India'
+17:07:32   image: no matching Unsplash photo for 'parliament building new delhi election india'
+17:07:33   image: no matching Unsplash photo for 'india parliament delhi'
+17:07:34   image: no free Commons photo for 'Supreme Court of India'
+17:07:34   image: no photo clearly matches — headline card will be used
+17:07:34   PUBLISHED explainer: Delimitation Commission 2026 Kya Hai? Janiye Lok Sabha Seats Aur Mahila Quota Ki Poori Khabar  -> 2026-12-31-1707-delimitation-commission-2026-explained-lok-sabha-seats.json (products: 0, sensitive: True)
+17:07:34 held back 1 death/violence stories (need 5+ sources, max 1 a day)
+17:07:34 done: 1 published, 2 tried

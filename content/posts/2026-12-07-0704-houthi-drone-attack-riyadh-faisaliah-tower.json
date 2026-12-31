@@ -32,5 +32,6 @@
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
   "image_query": "skyscraper night city",
-  "photo_subject": "Al Faisaliah Tower"
+  "photo_subject": "Al Faisaliah Tower",
+  "proofread": true
 }
