@@ -98,105 +98,161 @@ def _wrap_marked(d, words, font, max_w):
     return lines
 
 
-YELLOW = (255, 201, 60)
-BLACK = (10, 10, 12)
+FONTS = Path(__file__).resolve().parent / "fonts"
+RED = (220, 38, 38)
+DARK = (17, 17, 17)
+BRAND = (249, 115, 22)
+
+
+def _f(name, size):
+    from PIL import ImageFont
+    return ImageFont.truetype(str(FONTS / name), size)
+
+
+def _clean(t):
+    return (t or "").replace("₹", "Rs ").replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').strip()
+
+
+def _draw_lines(d, lines, font, y, lh, base, hi, W_):
+    for ln in lines:
+        txt = " ".join(w for w, _ in ln)
+        x = (W_ - d.textlength(txt, font=font)) / 2
+        for i, (w, h) in enumerate(ln):
+            word = w + (" " if i < len(ln) - 1 else "")
+            d.text((x, y), word, font=font, fill=hi if h else base)
+            x += d.textlength(word, font=font)
+        y += lh
+    return y
+
+
+def _fit(d, words, name, sizes, max_w, max_lines):
+    for size in sizes:
+        f = _f(name, size)
+        lines = _wrap_marked(d, words, f, max_w)
+        if len(lines) <= max_lines:
+            return f, lines, size
+    return f, lines[:max_lines], size
 
 
 def make_social_card(p, cfg, out_path):
-    """RVCJ-style news card: photo on top, big bold short line on black below
-    (key words in yellow), thin brand-orange frame, KhabarKaro wordmark."""
+    """News card in the big Indian meme-news layout (our own KhabarKaro brand):
+    orange top band + wordmark badge, BIG condensed uppercase headline (key words red),
+    photo, detail line, black punch strip, orange footer with handle and site."""
     out_path = Path(out_path)
     photo = p.get("image") or ""
-    ct = (p.get("card_title") or "").strip()
-    key = hashlib.md5(f"r1|{p['title']}|{ct}|{p['cat']['name']}|{photo}".encode()).hexdigest()[:10]
+    ct = _clean(p.get("card_title"))
+    key = hashlib.md5(f"r2|{p['title']}|{ct}|{p.get('summary','')}|{photo}".encode()).hexdigest()[:10]
     stamp = out_path.with_suffix(".key")
     if out_path.exists() and stamp.exists() and stamp.read_text() == key:
         return out_path
 
-    frame, pad = 12, 60
-    color = _hex(p["cat"]["color"])
-    img = Image.new("RGB", (W, H), BLACK)
+    img = Image.new("RGB", (W, H), WHITE)
     d = ImageDraw.Draw(img)
+    pad = 48
+    maxw = W - 2 * pad
 
-    # text first (decides how tall the photo can be)
+    # --- headline (top) ---
     if ct:
-        words = _parse_marked(ct)
+        words = [(w.upper(), h) for w, h in _parse_marked(ct)]
     else:
         hi = _highlight_words(p)
-        words = [(w, re.sub(r"\W", "", w).lower() in hi) for w in p["title"].split()]
-    for size in (96, 88, 80, 72, 66, 60, 54, 48):
-        hf = _font("sans", size)
-        lines = _wrap_marked(d, words, hf, W - 2 * pad)
-        if len(lines) <= 4:
-            break
-    lines = lines[:4]
-    lh = int(size * 1.18)
-    footer_h = 110
-    text_h = len(lines) * lh + 70
-    photo_h = H - frame - footer_h - text_h
-    photo_h = max(600, min(860, photo_h))
+        words = [(w.upper(), re.sub(r"\W", "", w).lower() in hi) for w in _clean(p["title"]).split()]
+    hf, hlines, hs = _fit(d, words, "Anton-Regular.ttf", (104, 96, 88, 80, 72, 66, 60, 54), maxw, 3)
+    hlh = int(hs * 1.08)
 
+    # --- detail (below photo): first sentence of the summary ---
+    summ = _clean(p.get("summary"))
+    first = re.split(r"(?<=[.!?])\s", summ)[0] if summ else ""
+    dwords = [(w.upper(), False) for w in first.split()]
+    df, dlines, ds = _fit(d, dwords, "Anton-Regular.ttf", (50, 46, 42, 38), maxw, 3) if dwords else (None, [], 0)
+    if dwords and len(_wrap_marked(d, dwords, df, maxw)) > 3:
+        last = dlines[-1]
+        dlines[-1] = last[:-1] + [(last[-1][0].rstrip(".,") + "…", False)]
+    dlh = int(ds * 1.12)
+
+    # --- punch strip text ---
+    impact = ""
+    for ln in (p.get("why_it_matters") or "").splitlines():
+        ln = re.sub(r"^[\-\*•\s]+", "", ln).strip()
+        if ln:
+            impact = _clean(ln)
+            break
+    strip = ("AAP PAR ASAR: " + impact.upper()) if impact and len(impact) <= 52 else "POORI KHABAR PADHO — LINK IN BIO"
+    sf = _f("Anton-Regular.ttf", 40)
+    while d.textlength(strip, font=sf) > maxw and sf.size > 26:
+        sf = _f("Anton-Regular.ttf", sf.size - 2)
+
+    band, badge_h, footer_h, strip_h = 64, 0, 56, 84
+    head_top = band + 46
+    head_h = len(hlines) * hlh
+    detail_h = (len(dlines) * dlh + 36) if dlines else 0
+    photo_top = head_top + head_h + 24
+    photo_h = H - photo_top - detail_h - strip_h - footer_h - 10
+    photo_h = max(420, photo_h)
+
+    # top band + wordmark badge
+    d.rectangle([0, 0, W, band], fill=BRAND)
+    wf = _font("serif", 40)
+    first_, second_ = cfg["name_first"], cfg["name_second"]
+    bw = d.textlength(first_ + second_, font=wf) + 44
+    bx = (W - bw) / 2
+    d.rounded_rectangle([bx, band - 34, bx + bw, band + 30], radius=12, fill=WHITE, outline=BRAND, width=4)
+    d.text((bx + 22, band - 2), first_, font=wf, fill=DARK, anchor="lm")
+    d.text((bx + 22 + d.textlength(first_, font=wf), band - 2), second_, font=wf, fill=BRAND, anchor="lm")
+    # category tag, small, top-left of headline area
+    cf = _f("Inter-Bold.ttf", 20)
+    cat = p["cat"]["name"].upper()
+    d.text((pad - 8, band + 20), cat, font=cf, fill=_hex(p["cat"]["color"]), anchor="lm")
+
+    # headline
+    _draw_lines(d, hlines, hf, head_top, hlh, DARK, RED, W)
+
+    # photo
     bg = None
     if photo:
         try:
-            src = _load_photo(photo)
-            bg = _cover(src, W - 2 * frame, photo_h, focal.focal(photo) or focal.DEFAULT)
+            bg = _cover(_load_photo(photo), W, photo_h, focal.focal(photo) or focal.DEFAULT)
         except Exception as e:
             print(f"social card photo failed for {p['slug']}: {e}")
     got_photo = bg is not None
-    if bg is None:  # tragedy / no photo: brand colour with soft stripes
-        bg = Image.new("RGB", (W - 2 * frame, photo_h), tuple(int(v * 0.6) for v in color))
+    if bg is None:
+        color = _hex(p["cat"]["color"])
+        bg = Image.new("RGB", (W, photo_h), tuple(int(v * 0.6) for v in color))
         td = ImageDraw.Draw(bg)
         for i in range(-photo_h, W, 110):
             td.line([(i, photo_h), (i + photo_h, 0)], fill=tuple(int(v * 0.7) for v in color), width=34)
-    img.paste(bg, (frame, frame))
-    # soft dark edge at photo bottom so it meets the black panel cleanly
-    edge = 90
-    img.paste(Image.new("RGB", (W - 2 * frame, edge), BLACK), (frame, frame + photo_h - edge), _gradient(edge, 0, 255).crop((0, 0, W - 2 * frame, edge)))
-    d = ImageDraw.Draw(img)
-
-    # chip + credit on the photo
-    chip_font = _font("sans", 28)
-    chip = p["cat"]["name"].upper()
-    cw = d.textlength(chip, font=chip_font)
-    d.rounded_rectangle([frame + 36, frame + 36, frame + 36 + cw + 36, frame + 84], radius=24, fill=color)
-    d.text((frame + 54, frame + 60), chip, font=chip_font, fill=WHITE, anchor="lm")
+    img.paste(bg, (0, photo_top))
     if got_photo:
         name, lic = _credit_parts(p)
         if name or lic:
-            cf = _font("sans", 19, bold=False)
+            crf = _f("Inter-Regular.ttf", 18)
             tail = (" · " + lic) if lic else ""
-            maxw = W - 2 * frame - 120
-            while name and d.textlength("Photo: " + name + tail, font=cf) > maxw and len(name) > 6:
+            while name and d.textlength("Photo: " + name + tail, font=crf) > W - 80 and len(name) > 6:
                 name = name[:-3].rstrip() + "…"
             credit = ("Photo: " + name + tail) if name else ("Photo" + tail)
-            tw = d.textlength(credit, font=cf)
-            x1, y1 = W - frame - 20, frame + photo_h - 20
-            d.rounded_rectangle([x1 - tw - 24, y1 - 32, x1, y1], radius=8, fill=(0, 0, 0))
-            d.text((x1 - 12, y1 - 16), credit, font=cf, fill=(229, 231, 235), anchor="rm")
+            tw = d.textlength(credit, font=crf)
+            x1, y1 = W - 14, photo_top + photo_h - 12
+            d.rounded_rectangle([x1 - tw - 20, y1 - 28, x1, y1], radius=6, fill=(0, 0, 0))
+            d.text((x1 - 10, y1 - 14), credit, font=crf, fill=(229, 231, 235), anchor="rm")
 
-    # big line, centred, key words yellow
-    y = frame + photo_h + 30
-    for ln in lines:
-        txt = " ".join(w for w, _ in ln)
-        x = (W - d.textlength(txt, font=hf)) / 2
-        for i, (w, hl) in enumerate(ln):
-            word = w + (" " if i < len(ln) - 1 else "")
-            d.text((x, y), word, font=hf, fill=YELLOW if hl else WHITE)
-            x += d.textlength(word, font=hf)
-        y += lh
+    # detail
+    y = photo_top + photo_h + 18
+    if dlines:
+        _draw_lines(d, dlines, df, y, dlh, RED, RED, W)
+        y += detail_h - 18
 
-    # footer
-    fy = H - frame - 52
-    wf = _font("serif", 44)
-    first, second = cfg["name_first"], cfg["name_second"]
-    d.text((pad, fy), first, font=wf, fill=WHITE, anchor="lm")
-    d.text((pad + d.textlength(first, font=wf), fy), second, font=wf, fill=ORANGE, anchor="lm")
-    d.text((W - pad, fy), cfg["base_url"].split("//", 1)[-1].strip("/"), font=_font("sans", 25, bold=False),
-           fill=GREY, anchor="rm")
+    # black punch strip
+    sy = H - footer_h - strip_h
+    d.rectangle([0, sy, W, sy + strip_h], fill=DARK)
+    d.text((W / 2, sy + strip_h / 2), strip, font=sf, fill=WHITE, anchor="mm")
 
-    # brand frame
-    d.rectangle([0, 0, W - 1, H - 1], outline=ORANGE, width=frame)
+    # orange footer: handle + site
+    fy = H - footer_h
+    d.rectangle([0, fy, W, H], fill=BRAND)
+    ff = _f("Inter-Bold.ttf", 24)
+    ig = cfg.get("social", {}).get("Instagram", "").rstrip("/").rsplit("/", 1)[-1]
+    d.text((pad, fy + footer_h / 2), ("@" + ig) if ig else "", font=ff, fill=WHITE, anchor="lm")
+    d.text((W - pad, fy + footer_h / 2), cfg["base_url"].split("//", 1)[-1].strip("/"), font=ff, fill=WHITE, anchor="rm")
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "JPEG", quality=90)
