@@ -746,6 +746,11 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
         "photo_subject": (post.get("photo_subject") or "").strip()[:60],
         "words": writer.post_words(post),
     }
+    subs = [s.strip()[:60] for s in (post.get("photo_subjects") or []) if isinstance(s, str) and s.strip()][:3]
+    if subs:  # 2-3 exact Wikipedia titles, specific -> broad (last = place/institution backup photo)
+        rec["photo_subjects"] = subs
+    if isinstance(post.get("verdict"), str) and post["verdict"].strip():  # guides: 'Seedha Faisla' box
+        rec["verdict"] = post["verdict"].strip()
     ct = (post.get("card_title") or "").strip()
     if not ct or len(ct.replace("*", "").split()) > 12:
         try:

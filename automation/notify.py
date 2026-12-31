@@ -83,6 +83,8 @@ def main():
             continue
         url = f"{cfg['base_url']}/post/{slug}/"
         photo = p.get("image") or f"{cfg['base_url']}/cards/{slug}.png"
+        if photo.startswith("/"):  # self-hosted (Pixabay) photos are site-relative: Telegram needs a full URL
+            photo = cfg["base_url"] + photo
         caption = caption_for(p, cfg, url)
         buttons = {"inline_keyboard": [[{"text": "📰 Poori khabar padho", "url": url}],
                                        [{"text": "🛍️ Aaj ki Deals", "url": cfg["super_deals_india"]["telegram"]}]]}

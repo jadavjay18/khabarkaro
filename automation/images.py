@@ -512,7 +512,7 @@ def small(url):
     if "images.unsplash.com" in url:
         return url.split("?")[0] + "?w=480&q=60&fm=jpg"
     if "upload.wikimedia.org" in url and "/thumb/" in url:
-        return re.sub(r"/(\d+)px-", "/480px-", url)
+        return re.sub(r"/(\d+)px-", "/500px-", url)  # Wikimedia serves only standard widths (480 = error)
     return url
 
 
