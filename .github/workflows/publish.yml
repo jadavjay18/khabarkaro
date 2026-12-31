@@ -102,3 +102,8 @@ jobs:
         run: |
           sleep 30
           python -m automation.notify
+      - name: Share new posts on Facebook + Instagram
+        env:
+          KK_META_PAGE_TOKEN: ${{ secrets.KK_META_PAGE_TOKEN }}
+          NEW_POSTS: ${{ needs.build.outputs.new_posts }}
+        run: python -m automation.social
