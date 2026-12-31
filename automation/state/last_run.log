@@ -1,62 +1,67 @@
-12:01:18 feed ok   The Hindu (india): 40 recent items
-12:01:18 feed ok   Times of India (india): 38 recent items
-12:01:18 feed ok   Hindustan Times (india): 40 recent items
-12:01:18 feed ok   NDTV (india): 20 recent items
-12:01:19 feed ok   India Today (india): 30 recent items
-12:01:19 feed ok   BBC News (world): 10 recent items
-12:01:19 feed ok   The Hindu (world): 26 recent items
-12:01:19 feed ok   Al Jazeera (world): 25 recent items
-12:01:19 feed ok   Hindustan Times (world): 40 recent items
-12:01:19 feed ok   BBC News (world): 7 recent items
-12:01:20 feed ok   Gadgets 360 (tech): 7 recent items
-12:01:20 feed ok   The Hindu (tech): 8 recent items
-12:01:20 feed ok   Hindustan Times (tech): 0 recent items
-12:01:20 feed ok   Mint (tech): 4 recent items
-12:01:20 feed ok   BBC News (tech): 2 recent items
-12:01:20 feed ok   Mint (business): 8 recent items
-12:01:20 feed ok   Economic Times (business): 26 recent items
-12:01:20 feed ok   The Hindu BusinessLine (business): 40 recent items
-12:01:20 feed ok   BBC News (business): 3 recent items
-12:01:21 feed ok   ESPNcricinfo (sports): 5 recent items
-12:01:21 feed ok   The Hindu (sports): 5 recent items
-12:01:21 feed ok   Times of India (sports): 11 recent items
-12:01:21 feed ok   Hindustan Times (sports): 6 recent items
-12:01:21 feed ok   The Hindu (entertainment): 5 recent items
-12:01:21 feed ok   Hindustan Times (entertainment): 15 recent items
-12:01:22 feed ok   NDTV (entertainment): 11 recent items
-12:01:22 feed ok   Times of India (entertainment): 20 recent items
-12:01:22 feed ok   News18 (entertainment): 10 recent items
-12:01:22 feed ok   ET Auto (auto): 0 recent items
-12:01:23 feed ok   Rushlane (auto): 0 recent items
-12:01:23 feed ok   CarToq (auto): 7 recent items
-12:01:24 feed ok   Gaadiwaadi (auto): 3 recent items
-12:01:24 feed ok   Hindustan Times (viral): 5 recent items
-12:01:24 feed ok   NDTV (viral): 4 recent items
-12:01:25 feed ok   News18 (viral): 6 recent items
-12:01:25 feed ok   The Better India (viral): 2 recent items
-12:01:25 collected 489 items from 36 feeds
-12:01:30   vision: OK  (gas storage spheres for bio-CNG) for 'Agricultural Waste Se Banega Bio-CNG: Nitin Gadkari Ka 3,000'
-12:01:40 proofread backfill error: 'sections'
-12:01:41   card title: nitin-gadkari-bio-cng-projects-farm-waste-cars -> Kheti Ke Kachre Se Banegi *Bio-CNG*
-12:01:42   card title: tata-trusts-neville-tata-appointment-records-charity-commissioner -> Neville Tata ki appointment ke *records* maange
-12:01:43   card title: emily-in-paris-season-6-review-final-season -> Emily in Paris ka *aakhri* season hua release
-12:01:44   card title: best-mixer-grinder-india -> Best mixer grinder ke *5 options*
-12:01:47   card title: us-defence-report-china-dam-pakistan-support-india-ties -> Pentagon report: China ki *chal* se bigde rishte
-12:01:51   card title: microsoft-ai-ceo-mustafa-suleyman-2027-predictions -> 2027 tak *AI* ho jayegi insaanon se zyada smart
-12:01:54   card title: north-korea-stole-7-billion-cryptocurrency-2026-south-korea-report -> North Korea ne churaye *7 billion* ke crypto
-12:01:55   card title: ryanair-ceo-michael-oleary-checking-boarding-passes -> Ryanair CEO ne khud check kiya *boarding pass*
-12:01:55   card title: jharkhand-final-voter-list-sir-explainer -> Jharkhand *voter list* me lakhs naam delete
-12:01:58   card title: akshay-kumar-wishes-twinkle-khanna-53rd-birthday -> Twinkle ke birthday par Akshay ka *romantic* message
-12:02:01   card title: yokohama-invests-1000-crore-vizag-tyre-plant-expansion -> Vizag Plant Me *₹1,000 Crore* Investment
-12:02:01 howto: all topics written — add more to automation/howto_topics.json
-12:02:01 auction stories first: 1
-12:02:01 category queue (longest waiting first): india, viral, tech, world, entertainment, business, sports, auto
-12:02:02 candidate (2 sources: Al Jazeera, The Hindu): António Guterres wraps up his 10-year tenure as UN Secretary-General
-12:02:52 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:03:06   draft had Devanagari — asking for a Roman Hinglish rewrite
-12:03:34 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-12:04:25   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-12:05:00   vision: OK  (António Guterres smiling in front of UN flag) for 'UN Boss Antonio Guterres Ki Bidayi: Catherine Pollard Bani C'
-12:05:00   image: Wikipedia main photo of 'António Guterres' (CC BY 2.0) by Österreichisches Außenministerium
-12:05:00   PUBLISHED news: UN Boss Antonio Guterres Ki Bidayi: Catherine Pollard Bani Caretaker Secretary-General  -> 2026-12-31-1204-antonio-guterres-ends-tenure-catherine-pollard-caretaker-un-chief.json (products: 0, sensitive: False)
-12:05:00 done: 1 published, 1 tried
+14:31:00 feed ok   The Hindu (india): 40 recent items
+14:31:00 feed ok   Times of India (india): 38 recent items
+14:31:00 feed ok   Hindustan Times (india): 40 recent items
+14:31:01 feed ok   NDTV (india): 20 recent items
+14:31:01 feed ok   India Today (india): 30 recent items
+14:31:01 feed ok   BBC News (world): 10 recent items
+14:31:01 feed ok   The Hindu (world): 36 recent items
+14:31:01 feed ok   Al Jazeera (world): 25 recent items
+14:31:01 feed ok   Hindustan Times (world): 40 recent items
+14:31:02 feed ok   BBC News (world): 9 recent items
+14:31:02 feed ok   Gadgets 360 (tech): 17 recent items
+14:31:02 feed ok   The Hindu (tech): 9 recent items
+14:31:02 feed ok   Hindustan Times (tech): 0 recent items
+14:31:02 feed ok   Mint (tech): 6 recent items
+14:31:02 feed ok   BBC News (tech): 2 recent items
+14:31:02 feed ok   Mint (business): 8 recent items
+14:31:02 feed ok   Economic Times (business): 35 recent items
+14:31:02 feed ok   The Hindu BusinessLine (business): 40 recent items
+14:31:03 feed ok   BBC News (business): 6 recent items
+14:31:03 feed ok   ESPNcricinfo (sports): 5 recent items
+14:31:03 feed ok   The Hindu (sports): 1 recent items
+14:31:03 feed ok   Times of India (sports): 14 recent items
+14:31:03 feed ok   Hindustan Times (sports): 5 recent items
+14:31:03 feed ok   The Hindu (entertainment): 9 recent items
+14:31:03 feed ok   Hindustan Times (entertainment): 18 recent items
+14:31:04 feed ok   NDTV (entertainment): 18 recent items
+14:31:04 feed ok   Times of India (entertainment): 20 recent items
+14:31:04 feed ok   News18 (entertainment): 20 recent items
+14:31:05 feed ok   ET Auto (auto): 1 recent items
+14:31:06 feed ok   Rushlane (auto): 4 recent items
+14:31:06 feed ok   CarToq (auto): 9 recent items
+14:31:09 feed ok   Gaadiwaadi (auto): 4 recent items
+14:31:09 feed ok   Hindustan Times (viral): 8 recent items
+14:31:09 feed ok   NDTV (viral): 9 recent items
+14:31:09 feed ok   News18 (viral): 15 recent items
+14:31:10 feed ok   The Better India (viral): 2 recent items
+14:31:10 collected 573 items from 36 feeds
+14:31:15   vision: OK  (António Guterres) for 'UN Boss Antonio Guterres Ki Bidayi: Catherine Pollard Bani C'
+14:31:31   proofread title: 'Maatrubhumi Song Row: 'Madirapan' Par Ben Ke Khilaf Salman Khan Ki Yachika Par SC Ka Inkaar' -> 'Maatrubhumi Song Row: 'Madirapan' Par Ban Ke Khilaf Salman Khan Ki Yachika Par SC Ka Inkaar'
+14:31:34   card title: england-batting-order-change-joe-root-south-africa-decider -> Joe Root karenge *No. 3* par batting?
+14:31:35   card title: pv-sindhu-parts-ways-coach-irwansyah -> PV Sindhu aur coach Irwansyah ki *rahein* judaa
+14:32:29   card title: useful-car-accessories-buying-guide -> Gaadi mein lagao sirf *kaam ki* accessories
+14:32:29   card title: sensex-nifty-crude-hormuz-dec2026 -> Hormuz *hamle* ke baad crude oil $91 ke paar
+14:32:30   card title: us-air-strikes-cuba-international-law-controversy -> US aircracks Cuba par, *Congress* mein bawaal
+14:32:31   card title: nithin-kamath-calls-phuket-chaotic -> Phuket ab shaant nahi, *Nithin Kamath* ka dobara na jaane ka elaan
+14:32:32   card title: sheikh-hasina-bangladesh-border-return-explainer -> Sheikh Hasina ki *Bangladesh* lautne ki koshish
+14:32:32   card title: best-wifi-router-india -> Ghar ke liye best *WiFi* router options
+14:32:32 howto: Air fryer kharidne se pehle kya dekhein
+14:32:37 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:37 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:38 gemini gemini-3.5-flash-lite attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:39 gemini gemini-flash-latest attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:32:39 gemini: all models busy — waiting 45s and trying once more
+14:35:24 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+14:36:17   vision: NO  (a modern kitchen with an oven) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:18   vision: NO  (tomatoes and kitchen appliances) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:21   vision: NO  (commercial deep fryer in restaurant kitchen) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:22   vision: NO  (A modern kitchen with cabinets and appliances) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:24   vision: NO  (toasters on shelves in a store) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:26   vision: NO  (kitchen with stove and microwave) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:28   vision: NO  (modern kitchen with stove and island) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:30   vision: OK  (display shelf with various kitchen appliances) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
+14:36:30   image: Unsplash photo for 'modern air fryer kitchen' by Zoshua Colah
+14:36:30   PUBLISHED howto: Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne Ki Poori Guide -> 2026-12-31-1436-air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide.json
+14:36:30 auction stories first: 1
+14:36:30 category queue (longest waiting first): india, viral, tech, entertainment, business, sports, auto, world
+14:36:30 done: 1 published, 0 tried

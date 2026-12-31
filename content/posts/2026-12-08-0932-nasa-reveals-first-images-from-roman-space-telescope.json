@@ -61,5 +61,6 @@
     "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }
