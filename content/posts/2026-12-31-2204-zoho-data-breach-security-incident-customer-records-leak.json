@@ -1,0 +1,94 @@
+{
+  "type": "news",
+  "slug": "zoho-data-breach-security-incident-customer-records-leak",
+  "title": "Zoho Mein Data Breach: Customer Details Leak, Company Ne Phishing Alert Jaari Kiya",
+  "summary": "Zoho ke do employees social engineering attack ka shikar bane, jisse customer contact aur billing records leak hue. Passwords aur core app data safe hain.",
+  "category": "tech",
+  "date": "2026-12-31T22:04:55+05:30",
+  "key_points": [
+    "Do employee accounts compromise hone se Zoho ke internal customer records copy hue",
+    "Customer ke naam, email, phone number, invoices aur subscription details leak hone ki aashanka",
+    "Passwords, bank account details aur Zoho apps ke andar store files bilkul safe hain",
+    "Zoho ne genuine invoices ke naam par aane wale fake emails aur phishing se bachne ki warning di"
+  ],
+  "sections": [
+    {
+      "heading": "Zoho Ke Internal System Mein Breach: Kaise Hua Yeh Attack?",
+      "paragraphs": [
+        "Indian software company Zoho Corporation ne ek security notice jaari karke apne internal customer records system mein breach ki pushti ki hai. Company ne social media platform X par post share karke bataya ki yeh attack seedhe unke core software par nahi, balki unke do employees ke work accounts ke zariye hua.",
+        "Dono employees ek social engineering attack ka shikar bane the, jisse attackers ko unke official work accounts ka access mil gaya. Iske baad attackers ne un compromised accounts mein se ek account ka istemal karke Zoho ke internal customer records system se zaroori information copy kar li.",
+        "Incident ki pehchan hote hi Zoho ne foran kadam uthaye. Company ne unauthorized access ko poori tarah block kar diya aur dono compromised employee accounts ko secure kar liya hai. Filhaal company is mamle ki gehri investigation kar rahi hai, doosri suspicious activities par nazar rakh rahi hai aur jahan zaroorat hai wahan cyber authorities ko bhi report kar rahi hai."
+      ]
+    },
+    {
+      "heading": "Kaun Sa Data Chori Hua Aur Kya Poori Tarah Safe Raha?",
+      "paragraphs": [
+        "Zoho ke mutabiq, attackers ne unke customer records system se kafi personal aur commercial data copy kiya hai. Halanki, company ne customers ko bharosa diya hai ki unke core passwords aur applications ke andar store business files par koi aanch nahi aayi hai.",
+        "Leak hue records mein yeh saari customer details shamil ho sakti hain:",
+        "- Customers ke poore naam, job titles, email addresses aur phone numbers\n- Companies ke naam aur unke official registered address\n- Active subscriptions, renewal dates, contracts, payment records aur billing invoices\n- Sales aur support team ke saath customers ki hui purani conversations ke records",
+        "Zoho ne saaf kiya hai ki user accounts ki security se judi critical details poori tarah safe hain:",
+        "- Kisi bhi user ke passwords, password hashes aur authentication tokens leak nahi hue hain\n- Payment card numbers aur bank account details system mein safe hain\n- Zoho applications ke andar users ka store kiya gaya confidential files aur main business data bilkul unaffected hai"
+      ]
+    },
+    {
+      "heading": "Phishing Aur Fake Invoices Ka Khatra: Zoho Ki Security Advisory",
+      "paragraphs": [
+        "Bhale hi passwords safe hain, lekin chori hui invoice aur subscription details cyber criminals ke liye bohot faydemand ho sakti hain. Attackers in real details ka sahara lekar aisi fake emails taiyar kar sakte hain jo bilkul asli dikhein. Misal ke taur par, koi fraudster khud ko Zoho ka representative ya koi vendor bata kar aapke genuine renewal date ya invoice number ka hawala de sakta hai aur paise kisi doosre account mein transfer karne ko keh sakta hai.",
+        "Is bade risk ko dekhte hue Zoho ne sabhi business customers aur users ke liye ek zaroori guide jaari ki hai:",
+        "- Kisi bhi payment request ya bank account badalne ke message ko Zoho ke official channels se cross-check karein\n- Apni finance team aur Zoho accounts manage karne wale staff ko is scam ke baare mein turant alert karein\n- Zoho kabhi bhi phone call ya email par password, OTP (one-time code) ya backup code nahi mangta\n- Aise kisi bhi sign-in attempt ko approve na karein jo aapne khud shuru na kiya ho\n- Zoho kabhi bhi personal accounts, cryptocurrency ya gift cards ke zariye payment ki maang nahi karta"
+      ]
+    },
+    {
+      "heading": "Google Search Mein Bada Jump Aur Ansuljhe Sawaal",
+      "paragraphs": [
+        "Jaise hi 31 December ko Zoho ne security notice jaari kiya, internet par company ko lekar search interest bohot tezi se badha. Google Trends ke data ke mutabiq, India mein chaar ghante ke dauran 'Zoho' ki search pichle din ke muqable 40% tak badh gayi. Yeh search spike subah 10 baje ke thik baad peak par pahuncha aur dopahar tak kafi high bana raha.",
+        "PTI ki report ke mutabiq, Zoho ne abhi tak yeh saaf nahi kiya hai ki yeh security breach kis tareekh ko shuru hua tha aur isse kul kitne users ya business accounts prabhavit hue hain. Saath hi, is social engineering attack ke peeche kis cyber group ka haath tha, iska khulasa bhi abhi nahi hua hai.",
+        "Zoho ka kehna hai ki unki technical investigation abhi jari hai aur wo aage zaroorat padne par naye updates share karenge. Sath hi, jin specific customers ka data expose hua hai, company unhe alag se directly contact karke information de rahi hai."
+      ]
+    }
+  ],
+  "why_it_matters": "- Agar aapki company Zoho tools use karti hai, to billing ya subscription renewal se judi aane wali kisi bhi email ko bina verify kiye payment na karein\n- Finance aur accounts team ko alert karein ki bank account details badalne wali kisi bhi request par turant bharosa na karein",
+  "faq": [
+    {
+      "q": "Kya Zoho data breach mein mera password ya credit card leak hua hai?",
+      "a": "Nahi, Zoho ke mutabiq passwords, password hashes, authentication tokens, payment card numbers aur bank account details bilkul safe hain."
+    },
+    {
+      "q": "Zoho breach mein attackers ke paas kaun si information chali gayi hai?",
+      "a": "Attackers ne customer ke naam, email, phone number, company address, subscription renewal dates, invoices, contracts aur sales-support chat records copy kar liye hain."
+    },
+    {
+      "q": "Zoho customers ko cyber fraud se bachne ke liye kya karna chahiye?",
+      "a": "Kisi bhi payment ya invoice update ko Zoho ke official support channel se check karein, finance team ko alert karein, aur OTP ya password kisi ke sath share na karein."
+    }
+  ],
+  "products": [],
+  "sensitive": true,
+  "generated_by": "gemini-3.8-flash",
+  "image_query": "cybersecurity server computer",
+  "photo_subject": "Zoho Corporation",
+  "photo_subjects": [
+    "Zoho Corporation",
+    "Social engineering (security)",
+    "India"
+  ],
+  "proofread": true,
+  "card_title": "Zoho ke internal system mein *security breach*, customer data expose",
+  "source": {
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com/trending/zoho-says-customer-names-email-ids-phone-numbers-may-have-been-exposed-in-security-breach-app-data-unaffected-101798695950569.html"
+  },
+  "also_reported_by": [
+    "The Hindu"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Zoho_headquarters_in_chennai.jpg/1280px-Zoho_headquarters_in_chennai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Zoho Corporation",
+  "image_credit": {
+    "name": "Samueljjohn",
+    "url": "https://commons.wikimedia.org/wiki/File:Zoho_headquarters_in_chennai.jpg",
+    "site": "Wikimedia Commons, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org"
+  },
+  "image_verified": true,
+  "image_checked": true
+}

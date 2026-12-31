@@ -1,53 +1,50 @@
-19:31:02 feed ok   The Hindu (india): 40 recent items
-19:31:02 feed ok   Times of India (india): 38 recent items
-19:31:02 feed ok   Hindustan Times (india): 40 recent items
-19:31:02 feed ok   NDTV (india): 20 recent items
-19:31:02 feed ok   India Today (india): 32 recent items
-19:31:02 feed ok   BBC News (world): 11 recent items
-19:31:02 feed ok   The Hindu (world): 34 recent items
-19:31:02 feed ok   Al Jazeera (world): 25 recent items
-19:31:02 feed ok   Hindustan Times (world): 40 recent items
-19:31:02 feed ok   BBC News (world): 8 recent items
-19:31:03 feed ok   Gadgets 360 (tech): 28 recent items
-19:31:03 feed ok   The Hindu (tech): 10 recent items
-19:31:03 feed ok   Hindustan Times (tech): 2 recent items
-19:31:03 feed ok   Mint (tech): 9 recent items
-19:31:03 feed ok   BBC News (tech): 1 recent items
-19:31:03 feed ok   Mint (business): 17 recent items
-19:31:03 feed ok   Economic Times (business): 37 recent items
-19:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:03 feed ok   BBC News (business): 5 recent items
-19:31:04 feed ok   ESPNcricinfo (sports): 6 recent items
-19:31:04 feed ok   The Hindu (sports): 4 recent items
-19:31:04 feed ok   Times of India (sports): 19 recent items
-19:31:04 feed ok   Hindustan Times (sports): 5 recent items
-19:31:04 feed ok   The Hindu (entertainment): 13 recent items
-19:31:04 feed ok   Hindustan Times (entertainment): 26 recent items
-19:31:05 feed ok   NDTV (entertainment): 34 recent items
-19:31:05 feed ok   Times of India (entertainment): 20 recent items
-19:31:06 feed ok   News18 (entertainment): 35 recent items
-19:31:06 feed ok   ET Auto (auto): 1 recent items
-19:31:07 feed ok   Rushlane (auto): 5 recent items
-19:31:07 feed ok   CarToq (auto): 12 recent items
-19:31:07 feed ok   Gaadiwaadi (auto): 7 recent items
-19:31:07 feed ok   Hindustan Times (viral): 14 recent items
-19:31:08 feed ok   NDTV (viral): 17 recent items
-19:31:08 feed ok   News18 (viral): 26 recent items
-19:31:09 feed ok   The Better India (viral): 5 recent items
-19:31:09 collected 686 items from 36 feeds
-19:31:23 auction stories first: 1
-19:31:23 category queue (longest waiting first): viral, tech, entertainment, business, sports, auto, world, india
-19:31:23 candidate (2 sources: NDTV, News18): 'Happy Retirement Dolly': Andhra Police Honour Sniffer Dog With Farewell After 11 Years Of Service, Video Wins Hearts Online
-19:31:28 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:32:30   rejected (news): missing field why_it_matters
-19:32:30 candidate (4 sources: Economic Times, NDTV, The Hindu, Times of India): Happy New Year 2027: Best Wishes And Messages To Share With Colleagues
-19:34:31 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-19:35:24   draft too short (448 words) - asking for a fuller version
-19:35:54   amazon: card for 'greeting cards': Happy New Year 2027 Greeting Card
-19:35:55   amazon: card for 'gift hamper': Chocolate Gift Hamper with Dairy Milk Bars, Romansa and PERK
-19:35:55   amazon: card for 'desk calendar': Affirmation Desk Calendar
-19:35:55   pib: 0 press releases in feed (HTTP 403, 387 bytes)
-19:35:58   vision: OK  (new year fireworks display over a town) for 'Happy New Year 2027: Dosto, Family Aur Office Ke Liye Best W'
-19:35:58   image: Wikipedia main photo of 'New Year's Eve' (CC BY-SA 4.0) by Andreas Weith
-19:35:58   PUBLISHED news: Happy New Year 2027: Dosto, Family Aur Office Ke Liye Best Wishes Aur AI Prompts  -> 2026-12-31-1935-happy-new-year-2027-wishes-messages-ai-prompts.json (products: 3, sensitive: False)
-19:35:58 done: 1 published, 2 tried
+22:00:49 feed ok   The Hindu (india): 40 recent items
+22:00:49 feed ok   Times of India (india): 39 recent items
+22:00:49 feed ok   Hindustan Times (india): 40 recent items
+22:00:49 feed ok   NDTV (india): 20 recent items
+22:00:49 feed ok   India Today (india): 37 recent items
+22:00:49 feed ok   BBC News (world): 12 recent items
+22:00:49 feed ok   The Hindu (world): 23 recent items
+22:00:50 feed ok   Al Jazeera (world): 25 recent items
+22:00:50 feed ok   Hindustan Times (world): 38 recent items
+22:00:50 feed ok   BBC News (world): 9 recent items
+22:00:50 feed ok   Gadgets 360 (tech): 23 recent items
+22:00:50 feed ok   The Hindu (tech): 5 recent items
+22:00:50 feed ok   Hindustan Times (tech): 2 recent items
+22:00:50 feed ok   Mint (tech): 9 recent items
+22:00:51 feed ok   BBC News (tech): 1 recent items
+22:00:51 feed ok   Mint (business): 17 recent items
+22:00:51 feed ok   Economic Times (business): 36 recent items
+22:00:51 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:00:51 feed ok   BBC News (business): 6 recent items
+22:00:51 feed ok   ESPNcricinfo (sports): 4 recent items
+22:00:51 feed ok   The Hindu (sports): 5 recent items
+22:00:52 feed ok   Times of India (sports): 18 recent items
+22:00:52 feed ok   Hindustan Times (sports): 3 recent items
+22:00:52 feed ok   The Hindu (entertainment): 11 recent items
+22:00:52 feed ok   Hindustan Times (entertainment): 24 recent items
+22:00:52 feed ok   NDTV (entertainment): 31 recent items
+22:00:52 feed ok   Times of India (entertainment): 20 recent items
+22:00:53 feed ok   News18 (entertainment): 30 recent items
+22:00:53 feed ok   ET Auto (auto): 1 recent items
+22:00:54 feed ok   Rushlane (auto): 4 recent items
+22:00:54 feed ok   CarToq (auto): 10 recent items
+22:00:54 feed ok   Gaadiwaadi (auto): 5 recent items
+22:00:54 feed ok   Hindustan Times (viral): 14 recent items
+22:00:54 feed ok   NDTV (viral): 18 recent items
+22:00:55 feed ok   News18 (viral): 27 recent items
+22:00:56 feed ok   The Better India (viral): 4 recent items
+22:00:56 collected 651 items from 36 feeds
+22:00:58   vision: OK  (new year fireworks over a town) for 'Happy New Year 2027: Dosto, Family Aur Office Ke Liye Best W'
+22:01:27 auction stories first: 1
+22:01:27 category queue (longest waiting first): tech, entertainment, business, auto, world, india, viral
+22:01:31 candidate (2 sources: Gadgets 360, Times of India): Ro Khanna calls for Meta AI chief's removal after leaked ‘humans are so stupid’ remark
+22:01:31   skip: not enough source material (90 chars)
+22:01:34 candidate (2 sources: Hindustan Times, The Hindu): Zoho data breach may have exposed customer names, email IDs and phone numbers, app data unaffected, says company
+22:03:35 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:04:30   draft too short (447 words) - asking for a fuller version
+22:04:56   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+22:05:01   vision: OK  (Zoho company office building) for 'Zoho Mein Data Breach: Customer Details Leak, Company Ne Phi'
+22:05:01   image: Wikipedia main photo of 'Zoho Corporation' (CC BY-SA 4.0) by Samueljjohn
+22:05:01   PUBLISHED news: Zoho Mein Data Breach: Customer Details Leak, Company Ne Phishing Alert Jaari Kiya  -> 2026-12-31-2204-zoho-data-breach-security-incident-customer-records-leak.json (products: 0, sensitive: True)
+22:05:01 done: 1 published, 2 tried
