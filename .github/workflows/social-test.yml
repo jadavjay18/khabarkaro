@@ -1,0 +1,21 @@
+name: Social test post
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Post slug to share on Facebook + Instagram"
+        required: true
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Post one story to Facebook + Instagram (test)
+        env:
+          KK_META_PAGE_TOKEN: ${{ secrets.KK_META_PAGE_TOKEN }}
+          NEW_POSTS: ${{ github.event.inputs.slug }}
+        run: python -m automation.social --test
