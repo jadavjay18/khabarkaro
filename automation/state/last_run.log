@@ -1,69 +1,53 @@
-17:00:50 feed ok   The Hindu (india): 40 recent items
-17:00:51 feed ok   Times of India (india): 36 recent items
-17:00:51 feed ok   Hindustan Times (india): 40 recent items
-17:00:51 feed ok   NDTV (india): 20 recent items
-17:00:51 feed ok   India Today (india): 31 recent items
-17:00:51 feed ok   BBC News (world): 12 recent items
-17:00:51 feed ok   The Hindu (world): 37 recent items
-17:00:51 feed ok   Al Jazeera (world): 25 recent items
-17:00:51 feed ok   Hindustan Times (world): 40 recent items
-17:00:52 feed ok   BBC News (world): 9 recent items
-17:00:52 feed ok   Gadgets 360 (tech): 24 recent items
-17:00:52 feed ok   The Hindu (tech): 10 recent items
-17:00:52 feed ok   Hindustan Times (tech): 1 recent items
-17:00:52 feed ok   Mint (tech): 8 recent items
-17:00:52 feed ok   BBC News (tech): 2 recent items
-17:00:52 feed ok   Mint (business): 14 recent items
-17:00:52 feed ok   Economic Times (business): 35 recent items
-17:00:52 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:00:52 feed ok   BBC News (business): 6 recent items
-17:00:53 feed ok   ESPNcricinfo (sports): 5 recent items
-17:00:53 feed ok   The Hindu (sports): 1 recent items
-17:00:53 feed ok   Times of India (sports): 19 recent items
-17:00:53 feed ok   Hindustan Times (sports): 6 recent items
-17:00:53 feed ok   The Hindu (entertainment): 12 recent items
-17:00:53 feed ok   Hindustan Times (entertainment): 26 recent items
-17:00:53 feed ok   NDTV (entertainment): 24 recent items
-17:00:53 feed ok   Times of India (entertainment): 20 recent items
-17:00:54 feed ok   News18 (entertainment): 29 recent items
-17:00:54 feed ok   ET Auto (auto): 1 recent items
-17:00:55 feed ok   Rushlane (auto): 4 recent items
-17:00:55 feed ok   CarToq (auto): 12 recent items
-17:00:58 feed ok   Gaadiwaadi (auto): 7 recent items
-17:00:58 feed ok   Hindustan Times (viral): 13 recent items
-17:00:58 feed ok   NDTV (viral): 11 recent items
-17:00:59 feed ok   News18 (viral): 19 recent items
-17:00:59 feed ok   The Better India (viral): 5 recent items
-17:00:59 collected 644 items from 36 feeds
-17:01:00   amazon: 6 guide products for 'air fryer' (reviews not available)
-17:01:04   vision: OK  (Philips air fryer on white background) for 'Air Fryer Kharidne Se Pehle Kya Dekhein? Sahi Model Chunne K'
-17:01:04   guide photos: Amazon product photos on 2026-12-31-1436-air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide.json (6 products)
-17:01:38   card title: air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide -> Sahi *Air Fryer* kharidne ki complete guide
-17:01:38   amazon: card for 'air fryer': PHILIPS Air Fryer NA120/00, 4.2 Litre, Large, 100% Food Safe
-17:01:38   evergreen: updated 2026-12-31-1436-air-fryer-kharidne-se-pehle-kya-dekhein-buying-guide.json
-17:01:38 auction stories first: 1
-17:01:38 category queue (longest waiting first): india, viral, tech, entertainment, business, sports, auto, world
-17:01:40 candidate (1 sources: NDTV): Watch: Andhra Police Bids Emotional Farewell To Sniffer Dog Dolly After 11 Years Of Service
-17:01:40   skip: not enough source material (93 chars)
-17:01:40 candidate (3 sources: Hindustan Times, The Hindu BusinessLine, Times of India): Justice (retired) Sharma takes charge as Delimitation Commission chairman amid Opposition criticism
-17:03:41 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:04:21   draft too short (567 words) - asking for a fuller version
-17:06:21 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-17:07:26   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-17:07:27   image: no free Commons photo for 'Parliament of India'
-17:07:29   vision: could not check https://api.openverse.org/v1/images/39092533-3ae6-41f1-85b1-1880d8d32c79/thumb/ — skipped
-17:07:29   vision: could not check https://api.openverse.org/v1/images/5b283b73-8cc9-44a1-968b-c013c579c16e/thumb/ — skipped
-17:07:29   vision: could not check https://api.openverse.org/v1/images/b0b49922-49f6-411b-bba4-6da3eb1d845a/thumb/ — skipped
-17:07:29   vision: could not check https://api.openverse.org/v1/images/3f475ff9-a044-462c-ae73-5f38e2aba043/thumb/ — skipped
-17:07:29   vision: could not check https://api.openverse.org/v1/images/eb67a930-534e-4be0-a5b1-8a7eb635d9ad/thumb/ — skipped
-17:07:29   vision: could not check https://api.openverse.org/v1/images/ce8d6eb2-48ba-429c-aff4-2e63f50c83aa/thumb/ — skipped
-17:07:30   vision: could not check https://api.openverse.org/v1/images/5ae25aaa-0144-4a6a-9a27-703291d1caee/thumb/ — skipped
-17:07:30   vision: could not check https://api.openverse.org/v1/images/ec708b7a-3124-498e-88ac-a7c437447bed/thumb/ — skipped
-17:07:30   image: no free Commons photo for 'Election Commission of India'
-17:07:32   image: no matching Unsplash photo for 'parliament building new delhi election india'
-17:07:33   image: no matching Unsplash photo for 'india parliament delhi'
-17:07:34   image: no free Commons photo for 'Supreme Court of India'
-17:07:34   image: no photo clearly matches — headline card will be used
-17:07:34   PUBLISHED explainer: Delimitation Commission 2026 Kya Hai? Janiye Lok Sabha Seats Aur Mahila Quota Ki Poori Khabar  -> 2026-12-31-1707-delimitation-commission-2026-explained-lok-sabha-seats.json (products: 0, sensitive: True)
-17:07:34 held back 1 death/violence stories (need 5+ sources, max 1 a day)
-17:07:34 done: 1 published, 2 tried
+19:31:02 feed ok   The Hindu (india): 40 recent items
+19:31:02 feed ok   Times of India (india): 38 recent items
+19:31:02 feed ok   Hindustan Times (india): 40 recent items
+19:31:02 feed ok   NDTV (india): 20 recent items
+19:31:02 feed ok   India Today (india): 32 recent items
+19:31:02 feed ok   BBC News (world): 11 recent items
+19:31:02 feed ok   The Hindu (world): 34 recent items
+19:31:02 feed ok   Al Jazeera (world): 25 recent items
+19:31:02 feed ok   Hindustan Times (world): 40 recent items
+19:31:02 feed ok   BBC News (world): 8 recent items
+19:31:03 feed ok   Gadgets 360 (tech): 28 recent items
+19:31:03 feed ok   The Hindu (tech): 10 recent items
+19:31:03 feed ok   Hindustan Times (tech): 2 recent items
+19:31:03 feed ok   Mint (tech): 9 recent items
+19:31:03 feed ok   BBC News (tech): 1 recent items
+19:31:03 feed ok   Mint (business): 17 recent items
+19:31:03 feed ok   Economic Times (business): 37 recent items
+19:31:03 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:31:03 feed ok   BBC News (business): 5 recent items
+19:31:04 feed ok   ESPNcricinfo (sports): 6 recent items
+19:31:04 feed ok   The Hindu (sports): 4 recent items
+19:31:04 feed ok   Times of India (sports): 19 recent items
+19:31:04 feed ok   Hindustan Times (sports): 5 recent items
+19:31:04 feed ok   The Hindu (entertainment): 13 recent items
+19:31:04 feed ok   Hindustan Times (entertainment): 26 recent items
+19:31:05 feed ok   NDTV (entertainment): 34 recent items
+19:31:05 feed ok   Times of India (entertainment): 20 recent items
+19:31:06 feed ok   News18 (entertainment): 35 recent items
+19:31:06 feed ok   ET Auto (auto): 1 recent items
+19:31:07 feed ok   Rushlane (auto): 5 recent items
+19:31:07 feed ok   CarToq (auto): 12 recent items
+19:31:07 feed ok   Gaadiwaadi (auto): 7 recent items
+19:31:07 feed ok   Hindustan Times (viral): 14 recent items
+19:31:08 feed ok   NDTV (viral): 17 recent items
+19:31:08 feed ok   News18 (viral): 26 recent items
+19:31:09 feed ok   The Better India (viral): 5 recent items
+19:31:09 collected 686 items from 36 feeds
+19:31:23 auction stories first: 1
+19:31:23 category queue (longest waiting first): viral, tech, entertainment, business, sports, auto, world, india
+19:31:23 candidate (2 sources: NDTV, News18): 'Happy Retirement Dolly': Andhra Police Honour Sniffer Dog With Farewell After 11 Years Of Service, Video Wins Hearts Online
+19:31:28 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+19:32:30   rejected (news): missing field why_it_matters
+19:32:30 candidate (4 sources: Economic Times, NDTV, The Hindu, Times of India): Happy New Year 2027: Best Wishes And Messages To Share With Colleagues
+19:34:31 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+19:35:24   draft too short (448 words) - asking for a fuller version
+19:35:54   amazon: card for 'greeting cards': Happy New Year 2027 Greeting Card
+19:35:55   amazon: card for 'gift hamper': Chocolate Gift Hamper with Dairy Milk Bars, Romansa and PERK
+19:35:55   amazon: card for 'desk calendar': Affirmation Desk Calendar
+19:35:55   pib: 0 press releases in feed (HTTP 403, 387 bytes)
+19:35:58   vision: OK  (new year fireworks display over a town) for 'Happy New Year 2027: Dosto, Family Aur Office Ke Liye Best W'
+19:35:58   image: Wikipedia main photo of 'New Year's Eve' (CC BY-SA 4.0) by Andreas Weith
+19:35:58   PUBLISHED news: Happy New Year 2027: Dosto, Family Aur Office Ke Liye Best Wishes Aur AI Prompts  -> 2026-12-31-1935-happy-new-year-2027-wishes-messages-ai-prompts.json (products: 3, sensitive: False)
+19:35:58 done: 1 published, 2 tried

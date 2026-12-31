@@ -29,5 +29,6 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "London park ecological area tree path"
+  "image_query": "London park ecological area tree path",
+  "proofread": true
 }
