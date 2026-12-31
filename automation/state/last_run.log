@@ -1,52 +1,54 @@
-07:00:52 feed ok   The Hindu (india): 40 recent items
-07:00:52 feed ok   Times of India (india): 34 recent items
-07:00:53 feed ok   Hindustan Times (india): 20 recent items
-07:00:53 feed ok   NDTV (india): 20 recent items
-07:00:53 feed ok   India Today (india): 30 recent items
-07:00:53 feed ok   BBC News (world): 13 recent items
-07:00:53 feed ok   The Hindu (world): 15 recent items
-07:00:53 feed ok   Al Jazeera (world): 25 recent items
-07:00:54 feed ok   Hindustan Times (world): 29 recent items
-07:00:54 feed ok   BBC News (world): 5 recent items
-07:00:54 feed ok   Gadgets 360 (tech): 2 recent items
-07:00:54 feed ok   The Hindu (tech): 2 recent items
-07:00:54 feed ok   Hindustan Times (tech): 0 recent items
-07:00:54 feed ok   Mint (tech): 2 recent items
-07:00:54 feed ok   BBC News (tech): 2 recent items
-07:00:54 feed ok   Mint (business): 11 recent items
-07:00:54 feed ok   Economic Times (business): 12 recent items
-07:00:55 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:00:55 feed ok   BBC News (business): 3 recent items
-07:00:55 feed ok   ESPNcricinfo (sports): 4 recent items
-07:00:56 feed ok   The Hindu (sports): 6 recent items
-07:00:56 feed ok   Times of India (sports): 9 recent items
-07:00:56 feed ok   Hindustan Times (sports): 1 recent items
-07:00:56 feed ok   The Hindu (entertainment): 3 recent items
-07:00:56 feed ok   Hindustan Times (entertainment): 9 recent items
-07:00:56 feed ok   NDTV (entertainment): 2 recent items
-07:00:56 feed ok   Times of India (entertainment): 19 recent items
-07:00:57 feed ok   News18 (entertainment): 10 recent items
-07:00:57 feed ok   ET Auto (auto): 1 recent items
-07:00:58 feed ok   Rushlane (auto): 1 recent items
-07:00:59 feed ok   CarToq (auto): 4 recent items
-07:00:59 feed ok   Gaadiwaadi (auto): 0 recent items
-07:00:59 feed ok   Hindustan Times (viral): 4 recent items
-07:00:59 feed ok   NDTV (viral): 1 recent items
-07:01:00 feed ok   News18 (viral): 4 recent items
-07:01:01 feed ok   The Better India (viral): 1 recent items
-07:01:01 collected 384 items from 36 feeds
-07:01:09   vision: NO  (an empty modern corporate conference room) for 'Tata Trusts Dispute: Neville Tata Ki Board Appointment Par R'
-07:01:09   image: AI check says wrong photo on 2026-12-30-2209-tata-trusts-neville-tata-appointment-records-charity-commissioner.json — finding a better one
-07:01:12   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-07:01:16   vision: OK  (Ratan Tata and others at Tata Trusts event) for 'Tata Trusts Dispute: Neville Tata Ki Board Appointment Par R'
-07:01:16   image: Wikimedia Commons photo of 'Tata Trusts' (GODL-India) by Ministry of Drinking Water and Sanitation
-07:01:23 proofread backfill error: 'sections'
-07:01:23 category queue (longest waiting first): sports, auto, india, viral, world, entertainment, business
-07:01:24 candidate (2 sources: The Hindu, Times of India): England mull batting order change after thrashing by South Africa
-07:02:54   amazon: card for 'cricket bat': Jaspo SLOG Plastic Tennis Cricket Bat Full Size Bat (34” X 4
-07:02:55   amazon: card for 'leather cricket ball': SG Leather Cricket Ball Shield 20 Red
-07:02:56   amazon: card for 'batting gloves': SSS Sports PVC Dotted Cricket Batting Gloves for Soft Tennis
-07:02:57   vision: OK  (Joe Root holding cricket bat and helmet) for 'England Batting Order Change: Joe Root No. 3 Par Khelenge Ca'
-07:02:57   image: Wikipedia main photo of 'Joe Root' (Public domain) by Dave Morton
-07:02:57   PUBLISHED news: England Batting Order Change: Joe Root No. 3 Par Khelenge Cape Town Test Mein?  -> 2026-12-31-0702-england-batting-order-change-joe-root-south-africa-decider.json (products: 3, sensitive: False)
-07:02:57 done: 1 published, 1 tried
+09:30:56 feed ok   The Hindu (india): 40 recent items
+09:30:56 feed ok   Times of India (india): 38 recent items
+09:30:56 feed ok   Hindustan Times (india): 33 recent items
+09:30:57 feed ok   NDTV (india): 20 recent items
+09:30:57 feed ok   India Today (india): 29 recent items
+09:30:57 feed ok   BBC News (world): 13 recent items
+09:30:57 feed ok   The Hindu (world): 17 recent items
+09:30:58 feed ok   Al Jazeera (world): 25 recent items
+09:30:58 feed ok   Hindustan Times (world): 30 recent items
+09:30:58 feed ok   BBC News (world): 4 recent items
+09:30:58 feed ok   Gadgets 360 (tech): 2 recent items
+09:30:58 feed ok   The Hindu (tech): 2 recent items
+09:30:59 feed ok   Hindustan Times (tech): 0 recent items
+09:30:59 feed ok   Mint (tech): 2 recent items
+09:30:59 feed ok   BBC News (tech): 2 recent items
+09:30:59 feed ok   Mint (business): 11 recent items
+09:30:59 feed ok   Economic Times (business): 16 recent items
+09:30:59 feed ok   The Hindu BusinessLine (business): 37 recent items
+09:31:00 feed ok   BBC News (business): 3 recent items
+09:31:01 feed ok   ESPNcricinfo (sports): 5 recent items
+09:31:01 feed ok   The Hindu (sports): 6 recent items
+09:31:01 feed ok   Times of India (sports): 9 recent items
+09:31:01 feed ok   Hindustan Times (sports): 4 recent items
+09:31:01 feed ok   The Hindu (entertainment): 6 recent items
+09:31:01 feed ok   Hindustan Times (entertainment): 14 recent items
+09:31:01 feed ok   NDTV (entertainment): 4 recent items
+09:31:02 feed ok   Times of India (entertainment): 20 recent items
+09:31:02 feed ok   News18 (entertainment): 8 recent items
+09:31:03 feed ok   ET Auto (auto): 0 recent items
+09:31:04 feed ok   Rushlane (auto): 0 recent items
+09:31:04 feed ok   CarToq (auto): 6 recent items
+09:31:05 feed ok   Gaadiwaadi (auto): 1 recent items
+09:31:05 feed ok   Hindustan Times (viral): 4 recent items
+09:31:05 feed ok   NDTV (viral): 1 recent items
+09:31:06 feed ok   News18 (viral): 4 recent items
+09:31:06 feed ok   The Better India (viral): 1 recent items
+09:31:06 collected 417 items from 36 feeds
+09:31:11   vision: OK  (Joe Root holding a cricket bat) for 'England Batting Order Change: Joe Root No. 3 Par Khelenge Ca'
+09:31:19 proofread backfill error: 'sections'
+09:31:19 howto: Electricity bill kam karne ke aasaan tareeke
+09:32:50 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:34:50 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+09:35:00   howto rejected: too thin (421 words, need 550)
+09:35:00 category queue (longest waiting first): auto, india, viral, world, entertainment, business, sports
+09:35:01 candidate (1 sources: CarToq): Gadkari Wants 3,000 Bio-CNG Projects: Farm Waste To Fuel Future Cars
+09:36:25 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:37:07   amazon: card for 'car microfibre cloth': ShineXPro Microfiber Car Cleaning Cloth - OG Soft 500 GSM Ex
+09:37:07   amazon: card for 'car phone holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
+09:37:08   amazon: card for 'car air freshener': Godrej aer O – Hanging Car Air Freshener – Assorted Pack of 
+09:37:08   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+09:37:11   vision: OK  (gas storage spheres for bio CNG) for 'Agricultural Waste Se Banega Bio-CNG: Nitin Gadkari Ka 3,000'
+09:37:11   image: Wikipedia main photo of 'Compressed natural gas' (CC BY-SA 4.0) by IketaniDaisei
+09:37:11   PUBLISHED news: Agricultural Waste Se Banega Bio-CNG: Nitin Gadkari Ka 3,000 Projects Ka Plan  -> 2026-12-31-0937-nitin-gadkari-bio-cng-projects-farm-waste-cars.json (products: 3, sensitive: False)
+09:37:11 done: 1 published, 1 tried
