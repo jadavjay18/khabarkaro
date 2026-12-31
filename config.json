@@ -197,5 +197,16 @@
     ]
   },
   "telegram_channel": "@Khabar_Karo",
-  "indexnow_key": "10d416bf502e13d5fb02d01d8edc62dc"
+  "indexnow_key": "10d416bf502e13d5fb02d01d8edc62dc",
+  "social_autopost": {
+    "enabled": false,
+    "facebook": true,
+    "instagram": true,
+    "ig_max_per_day": 5,
+    "ig_min_gap_hours": 2,
+    "ig_hours": [
+      9,
+      22
+    ]
+  }
 }

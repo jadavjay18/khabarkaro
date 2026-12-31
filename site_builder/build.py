@@ -240,6 +240,20 @@ def build():
     except Exception as e:
         print(f"brand images failed: {e}")
 
+    # Portrait social cards (Instagram / Facebook) for posts from the last 3 days
+    from datetime import datetime, timedelta, timezone
+    from .social_card import make_social_card
+    cutoff = datetime.now(timezone.utc) - timedelta(days=3)
+    for p in posts:
+        try:
+            if datetime.fromisoformat(p["date"]) < cutoff:
+                continue
+            make_social_card(p, cfg, ROOT / ".card-cache" / "social" / f"{p['slug']}.jpg")
+            (OUT / "social").mkdir(exist_ok=True)
+            shutil.copy(ROOT / ".card-cache" / "social" / f"{p['slug']}.jpg", OUT / "social" / f"{p['slug']}.jpg")
+        except Exception as e:
+            print(f"social card failed for {p['slug']}: {e}")
+
     # Headline cards: share image for every post, picture when no photo
     for p in posts:
         try:
