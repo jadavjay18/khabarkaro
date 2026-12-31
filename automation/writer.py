@@ -210,7 +210,7 @@ Output sirf JSON:
   "title": "...", "summary": "1-2 line (max 200 chars)", "category": "guides",
   "key_points": ["4 chhote points"],
   "sections": [
-    {"heading": "...", "image_query": "2-3 English words, generic stock photo (jaise 'kitchen mixer')", "paragraphs": ["2-4 chhote paragraphs (ya ek bullet list), kul 80-160 words"]}
+    {"heading": "...", "image_query": "2-3 English words, generic stock photo (jaise 'kitchen mixer')", "paragraphs": ["2-4 chhote paragraphs (ya ek bullet list), kul 130-180 words"]}
   ],
   "verdict": "Seedha Faisla: 2-3 line",
   "why_it_matters": "2-3 sentences",
@@ -218,7 +218,7 @@ Output sirf JSON:
   "slug_en": "hinglish-slug-from-title",
   "image_query": "2-3 English words for the main photo"
 }
-Exactly 5 sections aur 4 FAQ."""
+Exactly 5 sections aur 4 FAQ. Sections kul 700-900 shabd (550 se kam wali guide reject hoti hai)."""
 
 
 def build_howto_prompt(topic):

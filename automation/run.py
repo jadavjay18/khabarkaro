@@ -191,8 +191,8 @@ def proofread(post, log):
         if kp != post.get("key_points"):
             post["key_points"], changed = kp, True
     hs = ans.get("headings")
-    if isinstance(hs, list) and len(hs) == len(post.get("sections", [])):
-        for sec, h in zip(post["sections"], hs):
+    if isinstance(hs, list) and len(hs) == len(post.get("sections") or []):
+        for sec, h in zip(post.get("sections") or [], hs):  # old posts have "body", no sections
             if isinstance(h, str) and h.strip() and h != sec.get("heading"):
                 sec["heading"], changed = h.strip(), True
     return changed
@@ -668,6 +668,8 @@ def publish_guide(cfg, auto, models):
 
 HOWTO_TOPICS = ROOT / "automation" / "howto_topics.json"
 HOWTO_DONE = ROOT / "automation" / "state" / "howto_done.json"
+HOWTO_MAX_TRIES = 4
+HOWTO_RETRY_HOURS = 4
 
 
 def publish_howto(cfg, auto, models):
@@ -678,25 +680,48 @@ def publish_howto(cfg, auto, models):
     except Exception:
         return None
     try:
-        done = json.loads(HOWTO_DONE.read_text(encoding="utf-8")).get("done", [])
+        state = json.loads(HOWTO_DONE.read_text(encoding="utf-8"))
     except Exception:
-        done = []
-    todo = [t for t in topics if t["title"] not in done]
+        state = {}
+    done, tries = state.get("done", []), state.get("tries", {})
+    if time.time() - state.get("last_try", 0) < HOWTO_RETRY_HOURS * 3600:
+        return None  # a failed draft: don't burn the Gemini quota on every run
+    # a topic is "done" only once its guide is published; failed ones go to the back, dropped after 4 tries
+    todo = sorted((t for t in topics if t["title"] not in done and tries.get(t["title"], 0) < HOWTO_MAX_TRIES),
+                  key=lambda t: tries.get(t["title"], 0))
     if not todo:
         log("howto: all topics written — add more to automation/howto_topics.json")
         return None
     topic = todo[0]
     log(f"howto: {topic['title']}")
-    HOWTO_DONE.write_text(json.dumps({"done": done + [topic["title"]]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    def save_state(**kw):
+        HOWTO_DONE.write_text(json.dumps({"done": done, "tries": tries, **kw}, ensure_ascii=False, indent=1) + "\n",
+                              encoding="utf-8")
+
+    save_state(last_try=int(time.time()))
     prompt = writer.build_howto_prompt(topic)
     post, model = writer.call_gemini(prompt, models, log, system=writer.HOWTO_SYSTEM)
     post["category"] = "guides"
     categories = {c["slug"] for c in cfg["categories"]}
     err = writer.validate(post, categories, min_words=550)
+    if "Devanagari" in err:
+        post, model2, err = _fix_script(post, models, writer.HOWTO_SYSTEM, categories)
+        post["category"], model = "guides", model2 or model
+        if model2:  # check again with our own category (the rewrite may leave it out)
+            err = writer.validate(post, categories, min_words=550)
+    if err.startswith("too thin"):
+        post, model2, err = _expand(post, prompt, 550, models, writer.HOWTO_SYSTEM, categories)
+        post["category"], model = "guides", model2 or model
+        if model2:  # check again with our own category (the rewrite may leave it out)
+            err = writer.validate(post, categories, min_words=550)
     if not err and len(post.get("sections") or []) < 4:
         err = "too few sections"
     if err:
         log(f"  howto rejected: {err}")
+        if not err.startswith("writer error"):  # Gemini being busy is not the topic's fault
+            tries[topic["title"]] = tries.get(topic["title"], 0) + 1
+            save_state(last_try=int(time.time()))
         return None
     now = datetime.now(IST)
     slug = unique_slug(writer.slugify(post.get("slug_en") or post["title"]))
@@ -710,6 +735,8 @@ def publish_howto(cfg, auto, models):
         "why_it_matters": post["why_it_matters"], "faq": post.get("faq", [])[:6],
         "generated_by": model,
     }
+    if _verdict(post):
+        out["verdict"] = _verdict(post)
     if topic.get("product_keywords"):
         out["product_keywords"] = topic["product_keywords"]
     photo = images.find_photo(out["image_query"], log, context=out["title"])
@@ -719,11 +746,21 @@ def publish_howto(cfg, auto, models):
     out["image_checked"] = True
     path = POSTS / f"{now:%Y-%m-%d-%H%M}-{slug}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    done.append(topic["title"])
+    tries.pop(topic["title"], None)
+    save_state()
     log(f"  PUBLISHED howto: {out['title']} -> {path.name}")
     return slug
 
 
 DRAFTS = ROOT / "automation" / "state" / "drafts"
+
+
+def _verdict(post):
+    """'Seedha Faisla' text of a guide ('' when the writer gave none)."""
+    v = post.get("verdict")
+    v = v.strip() if isinstance(v, str) else ""
+    return re.sub(r"^seedha faisla\s*[:\-–—]\s*", "", v, flags=re.I)  # the template adds the label
 
 
 def _record(post, kind, model, prods, sensitive, source=None, also=None):
@@ -750,7 +787,9 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
     if subs:  # 2-3 exact Wikipedia titles, specific -> broad (last = place/institution backup photo)
         rec["photo_subjects"] = subs
     if isinstance(post.get("verdict"), str) and post["verdict"].strip():  # guides: 'Seedha Faisla' box
-        rec["verdict"] = post["verdict"].strip()
+        rec["verdict"] = _verdict(post)
+    if post.get("proofread"):
+        rec["proofread"] = True
     ct = (post.get("card_title") or "").strip()
     if not ct or len(ct.replace("*", "").split()) > 12:
         try:
