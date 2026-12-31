@@ -75,14 +75,21 @@
     "The Hindu BusinessLine",
     "Times of India"
   ],
-  "image": "https://images.unsplash.com/photo-1777264935754-aa53096c2d68?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8Y29ycG9yYXRlJTIwYm9hcmRyb29tJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk4NjQ4NzYzfDA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-  "image_alt": "Modern conference room with long table and chairs",
+  "vision_checked": true,
+  "photo_subjects": [
+    "Tata Trusts",
+    "Neville Tata",
+    "Mumbai"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Narendra_Singh_Tomar%2C_the_Chairman_of_Tata_Trusts%2C_Shri_Ratan_Tata%2C_the_CEO%2C_NITI_Aayog%2C_Shri_Amitabh_Kant_and_the_Secretary%2C_Ministry_of_Drinking_Water_and_Sanitation.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Tata Trusts",
   "image_credit": {
-    "name": "Aakriti Raina",
-    "url": "https://unsplash.com/@dmvallect?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
+    "name": "Ministry of Drinking Water and Sanitation",
+    "url": "https://commons.wikimedia.org/wiki/File:Narendra_Singh_Tomar,_the_Chairman_of_Tata_Trusts,_Shri_Ratan_Tata,_the_CEO,_NITI_Aayog,_Shri_Amitabh_Kant_and_the_Secretary,_Ministry_of_Drinking_Water_and_Sanitation.jpg",
+    "site": "Wikimedia Commons, GODL-India",
+    "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
-  "image_checked": true
+  "image_checked": true,
+  "proofread": true
 }
