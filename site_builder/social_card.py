@@ -1,39 +1,39 @@
 """Portrait social cards (1080x1350 JPEG) for Instagram / Facebook posts.
 
-Top: the post's own photo (face-aware crop) with category chip and photo credit.
-Bottom: dark panel with the Hinglish headline and the KhabarKaro wordmark.
-Tragedy posts (no photo) get a plain brand-colour top instead of a photo.
-Made only for recent posts; cached in .card-cache/social/.
+Full-bleed photo (face-aware crop) with a dark gradient; headline over the
+gradient with the story's main name highlighted in orange, a one-line hook
+from the summary, and the KhabarKaro wordmark. Photo credit on the image
+(required for CC BY photos). Tragedy posts (no photo) get a brand-colour
+background instead. Made only for recent posts; cached in .card-cache/social/.
 """
 import hashlib
 import io
+import re
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw
 
 from .cards import _font, _hex, _wrap
 from . import focal
 
 W, H = 1080, 1350
-PHOTO_H = 790
 ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / ".card-cache" / "social"
-NAVY = (17, 24, 39)
+NAVY = (12, 17, 29)
 ORANGE = (251, 146, 60)
+WHITE = (255, 255, 255)
+GREY = (203, 213, 225)
 
 
 def _load_photo(url):
     if url.startswith("/"):
-        path = ROOT / "content" / "posts" / url.lstrip("/")
-        return Image.open(path).convert("RGB")
+        return Image.open(ROOT / "content" / "posts" / url.lstrip("/")).convert("RGB")
     r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (KhabarKaro bot)"})
     r.raise_for_status()
     return Image.open(io.BytesIO(r.content)).convert("RGB")
 
 
 def _cover(img, w, h, pos):
-    """Scale to cover w x h, cropping around the focal point ("x% y%")."""
     try:
         fx, fy = (float(v.strip("%")) / 100 for v in pos.split())
     except Exception:
@@ -45,100 +45,127 @@ def _cover(img, w, h, pos):
     return img.crop((x, y, x + w, y + h))
 
 
-def _credit_text(p):
+def _credit_parts(p):
+    """(author, licence) — licence is never cut off (CC BY needs it in full)."""
     c = p.get("image_credit") or {}
-    name = (c.get("name") or "").strip()
-    site = (c.get("site") or "").strip()
-    if not name and not site:
-        return ""
-    return "Photo: " + " / ".join(x for x in (name, site) if x)
+    name, site = (c.get("name") or "").strip(), (c.get("site") or "").strip()
+    lic = site.rsplit(",", 1)[-1].strip() if "," in site else site
+    return name, lic
+
+
+def _highlight_words(p):
+    """Words of the story's main name (photo subject) to colour orange in the headline."""
+    subj = p.get("photo_subject") or ""
+    if isinstance(subj, list):
+        subj = subj[0] if subj else ""
+    subj = re.sub(r"\(.*?\)", "", subj).strip()
+    title_words = {re.sub(r"\W", "", w).lower() for w in p["title"].split()}
+    words = {w.lower() for w in re.findall(r"\w+", subj) if len(w) > 2}
+    return words if words and words <= title_words else set()
+
+
+def _gradient(h, top_alpha=0, bottom_alpha=250):
+    g = Image.new("L", (1, h))
+    for y in range(h):
+        t = y / max(1, h - 1)
+        g.putpixel((0, y), int(top_alpha + (bottom_alpha - top_alpha) * (t ** 1.4)))
+    return g.resize((W, h))
 
 
 def make_social_card(p, cfg, out_path):
     out_path = Path(out_path)
     photo = p.get("image") or ""
-    key = hashlib.md5(f"s4|{p['title']}|{p['cat']['name']}|{photo}".encode()).hexdigest()[:10]
+    key = hashlib.md5(f"s7|{p['title']}|{p['cat']['name']}|{photo}|{p.get('summary', '')}".encode()).hexdigest()[:10]
     stamp = out_path.with_suffix(".key")
     if out_path.exists() and stamp.exists() and stamp.read_text() == key:
         return out_path
 
-    img = Image.new("RGB", (W, H), NAVY)
-    d = ImageDraw.Draw(img)
     pad = 64
-
-    top = None
+    color = _hex(p["cat"]["color"])
+    bg = None
     if photo:
         try:
             src = _load_photo(photo)
             pos = focal.focal(photo) or focal.DEFAULT
-            if src.width / src.height < 1.0:  # portrait photo: blurred fill behind the whole photo, no head cut
-                bg = _cover(src, W, PHOTO_H, "50% 50%").filter(ImageFilter.GaussianBlur(28))
-                fit = src.copy()
-                fit.thumbnail((W, PHOTO_H), Image.LANCZOS)
-                bg.paste(fit, ((W - fit.width) // 2, (PHOTO_H - fit.height) // 2))
-                top = bg
-            else:
-                top = _cover(src, W, PHOTO_H, pos)
+            bg = _cover(src, W, H, pos)
         except Exception as e:
             print(f"social card photo failed for {p['slug']}: {e}")
-    got_photo = top is not None
-    if top is None:  # no photo (tragedy posts) or download failed: brand colour block with soft pattern
-        top = Image.new("RGB", (W, PHOTO_H), _hex(p["cat"]["color"]))
-        td = ImageDraw.Draw(top)
-        for i in range(-PHOTO_H, W, 90):
-            td.line([(i, PHOTO_H), (i + PHOTO_H, 0)], fill=tuple(min(255, v + 14) for v in _hex(p["cat"]["color"])), width=28)
-    img.paste(top, (0, 0))
+    got_photo = bg is not None
+    if bg is None:  # tragedy posts / download failed: brand colour with soft diagonal stripes
+        bg = Image.new("RGB", (W, H), tuple(int(v * 0.55) for v in color))
+        td = ImageDraw.Draw(bg)
+        for i in range(-H, W, 110):
+            td.line([(i, H), (i + H, 0)], fill=tuple(int(v * 0.65) for v in color), width=34)
+    img = bg
 
-    # fade from photo into the panel
-    fade = Image.new("L", (1, 120))
-    for yy in range(120):
-        fade.putpixel((0, yy), int(255 * yy / 119))
-    img.paste(Image.new("RGB", (W, 120), NAVY), (0, PHOTO_H - 120), fade.resize((W, 120)))
+    # measure the text block first, then lay the gradient to fit it
+    d = ImageDraw.Draw(img)
+    hi_words = _highlight_words(p)
+    for size in (78, 72, 66, 60, 54, 48):
+        hf = _font("serif", size)
+        lines = _wrap(d, p["title"], hf, W - 2 * pad)
+        if len(lines) <= 4:
+            break
+    lines = lines[:4]
+    lh = int(size * 1.16)
+    sf = _font("sans", 32, bold=False)
+    hook = (p.get("summary") or "").strip()
+    all_hook = _wrap(d, hook, sf, W - 2 * pad)
+    hook_lines = all_hook[:2]
+    if len(all_hook) > 2:
+        hook_lines[-1] = hook_lines[-1].rstrip(".,;:") + "…"
+    footer_h = 120
+    block_h = 60 + len(lines) * lh + 26 + len(hook_lines) * 44 + footer_h
+    grad_h = min(H, block_h + 380)
+    img.paste(Image.new("RGB", (W, grad_h), NAVY), (0, H - grad_h), _gradient(grad_h, 0, 248))
+    img.paste(Image.new("RGB", (W, 200), (0, 0, 0)), (0, 0), _gradient(200, 0, 140).transpose(Image.FLIP_TOP_BOTTOM))
+    d = ImageDraw.Draw(img)
 
-    # category chip
+    # top bar: category chip (left), photo credit (right)
     chip_font = _font("sans", 30)
     chip = p["cat"]["name"].upper()
     cw = d.textlength(chip, font=chip_font)
-    d.rounded_rectangle([pad, 56, pad + cw + 40, 110], radius=10, fill=_hex(p["cat"]["color"]))
-    d.text((pad + 20, 83), chip, font=chip_font, fill=(255, 255, 255), anchor="lm")
+    d.rounded_rectangle([pad, 52, pad + cw + 40, 104], radius=26, fill=color)
+    d.text((pad + 20, 78), chip, font=chip_font, fill=WHITE, anchor="lm")
+    if got_photo:
+        name, lic = _credit_parts(p)
+        if name or lic:
+            cf = _font("sans", 20, bold=False)
+            maxw = W - 2 * pad - cw - 60
+            tail = (" · " + lic) if lic else ""
+            while name and d.textlength("Photo: " + name + tail, font=cf) > maxw and len(name) > 6:
+                name = name[:-2].rstrip() + "…" if not name.endswith("…") else name[:-3].rstrip() + "…"
+            credit = ("Photo: " + name + tail) if name else ("Photo" + tail)
+            d.text((W - pad, 78), credit, font=cf, fill=(226, 232, 240), anchor="rm")
 
-    # photo credit (required for CC BY photos)
-    credit = _credit_text(p) if got_photo else ""
-    if credit:
-        cf = _font("sans", 20, bold=False)
-        while d.textlength(credit, font=cf) > W - 2 * pad and len(credit) > 20:
-            credit = credit[:-2]
-        tw = d.textlength(credit, font=cf)
-        x1 = W - 24
-        d.rounded_rectangle([x1 - tw - 24, 22, x1, 56], radius=8, fill=(0, 0, 0))
-        d.text((x1 - 12, 39), credit, font=cf, fill=(229, 231, 235), anchor="rm")
-
-    # headline
-    for size in (70, 64, 58, 52, 46):
-        hf = _font("serif", size)
-        lines = _wrap(d, p["title"], hf, W - 2 * pad)
-        if len(lines) <= 5:
-            break
-    lines = lines[:5]
-    lh = int(size * 1.2)
-    y = PHOTO_H - 30
-    d.rectangle([pad, y - 22, pad + 90, y - 14], fill=ORANGE)
+    # headline (main name in orange)
+    y = H - block_h
+    d.rounded_rectangle([pad, y, pad + 84, y + 10], radius=5, fill=ORANGE)
+    y += 40
     for ln in lines:
-        d.text((pad, y), ln, font=hf, fill=(255, 255, 255))
+        x = pad
+        words = ln.split(" ")
+        for i, w in enumerate(words):
+            word = w + (" " if i < len(words) - 1 else "")
+            fill = ORANGE if re.sub(r"\W", "", w).lower() in hi_words else WHITE
+            d.text((x, y), word, font=hf, fill=fill)
+            x += d.textlength(word, font=hf)
         y += lh
+    y += 22
+    for hl in hook_lines:
+        d.text((pad, y), hl, font=sf, fill=GREY)
+        y += 44
 
-    # footer: wordmark + site
-    fy = H - 62
-    d.line([(pad, fy - 40), (W - pad, fy - 40)], fill=(55, 65, 81), width=2)
-    wf = _font("serif", 44)
+    # footer
+    fy = H - 60
+    d.line([(pad, fy - 44), (W - pad, fy - 44)], fill=(51, 65, 85), width=2)
+    wf = _font("serif", 46)
     first, second = cfg["name_first"], cfg["name_second"]
-    d.text((pad, fy), first, font=wf, fill=(255, 255, 255), anchor="lm")
+    d.text((pad, fy), first, font=wf, fill=WHITE, anchor="lm")
     d.text((pad + d.textlength(first, font=wf), fy), second, font=wf, fill=ORANGE, anchor="lm")
-    sf = _font("sans", 26, bold=False)
-    host = cfg["base_url"].split("//", 1)[-1].strip("/")
-    d.text((W - pad, fy), host, font=sf, fill=(209, 213, 219), anchor="rm")
+    d.text((W - pad, fy), cfg["base_url"].split("//", 1)[-1].strip("/"), font=_font("sans", 26, bold=False), fill=GREY, anchor="rm")
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    img.save(out_path, "JPEG", quality=88)
+    img.save(out_path, "JPEG", quality=90)
     stamp.write_text(key)
     return out_path
