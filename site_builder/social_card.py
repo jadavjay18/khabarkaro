@@ -72,98 +72,131 @@ def _gradient(h, top_alpha=0, bottom_alpha=250):
     return g.resize((W, h))
 
 
+def _parse_marked(text):
+    """'Akshay ne bola *Jackpot*' -> [(word, highlighted), ...]"""
+    out, hl = [], False
+    for tok in re.split(r"(\*)", text):
+        if tok == "*":
+            hl = not hl
+            continue
+        for w in tok.split():
+            out.append((w, hl))
+    return out
+
+
+def _wrap_marked(d, words, font, max_w):
+    lines, cur = [], []
+    for w, hl in words:
+        test = " ".join(x for x, _ in cur + [(w, hl)])
+        if cur and d.textlength(test, font=font) > max_w:
+            lines.append(cur)
+            cur = [(w, hl)]
+        else:
+            cur.append((w, hl))
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+YELLOW = (255, 201, 60)
+BLACK = (10, 10, 12)
+
+
 def make_social_card(p, cfg, out_path):
+    """RVCJ-style news card: photo on top, big bold short line on black below
+    (key words in yellow), thin brand-orange frame, KhabarKaro wordmark."""
     out_path = Path(out_path)
     photo = p.get("image") or ""
-    key = hashlib.md5(f"s7|{p['title']}|{p['cat']['name']}|{photo}|{p.get('summary', '')}".encode()).hexdigest()[:10]
+    ct = (p.get("card_title") or "").strip()
+    key = hashlib.md5(f"r1|{p['title']}|{ct}|{p['cat']['name']}|{photo}".encode()).hexdigest()[:10]
     stamp = out_path.with_suffix(".key")
     if out_path.exists() and stamp.exists() and stamp.read_text() == key:
         return out_path
 
-    pad = 64
+    frame, pad = 12, 60
     color = _hex(p["cat"]["color"])
+    img = Image.new("RGB", (W, H), BLACK)
+    d = ImageDraw.Draw(img)
+
+    # text first (decides how tall the photo can be)
+    if ct:
+        words = _parse_marked(ct)
+    else:
+        hi = _highlight_words(p)
+        words = [(w, re.sub(r"\W", "", w).lower() in hi) for w in p["title"].split()]
+    for size in (96, 88, 80, 72, 66, 60, 54, 48):
+        hf = _font("sans", size)
+        lines = _wrap_marked(d, words, hf, W - 2 * pad)
+        if len(lines) <= 4:
+            break
+    lines = lines[:4]
+    lh = int(size * 1.18)
+    footer_h = 110
+    text_h = len(lines) * lh + 70
+    photo_h = H - frame - footer_h - text_h
+    photo_h = max(600, min(860, photo_h))
+
     bg = None
     if photo:
         try:
             src = _load_photo(photo)
-            pos = focal.focal(photo) or focal.DEFAULT
-            bg = _cover(src, W, H, pos)
+            bg = _cover(src, W - 2 * frame, photo_h, focal.focal(photo) or focal.DEFAULT)
         except Exception as e:
             print(f"social card photo failed for {p['slug']}: {e}")
     got_photo = bg is not None
-    if bg is None:  # tragedy posts / download failed: brand colour with soft diagonal stripes
-        bg = Image.new("RGB", (W, H), tuple(int(v * 0.55) for v in color))
+    if bg is None:  # tragedy / no photo: brand colour with soft stripes
+        bg = Image.new("RGB", (W - 2 * frame, photo_h), tuple(int(v * 0.6) for v in color))
         td = ImageDraw.Draw(bg)
-        for i in range(-H, W, 110):
-            td.line([(i, H), (i + H, 0)], fill=tuple(int(v * 0.65) for v in color), width=34)
-    img = bg
-
-    # measure the text block first, then lay the gradient to fit it
-    d = ImageDraw.Draw(img)
-    hi_words = _highlight_words(p)
-    for size in (78, 72, 66, 60, 54, 48):
-        hf = _font("serif", size)
-        lines = _wrap(d, p["title"], hf, W - 2 * pad)
-        if len(lines) <= 4:
-            break
-    lines = lines[:4]
-    lh = int(size * 1.16)
-    sf = _font("sans", 32, bold=False)
-    hook = (p.get("summary") or "").strip()
-    all_hook = _wrap(d, hook, sf, W - 2 * pad)
-    hook_lines = all_hook[:2]
-    if len(all_hook) > 2:
-        hook_lines[-1] = hook_lines[-1].rstrip(".,;:") + "…"
-    footer_h = 120
-    block_h = 60 + len(lines) * lh + 26 + len(hook_lines) * 44 + footer_h
-    grad_h = min(H, block_h + 380)
-    img.paste(Image.new("RGB", (W, grad_h), NAVY), (0, H - grad_h), _gradient(grad_h, 0, 248))
-    img.paste(Image.new("RGB", (W, 200), (0, 0, 0)), (0, 0), _gradient(200, 0, 140).transpose(Image.FLIP_TOP_BOTTOM))
+        for i in range(-photo_h, W, 110):
+            td.line([(i, photo_h), (i + photo_h, 0)], fill=tuple(int(v * 0.7) for v in color), width=34)
+    img.paste(bg, (frame, frame))
+    # soft dark edge at photo bottom so it meets the black panel cleanly
+    edge = 90
+    img.paste(Image.new("RGB", (W - 2 * frame, edge), BLACK), (frame, frame + photo_h - edge), _gradient(edge, 0, 255).crop((0, 0, W - 2 * frame, edge)))
     d = ImageDraw.Draw(img)
 
-    # top bar: category chip (left), photo credit (right)
-    chip_font = _font("sans", 30)
+    # chip + credit on the photo
+    chip_font = _font("sans", 28)
     chip = p["cat"]["name"].upper()
     cw = d.textlength(chip, font=chip_font)
-    d.rounded_rectangle([pad, 52, pad + cw + 40, 104], radius=26, fill=color)
-    d.text((pad + 20, 78), chip, font=chip_font, fill=WHITE, anchor="lm")
+    d.rounded_rectangle([frame + 36, frame + 36, frame + 36 + cw + 36, frame + 84], radius=24, fill=color)
+    d.text((frame + 54, frame + 60), chip, font=chip_font, fill=WHITE, anchor="lm")
     if got_photo:
         name, lic = _credit_parts(p)
         if name or lic:
-            cf = _font("sans", 20, bold=False)
-            maxw = W - 2 * pad - cw - 60
+            cf = _font("sans", 19, bold=False)
             tail = (" · " + lic) if lic else ""
+            maxw = W - 2 * frame - 120
             while name and d.textlength("Photo: " + name + tail, font=cf) > maxw and len(name) > 6:
-                name = name[:-2].rstrip() + "…" if not name.endswith("…") else name[:-3].rstrip() + "…"
+                name = name[:-3].rstrip() + "…"
             credit = ("Photo: " + name + tail) if name else ("Photo" + tail)
-            d.text((W - pad, 78), credit, font=cf, fill=(226, 232, 240), anchor="rm")
+            tw = d.textlength(credit, font=cf)
+            x1, y1 = W - frame - 20, frame + photo_h - 20
+            d.rounded_rectangle([x1 - tw - 24, y1 - 32, x1, y1], radius=8, fill=(0, 0, 0))
+            d.text((x1 - 12, y1 - 16), credit, font=cf, fill=(229, 231, 235), anchor="rm")
 
-    # headline (main name in orange)
-    y = H - block_h
-    d.rounded_rectangle([pad, y, pad + 84, y + 10], radius=5, fill=ORANGE)
-    y += 40
+    # big line, centred, key words yellow
+    y = frame + photo_h + 30
     for ln in lines:
-        x = pad
-        words = ln.split(" ")
-        for i, w in enumerate(words):
-            word = w + (" " if i < len(words) - 1 else "")
-            fill = ORANGE if re.sub(r"\W", "", w).lower() in hi_words else WHITE
-            d.text((x, y), word, font=hf, fill=fill)
+        txt = " ".join(w for w, _ in ln)
+        x = (W - d.textlength(txt, font=hf)) / 2
+        for i, (w, hl) in enumerate(ln):
+            word = w + (" " if i < len(ln) - 1 else "")
+            d.text((x, y), word, font=hf, fill=YELLOW if hl else WHITE)
             x += d.textlength(word, font=hf)
         y += lh
-    y += 22
-    for hl in hook_lines:
-        d.text((pad, y), hl, font=sf, fill=GREY)
-        y += 44
 
     # footer
-    fy = H - 60
-    d.line([(pad, fy - 44), (W - pad, fy - 44)], fill=(51, 65, 85), width=2)
-    wf = _font("serif", 46)
+    fy = H - frame - 52
+    wf = _font("serif", 44)
     first, second = cfg["name_first"], cfg["name_second"]
     d.text((pad, fy), first, font=wf, fill=WHITE, anchor="lm")
     d.text((pad + d.textlength(first, font=wf), fy), second, font=wf, fill=ORANGE, anchor="lm")
-    d.text((W - pad, fy), cfg["base_url"].split("//", 1)[-1].strip("/"), font=_font("sans", 26, bold=False), fill=GREY, anchor="rm")
+    d.text((W - pad, fy), cfg["base_url"].split("//", 1)[-1].strip("/"), font=_font("sans", 25, bold=False),
+           fill=GREY, anchor="rm")
+
+    # brand frame
+    d.rectangle([0, 0, W - 1, H - 1], outline=ORANGE, width=frame)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "JPEG", quality=90)

@@ -198,6 +198,48 @@ def proofread(post, log):
     return changed
 
 
+CARD_PROMPT = ("Hinglish (Hindi in Roman letters) social media editor. For this news story write a punchy "
+               "4-9 word Hinglish line for an Instagram/Facebook card, like big Indian meme-news pages, but TRUE "
+               "to the story (no lies, no clickbait, no new facts). Wrap the 1-2 most important words in *asterisks*. "
+               "Death/accident/tragedy stories: plain respectful words, no jokes, no emoji. "
+               'Return JSON {"card_title": "..."}. Story: ')
+
+
+def make_card_title(post, log):
+    """Short punchy card line (4-9 words, key words in *asterisks*) for social cards."""
+    ans = _gemini_text(CARD_PROMPT + json.dumps({"title": post.get("title", ""), "summary": post.get("summary", "")},
+                                                ensure_ascii=False), log)
+    ct = (ans or {}).get("card_title") if isinstance(ans, dict) else None
+    if isinstance(ct, str) and 2 <= len(ct.replace("*", "").split()) <= 12:
+        return ct.strip()
+    return ""
+
+
+def backfill_card_titles(limit=12, hours=72):
+    """Recent posts without a card_title get one (social cards use it)."""
+    n = 0
+    for path in sorted(POSTS.glob("*.json"), reverse=True)[:60]:
+        if n >= limit:
+            return
+        try:
+            p = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if p.get("card_title") or p.get("redirect_to"):
+            continue
+        try:
+            if datetime.now(IST) - datetime.fromisoformat(p["date"]) > timedelta(hours=hours):
+                continue
+        except Exception:
+            continue
+        n += 1
+        ct = make_card_title(p, log)
+        if ct:
+            log(f"  card title: {p['slug']} -> {ct}")
+            p["card_title"] = ct
+            path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def backfill_proofread(limit=12):
     """Older posts: spell-check headline/summary once (flag proofread). URLs (slugs) never change."""
     n = 0
@@ -704,6 +746,14 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
         "photo_subject": (post.get("photo_subject") or "").strip()[:60],
         "words": writer.post_words(post),
     }
+    ct = (post.get("card_title") or "").strip()
+    if not ct or len(ct.replace("*", "").split()) > 12:
+        try:
+            ct = make_card_title(post, log)
+        except Exception:
+            ct = ""
+    if ct:
+        rec["card_title"] = ct
     if source:
         rec["source"] = source
         rec["also_reported_by"] = also or []
@@ -903,6 +953,10 @@ def main():
         backfill_proofread()
     except Exception as e:
         log(f"proofread backfill error: {e}")
+    try:
+        backfill_card_titles()
+    except Exception as e:
+        log(f"card title backfill error: {e}")
     backfill_evergreen(auto)
 
     published, tried = 0, 0
