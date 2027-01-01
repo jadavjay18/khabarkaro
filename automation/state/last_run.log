@@ -1,57 +1,57 @@
-19:31:17 feed ok   The Hindu (india): 40 recent items
-19:31:17 feed ok   Times of India (india): 39 recent items
-19:31:17 feed ok   Hindustan Times (india): 40 recent items
-19:31:17 feed ok   NDTV (india): 20 recent items
-19:31:18 feed ok   India Today (india): 30 recent items
-19:31:18 feed ok   BBC News (world): 9 recent items
-19:31:18 feed ok   The Hindu (world): 27 recent items
-19:31:18 feed ok   Al Jazeera (world): 25 recent items
-19:31:18 feed ok   Hindustan Times (world): 25 recent items
-19:31:18 feed ok   BBC News (world): 9 recent items
-19:31:18 feed ok   Gadgets 360 (tech): 5 recent items
-19:31:18 feed ok   The Hindu (tech): 8 recent items
-19:31:18 feed ok   Hindustan Times (tech): 2 recent items
-19:31:18 feed ok   Mint (tech): 9 recent items
-19:31:18 feed ok   BBC News (tech): 0 recent items
-19:31:19 feed ok   Mint (business): 13 recent items
-19:31:19 feed ok   Economic Times (business): 37 recent items
-19:31:19 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:31:19 feed ok   BBC News (business): 5 recent items
-19:31:19 feed ok   ESPNcricinfo (sports): 6 recent items
-19:31:19 feed ok   The Hindu (sports): 6 recent items
-19:31:19 feed ok   Times of India (sports): 19 recent items
-19:31:20 feed ok   Hindustan Times (sports): 7 recent items
-19:31:20 feed ok   The Hindu (entertainment): 21 recent items
-19:31:20 feed ok   Hindustan Times (entertainment): 23 recent items
-19:31:20 feed ok   NDTV (entertainment): 20 recent items
-19:31:20 feed ok   Times of India (entertainment): 19 recent items
-19:31:21 feed ok   News18 (entertainment): 27 recent items
-19:31:22 feed ok   ET Auto (auto): 7 recent items
-19:31:22 feed ok   Rushlane (auto): 0 recent items
-19:31:23 feed ok   CarToq (auto): 11 recent items
-19:31:23 feed ok   Gaadiwaadi (auto): 5 recent items
-19:31:23 feed ok   Hindustan Times (viral): 16 recent items
-19:31:23 feed ok   NDTV (viral): 7 recent items
-19:31:24 feed ok   News18 (viral): 30 recent items
-19:31:24 feed ok   The Better India (viral): 5 recent items
-19:31:24 collected 612 items from 36 feeds
-19:31:26   amazon: 6 guide products for 'washing machine' (reviews not available)
-19:31:28   vision: NO  (Top load washing machine) for 'Front Load vs Top Load Washing Machine: Kaunsi Chunein? — Po'
-19:31:30   vision: OK  (top load washing machine) for 'Front Load vs Top Load Washing Machine: Kaunsi Chunein? — Po'
-19:31:30   guide photos: Amazon product photos on 2027-01-01-1703-washing-machine-top-load-vs-front-load-buying-guide.json (6 products)
-19:31:39   card title: washing-machine-top-load-vs-front-load-buying-guide -> Top Load ya *Front Load*? Sahi machine chuniye
-19:31:40   amazon: card for 'washing machine': VW Visio World 8.5 kg semiautomatic Top Load Washer Only wit
-19:31:40   evergreen: updated 2027-01-01-1703-washing-machine-top-load-vs-front-load-buying-guide.json
-19:31:40 guide: Best bike helmet India mein (January 2027)
-19:31:41   amazon: 4 guide products for 'full face helmet ISI' (reviews not available)
-19:31:54 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:32 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:33:38   draft too short (585 words) - asking for a fuller version
-19:33:47 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-19:35:47 gemini gemini-3.6-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-19:35:55   vision: OK  (pink motorcycle helmet) for 'Best bike helmet India mein (January 2027): Safar ke liye sa'
-19:35:56   image: Unsplash photo for 'bike safety helmet' by Quilia
-19:35:56   PUBLISHED guide: Best bike helmet India mein (January 2027): Safar ke liye sahi chunav -> 2027-01-01-1931-best-bike-helmet-india.json (products: 4)
-19:35:56 auction stories first: 1
-19:35:56 category queue (longest waiting first): world, india, viral, tech, entertainment, business, sports, auto
-19:35:56 done: 1 published, 0 tried
+22:00:59 feed ok   The Hindu (india): 40 recent items
+22:00:59 feed ok   Times of India (india): 39 recent items
+22:00:59 feed ok   Hindustan Times (india): 40 recent items
+22:00:59 feed ok   NDTV (india): 20 recent items
+22:00:59 feed ok   India Today (india): 29 recent items
+22:00:59 feed ok   BBC News (world): 8 recent items
+22:00:59 feed ok   The Hindu (world): 19 recent items
+22:00:59 feed ok   Al Jazeera (world): 25 recent items
+22:01:00 feed ok   Hindustan Times (world): 10 recent items
+22:01:00 feed ok   BBC News (world): 8 recent items
+22:01:00 feed ok   Gadgets 360 (tech): 5 recent items
+22:01:00 feed ok   The Hindu (tech): 6 recent items
+22:01:00 feed ok   Hindustan Times (tech): 2 recent items
+22:01:00 feed ok   Mint (tech): 10 recent items
+22:01:00 feed ok   BBC News (tech): 0 recent items
+22:01:00 feed ok   Mint (business): 19 recent items
+22:01:01 feed ok   Economic Times (business): 33 recent items
+22:01:01 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:01:01 feed ok   BBC News (business): 4 recent items
+22:01:01 feed ok   ESPNcricinfo (sports): 10 recent items
+22:01:01 feed ok   The Hindu (sports): 9 recent items
+22:01:01 feed ok   Times of India (sports): 15 recent items
+22:01:01 feed ok   Hindustan Times (sports): 3 recent items
+22:01:01 feed ok   The Hindu (entertainment): 21 recent items
+22:01:02 feed ok   Hindustan Times (entertainment): 22 recent items
+22:01:02 feed ok   NDTV (entertainment): 17 recent items
+22:01:02 feed ok   Times of India (entertainment): 20 recent items
+22:01:03 feed ok   News18 (entertainment): 29 recent items
+22:01:03 feed ok   ET Auto (auto): 8 recent items
+22:01:04 feed ok   Rushlane (auto): 0 recent items
+22:01:04 feed ok   CarToq (auto): 8 recent items
+22:01:04 feed ok   Gaadiwaadi (auto): 5 recent items
+22:01:04 feed ok   Hindustan Times (viral): 16 recent items
+22:01:04 feed ok   NDTV (viral): 7 recent items
+22:01:05 feed ok   News18 (viral): 31 recent items
+22:01:06 feed ok   The Better India (viral): 4 recent items
+22:01:06 collected 582 items from 36 feeds
+22:01:07   vision: OK  (black Vega full face motorcycle helmet) for 'Best bike helmet India mein (January 2027): Safar ke liye sa'
+22:01:07   guide photos: Amazon product photos on 2027-01-01-1931-best-bike-helmet-india.json (4 products)
+22:01:13 auction stories first: 1
+22:01:13 category queue (longest waiting first): world, india, viral, tech, entertainment, business, sports, auto
+22:01:13 SAFETY SKIP: New Year celebrations LIVE: World welcomes 2027 with hopes and reflection
+22:01:14 candidate (2 sources: Al Jazeera, Times of India): 'What a year 2026 has been': Rashmika welcomes 2027, shares unseen moments with Vijay
+22:01:14   skip: not enough source material (507 chars)
+22:01:15 candidate (2 sources: BBC News, Hindustan Times): Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
+22:01:16 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:02:35   rejected (news): missing field why_it_matters
+22:02:36 candidate (2 sources: Economic Times, Hindustan Times): Bangladesh resumes Benapole train services
+22:02:37 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+22:03:04   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+22:03:05   image: no free Commons photo for 'Benapole Railway Station'
+22:03:08   image: no free Commons photo for 'Sheikh Hasina'
+22:03:11   vision: OK  (Sheikh Hasina sitting and talking to someone) for 'Bangladesh Mein Benapole Train Services Phir Se Shuru, Sheik'
+22:03:11   image: Openverse photo for 'Sheikh Hasina' (CC BY 2.0) by Scottish Government
+22:03:11   PUBLISHED news: Bangladesh Mein Benapole Train Services Phir Se Shuru, Sheikh Hasina Ke Baad Ruki Thi Trains  -> 2027-01-01-2203-bangladesh-resumes-benapole-train-services-after-unrest.json (products: 0, sensitive: True)
+22:03:11 held back 3 death/violence stories (need 5+ sources, max 1 a day)
+22:03:11 done: 1 published, 3 tried
