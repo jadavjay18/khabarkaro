@@ -27,5 +27,6 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.6-flash",
-  "image_query": "professional wrestling ring arena"
+  "image_query": "professional wrestling ring arena",
+  "proofread": true
 }

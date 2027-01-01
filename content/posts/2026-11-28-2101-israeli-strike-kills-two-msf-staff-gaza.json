@@ -28,5 +28,6 @@
   "products": [],
   "sensitive": true,
   "generated_by": "gemini-3.8-flash",
-  "image_query": "damaged clinic building rubble"
+  "image_query": "damaged clinic building rubble",
+  "proofread": true
 }
