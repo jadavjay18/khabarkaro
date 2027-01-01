@@ -1,50 +1,49 @@
-22:00:49 feed ok   The Hindu (india): 40 recent items
-22:00:49 feed ok   Times of India (india): 39 recent items
-22:00:49 feed ok   Hindustan Times (india): 40 recent items
-22:00:49 feed ok   NDTV (india): 20 recent items
-22:00:49 feed ok   India Today (india): 37 recent items
-22:00:49 feed ok   BBC News (world): 12 recent items
-22:00:49 feed ok   The Hindu (world): 23 recent items
-22:00:50 feed ok   Al Jazeera (world): 25 recent items
-22:00:50 feed ok   Hindustan Times (world): 38 recent items
-22:00:50 feed ok   BBC News (world): 9 recent items
-22:00:50 feed ok   Gadgets 360 (tech): 23 recent items
-22:00:50 feed ok   The Hindu (tech): 5 recent items
-22:00:50 feed ok   Hindustan Times (tech): 2 recent items
-22:00:50 feed ok   Mint (tech): 9 recent items
-22:00:51 feed ok   BBC News (tech): 1 recent items
-22:00:51 feed ok   Mint (business): 17 recent items
-22:00:51 feed ok   Economic Times (business): 36 recent items
-22:00:51 feed ok   The Hindu BusinessLine (business): 40 recent items
-22:00:51 feed ok   BBC News (business): 6 recent items
-22:00:51 feed ok   ESPNcricinfo (sports): 4 recent items
-22:00:51 feed ok   The Hindu (sports): 5 recent items
-22:00:52 feed ok   Times of India (sports): 18 recent items
-22:00:52 feed ok   Hindustan Times (sports): 3 recent items
-22:00:52 feed ok   The Hindu (entertainment): 11 recent items
-22:00:52 feed ok   Hindustan Times (entertainment): 24 recent items
-22:00:52 feed ok   NDTV (entertainment): 31 recent items
-22:00:52 feed ok   Times of India (entertainment): 20 recent items
-22:00:53 feed ok   News18 (entertainment): 30 recent items
-22:00:53 feed ok   ET Auto (auto): 1 recent items
-22:00:54 feed ok   Rushlane (auto): 4 recent items
-22:00:54 feed ok   CarToq (auto): 10 recent items
-22:00:54 feed ok   Gaadiwaadi (auto): 5 recent items
-22:00:54 feed ok   Hindustan Times (viral): 14 recent items
-22:00:54 feed ok   NDTV (viral): 18 recent items
-22:00:55 feed ok   News18 (viral): 27 recent items
-22:00:56 feed ok   The Better India (viral): 4 recent items
-22:00:56 collected 651 items from 36 feeds
-22:00:58   vision: OK  (new year fireworks over a town) for 'Happy New Year 2027: Dosto, Family Aur Office Ke Liye Best W'
-22:01:27 auction stories first: 1
-22:01:27 category queue (longest waiting first): tech, entertainment, business, auto, world, india, viral
-22:01:31 candidate (2 sources: Gadgets 360, Times of India): Ro Khanna calls for Meta AI chief's removal after leaked ‘humans are so stupid’ remark
-22:01:31   skip: not enough source material (90 chars)
-22:01:34 candidate (2 sources: Hindustan Times, The Hindu): Zoho data breach may have exposed customer names, email IDs and phone numbers, app data unaffected, says company
-22:03:35 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
-22:04:30   draft too short (447 words) - asking for a fuller version
-22:04:56   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-22:05:01   vision: OK  (Zoho company office building) for 'Zoho Mein Data Breach: Customer Details Leak, Company Ne Phi'
-22:05:01   image: Wikipedia main photo of 'Zoho Corporation' (CC BY-SA 4.0) by Samueljjohn
-22:05:01   PUBLISHED news: Zoho Mein Data Breach: Customer Details Leak, Company Ne Phishing Alert Jaari Kiya  -> 2026-12-31-2204-zoho-data-breach-security-incident-customer-records-leak.json (products: 0, sensitive: True)
-22:05:01 done: 1 published, 2 tried
+07:00:49 feed ok   The Hindu (india): 40 recent items
+07:00:49 feed ok   Times of India (india): 32 recent items
+07:00:50 feed ok   Hindustan Times (india): 15 recent items
+07:00:50 feed ok   NDTV (india): 20 recent items
+07:00:50 feed ok   India Today (india): 26 recent items
+07:00:51 feed ok   BBC News (world): 12 recent items
+07:00:51 feed ok   The Hindu (world): 14 recent items
+07:00:51 feed ok   Al Jazeera (world): 25 recent items
+07:00:51 feed ok   Hindustan Times (world): 20 recent items
+07:00:51 feed ok   BBC News (world): 6 recent items
+07:00:51 feed ok   Gadgets 360 (tech): 1 recent items
+07:00:52 feed ok   The Hindu (tech): 1 recent items
+07:00:52 feed ok   Hindustan Times (tech): 0 recent items
+07:00:52 feed ok   Mint (tech): 1 recent items
+07:00:52 feed ok   BBC News (tech): 0 recent items
+07:00:52 feed ok   Mint (business): 13 recent items
+07:00:52 feed ok   Economic Times (business): 8 recent items
+07:00:52 feed ok   The Hindu BusinessLine (business): 40 recent items
+07:00:53 feed ok   BBC News (business): 3 recent items
+07:00:53 feed ok   ESPNcricinfo (sports): 3 recent items
+07:00:54 feed ok   The Hindu (sports): 11 recent items
+07:00:54 feed ok   Times of India (sports): 7 recent items
+07:00:54 feed ok   Hindustan Times (sports): 1 recent items
+07:00:54 feed ok   The Hindu (entertainment): 0 recent items
+07:00:54 feed ok   Hindustan Times (entertainment): 7 recent items
+07:00:54 feed ok   NDTV (entertainment): 1 recent items
+07:00:54 feed ok   Times of India (entertainment): 16 recent items
+07:00:55 feed ok   News18 (entertainment): 1 recent items
+07:00:56 feed ok   ET Auto (auto): 0 recent items
+07:00:57 feed ok   Rushlane (auto): 0 recent items
+07:00:57 feed ok   CarToq (auto): 3 recent items
+07:00:58 feed ok   Gaadiwaadi (auto): 0 recent items
+07:00:58 feed ok   Hindustan Times (viral): 3 recent items
+07:00:58 feed ok   NDTV (viral): 3 recent items
+07:00:59 feed ok   News18 (viral): 6 recent items
+07:00:59 feed ok   The Better India (viral): 0 recent items
+07:00:59 collected 339 items from 36 feeds
+07:01:03   vision: OK  (Zoho office building) for 'Zoho Mein Data Breach: Customer Details Leak, Company Ne Phi'
+07:01:32 category queue (longest waiting first): entertainment, business, sports, auto, world, india, viral
+07:01:32 SAFETY SKIP: Kusha Kapila Apologises For 'Paani Pairon Pe' Remark, Says She Received Death Threats
+07:01:35 candidate (2 sources: Hindustan Times, Times of India): 'Irandu Vaanam' BO day 7: Mamitha starrer surpasses Vijay's 'Varisu'
+07:03:35 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+07:04:53   draft too short (291 words) - asking for a fuller version
+07:04:54 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+07:06:33   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+07:06:35   vision: OK  (Mamitha Baiju smiling) for 'Irandu Vaanam Box Office: 7 Din Mein 91.5 Crore Gross, Vijay'
+07:06:35   image: Wikipedia main photo of 'Mamitha Baiju' (CC BY 3.0) by Redcarpet Connect
+07:06:35   PUBLISHED news: Irandu Vaanam Box Office: 7 Din Mein 91.5 Crore Gross, Vijay Ki Varisu Ko Peeche Chhoda  -> 2027-01-01-0706-irandu-vaanam-box-office-collection-day-7-worldwide-gross.json (products: 0, sensitive: True)
+07:06:35 done: 1 published, 1 tried

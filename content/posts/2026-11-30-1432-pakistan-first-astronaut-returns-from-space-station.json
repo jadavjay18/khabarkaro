@@ -5,10 +5,10 @@
   "category": "world",
   "date": "2026-11-30T14:32:30+05:30",
   "key_points": [
-    "Muhammad Zeeshan Ali Earth ki orbit mein jane wale pehle Pakistani astronaut ban gaye hain.",
+    "Muhammad Zeeshan Ali Earth ki orbit mein jaane wale pehle Pakistani astronaut ban gaye hain.",
     "China ke Tiangong space station par 5 din rehne ke baad Shenzhou-23 capsule se landing hui.",
     "Space station par unhone life sciences aur materials science ke 4 joint experiments kiye.",
-    "Zeeshan Ali China ke crewed space mission par jane wale pehle foreign astronaut hain."
+    "Zeeshan Ali China ke crewed space mission par jaane wale pehle foreign astronaut hain."
   ],
   "body": [
     "Pakistan ke pehle astronaut Muhammad Zeeshan Ali China ke Tiangong space station par apna 5 din ka mission pura karke zameen par surakshit laut aaye hain. Unka landing capsule northern China ke Dongfeng Landing Site par dawn se pehle touch down hua. Is mission ke saath hi woh Earth ki orbit mein pahunchne wale pehle Pakistani ban gaye hain.",
@@ -54,5 +54,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "proofread": true
 }
