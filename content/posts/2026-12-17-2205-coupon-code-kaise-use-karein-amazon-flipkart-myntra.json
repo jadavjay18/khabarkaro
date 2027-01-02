@@ -87,6 +87,23 @@
       "image_checked": true
     },
     {
+      "heading": "Coupon nahi lag raha? Is order mein check karein",
+      "paragraphs": [
+        "- Cart ka total coupon ki minimum value se upar hai? Kai baar delivery charge isme nahi ginta.\n- Coupon us brand ya seller par chalta hai? Ek hi product alag seller se lene par coupon badal jaata hai.\n- Cart mein koi aisi cheez to nahi jis par coupon mana hai? Use hata kar dobara try karein.\n- Coupon app-only hai aur aap browser se order kar rahe hain?\n- Pehle use to nahi kar liya? Kai coupon ek account par ek hi baar chalte hain.",
+        "Inme se kuch na ho to coupon khatam ho chuka hai. Usi category ka doosra coupon list mein dekh lein."
+      ],
+      "image_checked": true
+    },
+    {
+      "heading": "₹2,000 ke order par hisaab kaise banta hai",
+      "paragraphs": [
+        "Samjhane ke liye ek example: cart ₹2,000 ka hai, coupon 10% ka aur bank offer bhi 10% ka.",
+        "- Coupon ke baad: ₹2,000 - ₹200 = ₹1,800\n- Bank offer ₹1,800 par: ₹180 kam\n- Final: ₹1,620",
+        "Dono 10% milkar 20% nahi, 19% bachat bani. Aur agar bank offer ki minimum order value ₹2,000 hai, to coupon lagte hi cart ₹1,800 ka ho gaya aur bank offer hat bhi sakta hai. Tab dono ko alag-alag laga kar dekhein ki kisme zyada bach raha hai."
+      ],
+      "image_checked": true
+    },
+    {
       "heading": "Coupon + bank offer = asli bachat",
       "image_query": "calculator shopping",
       "paragraphs": [
@@ -126,5 +143,7 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "proofread": true
+  "proofread": true,
+  "verdict": "Coupon hamesha app ke andar se hi lein, pehle coupon aur phir bank offer lagayein, aur faisla sirf checkout ke final amount par karein.",
+  "updated": "2027-01-02T13:32:37+05:30"
 }

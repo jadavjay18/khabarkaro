@@ -106,7 +106,7 @@
       7,
       23
     ],
-    "howto_every_hours": 24,
+    "howto_every_hours": 12,
     "min_hours_between_posts": 2,
     "explainer_every_hours": 20,
     "explainer_categories": [
@@ -207,6 +207,11 @@
     "ig_hours": [
       9,
       22
-    ]
+    ],
+    "facebook_delete": {
+      "delimitation-commission-2026-explained-lok-sabha-seats": "1655663370955171_122096557083611352",
+      "bangladesh-resumes-benapole-train-services-after-unrest": "1655663370955171_122097688461611352",
+      "what-is-us-mother-of-all-bombs-moab-explained": "1655663370955171_122098171611611352"
+    }
   }
 }

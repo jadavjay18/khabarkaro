@@ -165,9 +165,19 @@ def main():
     page = api("GET", "me", token, fields="id,name,instagram_business_account")
     ig_id = (page.get("instagram_business_account") or {}).get("id")
     print(f"Page: {page.get('name')} | Instagram linked: {bool(ig_id)}")
+    removed = conf.get("facebook_delete") or {}  # {slug: post id}: bad cards Jay asked to delete; checked against the slug first
+    for slug, pid in removed.items():
+        try:
+            if f"/post/{slug}/" not in (api("GET", pid, token, fields="message").get("message") or ""):
+                print(f"Facebook delete: {pid} is not {slug} — left alone")
+                continue
+            r = requests.delete(f"{GRAPH}/{pid}", params={"access_token": token}, timeout=60)
+            print(f"Facebook delete {slug}: {r.status_code}")
+        except Exception as e:
+            print(f"Facebook delete {slug}: {e}")
     if conf.get("facebook", True) and not test:  # catch up on posts an earlier failed run did not share
         try:
-            late = missed_on_facebook(page["id"], token, cfg, slugs)
+            late = missed_on_facebook(page["id"], token, cfg, slugs + list(removed))
             if late:
                 print(f"catch-up (missed earlier): {', '.join(late)}")
             slugs = slugs + late  # new posts first, so Instagram gets the newest one

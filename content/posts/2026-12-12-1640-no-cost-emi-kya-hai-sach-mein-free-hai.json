@@ -42,6 +42,23 @@
       "image_checked": true
     },
     {
+      "heading": "Ek example se samjhein: ₹12,000 ka phone, 6 mahine ki EMI",
+      "paragraphs": [
+        "Ye sirf samjhane ke liye banaye gaye number hain; aapke bank ke charges alag honge. Maan lo 6 mahine ka byaaj ₹600 banta hai. Seller ₹600 ka discount de deta hai, yaani bank se loan ₹11,400 ka hua aur byaaj jodkar aap ₹12,000 hi chukate hain.",
+        "- Kisht: ₹2,000 x 6 = ₹12,000\n- ₹600 byaaj par GST (18% maan lein): ₹108\n- Processing fee ₹199 aur us par GST ₹36: kul ₹235\n- Aapka asli kharch: ₹12,343",
+        "Ab maan lo usi phone par full payment karne walon ko ₹1,000 ka bank discount mil raha tha. Tab wahi phone ₹11,000 ka padta. Matlab 'No Cost' EMI yahan ₹1,343 mehengi nikli."
+      ],
+      "image_checked": true
+    },
+    {
+      "heading": "Normal EMI aur No Cost EMI mein fark",
+      "paragraphs": [
+        "- Normal EMI: product ka poora price loan banta hai, byaaj upar se. Kul payment price se zyada.\n- No Cost EMI: byaaj ke barabar discount pehle mil jaata hai. Kisht ka jod price ke barabar, par GST aur fee alag.\n- Full payment: na byaaj, na fee, aur kai baar sabse bada bank discount.",
+        "Bill dekhte waqt ghabrayein nahi: No Cost EMI mein bhi statement par 'interest' likha aata hai. Discount pehle hi product ke price se kat chuka hota hai."
+      ],
+      "image_checked": true
+    },
+    {
       "heading": "Full payment price se tulna karein",
       "image_query": "comparing prices smartphone",
       "paragraphs": [
@@ -94,6 +111,13 @@
         "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
       },
       "image_checked": true
+    },
+    {
+      "heading": "'Pay Now' dabane se pehle 5 check",
+      "image_checked": true,
+      "paragraphs": [
+        "- EMI plan kholkar processing fee likhi hui dekhi?\n- Full payment par kitna discount hai, note kiya?\n- Card ki bachi hui limit baaki kharchon ke liye kaafi hai?\n- Return karne par EMI kaise cancel hogi, ye padha? Fee aksar wapas nahi milti.\n- Har mahine ki kisht ki tareekh par account mein paisa rahega?"
+      ]
     }
   ],
   "why_it_matters": "No Cost EMI ek suvidha hai, muft paisa nahi. Processing fee, GST aur chhoota hua bank discount jodkar dekhein; tabhi pata chalega ki EMI aapke liye sach mein sasti hai ya nahi.",
@@ -126,5 +150,7 @@
   "image_verified": true,
   "image_checked": true,
   "vision_checked": true,
-  "proofread": true
+  "proofread": true,
+  "verdict": "Ek saath paisa dene par bank discount mil raha ho, to full payment aksar sasta padta hai. Discount na ho, fee kam ho aur kisht budget mein ho, tab No Cost EMI theek hai.",
+  "updated": "2027-01-02T13:32:37+05:30"
 }

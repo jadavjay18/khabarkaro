@@ -69,6 +69,20 @@
       "vision_checked": true
     },
     {
+      "heading": "Return pickup ke din ye galtiyan na karein",
+      "paragraphs": [
+        "- Phone ya laptop wapas kar rahe hain to pehle data delete karke account (Google/iCloud) logout karein. Lock laga phone pickup par reject ho sakta hai.\n- Serial number ya IMEI ki photo le lein, taaki koi ye na kahe ki aapne doosra product diya.\n- Pickup ke baad app mein 'picked up' status ya receipt ka screenshot rakhein.\n- Agent pickup kiye bina 'customer not available' likh de to usi din app se dobara request daalein."
+      ],
+      "image_checked": true
+    },
+    {
+      "heading": "Refund atak gaya? Ye order follow karein",
+      "paragraphs": [
+        "- Pehle app mein dekhein: refund 'initiated' hai ya abhi product check ho raha hai.\n- 'Initiated' hai to refund reference number note karein (card/UPI ke liye app mein likha hota hai).\n- App ne jo taareekh di hai wo nikal jaaye to wahi number lekar bank se poochein.\n- Bank kahe ki paisa nahi aaya to app ke customer care se likhit complaint number lein.\n- Tab bhi hal na ho to 1915 par shikayat karein, screenshots saath rakhein."
+      ],
+      "image_checked": true
+    },
+    {
       "heading": "Refund kitne din mein aata hai?",
       "image_query": "mobile banking app",
       "paragraphs": [
@@ -119,5 +133,7 @@
   "image_verified": true,
   "image_checked": true,
   "vision_checked": true,
-  "proofread": true
+  "proofread": true,
+  "verdict": "Mehenge parcel ka unboxing video banayein, return window khatam hone se pehle request daalein, aur refund atke to reference number lekar pehle bank, phir 1915 par jaayein.",
+  "updated": "2027-01-02T13:32:37+05:30"
 }

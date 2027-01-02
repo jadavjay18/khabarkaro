@@ -400,7 +400,7 @@ def build():
            for c in cfg["categories"]] \
         + cat_pages \
         + [(f"/{pg['slug']}/", None) for pg in pages] \
-        + [(p["url"], p["dt"].date().isoformat()) for p in posts]
+        + [(p["url"], (parse_date(p["updated"]) if p.get("updated") else p["dt"]).date().isoformat()) for p in posts]  # improved posts get re-crawled
     write("sitemap.xml",
           '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{cfg['base_url']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
