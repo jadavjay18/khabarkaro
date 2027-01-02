@@ -1,71 +1,49 @@
-13:06:54 feed ok   The Hindu (india): 36 recent items
-13:06:54 feed ok   Times of India (india): 35 recent items
-13:06:54 feed ok   Hindustan Times (india): 25 recent items
-13:06:55 feed ok   NDTV (india): 20 recent items
-13:06:55 feed ok   India Today (india): 29 recent items
-13:06:55 feed ok   BBC News (world): 9 recent items
-13:06:55 feed ok   The Hindu (world): 23 recent items
-13:06:55 feed ok   Al Jazeera (world): 25 recent items
-13:06:55 feed ok   Hindustan Times (world): 39 recent items
-13:06:56 feed ok   BBC News (world): 7 recent items
-13:06:56 feed ok   Gadgets 360 (tech): 3 recent items
-13:06:56 feed ok   The Hindu (tech): 3 recent items
-13:06:56 feed ok   Hindustan Times (tech): 1 recent items
-13:06:56 feed ok   Mint (tech): 1 recent items
-13:06:56 feed ok   BBC News (tech): 0 recent items
-13:06:56 feed ok   Mint (business): 11 recent items
-13:06:57 feed ok   Economic Times (business): 22 recent items
-13:06:57 feed ok   The Hindu BusinessLine (business): 25 recent items
-13:06:57 feed ok   BBC News (business): 0 recent items
-13:06:57 feed ok   ESPNcricinfo (sports): 3 recent items
-13:06:57 feed ok   The Hindu (sports): 0 recent items
-13:06:58 feed ok   Times of India (sports): 14 recent items
-13:06:58 feed ok   Hindustan Times (sports): 2 recent items
-13:06:58 feed ok   The Hindu (entertainment): 4 recent items
-13:06:58 feed ok   Hindustan Times (entertainment): 12 recent items
-13:06:58 feed ok   NDTV (entertainment): 8 recent items
-13:06:58 feed ok   Times of India (entertainment): 20 recent items
-13:06:59 feed ok   News18 (entertainment): 19 recent items
-13:06:59 feed ok   ET Auto (auto): 0 recent items
-13:07:01 feed ok   Rushlane (auto): 4 recent items
-13:07:01 feed ok   CarToq (auto): 9 recent items
-13:07:01 feed ok   Gaadiwaadi (auto): 7 recent items
-13:07:01 feed ok   Hindustan Times (viral): 5 recent items
-13:07:01 feed ok   NDTV (viral): 4 recent items
-13:07:02 feed ok   News18 (viral): 9 recent items
-13:07:02 feed ok   The Better India (viral): 2 recent items
-13:07:02 collected 436 items from 36 feeds
-13:07:07   vision: OK  (Farah Khan holding a trophy) for 'Farah Khan Ne Sunaya Kissa: Ek Joke Par Punjab Mein Jale The'
-13:07:09   vision: OK  (Indian Parliament building in New Delhi) for 'Delimitation Commission 2026 Kya Hai? Janiye Lok Sabha Seats'
-13:07:11   vision: OK  (BJP political party flag) for 'Chandigarh MC Results: BJP-SAD Alliance Ki Jeet Aur AAP Ko J'
-13:07:14   vision: NO  (Soviet 2K12 Kub surface-to-air missile system) for 'Finland Airspace Row: Missile Girane Ke Baad Ab Russian Mili'
-13:07:14   image: AI check says wrong photo on 2026-12-26-0935-finland-reports-russian-military-plane-airspace-violation.json — finding a better one
-13:07:14   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-13:07:15   image: no free Commons photo for 'Russian Armed Forces'
-13:07:20   vision: NO  (Main Cathedral of the Russian Armed Forces) for 'Finland Airspace Row: Missile Girane Ke Baad Ab Russian Mili'
-13:07:20   vision: could not check https://upload.wikimedia.org/wikipedia/commons/e/e8/Culture_Centre_of_the_Russia — skipped
-13:07:22   vision: OK  (Russian 2K12 Kub surface-to-air missile system) for 'Finland Airspace Row: Missile Girane Ke Baad Ab Russian Mili'
-13:07:22   image: Openverse photo for 'Russian Armed Forces' (CC BY-SA 3.0) by Yuriybrisk
-13:07:23   vision: NO  (Shivraj Singh Chouhan and Bhagwant Mann) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-13:07:23   image: AI check says wrong photo on 2026-12-23-2005-aap-punjab-polls-sangrur-ticket-osd-rajbir-ghuman-cbi-case.json — finding a better one
-13:07:24   image: no free Commons photo for 'Bhagwant Mann'
-13:07:27   vision: OK  (Bhagwant Mann and Arvind Kejriwal sitting together) for 'Punjab Elections 2027: CBI probe ke beech AAP ne CM Mann ke '
-13:07:27   image: Openverse photo for 'Bhagwant Mann' (CC0) by Anil thakur chairman
-13:07:33   vision: OK  (Andy Burnham speaking with hand gestures) for 'UK PM Andy Burnham Ka Elaan: House Of Lords Ki Size Aadhi Ho'
-13:07:36   vision: OK  (Leh town, Ladakh, India) for 'Ladakh Ke Leh Mein Aaya 5.5 Magnitude Ka Bhukamp, Turtuk Aur'
-13:07:37   social: Sonpur Mela ke viral video par *Turkey ke creators* ne banayi parody | Mehmet Kahraman aur Eren Kil jaise Turkish artists ne is incident par funny spoof clips banayi hain | International level par bezzati ho gayi bhai
-13:07:38   social: Rajasthan High Court ne BJP president *Madan Rathore* ka 38 saal purana case khola | Justice Farzand Ali ki bench ne Pali ki lower court ka 2004 ka withdrawal order radd kiya hai | 
-13:07:38   social: Sheikh Hasina ki wapsi ke elaan par roki gayi *Benapole trains* | Hinsa mein 17 logon ki jaan jaane ke baad 26 December se train services band thi. | Halaat shant hone par baki lines bhi shuru hongi
-13:07:40   social: Bike riders ke liye naye saal mein *best helmet chunna* hua aasan | Studds Raider hawa ka shor kam karta hai aur Steelbird mein inner sun shield milti hai | Safar pe niklo toh safety pehle
-13:07:41   social: Ghar ke liye kaunsi machine chunni chahiye *Top Load vs Front Load* | Front load machine 40% tak kam paani use karti hai aur kapdon par gentle rehti hai. | Kapde dhone ki jang mein sahi chunav zaroori hai
-13:07:42   social: Kia India ne bechi 3.31 lakh gaadiyan aur *Seltos* ki bikri 83% badhi | Company ne Andhra Pradesh mein naya plant lagane ke liye 2 billion dollar ka investment kiya hai | Road par ab dikhegi aur zyada Kia
-13:07:42 category queue (longest waiting first): business, auto, world, india, viral, entertainment
-13:07:43 candidate (6 sources: Economic Times, India Today, Mint, The Hindu, The Hindu BusinessLine, Times of India): What is ‘mother of all bombs’, the deadliest non-nuclear bomb US used on Iran?
-13:07:43   length: 600-960 words for 12665 source characters
-13:07:58 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-13:08:39   draft too short (407 words) - asking for a fuller version
-13:09:56   editor check: 0 fix(es), 0 repeated paragraph(s) removed
-13:09:58   social: US military ne Iran ke Farsi Island par *MOAB bomb giraya* | 21,600 pound wazni is GBU-43/B hathiyar ka itihaas mein yeh sirf doosra combat istemaal hai | 
-13:09:58   image: tragedy-related story — headline card only
-13:09:58   PUBLISHED explainer: Mother of All Bombs Kya Hai? US Ne Iran Par Phenka Sabse Bada Bomb  -> 2027-01-02-1309-what-is-us-mother-of-all-bombs-moab-explained.json (products: 0, sensitive: True)
-13:09:58 done: 1 published, 1 tried
+14:33:17 feed ok   The Hindu (india): 40 recent items
+14:33:17 feed ok   Times of India (india): 37 recent items
+14:33:17 feed ok   Hindustan Times (india): 27 recent items
+14:33:17 feed ok   NDTV (india): 20 recent items
+14:33:17 feed ok   India Today (india): 31 recent items
+14:33:17 feed ok   BBC News (world): 8 recent items
+14:33:17 feed ok   The Hindu (world): 26 recent items
+14:33:18 feed ok   Al Jazeera (world): 25 recent items
+14:33:18 feed ok   Hindustan Times (world): 40 recent items
+14:33:18 feed ok   BBC News (world): 7 recent items
+14:33:18 feed ok   Gadgets 360 (tech): 4 recent items
+14:33:18 feed ok   The Hindu (tech): 3 recent items
+14:33:18 feed ok   Hindustan Times (tech): 1 recent items
+14:33:18 feed ok   Mint (tech): 1 recent items
+14:33:18 feed ok   BBC News (tech): 0 recent items
+14:33:18 feed ok   Mint (business): 11 recent items
+14:33:18 feed ok   Economic Times (business): 27 recent items
+14:33:18 feed ok   The Hindu BusinessLine (business): 34 recent items
+14:33:18 feed ok   BBC News (business): 0 recent items
+14:33:19 feed ok   ESPNcricinfo (sports): 3 recent items
+14:33:19 feed ok   The Hindu (sports): 0 recent items
+14:33:19 feed ok   Times of India (sports): 17 recent items
+14:33:19 feed ok   Hindustan Times (sports): 4 recent items
+14:33:19 feed ok   The Hindu (entertainment): 5 recent items
+14:33:19 feed ok   Hindustan Times (entertainment): 16 recent items
+14:33:19 feed ok   NDTV (entertainment): 11 recent items
+14:33:19 feed ok   Times of India (entertainment): 20 recent items
+14:33:20 feed ok   News18 (entertainment): 22 recent items
+14:33:21 feed ok   ET Auto (auto): 0 recent items
+14:33:22 feed ok   Rushlane (auto): 4 recent items
+14:33:22 feed ok   CarToq (auto): 9 recent items
+14:33:23 feed ok   Gaadiwaadi (auto): 8 recent items
+14:33:23 feed ok   Hindustan Times (viral): 7 recent items
+14:33:23 feed ok   NDTV (viral): 5 recent items
+14:33:24 feed ok   News18 (viral): 13 recent items
+14:33:24 feed ok   The Better India (viral): 2 recent items
+14:33:24 collected 488 items from 36 feeds
+14:33:31 howto: Water purifier RO, UV ya UF — ghar ke liye kaunsa sahi
+14:33:58 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:33:58 gemini gemini-3.6-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+14:35:06   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+14:35:08   editor check: 0 fix(es), 0 repeated paragraph(s) removed
+14:36:23   social: Water purifier khareedne se pehle *TDS check karayein* warna paani aur paisa bekaar | Low TDS municipal paani ke liye UV ya UF aur high TDS borewell paani ke liye RO sahi hai. | Sahi purifier chuno aur maintenance ka kharcha bachao
+14:36:25   vision: OK  (A water purifier on a kitchen counter) for 'Water purifier RO, UV ya UF — ghar ke liye kaunsa sahi chune'
+14:36:25   image: Unsplash photo for 'modern water purifier in kitchen' by Bluewater Sweden
+14:36:25   PUBLISHED howto: Water purifier RO, UV ya UF — ghar ke liye kaunsa sahi chunein? -> 2027-01-02-1435-water-purifier-ro-uv-uf-buying-guide.json
+14:36:25 auction stories first: 1
+14:36:25 category queue (longest waiting first): sports, auto, world, india, viral, entertainment, business
+14:36:25 done: 1 published, 0 tried
