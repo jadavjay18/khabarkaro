@@ -248,7 +248,8 @@ def build():
         try:
             if datetime.fromisoformat(p["date"]) < cutoff:
                 continue
-            make_social_card(p, cfg, ROOT / ".card-cache" / "social" / f"{p['slug']}.jpg")
+            if not make_social_card(p, cfg, ROOT / ".card-cache" / "social" / f"{p['slug']}.jpg"):
+                continue  # photo missing or would not load: no card, so nothing blank is shared
             (OUT / "social").mkdir(exist_ok=True)
             shutil.copy(ROOT / ".card-cache" / "social" / f"{p['slug']}.jpg", OUT / "social" / f"{p['slug']}.jpg")
         except Exception as e:

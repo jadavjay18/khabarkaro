@@ -208,15 +208,39 @@ EDITOR_PROMPT = (
     "unless it is a number, name, date or quote. Use only facts from the source. Each fix: 'old' = text copied EXACTLY from "
     "one field of the post (a full headline or a full sentence), 'new' = corrected text in simple Roman Hinglish, similar "
     "length, same *asterisks* style for card_title. Most posts need no fix. "
-    'Reply JSON: {"fixes": [{"old": "...", "new": "...", "why": "short reason"}]}\n\n')
+    "Also list in 'repeats' every paragraph (copied EXACTLY, full) that only says again what an earlier paragraph already "
+    "said, or that is filler unrelated to this news. "
+    'Reply JSON: {"fixes": [{"old": "...", "new": "...", "why": "short reason"}], "repeats": ["..."]}\n\n')
 _EDIT_FIELDS = ("title", "card_title", "summary", "key_points", "sections", "why_it_matters", "verdict", "faq")
 _EDIT_SKIP = {"asin", "image_query"}
+
+
+def drop_repeats(post, listed=(), keep_words=150):
+    """Remove paragraphs the editor listed, or that reuse most words of an earlier one. Never cuts below keep_words."""
+    seen, cut = [], 0
+    for sec in post.get("sections") or []:
+        keep = []
+        for par in sec.get("paragraphs") or []:
+            w = {x for x in re.findall(r"[a-z0-9]+", par.lower()) if len(x) > 3}
+            same = len(w) >= 8 and any(len(w & o) / len(w) >= 0.8 for o in seen)
+            left = writer.post_words(post) - len(par.split())
+            if (same or par.strip() in listed) and left >= keep_words and (seen or keep):
+                cut += 1
+                sec["paragraphs"] = [x for x in sec["paragraphs"] if x is not par]
+                continue
+            seen.append(w)
+            keep.append(par)
+        sec["paragraphs"] = keep
+    if post.get("sections"):
+        post["sections"] = [x for x in post["sections"] if x.get("paragraphs")]
+    return cut
 
 
 def editor_review(post, source, log):
     """Final check before publishing: headline and facts against the source. Applies only exact, small replacements."""
     view = {k: post[k] for k in _EDIT_FIELDS if post.get(k)}
-    ans = _gemini_text(EDITOR_PROMPT + "SOURCE MATERIAL:\n" + (source or "(none: evergreen guide)")[:16000] +
+    ans = _gemini_text(EDITOR_PROMPT + "OUR RULES (learned from past mistakes, all must hold):\n" +
+                       writer.lessons("headline", "body") + "\n\nSOURCE MATERIAL:\n" + (source or "(none: evergreen guide)")[:16000] +
                        "\n\nPOST:\n" + json.dumps(view, ensure_ascii=False), log)
     fixes = ans.get("fixes") if isinstance(ans, dict) else None
     if not isinstance(fixes, list):
@@ -250,49 +274,86 @@ def editor_review(post, source, log):
         if hits[0]:
             done += 1
             log(f"  editor fix: '{old[:90]}' -> '{new[:90]}' ({str(fx.get('why', ''))[:80]})")
-    log(f"  editor check: {done} fix(es)")
+    reps = ans.get("repeats")
+    cut = drop_repeats(post, [x.strip() for x in reps if isinstance(x, str)] if isinstance(reps, list) else [])
+    log(f"  editor check: {done} fix(es), {cut} repeated paragraph(s) removed")
     return True
 
 
-CARD_PROMPT = ("Hinglish (Hindi in Roman letters) social media editor. For this news story write a punchy "
-               "4-9 word Hinglish line for an Instagram/Facebook card, like big Indian meme-news pages, but TRUE "
-               "to the story (no lies, no clickbait, no new facts). Wrap the 1-2 most important words in *asterisks*. "
-               "Death/accident/tragedy stories: plain respectful words, no jokes, no emoji. "
-               'Return JSON {"card_title": "..."}. Story: ')
+SOCIAL_PROMPT = (
+    "Tum India ke bade Instagram news pages (jahan post minute mein share hoti hai) ke copywriter ho, brand KhabarKaro. Neeche "
+    "di gayi khabar ke liye card ka text likho: bol-chaal ki Hinglish (sirf Roman script), jaise dost ko garma-garam baat bata "
+    "rahe ho. Card dekh kar hi poori baat samajh aani chahiye, aur aage bhejne ka mann kare.\n"
+    "- title: 7-13 shabd, poora vaakya: KAUN + KYA HUA, sabse chaunkane wali ya dilchasp baat pehle. Poore naam. 1 hissa (2-4 "
+    "shabd, sabse damdaar) *asterisk* mein.\n"
+    "- detail: 8-18 shabd, ek NAYA thos fact jo title mein nahi hai (number, wajah, bayan, twist).\n"
+    "- kicker: 3-9 shabd ki punch line: halka mazaak, tana ya 'aapke liye matlab'. Kisi ki beizzati nahi. Maut, haadsa, "
+    "apradh, dharm, jaati ya rajneeti ki khabar mein mazaak bilkul nahi: wahan seedha agla kadam likho ya khali chhodo.\n"
+    "- caption: 2-3 chhoti lines: pehli line hook, phir ek line context, aakhri line logon se ek aasan sawaal jiska jawab wo "
+    "comment mein dena chahein (sensitive khabar mein sawaal nahi). Hashtag ya link mat likho. 1-2 emoji chalega, sensitive "
+    "khabar mein nahi.\n"
+    "- tags: 3-5 hashtag shabd bina # ke, sirf isi khabar ke log/jagah/topic (jaise 'FarahKhan').\n"
+    "Misaal ka andaaz (facts yahan se mat lena): title 'Traffic mein phase singer ne *scooty pakdi* aur concert pahunch gaye', "
+    "detail '53,000 log intezaar kar rahe the, show sirf 10 minute late shuru hua', kicker 'Isse kehte hain dedication'.\n"
+    "Sirf khabar ke facts; koi naya number, naam ya daawa nahi. Aarop ko aarop hi likho. Emoji sirf caption mein.\n")
 
 
-def make_card_title(post, log):
-    """Short punchy card line (4-9 words, key words in *asterisks*) for social cards."""
-    ans = _gemini_text(CARD_PROMPT + json.dumps({"title": post.get("title", ""), "summary": post.get("summary", "")},
-                                                ensure_ascii=False), log)
-    ct = (ans or {}).get("card_title") if isinstance(ans, dict) else None
-    if isinstance(ct, str) and 2 <= len(ct.replace("*", "").split()) <= 12:
-        return ct.strip()
-    return ""
+def social_copy(post, log):
+    """Text for the Instagram/Facebook card and caption: {title, detail, kicker, caption, tags} ({} when Gemini is not available)."""
+    facts = {k: post[k] for k in ("title", "summary", "key_points", "sections", "why_it_matters", "verdict") if post.get(k)}
+    body = json.dumps(facts, ensure_ascii=False)
+    ans = _gemini_text(SOCIAL_PROMPT + "HAMARE NIYAM:\n" + writer.lessons("headline", "social") +
+                       '\nReply JSON: {"title": "", "detail": "", "kicker": "", "caption": "", "tags": []}\n\nKHABAR:\n' +
+                       body[:9000], log)
+    if not isinstance(ans, dict):
+        return {}
+    nums = set(re.findall(r"\d+", body.replace(",", "")))
+    grave = safety.is_tragedy(core_text(post)) or bool(post.get("sensitive"))
+    out = {}
+    for k, lo, hi in (("title", 4, 15), ("detail", 4, 22), ("kicker", 2, 11), ("caption", 4, 80)):
+        v = ans.get(k)
+        v = v.strip() if isinstance(v, str) else ""
+        n = len(v.replace("*", "").split())
+        if not lo <= n <= hi or re.search(r"[\u0900-\u097f]", v) or not set(re.findall(r"\d+", v.replace(",", ""))) <= nums:
+            continue  # wrong length, wrong script or a number that is not in the story
+        if k == "kicker" and grave and safety.is_tragedy(core_text(post)):
+            continue
+        out[k] = v
+    if out.get("title", "").count("*") % 2:
+        out["title"] = out["title"].replace("*", "")
+    tags = ans.get("tags")
+    out["tags"] = [re.sub(r"\W", "", t) for t in tags if isinstance(t, str) and 2 < len(re.sub(r"\W", "", t)) < 28][:5] \
+        if isinstance(tags, list) else []
+    return out if out.get("title") else {}
 
 
-def backfill_card_titles(limit=12, hours=72):
-    """Recent posts without a card_title get one (social cards use it)."""
+def add_social(post, log):
+    try:
+        sc = social_copy(post, log)
+    except Exception as e:
+        log(f"  social copy error: {e}")
+        sc = {}
+    if sc:
+        post["social"], post["card_title"] = sc, sc["title"]
+        log(f"  social: {sc['title']} | {sc.get('detail', '')} | {sc.get('kicker', '')}")
+
+
+def backfill_card_titles(limit=6, hours=24):
+    """Recent posts without social text get it (social cards and captions use it)."""
     n = 0
-    for path in sorted(POSTS.glob("*.json"), reverse=True)[:60]:
+    for path in sorted(POSTS.glob("*.json"), reverse=True)[:30]:
         if n >= limit:
             return
         try:
             p = json.loads(path.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        if p.get("card_title") or p.get("redirect_to"):
-            continue
-        try:
-            if datetime.now(IST) - datetime.fromisoformat(p["date"]) > timedelta(hours=hours):
+            if p.get("social") or p.get("redirect_to") or \
+                    datetime.now(IST) - datetime.fromisoformat(p["date"]) > timedelta(hours=hours):
                 continue
         except Exception:
             continue
         n += 1
-        ct = make_card_title(p, log)
-        if ct:
-            log(f"  card title: {p['slug']} -> {ct}")
-            p["card_title"] = ct
+        add_social(p, log)
+        if p.get("social"):
             path.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
@@ -803,6 +864,7 @@ def publish_howto(cfg, auto, models):
         out["verdict"] = _verdict(post)
     if topic.get("product_keywords"):
         out["product_keywords"] = topic["product_keywords"]
+    add_social(out, log)
     photo = images.find_photo(out["image_query"], log, context=out["title"])
     if photo:
         out.update(photo)
@@ -854,14 +916,9 @@ def _record(post, kind, model, prods, sensitive, source=None, also=None):
         rec["verdict"] = _verdict(post)
     if post.get("proofread"):
         rec["proofread"] = True
-    ct = (post.get("card_title") or "").strip()
-    if not ct or len(ct.replace("*", "").split()) > 12:
-        try:
-            ct = make_card_title(post, log)
-        except Exception:
-            ct = ""
-    if ct:
-        rec["card_title"] = ct
+    if post.get("card_title"):
+        rec["card_title"] = post["card_title"].strip()
+    add_social(rec, log)
     if source:
         rec["source"] = source
         rec["also_reported_by"] = also or []
@@ -874,8 +931,8 @@ def _expand(post, prompt, need, models, system, categories):
     have = writer.post_words(post)
     log(f"  draft too short ({have} words) - asking for a fuller version")
     ask = (prompt + "\n\nTUMHARA PICHHLA DRAFT:\n" + json.dumps(post, ensure_ascii=False)
-           + f"\n\nYeh draft sirf {have} shabd ka hai; kam se kam {need + 100} shabd chahiye. Upar ke material se"
-           " har section mein aur detail, context aur asar jodo (naye facts mat banao, dohrao mat) aur poora JSON dobara do.")
+           + f"\n\nYeh draft sirf {have} shabd ka hai; kam se kam {need} shabd chahiye. Upar ke material mein jo"
+           " facts abhi post mein nahi aaye wo jodo (naye facts mat banao, koi baat dobara mat likho) aur poora JSON dobara do.")
     try:
         post, model = writer.call_gemini(ask, models, log, system=system)
     except Exception as e:
@@ -1144,8 +1201,9 @@ def main():
         kind = "explainer" if (explainer_due and c["cat_hint"] in auto.get("explainer_categories", [])
                                and source_chars >= 4000 and len(c["sources"]) >= 2) else "news"
         system = writer.EXPLAINER_SYSTEM if kind == "explainer" else writer.NEWS_SYSTEM
-        need = 600 if kind == "explainer" else 450
-        prompt = writer.build_prompt(c, articles)
+        need, most = writer.length_for(kind, articles, c["items"])
+        prompt = writer.build_prompt(c, articles) + writer.length_note(need, most)
+        log(f"  length: {need}-{most} words for {source_chars} source characters")
         try:
             post, model = writer.call_gemini(prompt, models, log, system=system)
         except Exception as e:

@@ -390,7 +390,7 @@ def _openverse(query, log, need_all=None):
                              "site": f"{(p.get('source') or 'Openverse').title()}, {lic}",
                              "site_url": p.get("foreign_landing_url") or "https://openverse.org"},
         }
-        if not _vision_ok(ph, log, title, p.get("thumbnail")):
+        if not _vision_ok(ph, log, title):  # the photo itself, not the thumbnail: if our server cannot load it, cards would be blank
             continue
         log(f"  image: Openverse photo for '{query}' ({lic}) by {who}")
         return ph

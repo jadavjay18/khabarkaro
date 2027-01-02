@@ -64,33 +64,34 @@ def first_line(text):
 
 def hashtags(p, cfg):
     cat = next((c["name"] for c in cfg["categories"] if c["slug"] == p["category"]), "")
-    tags = ["#KhabarKaro", "#HinglishNews"]
+    tags = ["#" + t for t in (p.get("social") or {}).get("tags", [])]
+    if not tags:
+        subj = p.get("photo_subject") or ""
+        subj = re.sub(r"\W", "", re.sub(r"\(.*?\)", "", subj if isinstance(subj, str) else "").title())
+        tags = ["#" + subj] if 2 < len(subj) < 28 else []
     if cat:
         tags.append("#" + re.sub(r"\W", "", cat) + ("" if cat.lower() == "guides" else "News"))
-    subj = p.get("photo_subject") or ""
-    if isinstance(subj, list):
-        subj = subj[0] if subj else ""
-    subj = re.sub(r"\(.*?\)", "", subj)
-    if subj and len(subj) < 30:
-        tags.append("#" + re.sub(r"\W", "", subj.title()))
-    tags += ["#India", "#TrendingNews"]
-    return " ".join(dict.fromkeys(t for t in tags if len(t) > 2))
+    return " ".join(dict.fromkeys(tags + ["#KhabarKaro", "#HinglishNews"]))
 
 
 def caption(p, cfg, url, instagram):
-    impact = first_line(p.get("why_it_matters"))
-    parts = [p["title"], p.get("summary", "").strip()]
-    if impact:
-        parts.append("🔎 Aap par asar: " + impact)
-    if instagram:
-        parts.append("👉 Poori khabar: link in bio — " + cfg["base_url"].split("//", 1)[-1])
-    else:
-        parts.append("👉 Poori khabar padho: " + url)
+    """Hook + context + question (written for social), then link, photo credit and a few relevant hashtags."""
+    sc = p.get("social") or {}
+    parts = [sc.get("caption") or p["title"] + "\n\n" + p.get("summary", "").strip()]
+    parts.append("Poori khabar: link in bio 🔗" if instagram else "Poori khabar 👉 " + url)
     c = p.get("image_credit") or {}
     if p.get("image") and (c.get("name") or c.get("site")):
         parts.append("📷 " + " / ".join(x for x in (c.get("name"), c.get("site")) if x))
     parts.append(hashtags(p, cfg))
     return "\n\n".join(x for x in parts if x)[:2100]
+
+
+def card_live(cfg, slug):
+    """The build makes a card only when it has a real photo (or the story is a tragedy), so no card = not ready to share."""
+    try:
+        return requests.head(f"{cfg['base_url']}/social/{slug}.jpg", timeout=20).status_code == 200
+    except requests.exceptions.RequestException:
+        return False
 
 
 def ig_allowed(ig_id, token, conf):
@@ -122,9 +123,11 @@ def missed_on_facebook(page_id, token, cfg, skip, hours=24, limit=2):
         if slug in skip or p.get("redirect_to") or p.get("draft") or f"/post/{slug}/" in text:
             continue
         d = datetime.fromisoformat(p["date"])
-        if d.tzinfo and cut <= d <= datetime.now(IST) - timedelta(minutes=30):
+        if d.tzinfo and cut <= d <= datetime.now(IST) - timedelta(minutes=30) and card_live(cfg, slug):
             out.append(slug)
-    return out[:limit]
+            if len(out) == limit:
+                break
+    return out
 
 
 def post_instagram(ig_id, token, image_url, text):
@@ -170,11 +173,8 @@ def main():
             continue
         url = f"{cfg['base_url']}/post/{slug}/"
         img = f"{cfg['base_url']}/social/{slug}.jpg"
-        try:
-            if requests.head(img, timeout=20).status_code != 200:
-                print(f"card not live yet for {slug} — skipping")
-                continue
-        except requests.exceptions.RequestException:
+        if not card_live(cfg, slug):
+            print(f"no photo card for {slug} yet — not shared now (catch-up shares it once it has a photo)")
             continue
         if conf.get("facebook", True):
             try:
@@ -182,7 +182,7 @@ def main():
                 print(f"Facebook: posted {slug} ({r.get('post_id') or r.get('id')})")
             except Exception as e:
                 print(f"Facebook FAILED for {slug}: {e}")
-        if conf.get("instagram", True) and ig_id and not ig_done:
+        if conf.get("instagram", True) and ig_id and not ig_done and p.get("image"):
             try:
                 ok, why = (True, "") if test else ig_allowed(ig_id, token, conf)
                 if ok:

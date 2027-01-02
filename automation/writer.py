@@ -58,13 +58,39 @@ Output sirf JSON, is shape mein:
 
 product_keywords: zyada-tar posts mein 2-3 aise products jo reader ko naturally yaad aayein (phone launch -> wahi phone + cover; sports -> us khel ka saaman; finance -> personal finance books; movie/OTT -> streaming device; car/bike -> accessories, helmet). Brand tabhi jab post usi brand ki ho. Product seedha post ke topic se juda ho aur reader use sach mein khareedna chahe: koi random movie DVD/CD nahi, kisi neta/celebrity/vivad se judi book nahi. Shaq ho to empty list. Sirf death, disaster, crime, war, accident, caste, religion, communal, politics ya kisi vivad wali story mein empty list aur "sensitive": true."""
 
+LESSONS = Path(__file__).resolve().parent / "lessons.json"
+
+
+def lessons(*groups):
+    """Rules learned from past mistakes (automation/lessons.json), as bullet lines."""
+    try:
+        data = json.loads(LESSONS.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    return "\n".join(f"- {x}" for g in groups for x in data.get(g, []))
+
+
+def length_for(kind, articles, items):
+    """(min, max) words for a post: a story with little material stays short instead of repeating itself."""
+    texts = sorted((len(t) for t in articles.values()), reverse=True) or [sum(len(i["summary"]) for i in items)]
+    words = (texts[0] + 0.35 * sum(texts[1:])) / 6  # other outlets mostly repeat the same facts
+    low, high = (350, 600) if kind == "explainer" else (180, 450)
+    need = int(max(low, min(high, words * 0.45)))
+    return need, int(need * 1.6)
+
+
+def length_note(need, most):
+    return (f"\n\nLAMBAI: {need} se {most} shabd. Yeh source ke maal ke hisaab se hai: isse zyada mat kheencho, aur koi baat "
+            "do baar mat likho.\n\nPICHHLI GALTIYAN, DOBARA NAHI:\n" + lessons("headline", "body"))
+
+
 NEWS_SYSTEM = RULES + """
 
-POST TYPE: NEWS. 3-4 sections, kul 550-850 shabd: (1) kya hua - poori detail, (2) background/context - yeh kyun ho raha hai (source ke context se), (3) kis par kya asar, (4) aage kya hoga - agar source mein ho. faq: 3 sawaal."""
+POST TYPE: NEWS. 2-4 sections, utne hi jitna source mein maal ho (lambai neeche LAMBAI mein di hai): (1) kya hua - poori detail, (2) background - yeh kyun ho raha hai, (3) asar, (4) aage kya. Jis hisse ke liye source mein naya maal na ho, woh section mat banao. faq: 0-3 sawaal, sirf woh jinka jawab article mein pehle nahi aaya; warna khali list."""
 
 EXPLAINER_SYSTEM = RULES + """
 
-POST TYPE: EXPLAINER. Is khabar ke peeche ka topic samjhao, jaise ek dost samjhata hai: "X kya hai, kaise kaam karta hai, aap par kya asar". 4-5 sections, kul 700-1000 shabd. Headline "... kya hai?" ya "... samjhiye aasaan bhasha mein" jaisi ho, jo log Google par search karte hain. Aam, sab jaante hain aisi basic jaankari (jaise GST kya hai) likh sakte ho, par khabar ke specific numbers, naam aur dates sirf source se. faq: 4 sawaal. category wahi jo khabar ki ho."""
+POST TYPE: EXPLAINER. Is khabar ke peeche ka topic samjhao, jaise ek dost samjhata hai: "X kya hai, kaise kaam karta hai, aap par kya asar". 3-5 sections (lambai neeche LAMBAI mein di hai). Headline "... kya hai?" ya "... samjhiye aasaan bhasha mein" jaisi ho, jo log Google par search karte hain. Aam, sab jaante hain aisi basic jaankari (jaise GST kya hai) likh sakte ho, par khabar ke specific numbers, naam aur dates sirf source se. faq: 4 sawaal. category wahi jo khabar ki ho."""
 
 GUIDE_SYSTEM = """Tum KhabarKaro ke shopping guide writer ho. KhabarKaro Hinglish (Roman script) website hai.
 
@@ -222,7 +248,7 @@ Exactly 5 sections aur 4 FAQ. Sections kul 700-900 shabd (550 se kam wali guide 
 
 
 def build_howto_prompt(topic):
-    return f"GUIDE TOPIC: {topic['title']}\nYeh guide KhabarKaro ke 'Guides' section ke liye hai. Upar ke rules follow karke JSON do."
+    return f"GUIDE TOPIC: {topic['title']}\nYeh guide KhabarKaro ke 'Guides' section ke liye hai. Upar ke rules follow karke JSON do.\n\nPICHHLI GALTIYAN, DOBARA NAHI:\n" + lessons("headline", "body")
 
 
 def call_gemini(prompt, models, log, attempts=2, system=None, _retry=True):
