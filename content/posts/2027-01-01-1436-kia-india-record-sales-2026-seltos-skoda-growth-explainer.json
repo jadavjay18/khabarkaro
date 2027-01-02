@@ -103,7 +103,7 @@
     "Andhra Pradesh"
   ],
   "proofread": true,
-  "card_title": "Kia ne 2026 mein bechi *3.31 Lakh* gaadiyan, Seltos bani topper",
+  "card_title": "Kia India ne bechi 3.31 lakh gaadiyan aur *Seltos* ki bikri 83% badhi",
   "source": {
     "name": "The Hindu BusinessLine",
     "url": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece"
@@ -123,5 +123,17 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "social": {
+    "title": "Kia India ne bechi 3.31 lakh gaadiyan aur *Seltos* ki bikri 83% badhi",
+    "detail": "Company ne Andhra Pradesh mein naya plant lagane ke liye 2 billion dollar ka investment kiya hai",
+    "kicker": "Road par ab dikhegi aur zyada Kia",
+    "caption": "Kia India ke liye saal 2026 zabardast raha hai jahan naye record bane hain 🚗\nAapki favorite SUV kaun si hai? Comments mein batao 👇",
+    "tags": [
+      "KiaIndia",
+      "KiaSeltos",
+      "CarSales",
+      "AndhraPradesh"
+    ]
+  }
 }

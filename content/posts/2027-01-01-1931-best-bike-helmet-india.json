@@ -159,7 +159,7 @@
   "image_query": "bike safety helmet",
   "photo_subject": "",
   "verdict": "Agar aapko lightweight aur simple daily use helmet chahiye toh TVS ya Vega Edge chun sakte hain. Highway riding aur shor kam karne ke liye Studds Raider best hai, jabki extra safety aur sun shield ke liye Steelbird SBH-34 sabse badhiya option hai. Bina ISI mark wala koi bhi local helmet bilkul na kharidein.",
-  "card_title": "Safar ke liye best *helmet* chunein",
+  "card_title": "Bike riders ke liye naye saal mein *best helmet chunna* hua aasan",
   "image": "https://m.media-amazon.com/images/I/418YTp8pcVL._SL500_.jpg",
   "image_alt": "Vega Edge ISI Certified Full Face Gloss Finish Helmet for Men and Women with Clear Visor(Black…",
   "image_credit": {
@@ -174,5 +174,18 @@
   "image_product": true,
   "vision_checked": true,
   "amazon_photos": true,
-  "proofread": true
+  "proofread": true,
+  "social": {
+    "title": "Bike riders ke liye naye saal mein *best helmet chunna* hua aasan",
+    "detail": "Studds Raider hawa ka shor kam karta hai aur Steelbird mein inner sun shield milti hai",
+    "kicker": "Safar pe niklo toh safety pehle",
+    "caption": "Naye saal mein agar naya helmet kharidne ki soch rahe ho, toh Vega, Studds aur Steelbird ke in options ko zaroor check karo. Aap kaun sa helmet use karte ho?",
+    "tags": [
+      "Helmet",
+      "Vega",
+      "Studds",
+      "Steelbird",
+      "BikeSafety"
+    ]
+  }
 }

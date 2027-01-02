@@ -70,7 +70,7 @@
     "Bangladesh Railway"
   ],
   "proofread": true,
-  "card_title": "6 din baad shuru hui *Benapole train* services",
+  "card_title": "Sheikh Hasina ki wapsi ke elaan par roki gayi *Benapole trains*",
   "source": {
     "name": "Economic Times",
     "url": "https://economictimes.indiatimes.com/news/india/bangladesh-resumes-benapole-train-services-after-six-day-suspension/articleshow/137221984.cms"
@@ -89,5 +89,17 @@
   "image_verified": true,
   "image_checked": true,
   "vision_checked": true,
-  "updated": "2027-01-02T12:38:47+05:30"
+  "updated": "2027-01-02T12:38:47+05:30",
+  "social": {
+    "title": "Sheikh Hasina ki wapsi ke elaan par roki gayi *Benapole trains*",
+    "detail": "Hinsa mein 17 logon ki jaan jaane ke baad 26 December se train services band thi.",
+    "kicker": "Halaat shant hone par baki lines bhi shuru hongi",
+    "caption": "Sheikh Hasina ke wapsi ke elaan ke baad ruki train services aakhirkar 6 din baad phir se shuru ho gayi hain. Is rukaawat se vyapariyon ko kaafi nuksaan uthana pada tha. Kya aapke hisaab se border ke halaat ab normal ho jayenge?",
+    "tags": [
+      "SheikhHasina",
+      "Bangladesh",
+      "Benapole",
+      "TrainServices"
+    ]
+  }
 }

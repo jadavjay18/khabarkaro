@@ -72,7 +72,7 @@
     "Pali, Rajasthan"
   ],
   "proofread": true,
-  "card_title": "Rajasthan HC ne Madan Rathore par *1988 Case* dobara khola",
+  "card_title": "Rajasthan High Court ne BJP president *Madan Rathore* ka 38 saal purana case khola",
   "source": {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece"
@@ -90,5 +90,17 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "social": {
+    "title": "Rajasthan High Court ne BJP president *Madan Rathore* ka 38 saal purana case khola",
+    "detail": "Justice Farzand Ali ki bench ne Pali ki lower court ka 2004 ka withdrawal order radd kiya hai",
+    "caption": "Rajasthan High Court ne 1988 ke ek mamle mein BJP state president Madan Rathore aur 27 anya logon ke khilaf trial dobara shuru karne ka aadesh diya hai. Is purane case ko wapas lene ke liye 2004 mein lower court ne aropiyon ko bari kar diya tha jise ab HC ne radd kar diya hai.\nKya sarkar badalne par purane cases band hona sahi hai?",
+    "tags": [
+      "MadanRathore",
+      "RajasthanHighCourt",
+      "BJP",
+      "RajasthanNews",
+      "ManjuSurana"
+    ]
+  }
 }
