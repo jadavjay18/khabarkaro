@@ -1,8 +1,8 @@
 {
   "type": "news",
   "slug": "bangladesh-resumes-benapole-train-services-after-unrest",
-  "title": "Bangladesh Mein Benapole Train Services Phir Se Shuru, Sheikh Hasina Ke Baad Ruki Thi Trains",
-  "summary": "Bangladesh mein Sheikh Hasina ke lautne ki koshish aur uske baad hue hungame ke dauran rukne wali Benapole train services 6 din baad phir se chalu ho gayi hain.",
+  "title": "Bangladesh Mein Benapole Trains 6 Din Baad Phir Shuru, Hasina Ki Wapsi Ke Elaan Par Ruki Thi",
+  "summary": "Sheikh Hasina ke Bangladesh lautne ke elaan ke baad security ki wajah se 26 December se band Benapole train services 6 din baad phir chalu ho gayi hain.",
   "category": "world",
   "date": "2027-01-01T22:03:03+05:30",
   "key_points": [
@@ -48,7 +48,7 @@
   "faq": [
     {
       "q": "Benapole trains kyun band ki gayi thi?",
-      "a": "Former Prime Minister Sheikh Hasina ke lautne ke elaan aur uske baad desh mein hue hinsa-hungame ki wajah se safety ko dhyan mein rakh kar trains roki gayi thi."
+      "a": "Former Prime Minister Sheikh Hasina ne Bangladesh lautne ka elaan kiya tha. Isi wajah se security ko dekhte hue 26 December se trains rok di gayi thi."
     },
     {
       "q": "Kya Sheikh Hasina Bangladesh wapas laut aayi hain?",
@@ -88,5 +88,6 @@
   },
   "image_verified": true,
   "image_checked": true,
-  "vision_checked": true
+  "vision_checked": true,
+  "updated": "2027-01-02T12:38:47+05:30"
 }

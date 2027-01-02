@@ -198,6 +198,62 @@ def proofread(post, log):
     return changed
 
 
+EDITOR_PROMPT = (
+    "You are the strict final editor of a Hinglish (Roman script) news and guide website. Check the POST against the SOURCE "
+    "MATERIAL (for guides without source material: against well-known facts). Look for: (1) headline, card_title or summary "
+    "that is misleading or claims more than the source (e.g. one day's figure presented as an overall record, a claim or "
+    "allegation written as fact); (2) wrong numbers, names, dates or wrong cause/order of events; (3) two parts of the post "
+    "that contradict each other; (4) technical mistakes (e.g. air fryer wattage called 'motor'); (5) a headline that is "
+    "confusing or hard to read. Do NOT change style, and do NOT report something only because the source does not mention it "
+    "unless it is a number, name, date or quote. Use only facts from the source. Each fix: 'old' = text copied EXACTLY from "
+    "one field of the post (a full headline or a full sentence), 'new' = corrected text in simple Roman Hinglish, similar "
+    "length, same *asterisks* style for card_title. Most posts need no fix. "
+    'Reply JSON: {"fixes": [{"old": "...", "new": "...", "why": "short reason"}]}\n\n')
+_EDIT_FIELDS = ("title", "card_title", "summary", "key_points", "sections", "why_it_matters", "verdict", "faq")
+_EDIT_SKIP = {"asin", "image_query"}
+
+
+def editor_review(post, source, log):
+    """Final check before publishing: headline and facts against the source. Applies only exact, small replacements."""
+    view = {k: post[k] for k in _EDIT_FIELDS if post.get(k)}
+    ans = _gemini_text(EDITOR_PROMPT + "SOURCE MATERIAL:\n" + (source or "(none: evergreen guide)")[:16000] +
+                       "\n\nPOST:\n" + json.dumps(view, ensure_ascii=False), log)
+    fixes = ans.get("fixes") if isinstance(ans, dict) else None
+    if not isinstance(fixes, list):
+        log("  editor check: could not run")
+        return False
+    done = 0
+    for fx in fixes[:8]:
+        old, new = (fx.get("old"), fx.get("new")) if isinstance(fx, dict) else (None, None)
+        if not (isinstance(old, str) and isinstance(new, str)):
+            continue
+        old, new = old.strip(), new.strip()
+        if len(old) < 12 or not new or old == new or len(new) > len(old) * 1.6 + 60 or re.search(r"[\u0900-\u097f]", new):
+            continue
+        hits = [0]
+
+        def swap(v):
+            if isinstance(v, str) and old in v:
+                hits[0] += 1
+                return v.replace(old, new)
+            if isinstance(v, list):
+                return [swap(x) for x in v]
+            if isinstance(v, dict):
+                return {k: (x if k in _EDIT_SKIP else swap(x)) for k, x in v.items()}
+            return v
+
+        if old == post.get("title", "").strip() and not 30 <= len(new) <= 110:
+            continue
+        for k in _EDIT_FIELDS:
+            if post.get(k):
+                post[k] = swap(post[k])
+        if hits[0]:
+            done += 1
+            log(f"  editor fix: '{old[:90]}' -> '{new[:90]}' ({str(fx.get('why', ''))[:80]})")
+    log(f"  editor check: {done} fix(es)")
+    return True
+
+
 CARD_PROMPT = ("Hinglish (Hindi in Roman letters) social media editor. For this news story write a punchy "
                "4-9 word Hinglish line for an Instagram/Facebook card, like big Indian meme-news pages, but TRUE "
                "to the story (no lies, no clickbait, no new facts). Wrap the 1-2 most important words in *asterisks*. "
@@ -650,6 +706,10 @@ def publish_guide(cfg, auto, models):
         mark_guide_done(topic)
         return None
     post["category"] = "guides"  # buying guides always live in Guides
+    try:
+        editor_review(post, prompt, log)
+    except Exception as e:
+        log(f"  editor check error: {e}")
     prods = [{k: v for k, v in it.items() if k not in ("features", "brand")} for it in items]
     out = _record(post, "guide", model, prods, False)
     out["slug"] = unique_slug(out["slug"])
@@ -723,6 +783,10 @@ def publish_howto(cfg, auto, models):
             tries[topic["title"]] = tries.get(topic["title"], 0) + 1
             save_state(last_try=int(time.time()))
         return None
+    try:
+        editor_review(post, "", log)
+    except Exception as e:
+        log(f"  editor check error: {e}")
     now = datetime.now(IST)
     slug = unique_slug(writer.slugify(post.get("slug_en") or post["title"]))
     out = {
@@ -1097,6 +1161,11 @@ def main():
             post, model2, err = _expand(post, prompt, need, models, system, categories)
             model = model2 or model
         if not err:
+            try:  # headline + facts against the source, before anything is published or shared
+                editor_review(post, "\n\n".join(f"{i['title']}\n{i['summary']}\n{articles.get(i['link'], '')}"
+                                               for i in c["items"][:4]), log)
+            except Exception as e:
+                log(f"  editor check error: {e}")
             try:
                 proofread(post, log)
                 post["proofread"] = True
