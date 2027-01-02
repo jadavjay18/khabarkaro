@@ -120,7 +120,7 @@ def missed_on_facebook(page_id, token, cfg, skip, hours=24, limit=2):
     for path in sorted((ROOT / "content" / "posts").glob("*.json"))[-40:]:
         p = json.loads(path.read_text(encoding="utf-8"))
         slug = p.get("slug", "")
-        if slug in skip or p.get("redirect_to") or p.get("draft") or f"/post/{slug}/" in text:
+        if slug in skip or not p.get("image") or p.get("redirect_to") or p.get("draft") or f"/post/{slug}/" in text:
             continue
         d = datetime.fromisoformat(p["date"])
         if d.tzinfo and cut <= d <= datetime.now(IST) - timedelta(minutes=30) and card_live(cfg, slug):
@@ -173,7 +173,7 @@ def main():
             continue
         url = f"{cfg['base_url']}/post/{slug}/"
         img = f"{cfg['base_url']}/social/{slug}.jpg"
-        if not card_live(cfg, slug):
+        if not p.get("image") or not card_live(cfg, slug):  # never share anything without a photo
             print(f"no photo card for {slug} yet — not shared now (catch-up shares it once it has a photo)")
             continue
         if conf.get("facebook", True):

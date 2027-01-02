@@ -86,9 +86,10 @@ def is_followup(cluster, seen, log, hours=48):
 
 
 _SUBJECT_ASKS = [0]
+EDITOR_MODELS = ["gemini-3.6-flash", "gemini-flash-latest"]
 
 
-def _gemini_text(prompt, log, json_out=True):
+def _gemini_text(prompt, log, json_out=True, strong=False):
     """Small cheap Gemini call (flash-lite models) for checks."""
     import requests
     key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -96,7 +97,11 @@ def _gemini_text(prompt, log, json_out=True):
         return None
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0, **({"responseMimeType": "application/json"} if json_out else {})}}
-    for model in images._vision_models():
+    models = images._vision_models()
+    if strong:  # writing and fact checks: better models first, the light ones as a fallback
+        exhausted = writer._load_exhausted()
+        models = [m for m in EDITOR_MODELS if m not in exhausted] + models
+    for model in dict.fromkeys(models):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"x-goog-api-key": key}, json=body, timeout=60)
@@ -233,6 +238,15 @@ def drop_repeats(post, listed=(), keep_words=150):
         sec["paragraphs"] = keep
     if post.get("sections"):
         post["sections"] = [x for x in post["sections"] if x.get("paragraphs")]
+    faq = []
+    for q in post.get("faq") or []:  # an FAQ must add something the article has not said
+        w = {x for x in re.findall(r"[a-z0-9]+", str(q.get("a", "")).lower()) if len(x) > 3}
+        if len(w) >= 5 and any(len(w & o) / len(w) >= 0.7 for o in seen):
+            cut += 1
+        else:
+            faq.append(q)
+    if "faq" in post:
+        post["faq"] = faq
     return cut
 
 
@@ -241,7 +255,7 @@ def editor_review(post, source, log):
     view = {k: post[k] for k in _EDIT_FIELDS if post.get(k)}
     ans = _gemini_text(EDITOR_PROMPT + "OUR RULES (learned from past mistakes, all must hold):\n" +
                        writer.lessons("headline", "body") + "\n\nSOURCE MATERIAL:\n" + (source or "(none: evergreen guide)")[:16000] +
-                       "\n\nPOST:\n" + json.dumps(view, ensure_ascii=False), log)
+                       "\n\nPOST:\n" + json.dumps(view, ensure_ascii=False), log, strong=True)
     fixes = ans.get("fixes") if isinstance(ans, dict) else None
     if not isinstance(fixes, list):
         log("  editor check: could not run")
@@ -298,15 +312,33 @@ SOCIAL_PROMPT = (
     "Sirf khabar ke facts; koi naya number, naam ya daawa nahi. Aarop ko aarop hi likho. Emoji sirf caption mein.\n")
 
 
+SOCIAL_CHECK = (
+    "You check social media card text against the story. For each field (title, detail, kicker, caption): is every claim "
+    "supported by the story, with the right cause, order of events, dates, names and numbers? Example of an error: story says "
+    "trains stopped on 26 December because a leader announced her return and violence came later, card says trains stopped "
+    "after the violence. Jokes and questions are fine when they claim nothing false. Also wrong: detail that only repeats the "
+    'title. Reply JSON: {"wrong": ["field names"], "fixed": {"field": "corrected text, same style and length, Roman '
+    'Hinglish"}}. Empty list when all is right.\n\nCARD:\n')
+
+
 def social_copy(post, log):
     """Text for the Instagram/Facebook card and caption: {title, detail, kicker, caption, tags} ({} when Gemini is not available)."""
     facts = {k: post[k] for k in ("title", "summary", "key_points", "sections", "why_it_matters", "verdict") if post.get(k)}
     body = json.dumps(facts, ensure_ascii=False)
     ans = _gemini_text(SOCIAL_PROMPT + "HAMARE NIYAM:\n" + writer.lessons("headline", "social") +
                        '\nReply JSON: {"title": "", "detail": "", "kicker": "", "caption": "", "tags": []}\n\nKHABAR:\n' +
-                       body[:9000], log)
+                       body[:9000], log, strong=True)
     if not isinstance(ans, dict):
         return {}
+    chk = _gemini_text(SOCIAL_CHECK + json.dumps({k: ans.get(k) for k in ("title", "detail", "kicker", "caption")},
+                                                 ensure_ascii=False) + "\n\nSTORY:\n" + body[:9000], log, strong=True)
+    if not isinstance(chk, dict) or not isinstance(chk.get("wrong"), list):
+        return {}  # not verified: the card uses the checked headline and summary instead
+    for k in chk["wrong"]:
+        if k in ("title", "detail", "kicker", "caption"):
+            fixed = (chk.get("fixed") or {}).get(k) if isinstance(chk.get("fixed"), dict) else ""
+            log(f"  social check: {k} '{str(ans.get(k))[:80]}' -> '{str(fixed)[:80]}'")
+            ans[k] = fixed if isinstance(fixed, str) else ""
     nums = set(re.findall(r"\d+", body.replace(",", "")))
     grave = safety.is_tragedy(core_text(post)) or bool(post.get("sensitive"))
     out = {}

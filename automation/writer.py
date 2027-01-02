@@ -90,7 +90,7 @@ POST TYPE: NEWS. 2-4 sections, utne hi jitna source mein maal ho (lambai neeche 
 
 EXPLAINER_SYSTEM = RULES + """
 
-POST TYPE: EXPLAINER. Is khabar ke peeche ka topic samjhao, jaise ek dost samjhata hai: "X kya hai, kaise kaam karta hai, aap par kya asar". 3-5 sections (lambai neeche LAMBAI mein di hai). Headline "... kya hai?" ya "... samjhiye aasaan bhasha mein" jaisi ho, jo log Google par search karte hain. Aam, sab jaante hain aisi basic jaankari (jaise GST kya hai) likh sakte ho, par khabar ke specific numbers, naam aur dates sirf source se. faq: 4 sawaal. category wahi jo khabar ki ho."""
+POST TYPE: EXPLAINER. Is khabar ke peeche ka topic samjhao, jaise ek dost samjhata hai: "X kya hai, kaise kaam karta hai, aap par kya asar". 3-5 sections (lambai neeche LAMBAI mein di hai). Headline "... kya hai?" ya "... samjhiye aasaan bhasha mein" jaisi ho, jo log Google par search karte hain. Aam, sab jaante hain aisi basic jaankari (jaise GST kya hai) likh sakte ho, par khabar ke specific numbers, naam aur dates sirf source se. faq: 0-3 sawaal, sirf woh jinka jawab article mein pehle nahi aaya. category wahi jo khabar ki ho."""
 
 GUIDE_SYSTEM = """Tum KhabarKaro ke shopping guide writer ho. KhabarKaro Hinglish (Roman script) website hai.
 
