@@ -1,46 +1,56 @@
-07:00:45 feed ok   The Hindu (india): 40 recent items
-07:00:45 feed ok   Times of India (india): 34 recent items
-07:00:46 feed ok   Hindustan Times (india): 21 recent items
-07:00:46 feed ok   NDTV (india): 20 recent items
-07:00:46 feed ok   India Today (india): 22 recent items
-07:00:47 feed ok   BBC News (world): 10 recent items
-07:00:47 feed ok   The Hindu (world): 18 recent items
-07:00:57 feed ok   Al Jazeera (world): 25 recent items
-07:00:57 feed ok   Hindustan Times (world): 25 recent items
-07:00:57 feed ok   BBC News (world): 8 recent items
-07:00:58 feed ok   Gadgets 360 (tech): 1 recent items
-07:00:58 feed ok   The Hindu (tech): 1 recent items
-07:00:58 feed ok   Hindustan Times (tech): 0 recent items
-07:00:58 feed ok   Mint (tech): 2 recent items
-07:00:58 feed ok   BBC News (tech): 0 recent items
-07:00:58 feed ok   Mint (business): 14 recent items
-07:00:58 feed ok   Economic Times (business): 4 recent items
-07:00:58 feed ok   The Hindu BusinessLine (business): 40 recent items
-07:00:58 feed ok   BBC News (business): 0 recent items
-07:00:59 feed ok   ESPNcricinfo (sports): 5 recent items
-07:00:59 feed ok   The Hindu (sports): 11 recent items
-07:00:59 feed ok   Times of India (sports): 6 recent items
-07:00:59 feed ok   Hindustan Times (sports): 1 recent items
-07:00:59 feed ok   The Hindu (entertainment): 1 recent items
-07:00:59 feed ok   Hindustan Times (entertainment): 6 recent items
-07:00:59 feed ok   NDTV (entertainment): 0 recent items
-07:00:59 feed ok   Times of India (entertainment): 11 recent items
-07:01:00 feed ok   News18 (entertainment): 9 recent items
-07:01:00 feed ok   ET Auto (auto): 1 recent items
-07:01:01 feed ok   Rushlane (auto): 0 recent items
-07:01:01 feed ok   CarToq (auto): 1 recent items
-07:01:02 feed ok   Gaadiwaadi (auto): 1 recent items
-07:01:02 feed ok   Hindustan Times (viral): 2 recent items
-07:01:02 feed ok   NDTV (viral): 3 recent items
-07:01:02 feed ok   News18 (viral): 6 recent items
-07:01:03 feed ok   The Better India (viral): 0 recent items
-07:01:03 collected 349 items from 36 feeds
-07:01:05   vision: OK  (Sheikh Hasina sitting and talking in a room) for 'Bangladesh Mein Benapole Train Services Phir Se Shuru, Sheik'
-07:01:06 category queue (longest waiting first): india, viral, entertainment, business, sports, auto, world
-07:01:07 candidate (2 sources: Hindustan Times, The Hindu): High Court revives 1988 case against Rajasthan BJP president, 28 others
-07:01:56   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-07:01:58   vision: OK  (Madan Rathore sitting with another person) for 'Rajasthan High Court Ne BJP State President Madan Rathore Pa'
-07:01:58   image: Wikimedia Commons photo of 'Madan Rathore' (CC0) by Mukesh.kfc
-07:01:58   PUBLISHED news: Rajasthan High Court Ne BJP State President Madan Rathore Par 1988 Ka Case Phir Khola  -> 2027-01-02-0701-rajasthan-hc-reopens-1988-case-madan-rathore.json (products: 0, sensitive: True)
-07:01:58 held back 2 death/violence stories (need 5+ sources, max 1 a day)
-07:01:58 done: 1 published, 1 tried
+09:30:55 feed ok   The Hindu (india): 40 recent items
+09:30:55 feed ok   Times of India (india): 37 recent items
+09:30:55 feed ok   Hindustan Times (india): 19 recent items
+09:30:56 feed ok   NDTV (india): 20 recent items
+09:30:56 feed ok   India Today (india): 24 recent items
+09:30:56 feed ok   BBC News (world): 8 recent items
+09:30:57 feed ok   The Hindu (world): 23 recent items
+09:30:57 feed ok   Al Jazeera (world): 25 recent items
+09:30:57 feed ok   Hindustan Times (world): 32 recent items
+09:30:57 feed ok   BBC News (world): 7 recent items
+09:30:58 feed ok   Gadgets 360 (tech): 1 recent items
+09:30:58 feed ok   The Hindu (tech): 1 recent items
+09:30:58 feed ok   Hindustan Times (tech): 1 recent items
+09:30:58 feed ok   Mint (tech): 0 recent items
+09:30:58 feed ok   BBC News (tech): 0 recent items
+09:30:58 feed ok   Mint (business): 9 recent items
+09:30:58 feed ok   Economic Times (business): 10 recent items
+09:30:59 feed ok   The Hindu BusinessLine (business): 24 recent items
+09:30:59 feed ok   BBC News (business): 0 recent items
+09:30:59 feed ok   ESPNcricinfo (sports): 4 recent items
+09:30:59 feed ok   The Hindu (sports): 8 recent items
+09:30:59 feed ok   Times of India (sports): 11 recent items
+09:31:00 feed ok   Hindustan Times (sports): 2 recent items
+09:31:00 feed ok   The Hindu (entertainment): 1 recent items
+09:31:00 feed ok   Hindustan Times (entertainment): 10 recent items
+09:31:00 feed ok   NDTV (entertainment): 0 recent items
+09:31:00 feed ok   Times of India (entertainment): 14 recent items
+09:31:01 feed ok   News18 (entertainment): 10 recent items
+09:31:01 feed ok   ET Auto (auto): 0 recent items
+09:31:02 feed ok   Rushlane (auto): 2 recent items
+09:31:03 feed ok   CarToq (auto): 3 recent items
+09:31:03 feed ok   Gaadiwaadi (auto): 3 recent items
+09:31:03 feed ok   Hindustan Times (viral): 4 recent items
+09:31:03 feed ok   NDTV (viral): 3 recent items
+09:31:04 feed ok   News18 (viral): 3 recent items
+09:31:04 feed ok   The Better India (viral): 1 recent items
+09:31:04 collected 360 items from 36 feeds
+09:31:10   vision: OK  (Madan Rathore sitting and talking) for 'Rajasthan High Court Ne BJP State President Madan Rathore Pa'
+09:31:13 category queue (longest waiting first): viral, entertainment, business, sports, auto, world, india
+09:31:14 candidate (9 sources: Al Jazeera, Economic Times, Hindustan Times, India Today, Mint, NDTV, The Hindu, The Hindu BusinessLine, Times of India): Who was Saeed Jalili? Iran's hardliner and former chief nuclear negotiator killed in US-Israel joint strikes in Tehran
+09:33:15 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+09:33:35   rejected (news): missing field why_it_matters
+09:33:36 candidate (1 sources: News18): Bihar's Sonpur Mela Videos Reach Turkey, Creators Mock Men Serenading Ice Cream Seller, Internet Reacts
+09:33:43 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
+09:34:12   embeds: https://www.instagram.com/reel/DhIi4BxxF10/, https://www.instagram.com/reel/DhkmSvJRKlI/
+09:34:12   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+09:34:16   vision: NO  (elephants in water at a fair) for 'Bihar Mela Viral Video: Turkish Creators ne Indian Men ke Ic'
+09:34:16   image: no free Commons photo for 'Sonpur Cattle Fair'
+09:34:19   image: no free Commons photo for 'Turkey'
+09:34:19   image: no free Commons photo for 'Bihar Mela Viral'
+09:34:20   image: no free Commons photo for 'Turkish Creators'
+09:34:25   vision: NO  (an ice cream stand by the sea) for 'Bihar Mela Viral Video: Turkish Creators ne Indian Men ke Ic'
+09:34:27   vision: OK  (ice cream cone held in hand) for 'Bihar Mela Viral Video: Turkish Creators ne Indian Men ke Ic'
+09:34:27   image: Unsplash photo for 'ice cream stall crowd' by Clem Onojeghuo
+09:34:27   PUBLISHED news: Bihar Mela Viral Video: Turkish Creators ne Indian Men ke Ice Cream Seller Video par Banaye Parody Clips  -> 2027-01-02-0934-bihar-sonpur-mela-turkish-ice-cream-seller-viral-video-turkey-creators.json (products: 0, sensitive: False)
+09:34:27 done: 1 published, 2 tried
