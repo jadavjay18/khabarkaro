@@ -88,5 +88,15 @@
     "Shiromani Akali Dal",
     "Chandigarh Municipal Corporation"
   ],
-  "proofread": true
+  "proofread": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bharatiya_Janata_Party_Flag.jpg",
+  "image_alt": "Bharatiya Janata Party Flag",
+  "image_credit": {
+    "name": "Manasbose",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=193446698",
+    "site": "Wikimedia, CC BY 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=193446698"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

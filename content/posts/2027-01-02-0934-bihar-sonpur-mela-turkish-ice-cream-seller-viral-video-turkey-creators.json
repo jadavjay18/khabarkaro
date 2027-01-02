@@ -86,14 +86,6 @@
       "url": "https://www.instagram.com/reel/DhkmSvJRKlI/"
     }
   ],
-  "image": "https://images.unsplash.com/photo-1471549088264-f07cd513cf9e?ixid=M3wxMTQ1ODkxfDB8MXxzZWFyY2h8Mnx8aWNlJTIwY3JlYW0lMjBzdGFsbCUyMGNyb3dkfGVufDF8MHx8fDE3OTg4NjI2NjF8MA&ixlib=rb-4.1.0&w=960&q=70&auto=format&fit=crop",
-  "image_alt": "person holding ice cream on cone",
-  "image_credit": {
-    "name": "Clem Onojeghuo",
-    "url": "https://unsplash.com/@clemono?utm_source=khabarkaro&utm_medium=referral",
-    "site": "Unsplash",
-    "site_url": "https://unsplash.com/?utm_source=khabarkaro&utm_medium=referral"
-  },
-  "image_verified": true,
+  "vision_checked": true,
   "image_checked": true
 }

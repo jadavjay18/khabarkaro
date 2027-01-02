@@ -76,5 +76,15 @@
     "House of Lords",
     "Buckingham Palace"
   ],
-  "proofread": true
+  "proofread": true,
+  "image": "https://live.staticflickr.com/3447/3180261996_cfe4bda0c5_b.jpg",
+  "image_alt": "Andy Burnham MP, Secretary of State",
+  "image_credit": {
+    "name": "Andy Miah",
+    "url": "https://www.flickr.com/photos/25272992@N00/3180261996",
+    "site": "Flickr, CC BY-SA 2.0",
+    "site_url": "https://www.flickr.com/photos/25272992@N00/3180261996"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

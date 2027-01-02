@@ -92,5 +92,15 @@
   "also_reported_by": [
     "The Hindu BusinessLine",
     "Times of India"
-  ]
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Parliament_of_India_seen_from_Rajpath.JPG",
+  "image_alt": "Parliament of India seen from Rajpath",
+  "image_credit": {
+    "name": "Sivashankar96",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=21737327",
+    "site": "Wikimedia, CC BY-SA 3.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=21737327"
+  },
+  "image_verified": true,
+  "image_checked": true
 }

@@ -70,5 +70,15 @@
   ],
   "photo_subject": "India men's national squash team",
   "vision_checked": true,
-  "proofread": true
+  "proofread": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/02016_2161_World_Junior_Squash_Championships%2C_Bielsko_Biala.jpg",
+  "image_alt": "02016 2161 World Junior Squash Championships, Bielsko Biala",
+  "image_credit": {
+    "name": "Silar",
+    "url": "https://commons.wikimedia.org/w/index.php?curid=50542894",
+    "site": "Wikimedia, CC BY-SA 4.0",
+    "site_url": "https://commons.wikimedia.org/w/index.php?curid=50542894"
+  },
+  "image_verified": true,
+  "image_checked": true
 }
