@@ -501,6 +501,8 @@ def _vision_ok(photo, log, about="", small_url=None):
         return False
     _VISION_LEFT_THIS_PHOTO -= 1
     ans = _ask_vision(small_url or photo["image"], _VISION_CTX, log)
+    if ans is None and small_url and small_url != photo["image"]:  # thumbnail would not load: check the photo itself
+        ans = _ask_vision(photo["image"], _VISION_CTX, log)
     if ans is None:  # the check could not run (image would not download, model timed out): never let it through
         log(f"  vision: could not check {(small_url or photo['image'])[:80]} — skipped")
         return False

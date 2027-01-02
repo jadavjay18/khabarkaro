@@ -303,7 +303,8 @@ def validate(post, categories, min_words=None):
     """Return an error string, or '' if the post is usable."""
     if post.get("skip"):
         return f"model skipped: {post.get('skip_reason', '')}"
-    for f in ("title", "summary", "key_points", "why_it_matters"):
+    post["why_it_matters"] = post.get("why_it_matters") or ""  # optional: the prompt allows it to be empty
+    for f in ("title", "summary", "key_points"):
         if not post.get(f):
             return f"missing field {f}"
     if not post.get("sections") and not post.get("body"):

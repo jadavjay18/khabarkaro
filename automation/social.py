@@ -40,8 +40,11 @@ def api(method, path, token, **params):
             data = r.json()
             if "error" in data:
                 msg = data["error"].get("message", "")
-                if data["error"].get("is_transient") and attempt < 2:
-                    time.sleep(15)
+                # Facebook sometimes refuses a valid Page token for a while ("permission(s) must be granted"):
+                # reads are safe to repeat, posting is repeated only when Facebook says the error is temporary
+                flaky = method == "GET" and "must be granted" in msg
+                if (data["error"].get("is_transient") or flaky) and attempt < 2:
+                    time.sleep(45 if flaky else 15)
                     continue
                 raise RuntimeError(msg)
             return data
@@ -105,6 +108,25 @@ def ig_allowed(ig_id, token, conf):
     return True, ""
 
 
+def missed_on_facebook(page_id, token, cfg, skip, hours=24, limit=2):
+    """Posts of the last `hours` that never reached the Facebook Page (an earlier run failed): oldest first.
+    Nothing is returned unless the Page's own posts can be read, so a post is never shared twice."""
+    data = api("GET", f"{page_id}/published_posts", token, fields="message", limit=60).get("data", [])
+    text = "\n".join(m.get("message") or "" for m in data)
+    if f"{cfg['base_url']}/post/" not in text:
+        return []
+    cut, out = datetime.now(IST) - timedelta(hours=hours), []
+    for path in sorted((ROOT / "content" / "posts").glob("*.json"))[-40:]:
+        p = json.loads(path.read_text(encoding="utf-8"))
+        slug = p.get("slug", "")
+        if slug in skip or p.get("redirect_to") or p.get("draft") or f"/post/{slug}/" in text:
+            continue
+        d = datetime.fromisoformat(p["date"])
+        if d.tzinfo and cut <= d <= datetime.now(IST) - timedelta(minutes=30):
+            out.append(slug)
+    return out[:limit]
+
+
 def post_instagram(ig_id, token, image_url, text):
     cid = api("POST", f"{ig_id}/media", token, image_url=image_url, caption=text)["id"]
     for _ in range(20):
@@ -132,6 +154,14 @@ def main():
     page = api("GET", "me", token, fields="id,name,instagram_business_account")
     ig_id = (page.get("instagram_business_account") or {}).get("id")
     print(f"Page: {page.get('name')} | Instagram linked: {bool(ig_id)}")
+    if conf.get("facebook", True) and not test:  # catch up on posts an earlier failed run did not share
+        try:
+            late = missed_on_facebook(page["id"], token, cfg, slugs)
+            if late:
+                print(f"catch-up (missed earlier): {', '.join(late)}")
+            slugs = slugs + late  # new posts first, so Instagram gets the newest one
+        except Exception as e:
+            print(f"catch-up check skipped: {e}")
     ig_done = False
     for slug in slugs:
         p = find_post(slug)
