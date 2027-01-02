@@ -303,7 +303,7 @@ SOCIAL_PROMPT = (
     "- detail: 8-18 shabd, ek NAYA thos fact jo title mein nahi hai (number, wajah, bayan, twist).\n"
     "- kicker: 3-9 shabd ki punch line: halka mazaak, tana ya 'aapke liye matlab'. Kisi ki beizzati nahi. Maut, haadsa, "
     "apradh, dharm, jaati ya rajneeti ki khabar mein mazaak bilkul nahi: wahan seedha agla kadam likho ya khali chhodo.\n"
-    "- caption: 2-3 chhoti lines: pehli line hook, phir ek line context, aakhri line logon se ek aasan sawaal jiska jawab wo "
+    "- caption: 2-3 chhoti lines, har ek nayi line (\\n) par, har line 15 shabd tak: pehli line hook (Instagram sirf yahi dikhata hai), phir ek line context, aakhri line logon se ek aasan sawaal jiska jawab wo "
     "comment mein dena chahein (sensitive khabar mein sawaal nahi). Hashtag ya link mat likho. 1-2 emoji chalega, sensitive "
     "khabar mein nahi.\n"
     "- tags: 3-5 hashtag shabd bina # ke, sirf isi khabar ke log/jagah/topic (jaise 'FarahKhan').\n"

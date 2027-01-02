@@ -74,10 +74,18 @@ def hashtags(p, cfg):
     return " ".join(dict.fromkeys(tags + ["#KhabarKaro", "#HinglishNews"]))
 
 
+def spaced(text):
+    """Instagram-friendly caption: every sentence on its own line with a gap, never one heavy paragraph."""
+    text = (text or "").replace("\\n", "\n")
+    text = re.sub(r"(?<!\bDr)(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bSt)(?<!\bRs)(?<!\bNo)(?<!\bvs)([.!?])([ ]+[^\w\s\"'(]+)?[ ]+(?=[A-Z0-9\"'])",
+                  lambda m: m.group(1) + (m.group(2) or "") + "\n", text)
+    return "\n\n".join(x.strip() for x in text.splitlines() if x.strip())
+
+
 def caption(p, cfg, url, instagram):
     """Hook + context + question (written for social), then link, photo credit and a few relevant hashtags."""
     sc = p.get("social") or {}
-    parts = [sc.get("caption") or p["title"] + "\n\n" + p.get("summary", "").strip()]
+    parts = [spaced(sc.get("caption") or p["title"] + "\n" + p.get("summary", ""))]
     parts.append("Poori khabar: link in bio 🔗" if instagram else "Poori khabar 👉 " + url)
     c = p.get("image_credit") or {}
     if p.get("image") and (c.get("name") or c.get("site")):
