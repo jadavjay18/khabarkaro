@@ -111,13 +111,14 @@
       "url": "https://www.instagram.com/p/Dhp0hw5vUgr/"
     }
   ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2013_facelift_Maruti_Suzuki_Wagon_R_%28Mathura%29.jpg",
-  "image_alt": "File:2013 facelift Maruti Suzuki Wagon R (Mathura).jpg",
+  "vision_checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Maruti_Suzuki_New_Delhi_Headquarter.jpg/1280px-Maruti_Suzuki_New_Delhi_Headquarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_alt": "Maruti Suzuki",
   "image_credit": {
-    "name": "Aleksandr Zykov from Russia",
-    "url": "https://commons.wikimedia.org/w/index.php?curid=45749052",
-    "site": "Wikimedia, CC BY-SA 2.0",
-    "site_url": "https://commons.wikimedia.org/w/index.php?curid=45749052"
+    "name": "Just a dude from earth",
+    "url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_New_Delhi_Headquarter.jpg",
+    "site": "Wikimedia Commons, CC0",
+    "site_url": "https://commons.wikimedia.org"
   },
   "image_verified": true,
   "image_checked": true

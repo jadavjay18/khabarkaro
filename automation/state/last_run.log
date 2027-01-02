@@ -1,61 +1,63 @@
-17:00:46 feed ok   The Hindu (india): 40 recent items
-17:00:46 feed ok   Times of India (india): 38 recent items
-17:00:47 feed ok   Hindustan Times (india): 39 recent items
-17:00:47 feed ok   NDTV (india): 20 recent items
-17:00:47 feed ok   India Today (india): 34 recent items
-17:00:47 feed ok   BBC News (world): 9 recent items
-17:00:47 feed ok   The Hindu (world): 24 recent items
-17:00:47 feed ok   Al Jazeera (world): 25 recent items
-17:00:47 feed ok   Hindustan Times (world): 40 recent items
-17:00:48 feed ok   BBC News (world): 5 recent items
-17:00:48 feed ok   Gadgets 360 (tech): 5 recent items
-17:00:48 feed ok   The Hindu (tech): 3 recent items
-17:00:48 feed ok   Hindustan Times (tech): 2 recent items
-17:00:48 feed ok   Mint (tech): 3 recent items
-17:00:48 feed ok   BBC News (tech): 0 recent items
-17:00:49 feed ok   Mint (business): 15 recent items
-17:00:49 feed ok   Economic Times (business): 30 recent items
-17:00:49 feed ok   The Hindu BusinessLine (business): 40 recent items
-17:00:49 feed ok   BBC News (business): 1 recent items
-17:00:50 feed ok   ESPNcricinfo (sports): 5 recent items
-17:00:50 feed ok   The Hindu (sports): 0 recent items
-17:00:50 feed ok   Times of India (sports): 20 recent items
-17:00:50 feed ok   Hindustan Times (sports): 4 recent items
-17:00:50 feed ok   The Hindu (entertainment): 5 recent items
-17:00:50 feed ok   Hindustan Times (entertainment): 25 recent items
-17:00:50 feed ok   NDTV (entertainment): 14 recent items
-17:00:50 feed ok   Times of India (entertainment): 20 recent items
-17:00:51 feed ok   News18 (entertainment): 31 recent items
-17:00:51 feed ok   ET Auto (auto): 0 recent items
-17:00:52 feed ok   Rushlane (auto): 6 recent items
-17:00:53 feed ok   CarToq (auto): 11 recent items
-17:00:53 feed ok   Gaadiwaadi (auto): 8 recent items
-17:00:53 feed ok   Hindustan Times (viral): 9 recent items
-17:00:53 feed ok   NDTV (viral): 6 recent items
-17:00:54 feed ok   News18 (viral): 16 recent items
-17:00:54 feed ok   The Better India (viral): 3 recent items
-17:00:54 collected 556 items from 36 feeds
-17:00:55   amazon: 3 guide products for 'water purifier' (reviews not available)
-17:00:56   vision: OK  (Pureit Classic water purifier) for 'Water purifier RO, UV ya UF — ghar ke liye kaunsa sahi chune'
-17:00:56   guide photos: Amazon product photos on 2027-01-02-1435-water-purifier-ro-uv-uf-buying-guide.json (3 products)
-17:01:02   amazon: card for 'water purifier': Pureit Classic 23 L Gravity Based Water Purifier
-17:01:02   evergreen: updated 2027-01-02-1435-water-purifier-ro-uv-uf-buying-guide.json
-17:01:02 category queue (longest waiting first): sports, auto, world, india, viral, entertainment, business
-17:01:03 candidate (2 sources: CarToq, Rushlane): Maruti WagonR Facelift Spied With Bigger Touchscreen: Launching This Year [Video]
-17:01:04   length: 423-676 words for 8305 source characters
-17:01:17 gemini gemini-3.8-flash attempt 1: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } 
-17:02:33   editor check: 0 fix(es), 0 repeated paragraph(s) removed
-17:02:35   amazon: card for 'car dash cam': Hayden X1 4K QHD 1440P Car Dash Camera, Metal Body, Front Da
-17:02:35   amazon: card for 'car seat cover': HEEZOX Breathable Car Seat Cover Cushion, Beige, 60×50 cm, 1
-17:02:36   amazon: card for 'car phone holder': Portronics Clamp M2 Adjustable Car Mobile Phone Holder Stand
-17:03:41   social: Maruti WagonR Facelift me *bada touchscreen* aur LED headlamps milenge. | Isme Swift wala 1.2L Z-series 3-cylinder engine aur underbody CNG tank milne ki ummeed hai. | Boot space ki dikkat ab khatam
-17:03:41   embeds: https://www.instagram.com/p/Dhp0hw5vUgr/
-17:03:42   pib: 0 press releases in feed (HTTP 403, 391 bytes)
-17:03:44   vision: NO  (an older generation Maruti WagonR) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-17:03:44   image: no free Commons photo for 'Maruti Suzuki Wagon R'
-17:03:48   vision: NO  (a Suzuki WagonR Stingray) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-17:03:50   vision: OK  (a white Maruti WagonR car) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-17:03:50   image: Openverse photo for 'Maruti Suzuki Wagon R' (CC BY-SA 2.0) by Aleksandr Zykov from Russia
-17:03:50   PUBLISHED news: Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur Bada Touchscreen  -> 2027-01-02-1702-maruti-wagonr-facelift-spied-bada-touchscreen-led-headlamps.json (products: 3, sensitive: False)
-17:03:50 held back 2 death/violence stories (need 5+ sources, max 1 a day)
-17:03:50 done: 1 published, 1 tried
+19:30:55 feed ok   The Hindu (india): 40 recent items
+19:30:55 feed ok   Times of India (india): 37 recent items
+19:30:55 feed ok   Hindustan Times (india): 40 recent items
+19:30:56 feed ok   NDTV (india): 20 recent items
+19:30:56 feed ok   India Today (india): 32 recent items
+19:30:56 feed ok   BBC News (world): 7 recent items
+19:30:56 feed ok   The Hindu (world): 27 recent items
+19:30:56 feed ok   Al Jazeera (world): 25 recent items
+19:30:57 feed ok   Hindustan Times (world): 40 recent items
+19:30:57 feed ok   BBC News (world): 4 recent items
+19:30:57 feed ok   Gadgets 360 (tech): 6 recent items
+19:30:57 feed ok   The Hindu (tech): 3 recent items
+19:30:57 feed ok   Hindustan Times (tech): 2 recent items
+19:30:57 feed ok   Mint (tech): 3 recent items
+19:30:58 feed ok   BBC News (tech): 0 recent items
+19:30:58 feed ok   Mint (business): 20 recent items
+19:30:58 feed ok   Economic Times (business): 36 recent items
+19:30:58 feed ok   The Hindu BusinessLine (business): 40 recent items
+19:30:58 feed ok   BBC News (business): 2 recent items
+19:30:59 feed ok   ESPNcricinfo (sports): 8 recent items
+19:30:59 feed ok   The Hindu (sports): 6 recent items
+19:30:59 feed ok   Times of India (sports): 18 recent items
+19:30:59 feed ok   Hindustan Times (sports): 5 recent items
+19:30:59 feed ok   The Hindu (entertainment): 6 recent items
+19:30:59 feed ok   Hindustan Times (entertainment): 27 recent items
+19:30:59 feed ok   NDTV (entertainment): 20 recent items
+19:31:00 feed ok   Times of India (entertainment): 20 recent items
+19:31:00 feed ok   News18 (entertainment): 35 recent items
+19:31:00 feed ok   ET Auto (auto): 1 recent items
+19:31:01 feed ok   Rushlane (auto): 6 recent items
+19:31:01 feed ok   CarToq (auto): 13 recent items
+19:31:02 feed ok   Gaadiwaadi (auto): 8 recent items
+19:31:02 feed ok   Hindustan Times (viral): 10 recent items
+19:31:02 feed ok   NDTV (viral): 6 recent items
+19:31:03 feed ok   News18 (viral): 19 recent items
+19:31:03 feed ok   The Better India (viral): 3 recent items
+19:31:03 collected 595 items from 36 feeds
+19:31:11   vision: NO  (a white Maruti WagonR car) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:11   image: AI check says wrong photo on 2027-01-02-1702-maruti-wagonr-facelift-spied-bada-touchscreen-led-headlamps.json — finding a better one
+19:31:12   pib: 0 press releases in feed (HTTP 403, 393 bytes)
+19:31:14   vision: NO  (older model of Maruti WagonR car) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:14   image: no free Commons photo for 'Maruti Suzuki Wagon R'
+19:31:20   vision: NO  (Suzuki WagonR Stingray) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:28   vision: NO  (a white Maruti WagonR hatchback) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:33   vision: NO  (a red Maruti WagonR taxi) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:39   vision: NO  (an older generation Maruti WagonR taxi) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:41   vision: OK  (Maruti Suzuki corporate office building) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
+19:31:41   image: Wikipedia main photo of 'Maruti Suzuki' (CC0) by Just a dude from earth
+19:31:42 category queue (longest waiting first): sports, world, india, viral, entertainment, business, auto
+19:31:44 candidate (4 sources: ESPNcricinfo, India Today, The Hindu, Times of India): Yashasvi Jaiswal slams fifth century as Mumbai storm into Vijay Hazare semis
+19:31:44   length: 294-470 words for 5678 source characters
+19:31:57   draft too short (271 words) - asking for a fuller version
+19:33:27   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+19:33:34   editor check: 0 fix(es), 0 repeated paragraph(s) removed
+19:33:37   amazon: card for 'cricket bat english willow': SAINISTARS Cricket Bat, Blue, Size 06
+19:33:37   amazon: card for 'batting gloves cricket': SSS Sports PVC Dotted Cricket Batting Gloves for Soft Tennis
+19:33:38   amazon: card for 'cricket ball leather': SG Leather Cricket Ball Shield 20 Red
+19:34:27   social: Yashasvi Jaiswal ne toofani century se Mumbai ko *semifinal mein pahunchaya* | Unhone 6 matches mein 5th century lagayi aur ab Border-Gavaskar Trophy camp join karenge. | BGT se pehle toofani form chalu hai
+19:34:27   embeds: https://twitter.com/BCCIdomestic/status/2139304485268947434
+19:34:29   vision: OK  (Yashasvi Jaiswal in Indian cricket jersey) for 'Vijay Hazare Trophy: Yashasvi Jaiswal Ki Century, Mumbai Sem'
+19:34:29   image: Wikipedia main photo of 'Yashasvi Jaiswal' (GODL-India) by Prime Minister's Office
+19:34:29   PUBLISHED news: Vijay Hazare Trophy: Yashasvi Jaiswal Ki Century, Mumbai Semifinal Mein  -> 2027-01-02-1933-yashasvi-jaiswal-vijay-hazare-century-mumbai-semis.json (products: 3, sensitive: False)
+19:34:29 done: 1 published, 1 tried
