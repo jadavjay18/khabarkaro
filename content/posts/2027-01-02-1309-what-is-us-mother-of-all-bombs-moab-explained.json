@@ -96,5 +96,18 @@
     "Mint",
     "The Hindu",
     "Times of India"
-  ]
+  ],
+  "updates": [
+    {
+      "time": "02 Jan, 10:01 PM IST",
+      "text": "Trump ne Iran ke khilaf is expanded offensive aur massive strikes ka ailan kiya hai, jiska maksad Iran ke threat ko 'demolish' karna hai. Saath hi White House ne ek intelligence report jari ki hai jisme chemical weapons aur aerosolised fentanyl ka hawala diya gaya hai.",
+      "source": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss"
+    },
+    {
+      "time": "02 Jan, 10:01 PM IST",
+      "text": "Is military campaign ko 'True Alliance' naam diya gaya hai aur isse Israeli Cabinet ne New Year's Eve par approve kiya tha. PM Gadi Eisenkot ne bataya ki US aur Israeli military chiefs is plan par kaafi lambe waqt se kaam kar rahe the.",
+      "source": "https://www.thehindu.com/news/international/israels-campaign-against-iran-limited-in-scope-but-could-evolve-pm-eisenkot/article71884131.ece"
+    }
+  ],
+  "updated": "2027-01-02T22:01:13+05:30"
 }

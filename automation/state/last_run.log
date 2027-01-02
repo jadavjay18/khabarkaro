@@ -1,63 +1,57 @@
-19:30:55 feed ok   The Hindu (india): 40 recent items
-19:30:55 feed ok   Times of India (india): 37 recent items
-19:30:55 feed ok   Hindustan Times (india): 40 recent items
-19:30:56 feed ok   NDTV (india): 20 recent items
-19:30:56 feed ok   India Today (india): 32 recent items
-19:30:56 feed ok   BBC News (world): 7 recent items
-19:30:56 feed ok   The Hindu (world): 27 recent items
-19:30:56 feed ok   Al Jazeera (world): 25 recent items
-19:30:57 feed ok   Hindustan Times (world): 40 recent items
-19:30:57 feed ok   BBC News (world): 4 recent items
-19:30:57 feed ok   Gadgets 360 (tech): 6 recent items
-19:30:57 feed ok   The Hindu (tech): 3 recent items
-19:30:57 feed ok   Hindustan Times (tech): 2 recent items
-19:30:57 feed ok   Mint (tech): 3 recent items
-19:30:58 feed ok   BBC News (tech): 0 recent items
-19:30:58 feed ok   Mint (business): 20 recent items
-19:30:58 feed ok   Economic Times (business): 36 recent items
-19:30:58 feed ok   The Hindu BusinessLine (business): 40 recent items
-19:30:58 feed ok   BBC News (business): 2 recent items
-19:30:59 feed ok   ESPNcricinfo (sports): 8 recent items
-19:30:59 feed ok   The Hindu (sports): 6 recent items
-19:30:59 feed ok   Times of India (sports): 18 recent items
-19:30:59 feed ok   Hindustan Times (sports): 5 recent items
-19:30:59 feed ok   The Hindu (entertainment): 6 recent items
-19:30:59 feed ok   Hindustan Times (entertainment): 27 recent items
-19:30:59 feed ok   NDTV (entertainment): 20 recent items
-19:31:00 feed ok   Times of India (entertainment): 20 recent items
-19:31:00 feed ok   News18 (entertainment): 35 recent items
-19:31:00 feed ok   ET Auto (auto): 1 recent items
-19:31:01 feed ok   Rushlane (auto): 6 recent items
-19:31:01 feed ok   CarToq (auto): 13 recent items
-19:31:02 feed ok   Gaadiwaadi (auto): 8 recent items
-19:31:02 feed ok   Hindustan Times (viral): 10 recent items
-19:31:02 feed ok   NDTV (viral): 6 recent items
-19:31:03 feed ok   News18 (viral): 19 recent items
-19:31:03 feed ok   The Better India (viral): 3 recent items
-19:31:03 collected 595 items from 36 feeds
-19:31:11   vision: NO  (a white Maruti WagonR car) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:11   image: AI check says wrong photo on 2027-01-02-1702-maruti-wagonr-facelift-spied-bada-touchscreen-led-headlamps.json — finding a better one
-19:31:12   pib: 0 press releases in feed (HTTP 403, 393 bytes)
-19:31:14   vision: NO  (older model of Maruti WagonR car) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:14   image: no free Commons photo for 'Maruti Suzuki Wagon R'
-19:31:20   vision: NO  (Suzuki WagonR Stingray) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:28   vision: NO  (a white Maruti WagonR hatchback) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:33   vision: NO  (a red Maruti WagonR taxi) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:39   vision: NO  (an older generation Maruti WagonR taxi) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:41   vision: OK  (Maruti Suzuki corporate office building) for 'Nayi Maruti WagonR Facelift Spied: Milenge LED Headlamps Aur'
-19:31:41   image: Wikipedia main photo of 'Maruti Suzuki' (CC0) by Just a dude from earth
-19:31:42 category queue (longest waiting first): sports, world, india, viral, entertainment, business, auto
-19:31:44 candidate (4 sources: ESPNcricinfo, India Today, The Hindu, Times of India): Yashasvi Jaiswal slams fifth century as Mumbai storm into Vijay Hazare semis
-19:31:44   length: 294-470 words for 5678 source characters
-19:31:57   draft too short (271 words) - asking for a fuller version
-19:33:27   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-19:33:34   editor check: 0 fix(es), 0 repeated paragraph(s) removed
-19:33:37   amazon: card for 'cricket bat english willow': SAINISTARS Cricket Bat, Blue, Size 06
-19:33:37   amazon: card for 'batting gloves cricket': SSS Sports PVC Dotted Cricket Batting Gloves for Soft Tennis
-19:33:38   amazon: card for 'cricket ball leather': SG Leather Cricket Ball Shield 20 Red
-19:34:27   social: Yashasvi Jaiswal ne toofani century se Mumbai ko *semifinal mein pahunchaya* | Unhone 6 matches mein 5th century lagayi aur ab Border-Gavaskar Trophy camp join karenge. | BGT se pehle toofani form chalu hai
-19:34:27   embeds: https://twitter.com/BCCIdomestic/status/2139304485268947434
-19:34:29   vision: OK  (Yashasvi Jaiswal in Indian cricket jersey) for 'Vijay Hazare Trophy: Yashasvi Jaiswal Ki Century, Mumbai Sem'
-19:34:29   image: Wikipedia main photo of 'Yashasvi Jaiswal' (GODL-India) by Prime Minister's Office
-19:34:29   PUBLISHED news: Vijay Hazare Trophy: Yashasvi Jaiswal Ki Century, Mumbai Semifinal Mein  -> 2027-01-02-1933-yashasvi-jaiswal-vijay-hazare-century-mumbai-semis.json (products: 3, sensitive: False)
-19:34:29 done: 1 published, 1 tried
+22:00:47 feed ok   The Hindu (india): 40 recent items
+22:00:47 feed ok   Times of India (india): 38 recent items
+22:00:47 feed ok   Hindustan Times (india): 40 recent items
+22:00:48 feed ok   NDTV (india): 20 recent items
+22:00:48 feed ok   India Today (india): 30 recent items
+22:00:48 feed ok   BBC News (world): 6 recent items
+22:00:48 feed ok   The Hindu (world): 25 recent items
+22:00:48 feed ok   Al Jazeera (world): 25 recent items
+22:00:48 feed ok   Hindustan Times (world): 40 recent items
+22:00:49 feed ok   BBC News (world): 4 recent items
+22:00:49 feed ok   Gadgets 360 (tech): 4 recent items
+22:00:49 feed ok   The Hindu (tech): 1 recent items
+22:00:49 feed ok   Hindustan Times (tech): 2 recent items
+22:00:49 feed ok   Mint (tech): 3 recent items
+22:00:49 feed ok   BBC News (tech): 0 recent items
+22:00:49 feed ok   Mint (business): 23 recent items
+22:00:49 feed ok   Economic Times (business): 37 recent items
+22:00:50 feed ok   The Hindu BusinessLine (business): 40 recent items
+22:00:50 feed ok   BBC News (business): 3 recent items
+22:00:50 feed ok   ESPNcricinfo (sports): 9 recent items
+22:00:50 feed ok   The Hindu (sports): 14 recent items
+22:00:50 feed ok   Times of India (sports): 16 recent items
+22:00:50 feed ok   Hindustan Times (sports): 6 recent items
+22:00:50 feed ok   The Hindu (entertainment): 6 recent items
+22:00:51 feed ok   Hindustan Times (entertainment): 27 recent items
+22:00:51 feed ok   NDTV (entertainment): 16 recent items
+22:00:51 feed ok   Times of India (entertainment): 20 recent items
+22:00:52 feed ok   News18 (entertainment): 32 recent items
+22:00:52 feed ok   ET Auto (auto): 1 recent items
+22:00:53 feed ok   Rushlane (auto): 4 recent items
+22:00:54 feed ok   CarToq (auto): 13 recent items
+22:00:55 feed ok   Gaadiwaadi (auto): 4 recent items
+22:00:55 feed ok   Hindustan Times (viral): 10 recent items
+22:00:56 feed ok   NDTV (viral): 3 recent items
+22:00:57 feed ok   News18 (viral): 16 recent items
+22:00:57 feed ok   The Better India (viral): 2 recent items
+22:00:57 collected 580 items from 36 feeds
+22:01:04   vision: OK  (Yashasvi Jaiswal) for 'Vijay Hazare Trophy: Yashasvi Jaiswal Ki Century, Mumbai Sem'
+22:01:06 category queue (longest waiting first): world, india, viral, entertainment, business, auto, sports
+22:01:12 SAME STORY as what-is-us-mother-of-all-bombs-moab-explained — no new post (update added)
+22:01:13 SAME STORY as what-is-us-mother-of-all-bombs-moab-explained — no new post (update added)
+22:01:14 candidate (4 sources: Hindustan Times, India Today, The Hindu BusinessLine, Times of India): Former Foreign Secretary Vikram Misri appointed Additional National Security Adviser
+22:01:14   length: 180-288 words for 3187 source characters
+22:03:14 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:03:41   draft too short (160 words) - asking for a fuller version
+22:05:41 gemini gemini-3.8-flash attempt 1: network error HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) - trying next model
+22:07:02   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+22:07:58   editor check: 0 fix(es), 1 repeated paragraph(s) removed
+22:09:38   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+22:10:38   same-story check error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+22:10:38   social: Former Foreign Secretary Vikram Misri ko *Additional NSA* appoint kiya gaya | Wo pehle NSA Ajit Doval ke under Deputy NSA ke roop mein bhi kaam kar chuke hain. | Security team mein ek baar fir wapasi
+22:10:39   pib: 0 press releases in feed (HTTP 403, 391 bytes)
+22:10:42   vision: OK  (Vikram Misri wearing glasses and a suit) for 'Ex-Foreign Secretary Vikram Misri Bane Naye Additional NSA ['
+22:10:42   image: Wikipedia main photo of 'Vikram Misri' (Public domain) by U.S. Deputy Secretary of Defense Kathleen H. Hicks
+22:10:42   PUBLISHED news: Ex-Foreign Secretary Vikram Misri Bane Naye Additional NSA  -> 2027-01-02-2208-vikram-misri-appointed-additional-nsa.json (products: 0, sensitive: True)
+22:10:42 held back 10 death/violence stories (need 5+ sources, max 1 a day)
+22:10:42 done: 1 published, 1 tried
