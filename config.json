@@ -208,10 +208,10 @@
       9,
       22
     ],
-    "facebook_delete": {
-      "delimitation-commission-2026-explained-lok-sabha-seats": "1655663370955171_122096557083611352",
-      "bangladesh-resumes-benapole-train-services-after-unrest": "1655663370955171_122097688461611352",
-      "what-is-us-mother-of-all-bombs-moab-explained": "1655663370955171_122098171611611352"
-    }
+    "facebook_skip": [
+      "delimitation-commission-2026-explained-lok-sabha-seats",
+      "bangladesh-resumes-benapole-train-services-after-unrest",
+      "what-is-us-mother-of-all-bombs-moab-explained"
+    ]
   }
 }

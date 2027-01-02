@@ -177,7 +177,7 @@ def main():
             print(f"Facebook delete {slug}: {e}")
     if conf.get("facebook", True) and not test:  # catch up on posts an earlier failed run did not share
         try:
-            late = missed_on_facebook(page["id"], token, cfg, slugs + list(removed))
+            late = missed_on_facebook(page["id"], token, cfg, slugs + list(removed) + (conf.get("facebook_skip") or []))
             if late:
                 print(f"catch-up (missed earlier): {', '.join(late)}")
             slugs = slugs + late  # new posts first, so Instagram gets the newest one
@@ -200,6 +200,8 @@ def main():
                 print(f"Facebook: posted {slug} ({r.get('post_id') or r.get('id')})")
             except Exception as e:
                 print(f"Facebook FAILED for {slug}: {e}")
+                if "limit how often" in str(e):  # Facebook asks us to slow down: stop now, catch-up shares it later
+                    conf["facebook"] = False
         if conf.get("instagram", True) and ig_id and not ig_done and p.get("image"):
             try:
                 ok, why = (True, "") if test else ig_allowed(ig_id, token, conf)
